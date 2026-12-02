@@ -90,3 +90,31 @@ export function adventureReward(cat: Catalog, stage: number, firstClear: boolean
 export function adventureGearQuality(stage: number): string {
   return stage < 50 ? 'luc' : stage < 150 ? 'lam' : stage < 400 ? 'tim' : 'cam';
 }
+
+/** Arena: Elo-style rating change for the attacker (defender loses/gains defenderShare % of it). */
+export function arenaDelta(cat: Catalog, attacker: number, defender: number, won: boolean): number {
+  const exp = 1 / (1 + Math.pow(10, (defender - attacker) / 400));
+  return Math.round(cat.balance.arena.kFactor * ((won ? 1 : 0) - exp));
+}
+export function arenaSeason(cat: Catalog, nowMs: number): number { return Math.floor(nowMs / 86_400_000 / cat.balance.arena.seasonDays); }
+
+/** Expedition reward is fixed at start (server RNG), paid after the server clock passes ends_at. */
+export function expeditionReward(cat: Catalog, hours: number, pets: number, rng: Rng): Record<string, number> {
+  const e = cat.balance.expedition;
+  if (!e.durations.includes(hours)) throw new Error('bad_duration');
+  const out: Record<string, number> = { BEAN: Math.floor(e.perHour.BEAN * hours * (1 + 0.25 * (pets - 1))) };
+  for (const [k, v] of Object.entries(e.bonusByHours[String(hours)] ?? {})) out[k] = Math.floor(v * (1 + 0.25 * (pets - 1)));
+  if (rng.ppm(e.rareChancePpm[String(hours)] ?? 0)) for (const [k, v] of Object.entries(e.rare)) out[k] = (out[k] ?? 0) + v;
+  return out;
+}
+
+export function academyCost(cat: Catalog, level: number): Record<string, number> {
+  const a = cat.balance.academy; const f = Math.pow(1 + a.cost.growthPct / 100, level);
+  return Object.fromEntries(Object.entries(a.cost.base).map(([k, v]) => [k, Math.floor(v * f)]));
+}
+
+/** World boss period id for a server timestamp (one boss per local day). */
+export function bossPeriod(cat: Catalog, nowMs: number): string {
+  const d = new Date(nowMs + cat.balance.worldBoss.utcOffsetHours * 3_600_000);
+  return d.toISOString().slice(0, 10);
+}

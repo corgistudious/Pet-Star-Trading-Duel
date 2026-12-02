@@ -11,6 +11,7 @@ import { petRoutes } from './routes/pets.js';
 import { battleRoutes } from './routes/battle.js';
 import { socialRoutes } from './routes/social.js';
 import { equipmentRoutes } from './routes/equipment.js';
+import { asyncRoutes } from './routes/async.js';
 
 export interface Limits { registerPerHour: number; loginPerIp10m: number; loginPerAccount10m: number; requestsPerMinute: number; battlesPerMinute: number; eggsPerMinute: number }
 export const DEFAULT_LIMITS: Limits = { registerPerHour: 10, loginPerIp10m: 30, loginPerAccount10m: 10, requestsPerMinute: 120, battlesPerMinute: 20, eggsPerMinute: 30 };
@@ -67,7 +68,7 @@ export async function buildApp(d: Deps) {
   });
 
   await app.register(async (r) => {
-    await authRoutes(r, d); await gameRoutes(r, d); await petRoutes(r, d); await battleRoutes(r, d); await socialRoutes(r, d); await equipmentRoutes(r, d);
+    await authRoutes(r, d); await gameRoutes(r, d); await petRoutes(r, d); await battleRoutes(r, d); await socialRoutes(r, d); await equipmentRoutes(r, d); await asyncRoutes(r, d);
   }, { prefix: '/v1' });
   return app;
 }

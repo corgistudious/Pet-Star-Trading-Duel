@@ -1,5 +1,5 @@
 {
- "version": "balance-2",
+ "version": "balance-3",
  "effectiveFrom": "2026-12-02T00:00:00Z",
  "notes": "Initial balance from the master design document. Every probability table must sum to 1 000 000 ppm (1 ppm = 0.0001%). Changes require a new version (audit-logged by the admin API).",
  "qualities": [
@@ -738,11 +738,281 @@
    4,
    8,
    12
-  ]
+  ],
+  "maxActive": 3,
+  "maxPets": 3,
+  "perHour": {
+   "BEAN": 900,
+   "exp": 0
+  },
+  "bonusByHours": {
+   "1": {},
+   "4": {
+    "pet_shard": 6
+   },
+   "8": {
+    "pet_shard": 14,
+    "enhance_stone": 4
+   },
+   "12": {
+    "pet_shard": 24,
+    "enhance_stone": 8,
+    "academy_book": 2
+   }
+  },
+  "rareChancePpm": {
+   "1": 10000,
+   "4": 40000,
+   "8": 90000,
+   "12": 150000
+  },
+  "rare": {
+   "refine_stone": 2,
+   "STAR": 20
+  }
  },
  "follow": {
   "likesPerTargetPerDay": 1,
   "likesPerDay": 50,
   "followsPerDay": 100
+ },
+ "worldBoss": {
+  "formId": "pet_dv_nebulon",
+  "level": 120,
+  "quality": "ngu_sac",
+  "hp": 2000000000,
+  "atkScalePct": 260,
+  "attemptsPerDay": 5,
+  "utcOffsetHours": 7,
+  "participation": {
+   "BEAN": 3000,
+   "refine_stone": 1
+  },
+  "perMillionDamage": {
+   "BEAN": 400
+  },
+  "perMillionCap": {
+   "BEAN": 40000
+  },
+  "kill": {
+   "STAR": 300,
+   "equip_cam": 1,
+   "refine_stone": 10
+  },
+  "rank": [
+   {
+    "top": 1,
+    "items": {
+     "STAR": 500,
+     "refine_stone": 20
+    }
+   },
+   {
+    "top": 10,
+    "items": {
+     "STAR": 300,
+     "refine_stone": 10
+    }
+   },
+   {
+    "top": 100,
+    "items": {
+     "STAR": 150,
+     "refine_stone": 5
+    }
+   },
+   {
+    "top": 1000,
+    "items": {
+     "STAR": 60,
+     "refine_stone": 2
+    }
+   }
+  ]
+ },
+ "arena": {
+  "startRating": 1000,
+  "kFactor": 32,
+  "defenderShare": 50,
+  "attacksPerDay": 10,
+  "seasonDays": 14,
+  "opponentRange": 200,
+  "win": {
+   "BEAN": 2500,
+   "arena_coin": 20
+  },
+  "loss": {
+   "BEAN": 800,
+   "arena_coin": 5
+  },
+  "seasonRewards": [
+   {
+    "minRating": 1600,
+    "items": {
+     "STAR": 400,
+     "arena_coin": 400
+    }
+   },
+   {
+    "minRating": 1300,
+    "items": {
+     "STAR": 200,
+     "arena_coin": 200
+    }
+   },
+   {
+    "minRating": 1100,
+    "items": {
+     "STAR": 100,
+     "arena_coin": 100
+    }
+   },
+   {
+    "minRating": 0,
+    "items": {
+     "STAR": 40,
+     "arena_coin": 40
+    }
+   }
+  ]
+ },
+ "garden": {
+  "plots": 6,
+  "plotsUnlockLevel": [
+   1,
+   1,
+   10,
+   20,
+   35,
+   50
+  ],
+  "waterCutPct": 20,
+  "crops": [
+   {
+    "id": "co_ba_la",
+    "name": "Cỏ Ba Lá",
+    "minutes": 30,
+    "cost": {
+     "BEAN": 500
+    },
+    "yield": {
+     "pet_food": 3
+    },
+    "charm": 1
+   },
+   {
+    "id": "ca_rot_sao",
+    "name": "Cà Rốt Sao",
+    "minutes": 120,
+    "cost": {
+     "BEAN": 1500
+    },
+    "yield": {
+     "pet_food": 10
+    },
+    "charm": 2
+   },
+   {
+    "id": "bi_ngo_trang",
+    "name": "Bí Ngô Trăng",
+    "minutes": 360,
+    "cost": {
+     "BEAN": 4000
+    },
+    "yield": {
+     "pet_food": 28,
+     "pet_shard": 4
+    },
+    "charm": 4
+   },
+   {
+    "id": "dua_cau_vong",
+    "name": "Dưa Cầu Vồng",
+    "minutes": 720,
+    "cost": {
+     "BEAN": 9000
+    },
+    "yield": {
+     "pet_food": 60,
+     "pet_shard": 10,
+     "academy_book": 1
+    },
+    "charm": 8
+   }
+  ],
+  "feed": {
+   "intimacyPerFood": 5,
+   "maxIntimacy": 1000
+  }
+ },
+ "academy": {
+  "branches": [
+   "tan_cong",
+   "phong_thu",
+   "ho_tro",
+   "khong_che",
+   "toan_nang",
+   "toc_do"
+  ],
+  "maxLevel": 20,
+  "pctPerLevel": 1,
+  "cost": {
+   "base": {
+    "BEAN": 20000,
+    "academy_book": 2
+   },
+   "growthPct": 35
+  }
+ },
+ "codex": {
+  "milestones": [
+   {
+    "count": 10,
+    "items": {
+     "STAR": 50
+    },
+    "title": "Nhà Sưu Tầm Tập Sự"
+   },
+   {
+    "count": 25,
+    "items": {
+     "STAR": 100,
+     "pet_shard": 30
+    },
+    "title": "Nhà Sưu Tầm"
+   },
+   {
+    "count": 50,
+    "items": {
+     "STAR": 200,
+     "ticket_trung_cao_cap": 1
+    },
+    "title": "Học Giả Kì Thú"
+   },
+   {
+    "count": 100,
+    "items": {
+     "STAR": 400,
+     "ticket_trung_cao_cap": 2
+    },
+    "title": "Đại Học Giả"
+   },
+   {
+    "count": 150,
+    "items": {
+     "STAR": 600,
+     "ticket_trung_than_bi": 1
+    },
+    "title": "Bậc Thầy Bảo Điển"
+   },
+   {
+    "count": 200,
+    "items": {
+     "STAR": 1000,
+     "ticket_trung_than_bi": 2
+    },
+    "title": "Huyền Thoại Bảo Điển"
+   }
+  ]
  }
 }

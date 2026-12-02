@@ -1,32 +1,20 @@
 import { randomUUID } from 'node:crypto';
 import type { FastifyInstance } from 'fastify';
 import { adventureReward, generateEnemies, towerReward } from '@dctc/game-rules';
-import { ENGINE_VERSION, teamPower, type TeamMember } from '@dctc/battle-engine';
+import { ENGINE_VERSION, teamPower } from '@dctc/battle-engine';
 import { idempotent, type Deps } from '../app.js';
 import { balances, tx } from '../db.js';
-import { gearStats, grantRewards } from '../gear.js';
+import { grantRewards } from '../gear.js';
+import { loadTeam as loadTeamShared } from '../teams.js';
 import { bad, conflict, notFound } from '../errors.js';
 import { randomSeed } from '../security.js';
-import { character, levelFromExp, toInstance, type PetRow } from './common.js';
+import { character, levelFromExp } from './common.js';
 
 /** Flow: validate account → team ownership → unlock rules → snapshot stats → engine in the worker pool →
  * result + rewards in one transaction → log back to the client (which only animates it). */
 export async function battleRoutes(app: FastifyInstance, d: Deps) {
   const cat = d.cat;
-  const loadTeam = async (accountId: number, mode: string): Promise<{ members: TeamMember[]; petIds: number[] }> => {
-    const t = await d.pool.query('SELECT slots FROM teams WHERE account_id=$1 AND mode=$2', [accountId, mode]);
-    const slots: number[] = (t.rows[0]?.slots ?? []).map(Number);
-    const ids = slots.filter((x) => x);
-    if (!ids.length) throw conflict('team_empty');
-    const pets = (await d.pool.query('SELECT * FROM pets WHERE id = ANY($1) AND account_id=$2 AND deleted_at IS NULL', [ids, accountId])).rows as PetRow[];
-    if (pets.length !== ids.length) throw conflict('team_invalid');   // a Pet was decomposed: the player must fix the team
-    const gear = await gearStats(d.pool, accountId, ids);
-    const members = slots.map((id, i) => ({ id, slot: i + 1 })).filter((x) => x.id).map((x) => {
-      const p = pets.find((y) => Number(y.id) === x.id)!;
-      return { slot: x.slot, id: String(x.id), pet: { ...toInstance(p), equipmentStats: gear.get(x.id) } };
-    });
-    return { members, petIds: ids };
-  };
+  const loadTeam = (accountId: number, mode: string) => loadTeamShared(d.pool, cat, accountId, mode);
   const info = (kind: 'adventure' | 'tower', n: number) => {
     const g = generateEnemies(cat, kind, n, cat.balance.version);
     const enemies = g.enemies.map((e) => ({ slot: e.slot, pet: e.pet }));

@@ -6,6 +6,8 @@ export interface PetRoll { formId: string; quality: string; aptitude: number; gr
 export interface PetInstance {
   formId: string; quality: string; aptitude: number; talents: Talent[]; level: number; stars: number; enhance: number; awakened: boolean;
   skillLevel: number; equipmentStats?: Partial<Stats>;
+  intimacy?: number;    // 0..1000: +1% hp/atk/def per 100
+  academyPct?: number;  // Học Viện bonus for this Pet's specialty
 }
 export interface Stats { hp: number; atk: number; def: number; spd: number; critBp: number; critDmgPct: number; acc: number; eva: number; res: number; dmgRedPct: number; skillDmgPct: number; healPct: number }
 
@@ -70,7 +72,9 @@ export function petStats(cat: Catalog, p: PetInstance): Stats {
     Math.floor(base * q.statPct / 100 * p.aptitude / 100 * mod / 100 * mul / 100_000_000 * (100 + talentPct) / 100);
   const eq = p.equipmentStats ?? {};
   // innate passive: flat % stat bonus or crit (other passive kinds act inside the battle engine)
-  const ps = f.passive; const pv = (stat: string) => (ps && ps.kind === 'stat' && ps.stat === stat ? ps.value : 0);
+  const ps = f.passive; const pv0 = (stat: string) => (ps && ps.kind === 'stat' && ps.stat === stat ? ps.value : 0);
+  const extra = Math.floor(Math.min(1000, Math.max(0, p.intimacy ?? 0)) / 100) + (p.academyPct ?? 0);
+  const pv = (stat: string) => pv0(stat) + (stat === 'spd' ? 0 : extra);
   return {
     hp: core(f.base.hp, m.hp, t('hp_pct') + pv('hp')) + (eq.hp ?? 0),
     atk: core(f.base.atk, m.atk, t('atk_pct') + pv('atk')) + (eq.atk ?? 0),

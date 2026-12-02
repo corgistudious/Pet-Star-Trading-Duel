@@ -138,6 +138,8 @@ export async function petRoutes(app: FastifyInstance, d: Deps) {
       if (rows.some((p) => p.locked)) throw conflict('pet_locked');
       const inTeam = await c.query('SELECT 1 FROM teams WHERE account_id=$1 AND slots && $2::bigint[]', [req.accountId, ids]);
       if (inTeam.rowCount) throw conflict('pet_in_team');
+      const onExp = await c.query('SELECT 1 FROM expeditions WHERE account_id=$1 AND claimed_at IS NULL AND pet_ids && $2::bigint[]', [req.accountId, ids]);
+      if (onExp.rowCount) throw conflict('pet_on_expedition');
       if (!req.body.confirmRare && rows.some((p) => cat.quality.get(p.quality)!.order >= 4)) throw conflict('confirm_rare_required');
       const shards = rows.reduce((s, p) => s + 5 * (cat.quality.get(p.quality)!.order + 1) + 2 * (p.stars - 1), 0);
       await c.query('UPDATE pets SET deleted_at=now() WHERE id = ANY($1)', [ids]);

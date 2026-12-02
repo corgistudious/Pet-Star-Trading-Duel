@@ -14,13 +14,18 @@ export interface Balance {
   resonance: { sameElement: { count: number; atkPct?: number; hpPct?: number }[]; mixedSpecialties: { distinct: number; allPct: number }[] };
   growth: { levelCapBase: number; levelCapPerStar: number; levelPct: number; starPct: number; enhancePct: number; evolvePct: number; awakenPct: number };
   battle: { maxRounds: number; energyStart: number; energyPerAction: number; energyPerHit: number; energyMax: number; critDmgBasePct: number; accBase: number; maxActionsPerBattle: number; speedCap: number };
+  worldBoss: { formId: string; level: number; quality: string; hp: number; atkScalePct: number; attemptsPerDay: number; utcOffsetHours: number; participation: Record<string, number>; perMillionDamage: Record<string, number>; perMillionCap: Record<string, number>; kill: Record<string, number>; rank: { top: number; items: Record<string, number> }[] };
+  arena: { startRating: number; kFactor: number; defenderShare: number; attacksPerDay: number; seasonDays: number; opponentRange: number; win: Record<string, number>; loss: Record<string, number>; seasonRewards: { minRating: number; items: Record<string, number> }[] };
+  garden: { plots: number; plotsUnlockLevel: number[]; waterCutPct: number; crops: { id: string; name: string; minutes: number; cost: Record<string, number>; yield: Record<string, number>; charm: number }[]; feed: { intimacyPerFood: number; maxIntimacy: number } };
+  academy: { branches: string[]; maxLevel: number; pctPerLevel: number; cost: { base: Record<string, number>; growthPct: number } };
+  codex: { milestones: { count: number; items: Record<string, number>; title: string }[] };
   equipment: { slots: string[]; qualities: string[]; refine: Record<string, { basePpm: number; luckPpmPerFail: number; pityFails: number }>; notSoldDirectly: string[];
     mainStat: Record<string, { stat: string; base: number }>; qualityPct: Record<string, number>; subCount: Record<string, number>; subStats: { stat: string; min: number; max: number }[];
     refineCost: Record<string, Record<string, number>>; craft: Record<string, { need: number; quality: string }>; doChancePpm: number; decompose: Record<string, number>; decomposeTo: Record<string, string>; maxPerAccount: number };
   adventure: { eliteEvery: number; bossEvery: number; powerGrowthPct: number; powerBase: number; levelPerStage: number };
   tower: { powerBase: number; powerGrowthPct: number; bossEvery: number; rewardBands: { from: number; to: number | null; reward: string }[]; chestEvery: number };
   idle: { maxHours: number; beansPerMinuteBase: number; beansPerMinutePerStage: number; expPerMinuteBase: number };
-  expedition: { durations: number[] };
+  expedition: { durations: number[]; maxActive: number; maxPets: number; perHour: Record<string, number>; bonusByHours: Record<string, Record<string, number>>; rareChancePpm: Record<string, number>; rare: Record<string, number> };
   follow: { likesPerTargetPerDay: number; likesPerDay: number; followsPerDay: number };
 }
 export interface SpeciesForm {

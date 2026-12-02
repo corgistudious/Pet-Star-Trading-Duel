@@ -32,11 +32,13 @@ async function call(method: string, url: string, token?: string, body?: unknown,
 }
 let n = 0;
 async function player(name?: string) {
-  const email = `p${process.pid}_${++n}@test.vn`;
+  const me = ++n;
+  const email = `p${process.pid}_${me}@test.vn`;
   const r = await call('POST', '/v1/auth/register', undefined, { email, password: 'matkhau123' });
   expect(r.statusCode, JSON.stringify(r.json())).toBe(200);
   const t = r.json().accessToken as string;
-  expect((await call('POST', '/v1/character', t, { name: name ?? `Trainer${n}${process.pid % 1000}`, gender: n % 2 ? 'nam' : 'nu' })).statusCode).toBe(200);
+  const ch = await call('POST', '/v1/character', t, { name: name ?? `T${me}x${process.pid % 1000}`, gender: me % 2 ? 'nam' : 'nu' });
+  expect(ch.statusCode, JSON.stringify(ch.json())).toBe(200);
   return { t, email, refresh: r.json().refreshToken as string };
 }
 const ledgerConsistent = async () => (await pool.query('SELECT count(*)::int AS bad FROM wallets w WHERE w.balance <> (SELECT coalesce(sum(delta),0) FROM ledger l WHERE l.account_id=w.account_id AND l.asset=w.asset)')).rows[0].bad;
@@ -316,5 +318,115 @@ describe('equipment and refining', () => {
     expect(d1.gained).toEqual({ equip_shard_cam: 3 }); expect(d2.gained).toEqual(d1.gained); expect(d2.replay).toBe(true);
     expect((await call('GET', '/v1/equipment', p.t)).json().total).toBe(0);
     void acc; expect(await ledgerConsistent()).toBe(0);
+  });
+});
+
+describe('async systems', () => {
+  const acct = async (email: string) => Number((await pool.query('SELECT id FROM accounts WHERE email=$1', [email])).rows[0].id);
+  const giveA = async (accountId: number, items: Record<string, number>) => { const { grant, tx } = await import('../src/db.js'); await tx(pool, (c) => grant(c, accountId, items, 'test_grant', 'test:' + randomUUID())); };
+  async function strong() {
+    const p = await player();
+    const pets = (await call('POST', '/v1/eggs/open', p.t, { eggId: 'trung_thuong', count: 3 }, key())).json().results.map((x: { id: number }) => x.id);
+    await pool.query("UPDATE pets SET quality='do', level=80, stars=6, aptitude=125 WHERE id = ANY($1)", [pets]);
+    for (const m of ['adventure', 'boss', 'arena_attack', 'arena_defense']) await call('PUT', `/v1/teams/${m}`, p.t, { slots: [...pets, 0, 0, 0] });
+    return { ...p, pets, id: await acct(p.email) };
+  }
+
+  it('world boss: daily attempt cap holds under parallel requests; HP never negative; exactly one kill reward; rank reward once', async () => {
+    const p = await strong();
+    const info = (await call('GET', '/v1/boss', p.t)).json();
+    expect(info.attemptsLeft).toBe(5);
+    const rs = await Promise.all(Array.from({ length: 8 }, () => call('POST', '/v1/boss/attack', p.t, {}, key())));
+    const ok = rs.filter((r) => r.statusCode === 200).map((r) => r.json());
+    expect(ok).toHaveLength(5);
+    expect(rs.filter((r) => r.statusCode !== 200).every((r) => r.json().error === 'boss_no_attempts')).toBe(true);
+    const sum = ok.reduce((s, r) => s + r.damage, 0);
+    const after = (await call('GET', '/v1/boss', p.t)).json();
+    expect(after.myDamage).toBe(sum); expect(after.maxHp - after.hp).toBe(sum); expect(after.attemptsLeft).toBe(0);
+    // nearly dead boss + several attackers at once
+    await pool.query('UPDATE world_boss SET hp=1000 WHERE id=$1', [info.id]);
+    const others = await Promise.all([strong(), strong(), strong()]);
+    const kills = await Promise.all(others.map((o) => call('POST', '/v1/boss/attack', o.t, {}, key())));
+    const res = kills.map((k) => k.json());
+    const boss = (await pool.query('SELECT hp, killed_by FROM world_boss WHERE id=$1', [info.id])).rows[0];
+    expect(Number(boss.hp)).toBe(0);
+    expect(res.filter((r) => r.killed === true)).toHaveLength(1);
+    expect(res.reduce((s, r) => s + (r.damage ?? 0), 0)).toBe(1000);   // damage past 0 is not counted
+    expect((await call('POST', '/v1/boss/attack', others[0].t, {}, key())).json().error).toBe('boss_defeated');
+    // rank reward for a finished day
+    await pool.query("INSERT INTO world_boss (id, form_id, max_hp, hp) VALUES ('2020-01-01','pet_dv_nebulon',100,0) ON CONFLICT DO NOTHING");
+    await pool.query("INSERT INTO boss_damage (boss_id, account_id, damage, attempts) VALUES ('2020-01-01',$1,500,1)", [p.id]);
+    const c1 = (await call('POST', '/v1/boss/claim-rank', p.t, { bossId: '2020-01-01' })).json();
+    expect(c1.rank).toBe(1); expect(c1.rewards.STAR).toBe(500);
+    expect((await call('POST', '/v1/boss/claim-rank', p.t, { bossId: '2020-01-01' })).json().error).toBe('already_claimed');
+    expect(await ledgerConsistent()).toBe(0);
+  });
+
+  it('arena: snapshot defense, only offered opponents, rating moves both sides, daily cap', async () => {
+    const a = await strong(); const b = await strong();
+    expect((await call('POST', '/v1/arena/defense', b.t)).json().saved).toBe(true);
+    await call('POST', '/v1/arena/defense', a.t);
+    const view = (await call('GET', '/v1/arena', a.t)).json();
+    expect(view.attacksLeft).toBe(10);
+    const opp = view.opponents.find((o: { uid: number }) => o.uid);
+    expect(opp).toBeTruthy();
+    const stranger = await strong();
+    expect((await call('POST', '/v1/arena/attack', a.t, { uid: Number((await pool.query('SELECT uid FROM characters WHERE account_id=$1', [stranger.id])).rows[0].uid) }, key())).json().error).toBe('arena_opponent_not_offered');
+    const defBefore = (await pool.query('SELECT rating FROM arena_profiles WHERE account_id=(SELECT account_id FROM characters WHERE uid=$1)', [opp.uid])).rows[0].rating;
+    const r = (await call('POST', '/v1/arena/attack', a.t, { uid: opp.uid }, key())).json();
+    expect(typeof r.won).toBe('boolean'); expect(r.log.at(-1)[1]).toBe('end');
+    const defAfter = (await pool.query('SELECT rating FROM arena_profiles WHERE account_id=(SELECT account_id FROM characters WHERE uid=$1)', [opp.uid])).rows[0].rating;
+    expect(r.rating).toBe(1000 + r.delta);
+    expect(defAfter).toBe(defBefore - Math.round(r.delta / 2));
+    expect((await call('POST', '/v1/arena/attack', a.t, { uid: opp.uid }, key())).json().error).toBe('arena_opponent_not_offered');   // offer consumed
+    await pool.query('UPDATE arena_profiles SET attacks_used=10, attacks_day=$2::date WHERE account_id=$1', [a.id, (await call('GET', '/v1/boss', a.t)).json().id]);
+    const v2 = (await call('GET', '/v1/arena', a.t)).json();
+    expect(v2.attacksLeft).toBe(0);
+    if (v2.opponents.length) expect((await call('POST', '/v1/arena/attack', a.t, { uid: v2.opponents[0].uid }, key())).json().error).toBe('arena_no_attacks');
+  });
+
+  it('expedition, garden, feeding, academy and codex milestones use server time and pay once', async () => {
+    const p = await strong();
+    const e = (await call('POST', '/v1/expeditions', p.t, { petIds: [p.pets[0]], hours: 4 }, key())).json();
+    expect(e.reward?.BEAN).toBeGreaterThan(0);
+    expect((await call('POST', '/v1/expeditions', p.t, { petIds: [p.pets[0], p.pets[1]], hours: 1 }, key())).json().error).toBe('pet_on_expedition');
+    expect((await call('POST', `/v1/expeditions/${e.id}/claim`, p.t)).json().error).toBe('expedition_not_ready');
+    expect((await call('POST', '/v1/pets/decompose', p.t, { petIds: [p.pets[0]], confirmRare: true }, key())).json().error).toMatch(/pet_in_team|pet_on_expedition/);
+    await pool.query("UPDATE expeditions SET ends_at = now() - interval '1 second' WHERE id=$1", [e.id]);
+    const [c1, c2] = await Promise.all([call('POST', `/v1/expeditions/${e.id}/claim`, p.t), call('POST', `/v1/expeditions/${e.id}/claim`, p.t)]);
+    expect([c1.statusCode, c2.statusCode].sort()).toEqual([200, 409]);
+
+    expect((await call('POST', '/v1/garden/plant', p.t, { plot: 3, crop: 'co_ba_la' }, key())).json().error).toBe('plot_locked');
+    const pl = (await call('POST', '/v1/garden/plant', p.t, { plot: 1, crop: 'ca_rot_sao' }, key())).json();
+    expect(pl.readyAt).toBeTruthy();
+    expect((await call('POST', '/v1/garden/plant', p.t, { plot: 1, crop: 'co_ba_la' }, key())).json().error).toBe('plot_busy');
+    expect((await call('POST', '/v1/garden/harvest', p.t, { plot: 1 })).json().error).toBe('not_ready');
+    const w = (await call('POST', '/v1/garden/water', p.t, { plot: 1 })).json();
+    expect(new Date(w.readyAt).getTime()).toBeLessThan(new Date(pl.readyAt).getTime());
+    expect((await call('POST', '/v1/garden/water', p.t, { plot: 1 })).json().error).toBe('cannot_water');
+    await pool.query("UPDATE garden_plots SET ready_at = now() - interval '1 second' WHERE account_id=$1", [p.id]);
+    expect((await call('POST', '/v1/garden/harvest', p.t, { plot: 1 })).json().rewards.pet_food).toBe(10);
+    expect((await call('POST', '/v1/garden/harvest', p.t, { plot: 1 })).json().error).toBe('not_ready');
+    const before = (await call('GET', `/v1/pets/${p.pets[1]}`, p.t)).json();
+    const fed = (await call('POST', `/v1/pets/${p.pets[1]}/feed`, p.t, { food: 10 }, key())).json();
+    expect(fed.intimacy).toBe(50);
+    await giveA(p.id, { pet_food: 400 });
+    await call('POST', `/v1/pets/${p.pets[1]}/feed`, p.t, { food: 200 }, key());
+    expect((await call('GET', `/v1/pets/${p.pets[1]}`, p.t)).json().power).toBeGreaterThan(before.power);
+
+    expect((await call('POST', '/v1/academy/train', p.t, { branch: 'tan_cong' }, key())).json().error).toBe('insufficient_academy_book');
+    await giveA(p.id, { academy_book: 12, BEAN: 1_000_000 });
+    const p0 = (await call('POST', '/v1/arena/defense', p.t)).json().power;
+    for (const s of ['tan_cong', 'phong_thu', 'ho_tro', 'khong_che', 'toan_nang', 'toc_do']) await call('POST', '/v1/academy/train', p.t, { branch: s }, key());
+    expect((await call('GET', '/v1/academy', p.t)).json().branches.every((b: { level: number }) => b.level === 1)).toBe(true);
+    expect((await call('POST', '/v1/arena/defense', p.t)).json().power).toBeGreaterThan(p0);
+
+    expect((await call('POST', '/v1/codex/claim', p.t, { count: 10 })).json().error).toBe('milestone_not_reached');
+    const forms = [...cat.forms.keys()].slice(0, 12);
+    for (const f of forms) await pool.query('INSERT INTO codex (account_id, form_id) VALUES ($1,$2) ON CONFLICT DO NOTHING', [p.id, f]);
+    const cl = (await call('POST', '/v1/codex/claim', p.t, { count: 10 })).json();
+    expect(cl.title).toBe('Nhà Sưu Tầm Tập Sự');
+    expect((await call('POST', '/v1/codex/claim', p.t, { count: 10 })).json().error).toBe('already_claimed');
+    expect(await ledgerConsistent()).toBe(0);
   });
 });

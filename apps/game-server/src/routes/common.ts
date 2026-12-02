@@ -6,7 +6,7 @@ import { forbidden } from '../errors.js';
 import type { Tx } from '../db.js';
 
 export interface PetRow { id: string; account_id: string; form_id: string; quality: string; aptitude: number; talents: { stat: string; value: number }[]; level: number; exp: string; stars: number; enhance: number; awakened: boolean; skill_level: number; intimacy: number; locked: boolean; created_at: Date }
-export const toInstance = (p: PetRow): PetInstance => ({ formId: p.form_id, quality: p.quality, aptitude: p.aptitude, talents: p.talents, level: p.level, stars: p.stars, enhance: p.enhance, awakened: p.awakened, skillLevel: p.skill_level });
+export const toInstance = (p: PetRow): PetInstance => ({ formId: p.form_id, quality: p.quality, aptitude: p.aptitude, talents: p.talents, level: p.level, stars: p.stars, enhance: p.enhance, awakened: p.awakened, skillLevel: p.skill_level, intimacy: p.intimacy });
 
 export async function character(c: pg.Pool | Tx, accountId: number) {
   const r = await c.query('SELECT * FROM characters WHERE account_id=$1', [accountId]);
