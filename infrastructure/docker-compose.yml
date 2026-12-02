@@ -1,0 +1,35 @@
+# Đại Chiến Thú Cưng — isolated stack (own project name, network, volumes, database and user). It never touches
+# Corgi-Bot, MongoDB or other containers on the VPS. PostgreSQL and Redis are not published to the Internet.
+name: dctc
+services:
+  api:
+    build: { context: .., dockerfile: infrastructure/Dockerfile.api }
+    env_file: .env
+    environment: { HOST: 0.0.0.0, PORT: "8080", DATABASE_URL: "postgres://dctc:${POSTGRES_PASSWORD}@db:5432/dctc", REDIS_URL: "redis://redis:6379" }
+    depends_on: { db: { condition: service_healthy }, redis: { condition: service_healthy } }
+    ports: ["127.0.0.1:${API_PORT:-18080}:8080"]          # only Nginx on the host reaches it
+    restart: unless-stopped
+    deploy: { resources: { limits: { cpus: "3.0", memory: 3g } } }
+    healthcheck: { test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:8080/health/ready').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"], interval: 15s, timeout: 5s, retries: 5 }
+    networks: [dctc]
+  db:
+    image: postgres:16.6-alpine
+    environment: { POSTGRES_DB: dctc, POSTGRES_USER: dctc, POSTGRES_PASSWORD: "${POSTGRES_PASSWORD}" }
+    command: ["postgres", "-c", "shared_buffers=768MB", "-c", "effective_cache_size=2GB", "-c", "work_mem=8MB", "-c", "max_connections=80",
+              "-c", "log_min_duration_statement=250", "-c", "statement_timeout=10000", "-c", "idle_in_transaction_session_timeout=15000"]
+    volumes: [dctc_pg:/var/lib/postgresql/data]
+    restart: unless-stopped
+    deploy: { resources: { limits: { cpus: "2.0", memory: 3g } } }
+    healthcheck: { test: ["CMD-SHELL", "pg_isready -U dctc -d dctc"], interval: 10s, timeout: 5s, retries: 10 }
+    networks: [dctc]
+  redis:
+    image: redis:7.4-alpine
+    # cache + rate limits + leaderboards only (derived data, rebuilt from PostgreSQL). volatile-lru only evicts keys with a TTL (caches), never the leaderboards
+    command: ["redis-server", "--maxmemory", "768mb", "--maxmemory-policy", "volatile-lru", "--appendonly", "yes", "--save", ""]
+    volumes: [dctc_redis:/data]
+    restart: unless-stopped
+    deploy: { resources: { limits: { cpus: "0.5", memory: 1g } } }
+    healthcheck: { test: ["CMD", "redis-cli", "ping"], interval: 10s, timeout: 3s, retries: 10 }
+    networks: [dctc]
+volumes: { dctc_pg: {}, dctc_redis: {} }
+networks: { dctc: { name: dctc_net } }

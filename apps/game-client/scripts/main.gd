@@ -1,0 +1,95 @@
+extends Control
+## Root: owns the current screen, the toast layer and session handling.
+
+var current: Control
+var toast_label: Label
+var layer: Control
+
+func _ready() -> void:
+	Game.main = self
+	theme = Ui.theme
+	var bg := ColorRect.new(); bg.color = Ui.NIGHT; Ui.fill(bg); add_child(bg)
+	layer = Control.new(); Ui.fill(layer); add_child(layer)
+	toast_label = Label.new()
+	toast_label.add_theme_font_override("font", Ui.font_bold); toast_label.add_theme_font_size_override("font_size", 26)
+	toast_label.add_theme_color_override("font_color", Color.WHITE)
+	var tb := Ui.box(Color(0.12, 0.08, 0.3, 0.92), 24); tb.set_content_margin_all(18)
+	toast_label.add_theme_stylebox_override("normal", tb)
+	toast_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; toast_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	toast_label.set_anchors_preset(Control.PRESET_CENTER_BOTTOM); toast_label.position.y -= 260; toast_label.size = Vector2(620, 0)
+	toast_label.anchor_left = 0.5; toast_label.anchor_right = 0.5; toast_label.offset_left = -310; toast_label.offset_right = 310
+	toast_label.visible = false; toast_label.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	add_child(toast_label)
+	Api.session_lost.connect(func(): goto("login"))
+	await Game.load_config()
+	var shot_dir := ""
+	for a in OS.get_cmdline_user_args():
+		if a.begins_with("--autotest="): shot_dir = a.substr(11)
+	if shot_dir != "":
+		await _autotest(shot_dir); return
+	if Api.has_session() and await Game.refresh_me():
+		goto("home")
+	elif Api.has_session():
+		var r := await Api.call_api("GET", "/v1/me")
+		goto("create" if r.error == "character_required" else "login")
+	else:
+		goto("login")
+
+func goto(screen: String, args := {}) -> void:
+	if current:
+		current.queue_free()
+	var s: Control = load("res://screens/%s.gd" % screen).new()
+	s.set_meta("args", args)
+	Ui.fill(s)
+	layer.add_child(s)
+	current = s
+	s.modulate.a = 0.0
+	create_tween().tween_property(s, "modulate:a", 1.0, 0.18)
+
+func toast(text: String) -> void:
+	toast_label.text = text
+	toast_label.visible = true
+	toast_label.modulate.a = 1.0
+	var tw := create_tween()
+	tw.tween_interval(1.8)
+	tw.tween_property(toast_label, "modulate:a", 0.0, 0.4)
+	tw.tween_callback(func(): toast_label.visible = false)
+
+## Dev-only smoke run (`-- --autotest=<dir>`): drives the real server through every screen and saves screenshots.
+func _autotest(dir: String) -> void:
+	var user := "qa%d" % (Time.get_unix_time_from_system() as int)
+	var r := await Api.call_api("POST", "/v1/auth/register", {"email": user + "@qa.local", "password": "QaPass!2345"})
+	if not r.ok: push_error("register " + str(r)); get_tree().quit(1); return
+	Api.save_tokens(r.data.accessToken, r.data.refreshToken)
+	goto("create"); await _shot(dir, "01_create")
+	r = await Api.call_api("POST", "/v1/character", {"name": "Tester%d" % (randi() % 900 + 100), "gender": "nu"})
+	if not r.ok: push_error("character " + str(r)); get_tree().quit(1); return
+	await Api.call_api("POST", "/v1/eggs/open", {"eggId": "trung_thuong", "count": 3}, true)
+	await Game.refresh_me()
+	var team := await Api.call_api("GET", "/v1/teams/adventure")
+	var pets := await Api.call_api("GET", "/v1/pets")
+	var ids := []
+	for p in pets.data.pets: ids.append(int(p.id))
+	ids.resize(mini(ids.size(), 3))
+	while ids.size() < 6: ids.append(0)
+	await Api.call_api("PUT", "/v1/teams/adventure", {"slots": ids})
+	await Api.call_api("PUT", "/v1/teams/tower", {"slots": ids})
+	for s in [["home", {}], ["pets", {}], ["pet_detail", {"id": int(pets.data.pets[0].id)}], ["team", {"mode": "adventure"}], ["shop", {}], ["adventure", {}], ["tower", {}], ["more", {"tab": "board"}]]:
+		goto(s[0], s[1]); await _shot(dir, "%02d_%s" % [10 + ["home","pets","pet_detail","team","shop","adventure","tower","more"].find(s[0]), s[0]])
+	goto("battle", {"kind": "adventure", "n": 1}); await _shot(dir, "30_battle_mid", 3.0)
+	current.set("skipping", true)   # same as pressing "Bỏ qua"
+	await _shot(dir, "31_battle_end", 3.0)
+	goto("pets", {}); await _shot(dir, "32_pets_after")
+	get_tree().quit(0)
+
+func _shot(dir: String, name: String, wait := 2.0) -> void:
+	await get_tree().create_timer(wait).timeout
+	if OS.get_environment("DCTC_DEBUG_TREE") != "": _dump(current, 0)
+	await RenderingServer.frame_post_draw
+	get_viewport().get_texture().get_image().save_png("%s/%s.png" % [dir, name])
+	print("shot ", name)
+
+func _dump(n: Node, depth: int) -> void:
+	if depth > 6: return
+	if n is Control: print("  ".repeat(depth), n.get_class(), " ", n.position, " ", n.size, " vis=", n.visible)
+	for c in n.get_children().slice(0, 4): _dump(c, depth + 1)

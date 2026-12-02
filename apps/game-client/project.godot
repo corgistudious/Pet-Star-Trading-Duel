@@ -1,0 +1,37 @@
+; Đại Chiến Thú Cưng — Godot 4.4 client (portrait 9:16)
+config_version=5
+
+[application]
+config/name="Đại Chiến Thú Cưng"
+config/description="Pet Battle Adventure"
+run/main_scene="res://Main.tscn"
+config/features=PackedStringArray("4.4", "Mobile")
+boot_splash/bg_color=Color(0.11, 0.09, 0.24, 1)
+
+[autoload]
+Api="*res://scripts/api.gd"
+Game="*res://scripts/game.gd"
+Ui="*res://scripts/ui.gd"
+
+[display]
+window/size/viewport_width=720
+window/size/viewport_height=1280
+window/size/window_width_override=405
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=1
+
+[dctc]
+api_base_url="http://127.0.0.1:8080"
+
+[gui]
+theme/default_font_antialiasing=1
+
+[input_devices]
+pointing/emulate_touch_from_mouse=true
+
+[rendering]
+renderer/rendering_method="mobile"
+renderer/rendering_method.mobile="mobile"
+textures/vram_compression/import_etc2_astc=true

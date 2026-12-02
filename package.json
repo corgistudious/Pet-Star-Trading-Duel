@@ -1,0 +1,25 @@
+{
+  "name": "dai-chien-thu-cung",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Đại Chiến Thú Cưng (Pet Battle Adventure) — single-player online collection RPG",
+  "workspaces": [
+    "packages/*",
+    "apps/game-server"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc -b packages/game-rules packages/battle-engine apps/game-server",
+    "test": "vitest run",
+    "typecheck": "tsc -b --noEmit packages/game-rules packages/battle-engine apps/game-server",
+    "migrate": "node apps/game-server/dist/migrate.js",
+    "config:check": "node tools/check-config.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.8"
+  }
+}

@@ -1,0 +1,6026 @@
+{
+ "version": "species-1",
+ "source": "Pet Star pets.json + team_battle.json (imported by tools/import_petstar.py)",
+ "forms": [
+  {
+   "id": "pet_emberkit",
+   "family": "fam_emberkit",
+   "stage": 1,
+   "name": {
+    "vi": "Emberkit",
+    "en": "Emberkit"
+   },
+   "element": "hoa",
+   "sourceElement": "fire",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 420,
+    "atk": 68,
+    "def": 36,
+    "spd": 78,
+    "critBp": 800
+   },
+   "active": "ember_pounce@fire",
+   "passive": null,
+   "evolvesTo": "pet_cinderlynx",
+   "divine": false,
+   "lore": {
+    "en": "Emberkit naps in warm hearth ashes. When it sneezes, its tail flame flickers into tiny sparks.",
+    "vi": "Emberkit thích ngủ trong tro bếp ấm. Mỗi lần hắt hơi, ngọn lửa ở đuôi lại bắn ra những tia lửa nhỏ."
+   },
+   "sprite": "assets/pets/pet_emberkit.webp"
+  },
+  {
+   "id": "pet_cinderlynx",
+   "family": "fam_emberkit",
+   "stage": 2,
+   "name": {
+    "vi": "Cinderlynx",
+    "en": "Cinderlynx"
+   },
+   "element": "hoa",
+   "sourceElement": "fire",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 610,
+    "atk": 99,
+    "def": 52,
+    "spd": 84,
+    "critBp": 1000
+   },
+   "active": "lynx_flare_rush@fire",
+   "passive": null,
+   "evolvesTo": "pet_pyrelynx",
+   "divine": false,
+   "lore": {
+    "en": "Cinderlynx dashes across rooftops at dusk, leaving a trail of warm cinders that never burn the ground.",
+    "vi": "Cinderlynx lướt qua những mái nhà lúc chạng vạng, để lại vệt tro ấm không bao giờ làm cháy mặt đất."
+   },
+   "sprite": "assets/pets/pet_cinderlynx.webp"
+  },
+  {
+   "id": "pet_pyrelynx",
+   "family": "fam_emberkit",
+   "stage": 3,
+   "name": {
+    "vi": "Pyrelynx",
+    "en": "Pyrelynx"
+   },
+   "element": "hoa",
+   "sourceElement": "fire",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 800,
+    "atk": 132,
+    "def": 68,
+    "spd": 90,
+    "critBp": 1200
+   },
+   "active": "sunfall_blaze@fire",
+   "passive": "blazing_heart",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "Legends say a Pyrelynx guards the first sunrise of every year, roaring until the sky turns gold.",
+    "vi": "Truyền thuyết kể rằng Pyrelynx canh giữ bình minh đầu tiên của mỗi năm, gầm vang cho tới khi bầu trời nhuộm vàng."
+   },
+   "sprite": "assets/pets/pet_pyrelynx.webp"
+  },
+  {
+   "id": "pet_puddlotl",
+   "family": "fam_puddlotl",
+   "stage": 1,
+   "name": {
+    "vi": "Puddlotl",
+    "en": "Puddlotl"
+   },
+   "element": "thuy",
+   "sourceElement": "water",
+   "specialty": "phong_thu",
+   "base": {
+    "hp": 520,
+    "atk": 48,
+    "def": 58,
+    "spd": 52,
+    "critBp": 500
+   },
+   "active": "bubble_guard@water",
+   "passive": null,
+   "evolvesTo": "pet_ripplotl",
+   "divine": false,
+   "lore": {
+    "en": "Puddlotl blows sturdy bubbles to shelter tadpoles from the rain.",
+    "vi": "Puddlotl thổi những bong bóng chắc chắn để che mưa cho lũ nòng nọc."
+   },
+   "sprite": "assets/pets/pet_puddlotl.webp"
+  },
+  {
+   "id": "pet_ripplotl",
+   "family": "fam_puddlotl",
+   "stage": 2,
+   "name": {
+    "vi": "Ripplotl",
+    "en": "Ripplotl"
+   },
+   "element": "thuy",
+   "sourceElement": "water",
+   "specialty": "phong_thu",
+   "base": {
+    "hp": 760,
+    "atk": 66,
+    "def": 86,
+    "spd": 54,
+    "critBp": 500
+   },
+   "active": "tidal_taunt@water",
+   "passive": "regen_gills",
+   "evolvesTo": "pet_tidecrown",
+   "divine": false,
+   "lore": {
+    "en": "When the tide rises, Ripplotl plants its tail and holds back the waves for its friends.",
+    "vi": "Khi thủy triều dâng, Ripplotl cắm chặt đuôi xuống và chặn sóng để bảo vệ bạn bè."
+   },
+   "sprite": "assets/pets/pet_ripplotl.webp"
+  },
+  {
+   "id": "pet_tidecrown",
+   "family": "fam_puddlotl",
+   "stage": 3,
+   "name": {
+    "vi": "Tidecrown",
+    "en": "Tidecrown"
+   },
+   "element": "thuy",
+   "sourceElement": "water",
+   "specialty": "phong_thu",
+   "base": {
+    "hp": 1000,
+    "atk": 84,
+    "def": 112,
+    "spd": 56,
+    "critBp": 500
+   },
+   "active": "crown_of_tides@water",
+   "passive": "abyssal_guard",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "Tidecrown rules a quiet reef where no storm has ever broken a single shell.",
+    "vi": "Tidecrown cai quản một rạn san hô yên bình, nơi chưa cơn bão nào làm vỡ dù chỉ một vỏ sò."
+   },
+   "sprite": "assets/pets/pet_tidecrown.webp"
+  },
+  {
+   "id": "pet_zipmunk",
+   "family": "fam_zipmunk",
+   "stage": 1,
+   "name": {
+    "vi": "Zipmunk",
+    "en": "Zipmunk"
+   },
+   "element": "loi",
+   "sourceElement": "lightning",
+   "specialty": "khong_che",
+   "base": {
+    "hp": 400,
+    "atk": 58,
+    "def": 38,
+    "spd": 92,
+    "critBp": 700
+   },
+   "active": "static_nibble@lightning",
+   "passive": null,
+   "evolvesTo": "pet_fulgurmunk",
+   "divine": false,
+   "lore": {
+    "en": "Zipmunk stores electric acorns in its cheeks and zaps anyone who tries to steal them.",
+    "vi": "Zipmunk giữ những hạt dẻ điện trong má và giật tê bất cứ ai định lấy trộm."
+   },
+   "sprite": "assets/pets/pet_zipmunk.webp"
+  },
+  {
+   "id": "pet_fulgurmunk",
+   "family": "fam_zipmunk",
+   "stage": 2,
+   "name": {
+    "vi": "Fulgurmunk",
+    "en": "Fulgurmunk"
+   },
+   "element": "loi",
+   "sourceElement": "lightning",
+   "specialty": "khong_che",
+   "base": {
+    "hp": 600,
+    "atk": 86,
+    "def": 54,
+    "spd": 104,
+    "critBp": 900
+   },
+   "active": "storm_acorn@lightning",
+   "passive": "overcharge",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "Fulgurmunk hurls storm acorns that burst into harmless but dazzling thunder.",
+    "vi": "Fulgurmunk ném những hạt dẻ bão nổ thành tiếng sấm chói lóa nhưng vô hại."
+   },
+   "sprite": "assets/pets/pet_fulgurmunk.webp"
+  },
+  {
+   "id": "pet_halowl",
+   "family": "fam_halowl",
+   "stage": 1,
+   "name": {
+    "vi": "Halowl",
+    "en": "Halowl"
+   },
+   "element": "quang",
+   "sourceElement": "light",
+   "specialty": "ho_tro",
+   "base": {
+    "hp": 640,
+    "atk": 74,
+    "def": 60,
+    "spd": 70,
+    "critBp": 600
+   },
+   "active": "halo_sanctuary@light",
+   "passive": "radiance",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "Halowl sings at dawn; travelers who hear it wake up feeling brand new.",
+    "vi": "Halowl cất tiếng hát lúc bình minh; lữ khách nào nghe thấy đều tỉnh dậy với cảm giác hoàn toàn khỏe khoắn."
+   },
+   "sprite": "assets/pets/pet_halowl.webp"
+  },
+  {
+   "id": "pet_gloomoth",
+   "family": "fam_gloomoth",
+   "stage": 1,
+   "name": {
+    "vi": "Gloomoth",
+    "en": "Gloomoth"
+   },
+   "element": "am",
+   "sourceElement": "dark",
+   "specialty": "toan_nang",
+   "base": {
+    "hp": 560,
+    "atk": 96,
+    "def": 46,
+    "spd": 82,
+    "critBp": 800
+   },
+   "active": "eclipse_veil@dark",
+   "passive": "moonlit_drain",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "Gloomoth's wing dust carries dreams; too much of it brings long, heavy sleep.",
+    "vi": "Phấn cánh của Gloomoth mang theo giấc mơ; hít quá nhiều sẽ chìm vào giấc ngủ dài nặng trĩu."
+   },
+   "sprite": "assets/pets/pet_gloomoth.webp"
+  },
+  {
+   "id": "pet_teapip",
+   "family": "fam_teapip",
+   "stage": 1,
+   "name": {
+    "vi": "Teapip",
+    "en": "Teapip"
+   },
+   "element": "hoa",
+   "sourceElement": "fire",
+   "specialty": "toan_nang",
+   "base": {
+    "hp": 441,
+    "atk": 73,
+    "def": 41,
+    "spd": 74,
+    "critBp": 600
+   },
+   "active": "teapip_skill@fire",
+   "passive": "p_teapip",
+   "evolvesTo": "pet_kettlewyrm",
+   "divine": false,
+   "lore": {
+    "en": "It brews its own warmth and shares a cup of cozy steam with anyone who feels cold.",
+    "vi": "Nó tự pha hơi ấm và chia sẻ làn hơi dễ chịu cho bất kỳ ai đang thấy lạnh."
+   },
+   "sprite": "assets/pets/pet_teapip.webp"
+  },
+  {
+   "id": "pet_kettlewyrm",
+   "family": "fam_teapip",
+   "stage": 2,
+   "name": {
+    "vi": "Kettlewyrm",
+    "en": "Kettlewyrm"
+   },
+   "element": "hoa",
+   "sourceElement": "fire",
+   "specialty": "toan_nang",
+   "base": {
+    "hp": 639,
+    "atk": 106,
+    "def": 59,
+    "spd": 78,
+    "critBp": 600
+   },
+   "active": "kettlewyrm_ultimate@fire",
+   "passive": null,
+   "evolvesTo": "pet_samovaragon",
+   "divine": false,
+   "lore": {
+    "en": "It brews its own warmth and shares a cup of cozy steam with anyone who feels cold. As Kettlewyrm, it has grown bolder and stronger.",
+    "vi": "Nó tự pha hơi ấm và chia sẻ làn hơi dễ chịu cho bất kỳ ai đang thấy lạnh. Khi trở thành Kettlewyrm, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_kettlewyrm.webp"
+  },
+  {
+   "id": "pet_samovaragon",
+   "family": "fam_teapip",
+   "stage": 3,
+   "name": {
+    "vi": "Samovaragon",
+    "en": "Samovaragon"
+   },
+   "element": "hoa",
+   "sourceElement": "fire",
+   "specialty": "toan_nang",
+   "base": {
+    "hp": 838,
+    "atk": 139,
+    "def": 78,
+    "spd": 82,
+    "critBp": 700
+   },
+   "active": "samovaragon_ultimate@fire",
+   "passive": "p_samovaragon",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "It brews its own warmth and shares a cup of cozy steam with anyone who feels cold. In its final form, Samovaragon protects everything it loves.",
+    "vi": "Nó tự pha hơi ấm và chia sẻ làn hơi dễ chịu cho bất kỳ ai đang thấy lạnh. Ở hình thái cuối, Samovaragon bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_samovaragon.webp"
+  },
+  {
+   "id": "pet_wickling",
+   "family": "fam_wickling",
+   "stage": 1,
+   "name": {
+    "vi": "Wickling",
+    "en": "Wickling"
+   },
+   "element": "hoa",
+   "sourceElement": "fire",
+   "specialty": "ho_tro",
+   "base": {
+    "hp": 470,
+    "atk": 66,
+    "def": 48,
+    "spd": 69,
+    "critBp": 400
+   },
+   "active": "wickling_skill@fire",
+   "passive": "p_wickling",
+   "evolvesTo": "pet_waxsala",
+   "divine": false,
+   "lore": {
+    "en": "Wherever it naps, the room fills with the sweet smell of vanilla wax.",
+    "vi": "Nơi nào nó ngủ, căn phòng sẽ thơm mùi sáp vani ngọt ngào."
+   },
+   "sprite": "assets/pets/pet_wickling.webp"
+  },
+  {
+   "id": "pet_waxsala",
+   "family": "fam_wickling",
+   "stage": 2,
+   "name": {
+    "vi": "Waxsala",
+    "en": "Waxsala"
+   },
+   "element": "hoa",
+   "sourceElement": "fire",
+   "specialty": "ho_tro",
+   "base": {
+    "hp": 682,
+    "atk": 96,
+    "def": 70,
+    "spd": 73,
+    "critBp": 400
+   },
+   "active": "waxsala_ultimate@fire",
+   "passive": "p_waxsala",
+   "evolvesTo": "pet_chandelord",
+   "divine": false,
+   "lore": {
+    "en": "Wherever it naps, the room fills with the sweet smell of vanilla wax. As Waxsala, it has grown bolder and stronger.",
+    "vi": "Nơi nào nó ngủ, căn phòng sẽ thơm mùi sáp vani ngọt ngào. Khi trở thành Waxsala, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_waxsala.webp"
+  },
+  {
+   "id": "pet_chandelord",
+   "family": "fam_wickling",
+   "stage": 3,
+   "name": {
+    "vi": "Chandelord",
+    "en": "Chandelord"
+   },
+   "element": "hoa",
+   "sourceElement": "fire",
+   "specialty": "ho_tro",
+   "base": {
+    "hp": 893,
+    "atk": 126,
+    "def": 91,
+    "spd": 77,
+    "critBp": 500
+   },
+   "active": "chandelord_ultimate@fire",
+   "passive": null,
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "Wherever it naps, the room fills with the sweet smell of vanilla wax. In its final form, Chandelord protects everything it loves.",
+    "vi": "Nơi nào nó ngủ, căn phòng sẽ thơm mùi sáp vani ngọt ngào. Ở hình thái cuối, Chandelord bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_chandelord.webp"
+  },
+  {
+   "id": "pet_chilipop",
+   "family": "fam_chilipop",
+   "stage": 1,
+   "name": {
+    "vi": "Chilipop",
+    "en": "Chilipop"
+   },
+   "element": "hoa",
+   "sourceElement": "fire",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 460,
+    "atk": 66,
+    "def": 36,
+    "spd": 84,
+    "critBp": 900
+   },
+   "active": "chilipop_skill@fire",
+   "passive": "p_chilipop",
+   "evolvesTo": "pet_pepperquill",
+   "divine": false,
+   "lore": {
+    "en": "One sneeze from it can toast a slice of bread from across the room.",
+    "vi": "Chỉ một cái hắt hơi của nó cũng đủ nướng giòn lát bánh mì ở góc phòng."
+   },
+   "sprite": "assets/pets/pet_chilipop.webp"
+  },
+  {
+   "id": "pet_pepperquill",
+   "family": "fam_chilipop",
+   "stage": 2,
+   "name": {
+    "vi": "Pepperquill",
+    "en": "Pepperquill"
+   },
+   "element": "hoa",
+   "sourceElement": "fire",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 667,
+    "atk": 95,
+    "def": 53,
+    "spd": 89,
+    "critBp": 900
+   },
+   "active": "pepperquill_ultimate@fire",
+   "passive": null,
+   "evolvesTo": "pet_habanerox",
+   "divine": false,
+   "lore": {
+    "en": "One sneeze from it can toast a slice of bread from across the room. As Pepperquill, it has grown bolder and stronger.",
+    "vi": "Chỉ một cái hắt hơi của nó cũng đủ nướng giòn lát bánh mì ở góc phòng. Khi trở thành Pepperquill, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_pepperquill.webp"
+  },
+  {
+   "id": "pet_habanerox",
+   "family": "fam_chilipop",
+   "stage": 3,
+   "name": {
+    "vi": "Habanerox",
+    "en": "Habanerox"
+   },
+   "element": "hoa",
+   "sourceElement": "fire",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 874,
+    "atk": 125,
+    "def": 69,
+    "spd": 94,
+    "critBp": 1000
+   },
+   "active": "habanerox_ultimate@fire",
+   "passive": null,
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "One sneeze from it can toast a slice of bread from across the room. In its final form, Habanerox protects everything it loves.",
+    "vi": "Chỉ một cái hắt hơi của nó cũng đủ nướng giòn lát bánh mì ở góc phòng. Ở hình thái cuối, Habanerox bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_habanerox.webp"
+  },
+  {
+   "id": "pet_magmite",
+   "family": "fam_magmite",
+   "stage": 1,
+   "name": {
+    "vi": "Magmite",
+    "en": "Magmite"
+   },
+   "element": "hoa",
+   "sourceElement": "fire",
+   "specialty": "phong_thu",
+   "base": {
+    "hp": 562,
+    "atk": 48,
+    "def": 61,
+    "spd": 55,
+    "critBp": 600
+   },
+   "active": "magmite_skill@fire",
+   "passive": "p_magmite",
+   "evolvesTo": "pet_cratortle",
+   "divine": false,
+   "lore": {
+    "en": "Ancient villages were built around its warm shell during long winters.",
+    "vi": "Ngày xưa, cả ngôi làng được dựng quanh chiếc mai ấm áp của nó suốt mùa đông dài."
+   },
+   "sprite": "assets/pets/pet_magmite.webp"
+  },
+  {
+   "id": "pet_cratortle",
+   "family": "fam_magmite",
+   "stage": 2,
+   "name": {
+    "vi": "Cratortle",
+    "en": "Cratortle"
+   },
+   "element": "hoa",
+   "sourceElement": "fire",
+   "specialty": "phong_thu",
+   "base": {
+    "hp": 814,
+    "atk": 70,
+    "def": 88,
+    "spd": 58,
+    "critBp": 600
+   },
+   "active": "cratortle_ultimate@fire",
+   "passive": "p_cratortle",
+   "evolvesTo": "pet_calderon",
+   "divine": false,
+   "lore": {
+    "en": "Ancient villages were built around its warm shell during long winters. As Cratortle, it has grown bolder and stronger.",
+    "vi": "Ngày xưa, cả ngôi làng được dựng quanh chiếc mai ấm áp của nó suốt mùa đông dài. Khi trở thành Cratortle, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_cratortle.webp"
+  },
+  {
+   "id": "pet_calderon",
+   "family": "fam_magmite",
+   "stage": 3,
+   "name": {
+    "vi": "Calderon",
+    "en": "Calderon"
+   },
+   "element": "hoa",
+   "sourceElement": "fire",
+   "specialty": "phong_thu",
+   "base": {
+    "hp": 1067,
+    "atk": 92,
+    "def": 115,
+    "spd": 62,
+    "critBp": 700
+   },
+   "active": "calderon_ultimate@fire",
+   "passive": null,
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "Ancient villages were built around its warm shell during long winters. In its final form, Calderon protects everything it loves.",
+    "vi": "Ngày xưa, cả ngôi làng được dựng quanh chiếc mai ấm áp của nó suốt mùa đông dài. Ở hình thái cuối, Calderon bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_calderon.webp"
+  },
+  {
+   "id": "pet_flickfinch",
+   "family": "fam_flickfinch",
+   "stage": 1,
+   "name": {
+    "vi": "Flickfinch",
+    "en": "Flickfinch"
+   },
+   "element": "hoa",
+   "sourceElement": "fire",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 426,
+    "atk": 68,
+    "def": 36,
+    "spd": 83,
+    "critBp": 1000
+   },
+   "active": "flickfinch_skill@fire",
+   "passive": "p_flickfinch",
+   "evolvesTo": "pet_pyrewing",
+   "divine": false,
+   "lore": {
+    "en": "Its morning song is said to make sunflowers turn toward it instead of the sun.",
+    "vi": "Người ta nói tiếng hót buổi sáng của nó khiến hoa hướng dương quay về phía nó thay vì mặt trời."
+   },
+   "sprite": "assets/pets/pet_flickfinch.webp"
+  },
+  {
+   "id": "pet_pyrewing",
+   "family": "fam_flickfinch",
+   "stage": 2,
+   "name": {
+    "vi": "Pyrewing",
+    "en": "Pyrewing"
+   },
+   "element": "hoa",
+   "sourceElement": "fire",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 617,
+    "atk": 98,
+    "def": 52,
+    "spd": 88,
+    "critBp": 1000
+   },
+   "active": "pyrewing_ultimate@fire",
+   "passive": null,
+   "evolvesTo": "pet_solarquill",
+   "divine": false,
+   "lore": {
+    "en": "Its morning song is said to make sunflowers turn toward it instead of the sun. As Pyrewing, it has grown bolder and stronger.",
+    "vi": "Người ta nói tiếng hót buổi sáng của nó khiến hoa hướng dương quay về phía nó thay vì mặt trời. Khi trở thành Pyrewing, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_pyrewing.webp"
+  },
+  {
+   "id": "pet_solarquill",
+   "family": "fam_flickfinch",
+   "stage": 3,
+   "name": {
+    "vi": "Solarquill",
+    "en": "Solarquill"
+   },
+   "element": "hoa",
+   "sourceElement": "fire",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 809,
+    "atk": 129,
+    "def": 68,
+    "spd": 93,
+    "critBp": 1100
+   },
+   "active": "solarquill_ultimate@fire",
+   "passive": null,
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "Its morning song is said to make sunflowers turn toward it instead of the sun. In its final form, Solarquill protects everything it loves.",
+    "vi": "Người ta nói tiếng hót buổi sáng của nó khiến hoa hướng dương quay về phía nó thay vì mặt trời. Ở hình thái cuối, Solarquill bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_solarquill.webp"
+  },
+  {
+   "id": "pet_coalcub",
+   "family": "fam_coalcub",
+   "stage": 1,
+   "name": {
+    "vi": "Coalcub",
+    "en": "Coalcub"
+   },
+   "element": "hoa",
+   "sourceElement": "fire",
+   "specialty": "phong_thu",
+   "base": {
+    "hp": 578,
+    "atk": 51,
+    "def": 56,
+    "spd": 49,
+    "critBp": 600
+   },
+   "active": "coalcub_skill@fire",
+   "passive": "p_coalcub",
+   "evolvesTo": "pet_hearthursa",
+   "divine": false,
+   "lore": {
+    "en": "It keeps its friends warm by hugging them tight on frosty nights.",
+    "vi": "Nó giữ ấm cho bạn bè bằng những cái ôm thật chặt vào những đêm sương giá."
+   },
+   "sprite": "assets/pets/pet_coalcub.webp"
+  },
+  {
+   "id": "pet_hearthursa",
+   "family": "fam_coalcub",
+   "stage": 2,
+   "name": {
+    "vi": "Hearthursa",
+    "en": "Hearthursa"
+   },
+   "element": "hoa",
+   "sourceElement": "fire",
+   "specialty": "phong_thu",
+   "base": {
+    "hp": 838,
+    "atk": 74,
+    "def": 81,
+    "spd": 52,
+    "critBp": 600
+   },
+   "active": "hearthursa_ultimate@fire",
+   "passive": null,
+   "evolvesTo": "pet_kilnbear",
+   "divine": false,
+   "lore": {
+    "en": "It keeps its friends warm by hugging them tight on frosty nights. As Hearthursa, it has grown bolder and stronger.",
+    "vi": "Nó giữ ấm cho bạn bè bằng những cái ôm thật chặt vào những đêm sương giá. Khi trở thành Hearthursa, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_hearthursa.webp"
+  },
+  {
+   "id": "pet_kilnbear",
+   "family": "fam_coalcub",
+   "stage": 3,
+   "name": {
+    "vi": "Kilnbear",
+    "en": "Kilnbear"
+   },
+   "element": "hoa",
+   "sourceElement": "fire",
+   "specialty": "phong_thu",
+   "base": {
+    "hp": 1098,
+    "atk": 97,
+    "def": 106,
+    "spd": 55,
+    "critBp": 700
+   },
+   "active": "kilnbear_ultimate@fire",
+   "passive": null,
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "It keeps its friends warm by hugging them tight on frosty nights. In its final form, Kilnbear protects everything it loves.",
+    "vi": "Nó giữ ấm cho bạn bè bằng những cái ôm thật chặt vào những đêm sương giá. Ở hình thái cuối, Kilnbear bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_kilnbear.webp"
+  },
+  {
+   "id": "pet_blazelamb",
+   "family": "fam_blazelamb",
+   "stage": 1,
+   "name": {
+    "vi": "Blazelamb",
+    "en": "Blazelamb"
+   },
+   "element": "hoa",
+   "sourceElement": "fire",
+   "specialty": "khong_che",
+   "base": {
+    "hp": 440,
+    "atk": 56,
+    "def": 44,
+    "spd": 80,
+    "critBp": 700
+   },
+   "active": "blazelamb_skill@fire",
+   "passive": null,
+   "evolvesTo": "pet_forgeram",
+   "divine": false,
+   "lore": {
+    "en": "Blacksmiths once borrowed a single curl of its wool to light their forges.",
+    "vi": "Thợ rèn xưa từng xin một sợi lông của nó để nhóm lò rèn."
+   },
+   "sprite": "assets/pets/pet_blazelamb.webp"
+  },
+  {
+   "id": "pet_forgeram",
+   "family": "fam_blazelamb",
+   "stage": 2,
+   "name": {
+    "vi": "Forgeram",
+    "en": "Forgeram"
+   },
+   "element": "hoa",
+   "sourceElement": "fire",
+   "specialty": "khong_che",
+   "base": {
+    "hp": 638,
+    "atk": 81,
+    "def": 64,
+    "spd": 85,
+    "critBp": 700
+   },
+   "active": "forgeram_ultimate@fire",
+   "passive": "p_forgeram",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "Blacksmiths once borrowed a single curl of its wool to light their forges. As Forgeram, it has grown bolder and stronger.",
+    "vi": "Thợ rèn xưa từng xin một sợi lông của nó để nhóm lò rèn. Khi trở thành Forgeram, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_forgeram.webp"
+  },
+  {
+   "id": "pet_toastbun",
+   "family": "fam_toastbun",
+   "stage": 1,
+   "name": {
+    "vi": "Toastbun",
+    "en": "Toastbun"
+   },
+   "element": "hoa",
+   "sourceElement": "fire",
+   "specialty": "ho_tro",
+   "base": {
+    "hp": 479,
+    "atk": 59,
+    "def": 50,
+    "spd": 66,
+    "critBp": 600
+   },
+   "active": "toastbun_skill@fire",
+   "passive": "p_toastbun",
+   "evolvesTo": "pet_bakeburrow",
+   "divine": false,
+   "lore": {
+    "en": "It smells like fresh bread, and nobody can stay grumpy near it.",
+    "vi": "Nó thơm mùi bánh mới nướng, và chẳng ai còn cáu kỉnh khi ở gần nó."
+   },
+   "sprite": "assets/pets/pet_toastbun.webp"
+  },
+  {
+   "id": "pet_bakeburrow",
+   "family": "fam_toastbun",
+   "stage": 2,
+   "name": {
+    "vi": "Bakeburrow",
+    "en": "Bakeburrow"
+   },
+   "element": "hoa",
+   "sourceElement": "fire",
+   "specialty": "ho_tro",
+   "base": {
+    "hp": 695,
+    "atk": 85,
+    "def": 73,
+    "spd": 70,
+    "critBp": 600
+   },
+   "active": "bakeburrow_ultimate@fire",
+   "passive": "p_bakeburrow",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "It smells like fresh bread, and nobody can stay grumpy near it. As Bakeburrow, it has grown bolder and stronger.",
+    "vi": "Nó thơm mùi bánh mới nướng, và chẳng ai còn cáu kỉnh khi ở gần nó. Khi trở thành Bakeburrow, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_bakeburrow.webp"
+  },
+  {
+   "id": "pet_furnacrab",
+   "family": "fam_furnacrab",
+   "stage": 1,
+   "name": {
+    "vi": "Furnacrab",
+    "en": "Furnacrab"
+   },
+   "element": "hoa",
+   "sourceElement": "fire",
+   "specialty": "phong_thu",
+   "base": {
+    "hp": 820,
+    "atk": 72,
+    "def": 88,
+    "spd": 53,
+    "critBp": 500
+   },
+   "active": "furnacrab_ultimate@fire",
+   "passive": "p_furnacrab",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "Its furnace shell never cools, so tired travelers gather around it to cook dinner.",
+    "vi": "Chiếc mai lò rèn của nó không bao giờ nguội, nên lữ khách thường tụ quanh nấu bữa tối."
+   },
+   "sprite": "assets/pets/pet_furnacrab.webp"
+  },
+  {
+   "id": "pet_jellume",
+   "family": "fam_jellume",
+   "stage": 1,
+   "name": {
+    "vi": "Jellume",
+    "en": "Jellume"
+   },
+   "element": "thuy",
+   "sourceElement": "water",
+   "specialty": "ho_tro",
+   "base": {
+    "hp": 465,
+    "atk": 61,
+    "def": 48,
+    "spd": 61,
+    "critBp": 500
+   },
+   "active": "jellume_skill@water",
+   "passive": "p_jellume",
+   "evolvesTo": "pet_medulamp",
+   "divine": false,
+   "lore": {
+    "en": "Lost sailors follow its gentle glow back to calm harbors.",
+    "vi": "Thủy thủ lạc đường thường đi theo ánh sáng dịu dàng của nó để về bến bình yên."
+   },
+   "sprite": "assets/pets/pet_jellume.webp"
+  },
+  {
+   "id": "pet_medulamp",
+   "family": "fam_jellume",
+   "stage": 2,
+   "name": {
+    "vi": "Medulamp",
+    "en": "Medulamp"
+   },
+   "element": "thuy",
+   "sourceElement": "water",
+   "specialty": "ho_tro",
+   "base": {
+    "hp": 675,
+    "atk": 88,
+    "def": 70,
+    "spd": 65,
+    "critBp": 500
+   },
+   "active": "medulamp_ultimate@water",
+   "passive": "p_medulamp",
+   "evolvesTo": "pet_abyssalume",
+   "divine": false,
+   "lore": {
+    "en": "Lost sailors follow its gentle glow back to calm harbors. As Medulamp, it has grown bolder and stronger.",
+    "vi": "Thủy thủ lạc đường thường đi theo ánh sáng dịu dàng của nó để về bến bình yên. Khi trở thành Medulamp, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_medulamp.webp"
+  },
+  {
+   "id": "pet_abyssalume",
+   "family": "fam_jellume",
+   "stage": 3,
+   "name": {
+    "vi": "Abyssalume",
+    "en": "Abyssalume"
+   },
+   "element": "thuy",
+   "sourceElement": "water",
+   "specialty": "ho_tro",
+   "base": {
+    "hp": 884,
+    "atk": 115,
+    "def": 92,
+    "spd": 69,
+    "critBp": 600
+   },
+   "active": "abyssalume_ultimate@water",
+   "passive": "p_abyssalume",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "Lost sailors follow its gentle glow back to calm harbors. In its final form, Abyssalume protects everything it loves.",
+    "vi": "Thủy thủ lạc đường thường đi theo ánh sáng dịu dàng của nó để về bến bình yên. Ở hình thái cuối, Abyssalume bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_abyssalume.webp"
+  },
+  {
+   "id": "pet_pupsplash",
+   "family": "fam_pupsplash",
+   "stage": 1,
+   "name": {
+    "vi": "Pupsplash",
+    "en": "Pupsplash"
+   },
+   "element": "thuy",
+   "sourceElement": "water",
+   "specialty": "phong_thu",
+   "base": {
+    "hp": 529,
+    "atk": 48,
+    "def": 56,
+    "spd": 54,
+    "critBp": 600
+   },
+   "active": "pupsplash_skill@water",
+   "passive": "p_pupsplash",
+   "evolvesTo": "pet_floeseal",
+   "divine": false,
+   "lore": {
+    "en": "It slides across frozen lakes so fast that it leaves rainbows in the frost.",
+    "vi": "Nó trượt trên hồ băng nhanh đến mức để lại cầu vồng trên lớp sương giá."
+   },
+   "sprite": "assets/pets/pet_pupsplash.webp"
+  },
+  {
+   "id": "pet_floeseal",
+   "family": "fam_pupsplash",
+   "stage": 2,
+   "name": {
+    "vi": "Floeseal",
+    "en": "Floeseal"
+   },
+   "element": "thuy",
+   "sourceElement": "water",
+   "specialty": "phong_thu",
+   "base": {
+    "hp": 767,
+    "atk": 69,
+    "def": 81,
+    "spd": 57,
+    "critBp": 600
+   },
+   "active": "floeseal_ultimate@water",
+   "passive": "p_floeseal",
+   "evolvesTo": "pet_glaciarch",
+   "divine": false,
+   "lore": {
+    "en": "It slides across frozen lakes so fast that it leaves rainbows in the frost. As Floeseal, it has grown bolder and stronger.",
+    "vi": "Nó trượt trên hồ băng nhanh đến mức để lại cầu vồng trên lớp sương giá. Khi trở thành Floeseal, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_floeseal.webp"
+  },
+  {
+   "id": "pet_glaciarch",
+   "family": "fam_pupsplash",
+   "stage": 3,
+   "name": {
+    "vi": "Glaciarch",
+    "en": "Glaciarch"
+   },
+   "element": "thuy",
+   "sourceElement": "water",
+   "specialty": "phong_thu",
+   "base": {
+    "hp": 1005,
+    "atk": 90,
+    "def": 106,
+    "spd": 60,
+    "critBp": 700
+   },
+   "active": "glaciarch_ultimate@water",
+   "passive": null,
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "It slides across frozen lakes so fast that it leaves rainbows in the frost. In its final form, Glaciarch protects everything it loves.",
+    "vi": "Nó trượt trên hồ băng nhanh đến mức để lại cầu vồng trên lớp sương giá. Ở hình thái cuối, Glaciarch bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_glaciarch.webp"
+  },
+  {
+   "id": "pet_seacolt",
+   "family": "fam_seacolt",
+   "stage": 1,
+   "name": {
+    "vi": "Seacolt",
+    "en": "Seacolt"
+   },
+   "element": "thuy",
+   "sourceElement": "water",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 426,
+    "atk": 65,
+    "def": 36,
+    "spd": 80,
+    "critBp": 900
+   },
+   "active": "seacolt_skill@water",
+   "passive": "p_seacolt",
+   "evolvesTo": "pet_wavestallion",
+   "divine": false,
+   "lore": {
+    "en": "On stormy nights, people say they hear its hooves galloping across the waves.",
+    "vi": "Vào những đêm bão, người ta bảo nghe thấy tiếng vó của nó phi trên sóng."
+   },
+   "sprite": "assets/pets/pet_seacolt.webp"
+  },
+  {
+   "id": "pet_wavestallion",
+   "family": "fam_seacolt",
+   "stage": 2,
+   "name": {
+    "vi": "Wavestallion",
+    "en": "Wavestallion"
+   },
+   "element": "thuy",
+   "sourceElement": "water",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 617,
+    "atk": 94,
+    "def": 52,
+    "spd": 85,
+    "critBp": 900
+   },
+   "active": "wavestallion_ultimate@water",
+   "passive": null,
+   "evolvesTo": "pet_tsunamare",
+   "divine": false,
+   "lore": {
+    "en": "On stormy nights, people say they hear its hooves galloping across the waves. As Wavestallion, it has grown bolder and stronger.",
+    "vi": "Vào những đêm bão, người ta bảo nghe thấy tiếng vó của nó phi trên sóng. Khi trở thành Wavestallion, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_wavestallion.webp"
+  },
+  {
+   "id": "pet_tsunamare",
+   "family": "fam_seacolt",
+   "stage": 3,
+   "name": {
+    "vi": "Tsunamare",
+    "en": "Tsunamare"
+   },
+   "element": "thuy",
+   "sourceElement": "water",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 809,
+    "atk": 124,
+    "def": 68,
+    "spd": 90,
+    "critBp": 1000
+   },
+   "active": "tsunamare_ultimate@water",
+   "passive": null,
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "On stormy nights, people say they hear its hooves galloping across the waves. In its final form, Tsunamare protects everything it loves.",
+    "vi": "Vào những đêm bão, người ta bảo nghe thấy tiếng vó của nó phi trên sóng. Ở hình thái cuối, Tsunamare bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_tsunamare.webp"
+  },
+  {
+   "id": "pet_shellotter",
+   "family": "fam_shellotter",
+   "stage": 1,
+   "name": {
+    "vi": "Shellotter",
+    "en": "Shellotter"
+   },
+   "element": "thuy",
+   "sourceElement": "water",
+   "specialty": "khong_che",
+   "base": {
+    "hp": 422,
+    "atk": 59,
+    "def": 44,
+    "spd": 88,
+    "critBp": 700
+   },
+   "active": "shellotter_skill@water",
+   "passive": null,
+   "evolvesTo": "pet_riverine",
+   "divine": false,
+   "lore": {
+    "en": "It never loses its favorite shell, and it trades stories with every river it visits.",
+    "vi": "Nó chưa bao giờ đánh mất chiếc vỏ ốc yêu thích, và kể chuyện với mọi dòng sông nó ghé qua."
+   },
+   "sprite": "assets/pets/pet_shellotter.webp"
+  },
+  {
+   "id": "pet_riverine",
+   "family": "fam_shellotter",
+   "stage": 2,
+   "name": {
+    "vi": "Riverine",
+    "en": "Riverine"
+   },
+   "element": "thuy",
+   "sourceElement": "water",
+   "specialty": "khong_che",
+   "base": {
+    "hp": 612,
+    "atk": 85,
+    "def": 63,
+    "spd": 93,
+    "critBp": 700
+   },
+   "active": "riverine_ultimate@water",
+   "passive": null,
+   "evolvesTo": "pet_torrentter",
+   "divine": false,
+   "lore": {
+    "en": "It never loses its favorite shell, and it trades stories with every river it visits. As Riverine, it has grown bolder and stronger.",
+    "vi": "Nó chưa bao giờ đánh mất chiếc vỏ ốc yêu thích, và kể chuyện với mọi dòng sông nó ghé qua. Khi trở thành Riverine, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_riverine.webp"
+  },
+  {
+   "id": "pet_torrentter",
+   "family": "fam_shellotter",
+   "stage": 3,
+   "name": {
+    "vi": "Torrentter",
+    "en": "Torrentter"
+   },
+   "element": "thuy",
+   "sourceElement": "water",
+   "specialty": "khong_che",
+   "base": {
+    "hp": 803,
+    "atk": 112,
+    "def": 83,
+    "spd": 99,
+    "critBp": 800
+   },
+   "active": "torrentter_ultimate@water",
+   "passive": null,
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "It never loses its favorite shell, and it trades stories with every river it visits. In its final form, Torrentter protects everything it loves.",
+    "vi": "Nó chưa bao giờ đánh mất chiếc vỏ ốc yêu thích, và kể chuyện với mọi dòng sông nó ghé qua. Ở hình thái cuối, Torrentter bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_torrentter.webp"
+  },
+  {
+   "id": "pet_puddleap",
+   "family": "fam_puddleap",
+   "stage": 1,
+   "name": {
+    "vi": "Puddleap",
+    "en": "Puddleap"
+   },
+   "element": "thuy",
+   "sourceElement": "water",
+   "specialty": "toan_nang",
+   "base": {
+    "hp": 428,
+    "atk": 71,
+    "def": 39,
+    "spd": 72,
+    "critBp": 700
+   },
+   "active": "puddleap_skill@water",
+   "passive": "p_puddleap",
+   "evolvesTo": "pet_raincroak",
+   "divine": false,
+   "lore": {
+    "en": "When it sings, a soft rain begins even on cloudless days.",
+    "vi": "Khi nó cất tiếng hát, mưa nhẹ bắt đầu rơi dù trời không một gợn mây."
+   },
+   "sprite": "assets/pets/pet_puddleap.webp"
+  },
+  {
+   "id": "pet_raincroak",
+   "family": "fam_puddleap",
+   "stage": 2,
+   "name": {
+    "vi": "Raincroak",
+    "en": "Raincroak"
+   },
+   "element": "thuy",
+   "sourceElement": "water",
+   "specialty": "toan_nang",
+   "base": {
+    "hp": 621,
+    "atk": 103,
+    "def": 57,
+    "spd": 76,
+    "critBp": 700
+   },
+   "active": "raincroak_ultimate@water",
+   "passive": null,
+   "evolvesTo": "pet_stormtoad",
+   "divine": false,
+   "lore": {
+    "en": "When it sings, a soft rain begins even on cloudless days. As Raincroak, it has grown bolder and stronger.",
+    "vi": "Khi nó cất tiếng hát, mưa nhẹ bắt đầu rơi dù trời không một gợn mây. Khi trở thành Raincroak, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_raincroak.webp"
+  },
+  {
+   "id": "pet_stormtoad",
+   "family": "fam_puddleap",
+   "stage": 3,
+   "name": {
+    "vi": "Stormtoad",
+    "en": "Stormtoad"
+   },
+   "element": "thuy",
+   "sourceElement": "water",
+   "specialty": "toan_nang",
+   "base": {
+    "hp": 814,
+    "atk": 135,
+    "def": 74,
+    "spd": 81,
+    "critBp": 800
+   },
+   "active": "stormtoad_ultimate@water",
+   "passive": "p_stormtoad",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "When it sings, a soft rain begins even on cloudless days. In its final form, Stormtoad protects everything it loves.",
+    "vi": "Khi nó cất tiếng hát, mưa nhẹ bắt đầu rơi dù trời không một gợn mây. Ở hình thái cuối, Stormtoad bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_stormtoad.webp"
+  },
+  {
+   "id": "pet_inklet",
+   "family": "fam_inklet",
+   "stage": 1,
+   "name": {
+    "vi": "Inklet",
+    "en": "Inklet"
+   },
+   "element": "thuy",
+   "sourceElement": "water",
+   "specialty": "toan_nang",
+   "base": {
+    "hp": 407,
+    "atk": 69,
+    "def": 38,
+    "spd": 74,
+    "critBp": 800
+   },
+   "active": "inklet_skill@water",
+   "passive": "p_inklet",
+   "evolvesTo": "pet_scribopus",
+   "divine": false,
+   "lore": {
+    "en": "It writes poems in ink clouds that drift for days before fading.",
+    "vi": "Nó viết thơ bằng những đám mây mực trôi lơ lửng nhiều ngày mới tan."
+   },
+   "sprite": "assets/pets/pet_inklet.webp"
+  },
+  {
+   "id": "pet_scribopus",
+   "family": "fam_inklet",
+   "stage": 2,
+   "name": {
+    "vi": "Scribopus",
+    "en": "Scribopus"
+   },
+   "element": "thuy",
+   "sourceElement": "water",
+   "specialty": "toan_nang",
+   "base": {
+    "hp": 591,
+    "atk": 100,
+    "def": 56,
+    "spd": 78,
+    "critBp": 800
+   },
+   "active": "scribopus_ultimate@water",
+   "passive": null,
+   "evolvesTo": "pet_calligrapus",
+   "divine": false,
+   "lore": {
+    "en": "It writes poems in ink clouds that drift for days before fading. As Scribopus, it has grown bolder and stronger.",
+    "vi": "Nó viết thơ bằng những đám mây mực trôi lơ lửng nhiều ngày mới tan. Khi trở thành Scribopus, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_scribopus.webp"
+  },
+  {
+   "id": "pet_calligrapus",
+   "family": "fam_inklet",
+   "stage": 3,
+   "name": {
+    "vi": "Calligrapus",
+    "en": "Calligrapus"
+   },
+   "element": "thuy",
+   "sourceElement": "water",
+   "specialty": "toan_nang",
+   "base": {
+    "hp": 774,
+    "atk": 131,
+    "def": 73,
+    "spd": 82,
+    "critBp": 900
+   },
+   "active": "calligrapus_ultimate@water",
+   "passive": "p_calligrapus",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "It writes poems in ink clouds that drift for days before fading. In its final form, Calligrapus protects everything it loves.",
+    "vi": "Nó viết thơ bằng những đám mây mực trôi lơ lửng nhiều ngày mới tan. Ở hình thái cuối, Calligrapus bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_calligrapus.webp"
+  },
+  {
+   "id": "pet_raylet",
+   "family": "fam_raylet",
+   "stage": 1,
+   "name": {
+    "vi": "Raylet",
+    "en": "Raylet"
+   },
+   "element": "thuy",
+   "sourceElement": "water",
+   "specialty": "khong_che",
+   "base": {
+    "hp": 462,
+    "atk": 64,
+    "def": 42,
+    "spd": 89,
+    "critBp": 700
+   },
+   "active": "raylet_skill@water",
+   "passive": null,
+   "evolvesTo": "pet_mantaroyal",
+   "divine": false,
+   "lore": {
+    "en": "It glides beneath ships at night, painting the sea with tiny stars.",
+    "vi": "Nó lướt dưới thân tàu vào ban đêm, vẽ lên mặt biển những vì sao nhỏ xíu."
+   },
+   "sprite": "assets/pets/pet_raylet.webp"
+  },
+  {
+   "id": "pet_mantaroyal",
+   "family": "fam_raylet",
+   "stage": 2,
+   "name": {
+    "vi": "Mantaroyal",
+    "en": "Mantaroyal"
+   },
+   "element": "thuy",
+   "sourceElement": "water",
+   "specialty": "khong_che",
+   "base": {
+    "hp": 670,
+    "atk": 92,
+    "def": 61,
+    "spd": 94,
+    "critBp": 700
+   },
+   "active": "mantaroyal_ultimate@water",
+   "passive": null,
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "It glides beneath ships at night, painting the sea with tiny stars. As Mantaroyal, it has grown bolder and stronger.",
+    "vi": "Nó lướt dưới thân tàu vào ban đêm, vẽ lên mặt biển những vì sao nhỏ xíu. Khi trở thành Mantaroyal, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_mantaroyal.webp"
+  },
+  {
+   "id": "pet_clamby",
+   "family": "fam_clamby",
+   "stage": 1,
+   "name": {
+    "vi": "Clamby",
+    "en": "Clamby"
+   },
+   "element": "thuy",
+   "sourceElement": "water",
+   "specialty": "phong_thu",
+   "base": {
+    "hp": 508,
+    "atk": 45,
+    "def": 58,
+    "spd": 54,
+    "critBp": 500
+   },
+   "active": "clamby_skill@water",
+   "passive": null,
+   "evolvesTo": "pet_pearlord",
+   "divine": false,
+   "lore": {
+    "en": "It only opens its shell for friends it truly trusts.",
+    "vi": "Nó chỉ mở vỏ cho những người bạn nó thật sự tin tưởng."
+   },
+   "sprite": "assets/pets/pet_clamby.webp"
+  },
+  {
+   "id": "pet_pearlord",
+   "family": "fam_clamby",
+   "stage": 2,
+   "name": {
+    "vi": "Pearlord",
+    "en": "Pearlord"
+   },
+   "element": "thuy",
+   "sourceElement": "water",
+   "specialty": "phong_thu",
+   "base": {
+    "hp": 736,
+    "atk": 65,
+    "def": 84,
+    "spd": 57,
+    "critBp": 500
+   },
+   "active": "pearlord_ultimate@water",
+   "passive": "p_pearlord",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "It only opens its shell for friends it truly trusts. As Pearlord, it has grown bolder and stronger.",
+    "vi": "Nó chỉ mở vỏ cho những người bạn nó thật sự tin tưởng. Khi trở thành Pearlord, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_pearlord.webp"
+  },
+  {
+   "id": "pet_moonwhale",
+   "family": "fam_moonwhale",
+   "stage": 1,
+   "name": {
+    "vi": "Moonwhale",
+    "en": "Moonwhale"
+   },
+   "element": "thuy",
+   "sourceElement": "water",
+   "specialty": "toan_nang",
+   "base": {
+    "hp": 651,
+    "atk": 108,
+    "def": 60,
+    "spd": 77,
+    "critBp": 600
+   },
+   "active": "moonwhale_ultimate@water",
+   "passive": null,
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "It swims through the night sky and sings the tides to sleep.",
+    "vi": "Nó bơi giữa trời đêm và hát ru thủy triều vào giấc ngủ."
+   },
+   "sprite": "assets/pets/pet_moonwhale.webp"
+  },
+  {
+   "id": "pet_sporelet",
+   "family": "fam_sporelet",
+   "stage": 1,
+   "name": {
+    "vi": "Sporelet",
+    "en": "Sporelet"
+   },
+   "element": "moc",
+   "sourceElement": "nature",
+   "specialty": "ho_tro",
+   "base": {
+    "hp": 446,
+    "atk": 59,
+    "def": 50,
+    "spd": 71,
+    "critBp": 400
+   },
+   "active": "sporelet_skill@nature",
+   "passive": null,
+   "evolvesTo": "pet_mossbuck",
+   "divine": false,
+   "lore": {
+    "en": "Where it sleeps, rings of tiny mushrooms appear by morning.",
+    "vi": "Nơi nó ngủ, sáng hôm sau sẽ mọc lên một vòng nấm nhỏ xinh."
+   },
+   "sprite": "assets/pets/pet_sporelet.webp"
+  },
+  {
+   "id": "pet_mossbuck",
+   "family": "fam_sporelet",
+   "stage": 2,
+   "name": {
+    "vi": "Mossbuck",
+    "en": "Mossbuck"
+   },
+   "element": "moc",
+   "sourceElement": "nature",
+   "specialty": "ho_tro",
+   "base": {
+    "hp": 647,
+    "atk": 85,
+    "def": 73,
+    "spd": 75,
+    "critBp": 400
+   },
+   "active": "mossbuck_ultimate@nature",
+   "passive": "p_mossbuck",
+   "evolvesTo": "pet_myceliord",
+   "divine": false,
+   "lore": {
+    "en": "Where it sleeps, rings of tiny mushrooms appear by morning. As Mossbuck, it has grown bolder and stronger.",
+    "vi": "Nơi nó ngủ, sáng hôm sau sẽ mọc lên một vòng nấm nhỏ xinh. Khi trở thành Mossbuck, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_mossbuck.webp"
+  },
+  {
+   "id": "pet_myceliord",
+   "family": "fam_sporelet",
+   "stage": 3,
+   "name": {
+    "vi": "Myceliord",
+    "en": "Myceliord"
+   },
+   "element": "moc",
+   "sourceElement": "nature",
+   "specialty": "ho_tro",
+   "base": {
+    "hp": 848,
+    "atk": 112,
+    "def": 96,
+    "spd": 79,
+    "critBp": 500
+   },
+   "active": "myceliord_ultimate@nature",
+   "passive": "p_myceliord",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "Where it sleeps, rings of tiny mushrooms appear by morning. In its final form, Myceliord protects everything it loves.",
+    "vi": "Nơi nó ngủ, sáng hôm sau sẽ mọc lên một vòng nấm nhỏ xinh. Ở hình thái cuối, Myceliord bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_myceliord.webp"
+  },
+  {
+   "id": "pet_budbun",
+   "family": "fam_budbun",
+   "stage": 1,
+   "name": {
+    "vi": "Budbun",
+    "en": "Budbun"
+   },
+   "element": "moc",
+   "sourceElement": "nature",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 408,
+    "atk": 69,
+    "def": 37,
+    "spd": 74,
+    "critBp": 1000
+   },
+   "active": "budbun_skill@nature",
+   "passive": "p_budbun",
+   "evolvesTo": "pet_bloomhare",
+   "divine": false,
+   "lore": {
+    "en": "It hops so happily that flowers bloom in each of its footprints.",
+    "vi": "Nó nhảy vui đến mức mỗi dấu chân đều nở thành một bông hoa."
+   },
+   "sprite": "assets/pets/pet_budbun.webp"
+  },
+  {
+   "id": "pet_bloomhare",
+   "family": "fam_budbun",
+   "stage": 2,
+   "name": {
+    "vi": "Bloomhare",
+    "en": "Bloomhare"
+   },
+   "element": "moc",
+   "sourceElement": "nature",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 592,
+    "atk": 99,
+    "def": 54,
+    "spd": 79,
+    "critBp": 1000
+   },
+   "active": "bloomhare_ultimate@nature",
+   "passive": null,
+   "evolvesTo": "pet_verdantlop",
+   "divine": false,
+   "lore": {
+    "en": "It hops so happily that flowers bloom in each of its footprints. As Bloomhare, it has grown bolder and stronger.",
+    "vi": "Nó nhảy vui đến mức mỗi dấu chân đều nở thành một bông hoa. Khi trở thành Bloomhare, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_bloomhare.webp"
+  },
+  {
+   "id": "pet_verdantlop",
+   "family": "fam_budbun",
+   "stage": 3,
+   "name": {
+    "vi": "Verdantlop",
+    "en": "Verdantlop"
+   },
+   "element": "moc",
+   "sourceElement": "nature",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 776,
+    "atk": 130,
+    "def": 71,
+    "spd": 83,
+    "critBp": 1100
+   },
+   "active": "verdantlop_ultimate@nature",
+   "passive": null,
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "It hops so happily that flowers bloom in each of its footprints. In its final form, Verdantlop protects everything it loves.",
+    "vi": "Nó nhảy vui đến mức mỗi dấu chân đều nở thành một bông hoa. Ở hình thái cuối, Verdantlop bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_verdantlop.webp"
+  },
+  {
+   "id": "pet_pricklet",
+   "family": "fam_pricklet",
+   "stage": 1,
+   "name": {
+    "vi": "Pricklet",
+    "en": "Pricklet"
+   },
+   "element": "moc",
+   "sourceElement": "nature",
+   "specialty": "phong_thu",
+   "base": {
+    "hp": 535,
+    "atk": 50,
+    "def": 60,
+    "spd": 50,
+    "critBp": 600
+   },
+   "active": "pricklet_skill@nature",
+   "passive": "p_pricklet",
+   "evolvesTo": "pet_cactabby",
+   "divine": false,
+   "lore": {
+    "en": "It can go a whole month without water, but never a day without a nap.",
+    "vi": "Nó có thể nhịn nước cả tháng, nhưng chưa bao giờ nhịn ngủ trưa nổi một ngày."
+   },
+   "sprite": "assets/pets/pet_pricklet.webp"
+  },
+  {
+   "id": "pet_cactabby",
+   "family": "fam_pricklet",
+   "stage": 2,
+   "name": {
+    "vi": "Cactabby",
+    "en": "Cactabby"
+   },
+   "element": "moc",
+   "sourceElement": "nature",
+   "specialty": "phong_thu",
+   "base": {
+    "hp": 775,
+    "atk": 73,
+    "def": 87,
+    "spd": 53,
+    "critBp": 600
+   },
+   "active": "cactabby_ultimate@nature",
+   "passive": "p_cactabby",
+   "evolvesTo": "pet_saguaroar",
+   "divine": false,
+   "lore": {
+    "en": "It can go a whole month without water, but never a day without a nap. As Cactabby, it has grown bolder and stronger.",
+    "vi": "Nó có thể nhịn nước cả tháng, nhưng chưa bao giờ nhịn ngủ trưa nổi một ngày. Khi trở thành Cactabby, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_cactabby.webp"
+  },
+  {
+   "id": "pet_saguaroar",
+   "family": "fam_pricklet",
+   "stage": 3,
+   "name": {
+    "vi": "Saguaroar",
+    "en": "Saguaroar"
+   },
+   "element": "moc",
+   "sourceElement": "nature",
+   "specialty": "phong_thu",
+   "base": {
+    "hp": 1016,
+    "atk": 96,
+    "def": 114,
+    "spd": 56,
+    "critBp": 700
+   },
+   "active": "saguaroar_ultimate@nature",
+   "passive": null,
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "It can go a whole month without water, but never a day without a nap. In its final form, Saguaroar protects everything it loves.",
+    "vi": "Nó có thể nhịn nước cả tháng, nhưng chưa bao giờ nhịn ngủ trưa nổi một ngày. Ở hình thái cuối, Saguaroar bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_saguaroar.webp"
+  },
+  {
+   "id": "pet_ladyling",
+   "family": "fam_ladyling",
+   "stage": 1,
+   "name": {
+    "vi": "Ladyling",
+    "en": "Ladyling"
+   },
+   "element": "moc",
+   "sourceElement": "nature",
+   "specialty": "khong_che",
+   "base": {
+    "hp": 431,
+    "atk": 59,
+    "def": 41,
+    "spd": 90,
+    "critBp": 500
+   },
+   "active": "ladyling_skill@nature",
+   "passive": null,
+   "evolvesTo": "pet_elytrix",
+   "divine": false,
+   "lore": {
+    "en": "Gardeners consider it a lucky omen for a good harvest.",
+    "vi": "Người làm vườn coi nó là điềm lành cho một mùa bội thu."
+   },
+   "sprite": "assets/pets/pet_ladyling.webp"
+  },
+  {
+   "id": "pet_elytrix",
+   "family": "fam_ladyling",
+   "stage": 2,
+   "name": {
+    "vi": "Elytrix",
+    "en": "Elytrix"
+   },
+   "element": "moc",
+   "sourceElement": "nature",
+   "specialty": "khong_che",
+   "base": {
+    "hp": 625,
+    "atk": 86,
+    "def": 59,
+    "spd": 95,
+    "critBp": 500
+   },
+   "active": "elytrix_ultimate@nature",
+   "passive": null,
+   "evolvesTo": "pet_scarabelle",
+   "divine": false,
+   "lore": {
+    "en": "Gardeners consider it a lucky omen for a good harvest. As Elytrix, it has grown bolder and stronger.",
+    "vi": "Người làm vườn coi nó là điềm lành cho một mùa bội thu. Khi trở thành Elytrix, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_elytrix.webp"
+  },
+  {
+   "id": "pet_scarabelle",
+   "family": "fam_ladyling",
+   "stage": 3,
+   "name": {
+    "vi": "Scarabelle",
+    "en": "Scarabelle"
+   },
+   "element": "moc",
+   "sourceElement": "nature",
+   "specialty": "khong_che",
+   "base": {
+    "hp": 819,
+    "atk": 113,
+    "def": 78,
+    "spd": 101,
+    "critBp": 600
+   },
+   "active": "scarabelle_ultimate@nature",
+   "passive": "p_scarabelle",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "Gardeners consider it a lucky omen for a good harvest. In its final form, Scarabelle protects everything it loves.",
+    "vi": "Người làm vườn coi nó là điềm lành cho một mùa bội thu. Ở hình thái cuối, Scarabelle bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_scarabelle.webp"
+  },
+  {
+   "id": "pet_matchub",
+   "family": "fam_matchub",
+   "stage": 1,
+   "name": {
+    "vi": "Matchub",
+    "en": "Matchub"
+   },
+   "element": "moc",
+   "sourceElement": "nature",
+   "specialty": "ho_tro",
+   "base": {
+    "hp": 442,
+    "atk": 66,
+    "def": 48,
+    "spd": 65,
+    "critBp": 500
+   },
+   "active": "matchub_skill@nature",
+   "passive": "p_matchub",
+   "evolvesTo": "pet_bambrew",
+   "divine": false,
+   "lore": {
+    "en": "A single sip of its tea can calm even the angriest storm.",
+    "vi": "Chỉ một ngụm trà của nó cũng đủ làm dịu cơn giông dữ dội nhất."
+   },
+   "sprite": "assets/pets/pet_matchub.webp"
+  },
+  {
+   "id": "pet_bambrew",
+   "family": "fam_matchub",
+   "stage": 2,
+   "name": {
+    "vi": "Bambrew",
+    "en": "Bambrew"
+   },
+   "element": "moc",
+   "sourceElement": "nature",
+   "specialty": "ho_tro",
+   "base": {
+    "hp": 641,
+    "atk": 96,
+    "def": 70,
+    "spd": 69,
+    "critBp": 500
+   },
+   "active": "bambrew_ultimate@nature",
+   "passive": null,
+   "evolvesTo": "pet_pandaroma",
+   "divine": false,
+   "lore": {
+    "en": "A single sip of its tea can calm even the angriest storm. As Bambrew, it has grown bolder and stronger.",
+    "vi": "Chỉ một ngụm trà của nó cũng đủ làm dịu cơn giông dữ dội nhất. Khi trở thành Bambrew, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_bambrew.webp"
+  },
+  {
+   "id": "pet_pandaroma",
+   "family": "fam_matchub",
+   "stage": 3,
+   "name": {
+    "vi": "Pandaroma",
+    "en": "Pandaroma"
+   },
+   "element": "moc",
+   "sourceElement": "nature",
+   "specialty": "ho_tro",
+   "base": {
+    "hp": 839,
+    "atk": 126,
+    "def": 92,
+    "spd": 73,
+    "critBp": 600
+   },
+   "active": "pandaroma_ultimate@nature",
+   "passive": "p_pandaroma",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "A single sip of its tea can calm even the angriest storm. In its final form, Pandaroma protects everything it loves.",
+    "vi": "Chỉ một ngụm trà của nó cũng đủ làm dịu cơn giông dữ dội nhất. Ở hình thái cuối, Pandaroma bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_pandaroma.webp"
+  },
+  {
+   "id": "pet_snailbloom",
+   "family": "fam_snailbloom",
+   "stage": 1,
+   "name": {
+    "vi": "Snailbloom",
+    "en": "Snailbloom"
+   },
+   "element": "moc",
+   "sourceElement": "nature",
+   "specialty": "phong_thu",
+   "base": {
+    "hp": 508,
+    "atk": 47,
+    "def": 62,
+    "spd": 50,
+    "critBp": 600
+   },
+   "active": "snailbloom_skill@nature",
+   "passive": "p_snailbloom",
+   "evolvesTo": "pet_gardenshell",
+   "divine": false,
+   "lore": {
+    "en": "It travels slowly so that the gardens on its back can enjoy the view.",
+    "vi": "Nó đi thật chậm để khu vườn trên lưng được ngắm cảnh."
+   },
+   "sprite": "assets/pets/pet_snailbloom.webp"
+  },
+  {
+   "id": "pet_gardenshell",
+   "family": "fam_snailbloom",
+   "stage": 2,
+   "name": {
+    "vi": "Gardenshell",
+    "en": "Gardenshell"
+   },
+   "element": "moc",
+   "sourceElement": "nature",
+   "specialty": "phong_thu",
+   "base": {
+    "hp": 736,
+    "atk": 68,
+    "def": 90,
+    "spd": 53,
+    "critBp": 600
+   },
+   "active": "gardenshell_ultimate@nature",
+   "passive": "p_gardenshell",
+   "evolvesTo": "pet_topiaroth",
+   "divine": false,
+   "lore": {
+    "en": "It travels slowly so that the gardens on its back can enjoy the view. As Gardenshell, it has grown bolder and stronger.",
+    "vi": "Nó đi thật chậm để khu vườn trên lưng được ngắm cảnh. Khi trở thành Gardenshell, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_gardenshell.webp"
+  },
+  {
+   "id": "pet_topiaroth",
+   "family": "fam_snailbloom",
+   "stage": 3,
+   "name": {
+    "vi": "Topiaroth",
+    "en": "Topiaroth"
+   },
+   "element": "moc",
+   "sourceElement": "nature",
+   "specialty": "phong_thu",
+   "base": {
+    "hp": 964,
+    "atk": 88,
+    "def": 117,
+    "spd": 56,
+    "critBp": 700
+   },
+   "active": "topiaroth_ultimate@nature",
+   "passive": null,
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "It travels slowly so that the gardens on its back can enjoy the view. In its final form, Topiaroth protects everything it loves.",
+    "vi": "Nó đi thật chậm để khu vườn trên lưng được ngắm cảnh. Ở hình thái cuối, Topiaroth bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_topiaroth.webp"
+  },
+  {
+   "id": "pet_pollibee",
+   "family": "fam_pollibee",
+   "stage": 1,
+   "name": {
+    "vi": "Pollibee",
+    "en": "Pollibee"
+   },
+   "element": "moc",
+   "sourceElement": "nature",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 430,
+    "atk": 73,
+    "def": 41,
+    "spd": 84,
+    "critBp": 800
+   },
+   "active": "pollibee_skill@nature",
+   "passive": null,
+   "evolvesTo": "pet_honeyquill",
+   "divine": false,
+   "lore": {
+    "en": "Its honey is so sweet that flowers compete to be visited first.",
+    "vi": "Mật của nó ngọt đến mức các bông hoa tranh nhau được ghé thăm trước."
+   },
+   "sprite": "assets/pets/pet_pollibee.webp"
+  },
+  {
+   "id": "pet_honeyquill",
+   "family": "fam_pollibee",
+   "stage": 2,
+   "name": {
+    "vi": "Honeyquill",
+    "en": "Honeyquill"
+   },
+   "element": "moc",
+   "sourceElement": "nature",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 624,
+    "atk": 106,
+    "def": 59,
+    "spd": 89,
+    "critBp": 800
+   },
+   "active": "honeyquill_ultimate@nature",
+   "passive": null,
+   "evolvesTo": "pet_hivemonarch",
+   "divine": false,
+   "lore": {
+    "en": "Its honey is so sweet that flowers compete to be visited first. As Honeyquill, it has grown bolder and stronger.",
+    "vi": "Mật của nó ngọt đến mức các bông hoa tranh nhau được ghé thăm trước. Khi trở thành Honeyquill, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_honeyquill.webp"
+  },
+  {
+   "id": "pet_hivemonarch",
+   "family": "fam_pollibee",
+   "stage": 3,
+   "name": {
+    "vi": "Hivemonarch",
+    "en": "Hivemonarch"
+   },
+   "element": "moc",
+   "sourceElement": "nature",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 817,
+    "atk": 138,
+    "def": 77,
+    "spd": 94,
+    "critBp": 900
+   },
+   "active": "hivemonarch_ultimate@nature",
+   "passive": "p_hivemonarch",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "Its honey is so sweet that flowers compete to be visited first. In its final form, Hivemonarch protects everything it loves.",
+    "vi": "Mật của nó ngọt đến mức các bông hoa tranh nhau được ghé thăm trước. Ở hình thái cuối, Hivemonarch bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_hivemonarch.webp"
+  },
+  {
+   "id": "pet_lotusling",
+   "family": "fam_lotusling",
+   "stage": 1,
+   "name": {
+    "vi": "Lotusling",
+    "en": "Lotusling"
+   },
+   "element": "moc",
+   "sourceElement": "nature",
+   "specialty": "toan_nang",
+   "base": {
+    "hp": 445,
+    "atk": 71,
+    "def": 42,
+    "spd": 68,
+    "critBp": 800
+   },
+   "active": "lotusling_skill@nature",
+   "passive": null,
+   "evolvesTo": "pet_lilykoi",
+   "divine": false,
+   "lore": {
+    "en": "It swims through the air above ponds, leaving lotus blossoms in its wake.",
+    "vi": "Nó bơi trên không trung phía trên ao, để lại những bông sen nở rộ phía sau."
+   },
+   "sprite": "assets/pets/pet_lotusling.webp"
+  },
+  {
+   "id": "pet_lilykoi",
+   "family": "fam_lotusling",
+   "stage": 2,
+   "name": {
+    "vi": "Lilykoi",
+    "en": "Lilykoi"
+   },
+   "element": "moc",
+   "sourceElement": "nature",
+   "specialty": "toan_nang",
+   "base": {
+    "hp": 646,
+    "atk": 103,
+    "def": 61,
+    "spd": 72,
+    "critBp": 800
+   },
+   "active": "lilykoi_ultimate@nature",
+   "passive": "p_lilykoi",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "It swims through the air above ponds, leaving lotus blossoms in its wake. As Lilykoi, it has grown bolder and stronger.",
+    "vi": "Nó bơi trên không trung phía trên ao, để lại những bông sen nở rộ phía sau. Khi trở thành Lilykoi, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_lilykoi.webp"
+  },
+  {
+   "id": "pet_tendrilly",
+   "family": "fam_tendrilly",
+   "stage": 1,
+   "name": {
+    "vi": "Tendrilly",
+    "en": "Tendrilly"
+   },
+   "element": "moc",
+   "sourceElement": "nature",
+   "specialty": "khong_che",
+   "base": {
+    "hp": 458,
+    "atk": 63,
+    "def": 44,
+    "spd": 78,
+    "critBp": 500
+   },
+   "active": "tendrilly_skill@nature",
+   "passive": null,
+   "evolvesTo": "pet_ivyserpent",
+   "divine": false,
+   "lore": {
+    "en": "It wraps around old walls and keeps them standing for centuries.",
+    "vi": "Nó quấn quanh những bức tường cổ và giữ chúng đứng vững hàng trăm năm."
+   },
+   "sprite": "assets/pets/pet_tendrilly.webp"
+  },
+  {
+   "id": "pet_ivyserpent",
+   "family": "fam_tendrilly",
+   "stage": 2,
+   "name": {
+    "vi": "Ivyserpent",
+    "en": "Ivyserpent"
+   },
+   "element": "moc",
+   "sourceElement": "nature",
+   "specialty": "khong_che",
+   "base": {
+    "hp": 664,
+    "atk": 91,
+    "def": 63,
+    "spd": 83,
+    "critBp": 500
+   },
+   "active": "ivyserpent_ultimate@nature",
+   "passive": null,
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "It wraps around old walls and keeps them standing for centuries. As Ivyserpent, it has grown bolder and stronger.",
+    "vi": "Nó quấn quanh những bức tường cổ và giữ chúng đứng vững hàng trăm năm. Khi trở thành Ivyserpent, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_ivyserpent.webp"
+  },
+  {
+   "id": "pet_elderbark",
+   "family": "fam_elderbark",
+   "stage": 1,
+   "name": {
+    "vi": "Elderbark",
+    "en": "Elderbark"
+   },
+   "element": "moc",
+   "sourceElement": "nature",
+   "specialty": "phong_thu",
+   "base": {
+    "hp": 837,
+    "atk": 73,
+    "def": 100,
+    "spd": 51,
+    "critBp": 500
+   },
+   "active": "elderbark_ultimate@nature",
+   "passive": "p_elderbark",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "It remembers every seed it has ever planted, and every name of every forest friend.",
+    "vi": "Nó nhớ từng hạt giống đã gieo và tên của từng người bạn trong rừng."
+   },
+   "sprite": "assets/pets/pet_elderbark.webp"
+  },
+  {
+   "id": "pet_gemhog",
+   "family": "fam_gemhog",
+   "stage": 1,
+   "name": {
+    "vi": "Gemhog",
+    "en": "Gemhog"
+   },
+   "element": "tho",
+   "sourceElement": "earth",
+   "specialty": "phong_thu",
+   "base": {
+    "hp": 567,
+    "atk": 50,
+    "def": 57,
+    "spd": 50,
+    "critBp": 600
+   },
+   "active": "gemhog_skill@earth",
+   "passive": "p_gemhog",
+   "evolvesTo": "pet_quartzpine",
+   "divine": false,
+   "lore": {
+    "en": "Miners follow it to find the prettiest crystals in the mountain.",
+    "vi": "Thợ mỏ đi theo nó để tìm những viên pha lê đẹp nhất trong núi."
+   },
+   "sprite": "assets/pets/pet_gemhog.webp"
+  },
+  {
+   "id": "pet_quartzpine",
+   "family": "fam_gemhog",
+   "stage": 2,
+   "name": {
+    "vi": "Quartzpine",
+    "en": "Quartzpine"
+   },
+   "element": "tho",
+   "sourceElement": "earth",
+   "specialty": "phong_thu",
+   "base": {
+    "hp": 822,
+    "atk": 72,
+    "def": 83,
+    "spd": 53,
+    "critBp": 600
+   },
+   "active": "quartzpine_ultimate@earth",
+   "passive": "p_quartzpine",
+   "evolvesTo": "pet_geodehog",
+   "divine": false,
+   "lore": {
+    "en": "Miners follow it to find the prettiest crystals in the mountain. As Quartzpine, it has grown bolder and stronger.",
+    "vi": "Thợ mỏ đi theo nó để tìm những viên pha lê đẹp nhất trong núi. Khi trở thành Quartzpine, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_quartzpine.webp"
+  },
+  {
+   "id": "pet_geodehog",
+   "family": "fam_gemhog",
+   "stage": 3,
+   "name": {
+    "vi": "Geodehog",
+    "en": "Geodehog"
+   },
+   "element": "tho",
+   "sourceElement": "earth",
+   "specialty": "phong_thu",
+   "base": {
+    "hp": 1077,
+    "atk": 95,
+    "def": 108,
+    "spd": 56,
+    "critBp": 700
+   },
+   "active": "geodehog_ultimate@earth",
+   "passive": null,
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "Miners follow it to find the prettiest crystals in the mountain. In its final form, Geodehog protects everything it loves.",
+    "vi": "Thợ mỏ đi theo nó để tìm những viên pha lê đẹp nhất trong núi. Ở hình thái cuối, Geodehog bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_geodehog.webp"
+  },
+  {
+   "id": "pet_molepip",
+   "family": "fam_molepip",
+   "stage": 1,
+   "name": {
+    "vi": "Molepip",
+    "en": "Molepip"
+   },
+   "element": "tho",
+   "sourceElement": "earth",
+   "specialty": "khong_che",
+   "base": {
+    "hp": 409,
+    "atk": 64,
+    "def": 41,
+    "spd": 80,
+    "critBp": 700
+   },
+   "active": "molepip_skill@earth",
+   "passive": "p_molepip",
+   "evolvesTo": "pet_lanternmole",
+   "divine": false,
+   "lore": {
+    "en": "It digs secret tunnels that connect every village in the valley.",
+    "vi": "Nó đào những đường hầm bí mật nối liền mọi ngôi làng trong thung lũng."
+   },
+   "sprite": "assets/pets/pet_molepip.webp"
+  },
+  {
+   "id": "pet_lanternmole",
+   "family": "fam_molepip",
+   "stage": 2,
+   "name": {
+    "vi": "Lanternmole",
+    "en": "Lanternmole"
+   },
+   "element": "tho",
+   "sourceElement": "earth",
+   "specialty": "khong_che",
+   "base": {
+    "hp": 593,
+    "atk": 93,
+    "def": 59,
+    "spd": 85,
+    "critBp": 700
+   },
+   "active": "lanternmole_ultimate@earth",
+   "passive": null,
+   "evolvesTo": "pet_drillmajor",
+   "divine": false,
+   "lore": {
+    "en": "It digs secret tunnels that connect every village in the valley. As Lanternmole, it has grown bolder and stronger.",
+    "vi": "Nó đào những đường hầm bí mật nối liền mọi ngôi làng trong thung lũng. Khi trở thành Lanternmole, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_lanternmole.webp"
+  },
+  {
+   "id": "pet_drillmajor",
+   "family": "fam_molepip",
+   "stage": 3,
+   "name": {
+    "vi": "Drillmajor",
+    "en": "Drillmajor"
+   },
+   "element": "tho",
+   "sourceElement": "earth",
+   "specialty": "khong_che",
+   "base": {
+    "hp": 777,
+    "atk": 122,
+    "def": 78,
+    "spd": 89,
+    "critBp": 800
+   },
+   "active": "drillmajor_ultimate@earth",
+   "passive": null,
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "It digs secret tunnels that connect every village in the valley. In its final form, Drillmajor protects everything it loves.",
+    "vi": "Nó đào những đường hầm bí mật nối liền mọi ngôi làng trong thung lũng. Ở hình thái cuối, Drillmajor bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_drillmajor.webp"
+  },
+  {
+   "id": "pet_pebblet",
+   "family": "fam_pebblet",
+   "stage": 1,
+   "name": {
+    "vi": "Pebblet",
+    "en": "Pebblet"
+   },
+   "element": "tho",
+   "sourceElement": "earth",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 421,
+    "atk": 65,
+    "def": 36,
+    "spd": 81,
+    "critBp": 900
+   },
+   "active": "pebblet_skill@earth",
+   "passive": null,
+   "evolvesTo": "pet_rockhound",
+   "divine": false,
+   "lore": {
+    "en": "It fetches boulders instead of sticks and never gets tired.",
+    "vi": "Nó nhặt tảng đá thay vì que gỗ và chẳng bao giờ thấy mệt."
+   },
+   "sprite": "assets/pets/pet_pebblet.webp"
+  },
+  {
+   "id": "pet_rockhound",
+   "family": "fam_pebblet",
+   "stage": 2,
+   "name": {
+    "vi": "Rockhound",
+    "en": "Rockhound"
+   },
+   "element": "tho",
+   "sourceElement": "earth",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 611,
+    "atk": 94,
+    "def": 52,
+    "spd": 86,
+    "critBp": 900
+   },
+   "active": "rockhound_ultimate@earth",
+   "passive": null,
+   "evolvesTo": "pet_cragmastiff",
+   "divine": false,
+   "lore": {
+    "en": "It fetches boulders instead of sticks and never gets tired. As Rockhound, it has grown bolder and stronger.",
+    "vi": "Nó nhặt tảng đá thay vì que gỗ và chẳng bao giờ thấy mệt. Khi trở thành Rockhound, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_rockhound.webp"
+  },
+  {
+   "id": "pet_cragmastiff",
+   "family": "fam_pebblet",
+   "stage": 3,
+   "name": {
+    "vi": "Cragmastiff",
+    "en": "Cragmastiff"
+   },
+   "element": "tho",
+   "sourceElement": "earth",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 801,
+    "atk": 124,
+    "def": 69,
+    "spd": 90,
+    "critBp": 1000
+   },
+   "active": "cragmastiff_ultimate@earth",
+   "passive": "p_cragmastiff",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "It fetches boulders instead of sticks and never gets tired. In its final form, Cragmastiff protects everything it loves.",
+    "vi": "Nó nhặt tảng đá thay vì que gỗ và chẳng bao giờ thấy mệt. Ở hình thái cuối, Cragmastiff bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_cragmastiff.webp"
+  },
+  {
+   "id": "pet_rollpip",
+   "family": "fam_rollpip",
+   "stage": 1,
+   "name": {
+    "vi": "Rollpip",
+    "en": "Rollpip"
+   },
+   "element": "tho",
+   "sourceElement": "earth",
+   "specialty": "phong_thu",
+   "base": {
+    "hp": 540,
+    "atk": 46,
+    "def": 56,
+    "spd": 51,
+    "critBp": 500
+   },
+   "active": "rollpip_skill@earth",
+   "passive": null,
+   "evolvesTo": "pet_armadune",
+   "divine": false,
+   "lore": {
+    "en": "When it curls up, even a stampede can't move it an inch.",
+    "vi": "Khi nó cuộn tròn, ngay cả đàn thú giẫm đạp cũng không thể xê dịch nó."
+   },
+   "sprite": "assets/pets/pet_rollpip.webp"
+  },
+  {
+   "id": "pet_armadune",
+   "family": "fam_rollpip",
+   "stage": 2,
+   "name": {
+    "vi": "Armadune",
+    "en": "Armadune"
+   },
+   "element": "tho",
+   "sourceElement": "earth",
+   "specialty": "phong_thu",
+   "base": {
+    "hp": 783,
+    "atk": 66,
+    "def": 82,
+    "spd": 55,
+    "critBp": 500
+   },
+   "active": "armadune_ultimate@earth",
+   "passive": "p_armadune",
+   "evolvesTo": "pet_fortadillo",
+   "divine": false,
+   "lore": {
+    "en": "When it curls up, even a stampede can't move it an inch. As Armadune, it has grown bolder and stronger.",
+    "vi": "Khi nó cuộn tròn, ngay cả đàn thú giẫm đạp cũng không thể xê dịch nó. Khi trở thành Armadune, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_armadune.webp"
+  },
+  {
+   "id": "pet_fortadillo",
+   "family": "fam_rollpip",
+   "stage": 3,
+   "name": {
+    "vi": "Fortadillo",
+    "en": "Fortadillo"
+   },
+   "element": "tho",
+   "sourceElement": "earth",
+   "specialty": "phong_thu",
+   "base": {
+    "hp": 1026,
+    "atk": 87,
+    "def": 107,
+    "spd": 58,
+    "critBp": 600
+   },
+   "active": "fortadillo_ultimate@earth",
+   "passive": "p_fortadillo",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "When it curls up, even a stampede can't move it an inch. In its final form, Fortadillo protects everything it loves.",
+    "vi": "Khi nó cuộn tròn, ngay cả đàn thú giẫm đạp cũng không thể xê dịch nó. Ở hình thái cuối, Fortadillo bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_fortadillo.webp"
+  },
+  {
+   "id": "pet_sandmeer",
+   "family": "fam_sandmeer",
+   "stage": 1,
+   "name": {
+    "vi": "Sandmeer",
+    "en": "Sandmeer"
+   },
+   "element": "tho",
+   "sourceElement": "earth",
+   "specialty": "ho_tro",
+   "base": {
+    "hp": 470,
+    "atk": 60,
+    "def": 46,
+    "spd": 63,
+    "critBp": 500
+   },
+   "active": "sandmeer_skill@earth",
+   "passive": "p_sandmeer",
+   "evolvesTo": "pet_dunewatch",
+   "divine": false,
+   "lore": {
+    "en": "It warns its friends of danger long before anyone else notices.",
+    "vi": "Nó cảnh báo bạn bè về nguy hiểm từ rất lâu trước khi ai khác nhận ra."
+   },
+   "sprite": "assets/pets/pet_sandmeer.webp"
+  },
+  {
+   "id": "pet_dunewatch",
+   "family": "fam_sandmeer",
+   "stage": 2,
+   "name": {
+    "vi": "Dunewatch",
+    "en": "Dunewatch"
+   },
+   "element": "tho",
+   "sourceElement": "earth",
+   "specialty": "ho_tro",
+   "base": {
+    "hp": 682,
+    "atk": 87,
+    "def": 66,
+    "spd": 66,
+    "critBp": 500
+   },
+   "active": "dunewatch_ultimate@earth",
+   "passive": "p_dunewatch",
+   "evolvesTo": "pet_mirasentry",
+   "divine": false,
+   "lore": {
+    "en": "It warns its friends of danger long before anyone else notices. As Dunewatch, it has grown bolder and stronger.",
+    "vi": "Nó cảnh báo bạn bè về nguy hiểm từ rất lâu trước khi ai khác nhận ra. Khi trở thành Dunewatch, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_dunewatch.webp"
+  },
+  {
+   "id": "pet_mirasentry",
+   "family": "fam_sandmeer",
+   "stage": 3,
+   "name": {
+    "vi": "Mirasentry",
+    "en": "Mirasentry"
+   },
+   "element": "tho",
+   "sourceElement": "earth",
+   "specialty": "ho_tro",
+   "base": {
+    "hp": 893,
+    "atk": 114,
+    "def": 87,
+    "spd": 70,
+    "critBp": 600
+   },
+   "active": "mirasentry_ultimate@earth",
+   "passive": "p_mirasentry",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "It warns its friends of danger long before anyone else notices. In its final form, Mirasentry protects everything it loves.",
+    "vi": "Nó cảnh báo bạn bè về nguy hiểm từ rất lâu trước khi ai khác nhận ra. Ở hình thái cuối, Mirasentry bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_mirasentry.webp"
+  },
+  {
+   "id": "pet_pebblehorn",
+   "family": "fam_pebblehorn",
+   "stage": 1,
+   "name": {
+    "vi": "Pebblehorn",
+    "en": "Pebblehorn"
+   },
+   "element": "tho",
+   "sourceElement": "earth",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 400,
+    "atk": 71,
+    "def": 38,
+    "spd": 84,
+    "critBp": 800
+   },
+   "active": "pebblehorn_skill@earth",
+   "passive": null,
+   "evolvesTo": "pet_rhinostone",
+   "divine": false,
+   "lore": {
+    "en": "Its horn can split a boulder, yet it carries ladybugs gently on its back.",
+    "vi": "Chiếc sừng của nó có thể chẻ đôi tảng đá, vậy mà nó vẫn cõng bọ rùa thật nhẹ nhàng."
+   },
+   "sprite": "assets/pets/pet_pebblehorn.webp"
+  },
+  {
+   "id": "pet_rhinostone",
+   "family": "fam_pebblehorn",
+   "stage": 2,
+   "name": {
+    "vi": "Rhinostone",
+    "en": "Rhinostone"
+   },
+   "element": "tho",
+   "sourceElement": "earth",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 580,
+    "atk": 104,
+    "def": 55,
+    "spd": 89,
+    "critBp": 800
+   },
+   "active": "rhinostone_ultimate@earth",
+   "passive": null,
+   "evolvesTo": "pet_basaltusk",
+   "divine": false,
+   "lore": {
+    "en": "Its horn can split a boulder, yet it carries ladybugs gently on its back. As Rhinostone, it has grown bolder and stronger.",
+    "vi": "Chiếc sừng của nó có thể chẻ đôi tảng đá, vậy mà nó vẫn cõng bọ rùa thật nhẹ nhàng. Khi trở thành Rhinostone, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_rhinostone.webp"
+  },
+  {
+   "id": "pet_basaltusk",
+   "family": "fam_pebblehorn",
+   "stage": 3,
+   "name": {
+    "vi": "Basaltusk",
+    "en": "Basaltusk"
+   },
+   "element": "tho",
+   "sourceElement": "earth",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 760,
+    "atk": 136,
+    "def": 72,
+    "spd": 94,
+    "critBp": 900
+   },
+   "active": "basaltusk_ultimate@earth",
+   "passive": "p_basaltusk",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "Its horn can split a boulder, yet it carries ladybugs gently on its back. In its final form, Basaltusk protects everything it loves.",
+    "vi": "Chiếc sừng của nó có thể chẻ đôi tảng đá, vậy mà nó vẫn cõng bọ rùa thật nhẹ nhàng. Ở hình thái cuối, Basaltusk bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_basaltusk.webp"
+  },
+  {
+   "id": "pet_orelet",
+   "family": "fam_orelet",
+   "stage": 1,
+   "name": {
+    "vi": "Orelet",
+    "en": "Orelet"
+   },
+   "element": "tho",
+   "sourceElement": "earth",
+   "specialty": "phong_thu",
+   "base": {
+    "hp": 502,
+    "atk": 48,
+    "def": 61,
+    "spd": 53,
+    "critBp": 600
+   },
+   "active": "orelet_skill@earth",
+   "passive": null,
+   "evolvesTo": "pet_ironboar",
+   "divine": false,
+   "lore": {
+    "en": "It sniffs out rare metals and proudly guards them like treasure.",
+    "vi": "Nó đánh hơi tìm kim loại quý và kiêu hãnh canh giữ chúng như báu vật."
+   },
+   "sprite": "assets/pets/pet_orelet.webp"
+  },
+  {
+   "id": "pet_ironboar",
+   "family": "fam_orelet",
+   "stage": 2,
+   "name": {
+    "vi": "Ironboar",
+    "en": "Ironboar"
+   },
+   "element": "tho",
+   "sourceElement": "earth",
+   "specialty": "phong_thu",
+   "base": {
+    "hp": 728,
+    "atk": 69,
+    "def": 88,
+    "spd": 56,
+    "critBp": 600
+   },
+   "active": "ironboar_ultimate@earth",
+   "passive": null,
+   "evolvesTo": "pet_mythrilboar",
+   "divine": false,
+   "lore": {
+    "en": "It sniffs out rare metals and proudly guards them like treasure. As Ironboar, it has grown bolder and stronger.",
+    "vi": "Nó đánh hơi tìm kim loại quý và kiêu hãnh canh giữ chúng như báu vật. Khi trở thành Ironboar, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_ironboar.webp"
+  },
+  {
+   "id": "pet_mythrilboar",
+   "family": "fam_orelet",
+   "stage": 3,
+   "name": {
+    "vi": "Mythrilboar",
+    "en": "Mythrilboar"
+   },
+   "element": "tho",
+   "sourceElement": "earth",
+   "specialty": "phong_thu",
+   "base": {
+    "hp": 954,
+    "atk": 90,
+    "def": 115,
+    "spd": 59,
+    "critBp": 700
+   },
+   "active": "mythrilboar_ultimate@earth",
+   "passive": "p_mythrilboar",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "It sniffs out rare metals and proudly guards them like treasure. In its final form, Mythrilboar protects everything it loves.",
+    "vi": "Nó đánh hơi tìm kim loại quý và kiêu hãnh canh giữ chúng như báu vật. Ở hình thái cuối, Mythrilboar bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_mythrilboar.webp"
+  },
+  {
+   "id": "pet_fossilet",
+   "family": "fam_fossilet",
+   "stage": 1,
+   "name": {
+    "vi": "Fossilet",
+    "en": "Fossilet"
+   },
+   "element": "tho",
+   "sourceElement": "earth",
+   "specialty": "toan_nang",
+   "base": {
+    "hp": 420,
+    "atk": 78,
+    "def": 42,
+    "spd": 74,
+    "critBp": 700
+   },
+   "active": "fossilet_skill@earth",
+   "passive": "p_fossilet",
+   "evolvesTo": "pet_ambersaur",
+   "divine": false,
+   "lore": {
+    "en": "It remembers the songs of creatures from long, long ago.",
+    "vi": "Nó nhớ những bài ca của muôn loài từ thuở xa xưa."
+   },
+   "sprite": "assets/pets/pet_fossilet.webp"
+  },
+  {
+   "id": "pet_ambersaur",
+   "family": "fam_fossilet",
+   "stage": 2,
+   "name": {
+    "vi": "Ambersaur",
+    "en": "Ambersaur"
+   },
+   "element": "tho",
+   "sourceElement": "earth",
+   "specialty": "toan_nang",
+   "base": {
+    "hp": 609,
+    "atk": 114,
+    "def": 61,
+    "spd": 79,
+    "critBp": 700
+   },
+   "active": "ambersaur_ultimate@earth",
+   "passive": null,
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "It remembers the songs of creatures from long, long ago. As Ambersaur, it has grown bolder and stronger.",
+    "vi": "Nó nhớ những bài ca của muôn loài từ thuở xa xưa. Khi trở thành Ambersaur, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_ambersaur.webp"
+  },
+  {
+   "id": "pet_terrapot",
+   "family": "fam_terrapot",
+   "stage": 1,
+   "name": {
+    "vi": "Terrapot",
+    "en": "Terrapot"
+   },
+   "element": "tho",
+   "sourceElement": "earth",
+   "specialty": "ho_tro",
+   "base": {
+    "hp": 470,
+    "atk": 58,
+    "def": 48,
+    "spd": 67,
+    "critBp": 500
+   },
+   "active": "terrapot_skill@earth",
+   "passive": "p_terrapot",
+   "evolvesTo": "pet_pithos",
+   "divine": false,
+   "lore": {
+    "en": "Potters say each of its painted patterns tells a story of the earth.",
+    "vi": "Thợ gốm bảo mỗi họa tiết trên mình nó kể một câu chuyện về đất mẹ."
+   },
+   "sprite": "assets/pets/pet_terrapot.webp"
+  },
+  {
+   "id": "pet_pithos",
+   "family": "fam_terrapot",
+   "stage": 2,
+   "name": {
+    "vi": "Pithos",
+    "en": "Pithos"
+   },
+   "element": "tho",
+   "sourceElement": "earth",
+   "specialty": "ho_tro",
+   "base": {
+    "hp": 682,
+    "atk": 84,
+    "def": 69,
+    "spd": 71,
+    "critBp": 500
+   },
+   "active": "pithos_ultimate@earth",
+   "passive": "p_pithos",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "Potters say each of its painted patterns tells a story of the earth. As Pithos, it has grown bolder and stronger.",
+    "vi": "Thợ gốm bảo mỗi họa tiết trên mình nó kể một câu chuyện về đất mẹ. Khi trở thành Pithos, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_pithos.webp"
+  },
+  {
+   "id": "pet_peakwarden",
+   "family": "fam_peakwarden",
+   "stage": 1,
+   "name": {
+    "vi": "Peakwarden",
+    "en": "Peakwarden"
+   },
+   "element": "tho",
+   "sourceElement": "earth",
+   "specialty": "phong_thu",
+   "base": {
+    "hp": 787,
+    "atk": 71,
+    "def": 87,
+    "spd": 59,
+    "critBp": 400
+   },
+   "active": "peakwarden_ultimate@earth",
+   "passive": null,
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "It is said that whole mountain ranges are its ancestors, resting.",
+    "vi": "Người ta nói cả dãy núi kia chính là tổ tiên của nó đang an giấc."
+   },
+   "sprite": "assets/pets/pet_peakwarden.webp"
+  },
+  {
+   "id": "pet_plugsnap",
+   "family": "fam_plugsnap",
+   "stage": 1,
+   "name": {
+    "vi": "Plugsnap",
+    "en": "Plugsnap"
+   },
+   "element": "loi",
+   "sourceElement": "lightning",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 426,
+    "atk": 75,
+    "def": 37,
+    "spd": 75,
+    "critBp": 1000
+   },
+   "active": "plugsnap_skill@lightning",
+   "passive": "p_plugsnap",
+   "evolvesTo": "pet_socketail",
+   "divine": false,
+   "lore": {
+    "en": "It recharges by napping in the sun and then sprints faster than a lightning bolt.",
+    "vi": "Nó sạc năng lượng bằng cách ngủ dưới nắng rồi chạy nhanh hơn cả tia chớp."
+   },
+   "sprite": "assets/pets/pet_plugsnap.webp"
+  },
+  {
+   "id": "pet_socketail",
+   "family": "fam_plugsnap",
+   "stage": 2,
+   "name": {
+    "vi": "Socketail",
+    "en": "Socketail"
+   },
+   "element": "loi",
+   "sourceElement": "lightning",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 617,
+    "atk": 109,
+    "def": 54,
+    "spd": 80,
+    "critBp": 1000
+   },
+   "active": "socketail_ultimate@lightning",
+   "passive": null,
+   "evolvesTo": "pet_gridraptor",
+   "divine": false,
+   "lore": {
+    "en": "It recharges by napping in the sun and then sprints faster than a lightning bolt. As Socketail, it has grown bolder and stronger.",
+    "vi": "Nó sạc năng lượng bằng cách ngủ dưới nắng rồi chạy nhanh hơn cả tia chớp. Khi trở thành Socketail, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_socketail.webp"
+  },
+  {
+   "id": "pet_gridraptor",
+   "family": "fam_plugsnap",
+   "stage": 3,
+   "name": {
+    "vi": "Gridraptor",
+    "en": "Gridraptor"
+   },
+   "element": "loi",
+   "sourceElement": "lightning",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 809,
+    "atk": 142,
+    "def": 71,
+    "spd": 84,
+    "critBp": 1100
+   },
+   "active": "gridraptor_ultimate@lightning",
+   "passive": null,
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "It recharges by napping in the sun and then sprints faster than a lightning bolt. In its final form, Gridraptor protects everything it loves.",
+    "vi": "Nó sạc năng lượng bằng cách ngủ dưới nắng rồi chạy nhanh hơn cả tia chớp. Ở hình thái cuối, Gridraptor bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_gridraptor.webp"
+  },
+  {
+   "id": "pet_staticlamb",
+   "family": "fam_staticlamb",
+   "stage": 1,
+   "name": {
+    "vi": "Staticlamb",
+    "en": "Staticlamb"
+   },
+   "element": "loi",
+   "sourceElement": "lightning",
+   "specialty": "khong_che",
+   "base": {
+    "hp": 453,
+    "atk": 62,
+    "def": 41,
+    "spd": 81,
+    "critBp": 700
+   },
+   "active": "staticlamb_skill@lightning",
+   "passive": null,
+   "evolvesTo": "pet_voltewe",
+   "divine": false,
+   "lore": {
+    "en": "Touch its wool and your hair will stand up for an hour.",
+    "vi": "Chạm vào bộ lông của nó là tóc bạn sẽ dựng đứng cả giờ đồng hồ."
+   },
+   "sprite": "assets/pets/pet_staticlamb.webp"
+  },
+  {
+   "id": "pet_voltewe",
+   "family": "fam_staticlamb",
+   "stage": 2,
+   "name": {
+    "vi": "Voltewe",
+    "en": "Voltewe"
+   },
+   "element": "loi",
+   "sourceElement": "lightning",
+   "specialty": "khong_che",
+   "base": {
+    "hp": 657,
+    "atk": 90,
+    "def": 60,
+    "spd": 85,
+    "critBp": 700
+   },
+   "active": "voltewe_ultimate@lightning",
+   "passive": null,
+   "evolvesTo": "pet_tempestram",
+   "divine": false,
+   "lore": {
+    "en": "Touch its wool and your hair will stand up for an hour. As Voltewe, it has grown bolder and stronger.",
+    "vi": "Chạm vào bộ lông của nó là tóc bạn sẽ dựng đứng cả giờ đồng hồ. Khi trở thành Voltewe, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_voltewe.webp"
+  },
+  {
+   "id": "pet_tempestram",
+   "family": "fam_staticlamb",
+   "stage": 3,
+   "name": {
+    "vi": "Tempestram",
+    "en": "Tempestram"
+   },
+   "element": "loi",
+   "sourceElement": "lightning",
+   "specialty": "khong_che",
+   "base": {
+    "hp": 861,
+    "atk": 119,
+    "def": 79,
+    "spd": 90,
+    "critBp": 800
+   },
+   "active": "tempestram_ultimate@lightning",
+   "passive": null,
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "Touch its wool and your hair will stand up for an hour. In its final form, Tempestram protects everything it loves.",
+    "vi": "Chạm vào bộ lông của nó là tóc bạn sẽ dựng đứng cả giờ đồng hồ. Ở hình thái cuối, Tempestram bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_tempestram.webp"
+  },
+  {
+   "id": "pet_coilbug",
+   "family": "fam_coilbug",
+   "stage": 1,
+   "name": {
+    "vi": "Coilbug",
+    "en": "Coilbug"
+   },
+   "element": "loi",
+   "sourceElement": "lightning",
+   "specialty": "toan_nang",
+   "base": {
+    "hp": 445,
+    "atk": 69,
+    "def": 37,
+    "spd": 68,
+    "critBp": 600
+   },
+   "active": "coilbug_skill@lightning",
+   "passive": null,
+   "evolvesTo": "pet_teslaphid",
+   "divine": false,
+   "lore": {
+    "en": "On dark nights it lights up whole villages for festivals.",
+    "vi": "Vào những đêm tối, nó thắp sáng cả ngôi làng cho lễ hội."
+   },
+   "sprite": "assets/pets/pet_coilbug.webp"
+  },
+  {
+   "id": "pet_teslaphid",
+   "family": "fam_coilbug",
+   "stage": 2,
+   "name": {
+    "vi": "Teslaphid",
+    "en": "Teslaphid"
+   },
+   "element": "loi",
+   "sourceElement": "lightning",
+   "specialty": "toan_nang",
+   "base": {
+    "hp": 646,
+    "atk": 100,
+    "def": 54,
+    "spd": 72,
+    "critBp": 600
+   },
+   "active": "teslaphid_ultimate@lightning",
+   "passive": "p_teslaphid",
+   "evolvesTo": "pet_arcbeetle",
+   "divine": false,
+   "lore": {
+    "en": "On dark nights it lights up whole villages for festivals. As Teslaphid, it has grown bolder and stronger.",
+    "vi": "Vào những đêm tối, nó thắp sáng cả ngôi làng cho lễ hội. Khi trở thành Teslaphid, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_teslaphid.webp"
+  },
+  {
+   "id": "pet_arcbeetle",
+   "family": "fam_coilbug",
+   "stage": 3,
+   "name": {
+    "vi": "Arcbeetle",
+    "en": "Arcbeetle"
+   },
+   "element": "loi",
+   "sourceElement": "lightning",
+   "specialty": "toan_nang",
+   "base": {
+    "hp": 846,
+    "atk": 131,
+    "def": 71,
+    "spd": 76,
+    "critBp": 700
+   },
+   "active": "arcbeetle_ultimate@lightning",
+   "passive": null,
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "On dark nights it lights up whole villages for festivals. In its final form, Arcbeetle protects everything it loves.",
+    "vi": "Vào những đêm tối, nó thắp sáng cả ngôi làng cho lễ hội. Ở hình thái cuối, Arcbeetle bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_arcbeetle.webp"
+  },
+  {
+   "id": "pet_kitezap",
+   "family": "fam_kitezap",
+   "stage": 1,
+   "name": {
+    "vi": "Kitezap",
+    "en": "Kitezap"
+   },
+   "element": "loi",
+   "sourceElement": "lightning",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 456,
+    "atk": 70,
+    "def": 37,
+    "spd": 85,
+    "critBp": 800
+   },
+   "active": "kitezap_skill@lightning",
+   "passive": null,
+   "evolvesTo": "pet_joltkite",
+   "divine": false,
+   "lore": {
+    "en": "Children fly kites on windy days hoping to catch a glimpse of it.",
+    "vi": "Trẻ con thả diều những ngày lộng gió mong được thấy nó một lần."
+   },
+   "sprite": "assets/pets/pet_kitezap.webp"
+  },
+  {
+   "id": "pet_joltkite",
+   "family": "fam_kitezap",
+   "stage": 2,
+   "name": {
+    "vi": "Joltkite",
+    "en": "Joltkite"
+   },
+   "element": "loi",
+   "sourceElement": "lightning",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 661,
+    "atk": 102,
+    "def": 54,
+    "spd": 90,
+    "critBp": 800
+   },
+   "active": "joltkite_ultimate@lightning",
+   "passive": "p_joltkite",
+   "evolvesTo": "pet_stormkestrel",
+   "divine": false,
+   "lore": {
+    "en": "Children fly kites on windy days hoping to catch a glimpse of it. As Joltkite, it has grown bolder and stronger.",
+    "vi": "Trẻ con thả diều những ngày lộng gió mong được thấy nó một lần. Khi trở thành Joltkite, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_joltkite.webp"
+  },
+  {
+   "id": "pet_stormkestrel",
+   "family": "fam_kitezap",
+   "stage": 3,
+   "name": {
+    "vi": "Stormkestrel",
+    "en": "Stormkestrel"
+   },
+   "element": "loi",
+   "sourceElement": "lightning",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 866,
+    "atk": 133,
+    "def": 71,
+    "spd": 95,
+    "critBp": 900
+   },
+   "active": "stormkestrel_ultimate@lightning",
+   "passive": "p_stormkestrel",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "Children fly kites on windy days hoping to catch a glimpse of it. In its final form, Stormkestrel protects everything it loves.",
+    "vi": "Trẻ con thả diều những ngày lộng gió mong được thấy nó một lần. Ở hình thái cuối, Stormkestrel bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_stormkestrel.webp"
+  },
+  {
+   "id": "pet_boltcub",
+   "family": "fam_boltcub",
+   "stage": 1,
+   "name": {
+    "vi": "Boltcub",
+    "en": "Boltcub"
+   },
+   "element": "loi",
+   "sourceElement": "lightning",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 426,
+    "atk": 65,
+    "def": 36,
+    "spd": 84,
+    "critBp": 900
+   },
+   "active": "boltcub_skill@lightning",
+   "passive": "p_boltcub",
+   "evolvesTo": "pet_voltabby",
+   "divine": false,
+   "lore": {
+    "en": "Its roar sounds exactly like rolling thunder.",
+    "vi": "Tiếng gầm của nó y hệt tiếng sấm rền."
+   },
+   "sprite": "assets/pets/pet_boltcub.webp"
+  },
+  {
+   "id": "pet_voltabby",
+   "family": "fam_boltcub",
+   "stage": 2,
+   "name": {
+    "vi": "Voltabby",
+    "en": "Voltabby"
+   },
+   "element": "loi",
+   "sourceElement": "lightning",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 617,
+    "atk": 94,
+    "def": 53,
+    "spd": 89,
+    "critBp": 900
+   },
+   "active": "voltabby_ultimate@lightning",
+   "passive": null,
+   "evolvesTo": "pet_thundertora",
+   "divine": false,
+   "lore": {
+    "en": "Its roar sounds exactly like rolling thunder. As Voltabby, it has grown bolder and stronger.",
+    "vi": "Tiếng gầm của nó y hệt tiếng sấm rền. Khi trở thành Voltabby, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_voltabby.webp"
+  },
+  {
+   "id": "pet_thundertora",
+   "family": "fam_boltcub",
+   "stage": 3,
+   "name": {
+    "vi": "Thundertora",
+    "en": "Thundertora"
+   },
+   "element": "loi",
+   "sourceElement": "lightning",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 809,
+    "atk": 124,
+    "def": 69,
+    "spd": 94,
+    "critBp": 1000
+   },
+   "active": "thundertora_ultimate@lightning",
+   "passive": null,
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "Its roar sounds exactly like rolling thunder. In its final form, Thundertora protects everything it loves.",
+    "vi": "Tiếng gầm của nó y hệt tiếng sấm rền. Ở hình thái cuối, Thundertora bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_thundertora.webp"
+  },
+  {
+   "id": "pet_glowgecko",
+   "family": "fam_glowgecko",
+   "stage": 1,
+   "name": {
+    "vi": "Glowgecko",
+    "en": "Glowgecko"
+   },
+   "element": "loi",
+   "sourceElement": "lightning",
+   "specialty": "khong_che",
+   "base": {
+    "hp": 449,
+    "atk": 58,
+    "def": 43,
+    "spd": 88,
+    "critBp": 700
+   },
+   "active": "glowgecko_skill@lightning",
+   "passive": null,
+   "evolvesTo": "pet_neonmonitor",
+   "divine": false,
+   "lore": {
+    "en": "Its spots blink in patterns that only friends can understand.",
+    "vi": "Những đốm sáng của nó nhấp nháy theo nhịp điệu chỉ bạn bè mới hiểu."
+   },
+   "sprite": "assets/pets/pet_glowgecko.webp"
+  },
+  {
+   "id": "pet_neonmonitor",
+   "family": "fam_glowgecko",
+   "stage": 2,
+   "name": {
+    "vi": "Neonmonitor",
+    "en": "Neonmonitor"
+   },
+   "element": "loi",
+   "sourceElement": "lightning",
+   "specialty": "khong_che",
+   "base": {
+    "hp": 651,
+    "atk": 84,
+    "def": 62,
+    "spd": 93,
+    "critBp": 700
+   },
+   "active": "neonmonitor_ultimate@lightning",
+   "passive": null,
+   "evolvesTo": "pet_plasmadrake",
+   "divine": false,
+   "lore": {
+    "en": "Its spots blink in patterns that only friends can understand. As Neonmonitor, it has grown bolder and stronger.",
+    "vi": "Những đốm sáng của nó nhấp nháy theo nhịp điệu chỉ bạn bè mới hiểu. Khi trở thành Neonmonitor, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_neonmonitor.webp"
+  },
+  {
+   "id": "pet_plasmadrake",
+   "family": "fam_glowgecko",
+   "stage": 3,
+   "name": {
+    "vi": "Plasmadrake",
+    "en": "Plasmadrake"
+   },
+   "element": "loi",
+   "sourceElement": "lightning",
+   "specialty": "khong_che",
+   "base": {
+    "hp": 853,
+    "atk": 111,
+    "def": 81,
+    "spd": 99,
+    "critBp": 800
+   },
+   "active": "plasmadrake_ultimate@lightning",
+   "passive": null,
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "Its spots blink in patterns that only friends can understand. In its final form, Plasmadrake protects everything it loves.",
+    "vi": "Những đốm sáng của nó nhấp nháy theo nhịp điệu chỉ bạn bè mới hiểu. Ở hình thái cuối, Plasmadrake bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_plasmadrake.webp"
+  },
+  {
+   "id": "pet_zeelet",
+   "family": "fam_zeelet",
+   "stage": 1,
+   "name": {
+    "vi": "Zeelet",
+    "en": "Zeelet"
+   },
+   "element": "loi",
+   "sourceElement": "lightning",
+   "specialty": "toan_nang",
+   "base": {
+    "hp": 441,
+    "atk": 77,
+    "def": 41,
+    "spd": 73,
+    "critBp": 600
+   },
+   "active": "zeelet_skill@lightning",
+   "passive": null,
+   "evolvesTo": "pet_lampreel",
+   "divine": false,
+   "lore": {
+    "en": "It glows brighter when it is happy, which is almost always.",
+    "vi": "Nó phát sáng rực hơn khi vui, mà gần như lúc nào nó cũng vui."
+   },
+   "sprite": "assets/pets/pet_zeelet.webp"
+  },
+  {
+   "id": "pet_lampreel",
+   "family": "fam_zeelet",
+   "stage": 2,
+   "name": {
+    "vi": "Lampreel",
+    "en": "Lampreel"
+   },
+   "element": "loi",
+   "sourceElement": "lightning",
+   "specialty": "toan_nang",
+   "base": {
+    "hp": 639,
+    "atk": 112,
+    "def": 59,
+    "spd": 77,
+    "critBp": 600
+   },
+   "active": "lampreel_ultimate@lightning",
+   "passive": "p_lampreel",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "It glows brighter when it is happy, which is almost always. As Lampreel, it has grown bolder and stronger.",
+    "vi": "Nó phát sáng rực hơn khi vui, mà gần như lúc nào nó cũng vui. Khi trở thành Lampreel, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_lampreel.webp"
+  },
+  {
+   "id": "pet_antennut",
+   "family": "fam_antennut",
+   "stage": 1,
+   "name": {
+    "vi": "Antennut",
+    "en": "Antennut"
+   },
+   "element": "loi",
+   "sourceElement": "lightning",
+   "specialty": "ho_tro",
+   "base": {
+    "hp": 503,
+    "atk": 66,
+    "def": 46,
+    "spd": 61,
+    "critBp": 600
+   },
+   "active": "antennut_skill@lightning",
+   "passive": "p_antennut",
+   "evolvesTo": "pet_signalcrab",
+   "divine": false,
+   "lore": {
+    "en": "It hums happy tunes it picks up from faraway storms.",
+    "vi": "Nó ngân nga những giai điệu vui vẻ bắt được từ những cơn bão xa xôi."
+   },
+   "sprite": "assets/pets/pet_antennut.webp"
+  },
+  {
+   "id": "pet_signalcrab",
+   "family": "fam_antennut",
+   "stage": 2,
+   "name": {
+    "vi": "Signalcrab",
+    "en": "Signalcrab"
+   },
+   "element": "loi",
+   "sourceElement": "lightning",
+   "specialty": "ho_tro",
+   "base": {
+    "hp": 729,
+    "atk": 96,
+    "def": 67,
+    "spd": 65,
+    "critBp": 600
+   },
+   "active": "signalcrab_ultimate@lightning",
+   "passive": "p_signalcrab",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "It hums happy tunes it picks up from faraway storms. As Signalcrab, it has grown bolder and stronger.",
+    "vi": "Nó ngân nga những giai điệu vui vẻ bắt được từ những cơn bão xa xôi. Khi trở thành Signalcrab, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_signalcrab.webp"
+  },
+  {
+   "id": "pet_stormherald",
+   "family": "fam_stormherald",
+   "stage": 1,
+   "name": {
+    "vi": "Stormherald",
+    "en": "Stormherald"
+   },
+   "element": "loi",
+   "sourceElement": "lightning",
+   "specialty": "toan_nang",
+   "base": {
+    "hp": 658,
+    "atk": 122,
+    "def": 64,
+    "spd": 79,
+    "critBp": 800
+   },
+   "active": "stormherald_ultimate@lightning",
+   "passive": "p_stormherald",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "Its arrival always comes just before the first summer storm.",
+    "vi": "Nó luôn xuất hiện ngay trước cơn giông đầu mùa hạ."
+   },
+   "sprite": "assets/pets/pet_stormherald.webp"
+  },
+  {
+   "id": "pet_puffwool",
+   "family": "fam_puffwool",
+   "stage": 1,
+   "name": {
+    "vi": "Puffwool",
+    "en": "Puffwool"
+   },
+   "element": "tho",
+   "sourceElement": "wind",
+   "specialty": "toc_do",
+   "base": {
+    "hp": 489,
+    "atk": 58,
+    "def": 45,
+    "spd": 63,
+    "critBp": 500
+   },
+   "active": "puffwool_skill@wind",
+   "passive": "p_puffwool",
+   "evolvesTo": "pet_cumulamb",
+   "divine": false,
+   "lore": {
+    "en": "On hot days, it floats above tired travelers to give them shade.",
+    "vi": "Những ngày nắng gắt, nó lơ lửng trên đầu lữ khách mệt mỏi để che bóng mát."
+   },
+   "sprite": "assets/pets/pet_puffwool.webp"
+  },
+  {
+   "id": "pet_cumulamb",
+   "family": "fam_puffwool",
+   "stage": 2,
+   "name": {
+    "vi": "Cumulamb",
+    "en": "Cumulamb"
+   },
+   "element": "tho",
+   "sourceElement": "wind",
+   "specialty": "toc_do",
+   "base": {
+    "hp": 709,
+    "atk": 85,
+    "def": 65,
+    "spd": 67,
+    "critBp": 500
+   },
+   "active": "cumulamb_ultimate@wind",
+   "passive": "p_cumulamb",
+   "evolvesTo": "pet_nimbaram",
+   "divine": false,
+   "lore": {
+    "en": "On hot days, it floats above tired travelers to give them shade. As Cumulamb, it has grown bolder and stronger.",
+    "vi": "Những ngày nắng gắt, nó lơ lửng trên đầu lữ khách mệt mỏi để che bóng mát. Khi trở thành Cumulamb, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_cumulamb.webp"
+  },
+  {
+   "id": "pet_nimbaram",
+   "family": "fam_puffwool",
+   "stage": 3,
+   "name": {
+    "vi": "Nimbaram",
+    "en": "Nimbaram"
+   },
+   "element": "tho",
+   "sourceElement": "wind",
+   "specialty": "toc_do",
+   "base": {
+    "hp": 929,
+    "atk": 111,
+    "def": 85,
+    "spd": 71,
+    "critBp": 600
+   },
+   "active": "nimbaram_ultimate@wind",
+   "passive": null,
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "On hot days, it floats above tired travelers to give them shade. In its final form, Nimbaram protects everything it loves.",
+    "vi": "Những ngày nắng gắt, nó lơ lửng trên đầu lữ khách mệt mỏi để che bóng mát. Ở hình thái cuối, Nimbaram bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_nimbaram.webp"
+  },
+  {
+   "id": "pet_foldlet",
+   "family": "fam_foldlet",
+   "stage": 1,
+   "name": {
+    "vi": "Foldlet",
+    "en": "Foldlet"
+   },
+   "element": "quang",
+   "sourceElement": "wind",
+   "specialty": "toc_do",
+   "base": {
+    "hp": 449,
+    "atk": 71,
+    "def": 40,
+    "spd": 66,
+    "critBp": 600
+   },
+   "active": "foldlet_skill@wind",
+   "passive": null,
+   "evolvesTo": "pet_papercrane",
+   "divine": false,
+   "lore": {
+    "en": "Each of its feathers is a wish someone once folded.",
+    "vi": "Mỗi chiếc lông của nó là một điều ước ai đó từng gấp nên."
+   },
+   "sprite": "assets/pets/pet_foldlet.webp"
+  },
+  {
+   "id": "pet_papercrane",
+   "family": "fam_foldlet",
+   "stage": 2,
+   "name": {
+    "vi": "Papercrane",
+    "en": "Papercrane"
+   },
+   "element": "quang",
+   "sourceElement": "wind",
+   "specialty": "toc_do",
+   "base": {
+    "hp": 652,
+    "atk": 103,
+    "def": 59,
+    "spd": 70,
+    "critBp": 600
+   },
+   "active": "papercrane_ultimate@wind",
+   "passive": "p_papercrane",
+   "evolvesTo": "pet_origamonarch",
+   "divine": false,
+   "lore": {
+    "en": "Each of its feathers is a wish someone once folded. As Papercrane, it has grown bolder and stronger.",
+    "vi": "Mỗi chiếc lông của nó là một điều ước ai đó từng gấp nên. Khi trở thành Papercrane, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_papercrane.webp"
+  },
+  {
+   "id": "pet_origamonarch",
+   "family": "fam_foldlet",
+   "stage": 3,
+   "name": {
+    "vi": "Origamonarch",
+    "en": "Origamonarch"
+   },
+   "element": "quang",
+   "sourceElement": "wind",
+   "specialty": "toc_do",
+   "base": {
+    "hp": 854,
+    "atk": 135,
+    "def": 77,
+    "spd": 74,
+    "critBp": 700
+   },
+   "active": "origamonarch_ultimate@wind",
+   "passive": null,
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "Each of its feathers is a wish someone once folded. In its final form, Origamonarch protects everything it loves.",
+    "vi": "Mỗi chiếc lông của nó là một điều ước ai đó từng gấp nên. Ở hình thái cuối, Origamonarch bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_origamonarch.webp"
+  },
+  {
+   "id": "pet_dandefluff",
+   "family": "fam_dandefluff",
+   "stage": 1,
+   "name": {
+    "vi": "Dandefluff",
+    "en": "Dandefluff"
+   },
+   "element": "am",
+   "sourceElement": "wind",
+   "specialty": "toc_do",
+   "base": {
+    "hp": 444,
+    "atk": 60,
+    "def": 42,
+    "spd": 89,
+    "critBp": 500
+   },
+   "active": "dandefluff_skill@wind",
+   "passive": null,
+   "evolvesTo": "pet_seedsoar",
+   "divine": false,
+   "lore": {
+    "en": "Blow on it gently and it will carry your wish across the sky.",
+    "vi": "Thổi nhẹ vào nó, nó sẽ mang điều ước của bạn bay khắp bầu trời."
+   },
+   "sprite": "assets/pets/pet_dandefluff.webp"
+  },
+  {
+   "id": "pet_seedsoar",
+   "family": "fam_dandefluff",
+   "stage": 2,
+   "name": {
+    "vi": "Seedsoar",
+    "en": "Seedsoar"
+   },
+   "element": "am",
+   "sourceElement": "wind",
+   "specialty": "toc_do",
+   "base": {
+    "hp": 644,
+    "atk": 87,
+    "def": 61,
+    "spd": 94,
+    "critBp": 500
+   },
+   "active": "seedsoar_ultimate@wind",
+   "passive": null,
+   "evolvesTo": "pet_zephyrion",
+   "divine": false,
+   "lore": {
+    "en": "Blow on it gently and it will carry your wish across the sky. As Seedsoar, it has grown bolder and stronger.",
+    "vi": "Thổi nhẹ vào nó, nó sẽ mang điều ước của bạn bay khắp bầu trời. Khi trở thành Seedsoar, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_seedsoar.webp"
+  },
+  {
+   "id": "pet_zephyrion",
+   "family": "fam_dandefluff",
+   "stage": 3,
+   "name": {
+    "vi": "Zephyrion",
+    "en": "Zephyrion"
+   },
+   "element": "am",
+   "sourceElement": "wind",
+   "specialty": "toc_do",
+   "base": {
+    "hp": 844,
+    "atk": 114,
+    "def": 79,
+    "spd": 100,
+    "critBp": 600
+   },
+   "active": "zephyrion_ultimate@wind",
+   "passive": "p_zephyrion",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "Blow on it gently and it will carry your wish across the sky. In its final form, Zephyrion protects everything it loves.",
+    "vi": "Thổi nhẹ vào nó, nó sẽ mang điều ước của bạn bay khắp bầu trời. Ở hình thái cuối, Zephyrion bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_zephyrion.webp"
+  },
+  {
+   "id": "pet_hummbit",
+   "family": "fam_hummbit",
+   "stage": 1,
+   "name": {
+    "vi": "Hummbit",
+    "en": "Hummbit"
+   },
+   "element": "loi",
+   "sourceElement": "wind",
+   "specialty": "toc_do",
+   "base": {
+    "hp": 456,
+    "atk": 74,
+    "def": 38,
+    "spd": 74,
+    "critBp": 800
+   },
+   "active": "hummbit_skill@wind",
+   "passive": null,
+   "evolvesTo": "pet_whirlibird",
+   "divine": false,
+   "lore": {
+    "en": "Its wings beat so fast that it can stir a breeze strong enough to spin windmills.",
+    "vi": "Đôi cánh của nó đập nhanh đến mức tạo ra làn gió đủ quay cối xay."
+   },
+   "sprite": "assets/pets/pet_hummbit.webp"
+  },
+  {
+   "id": "pet_whirlibird",
+   "family": "fam_hummbit",
+   "stage": 2,
+   "name": {
+    "vi": "Whirlibird",
+    "en": "Whirlibird"
+   },
+   "element": "loi",
+   "sourceElement": "wind",
+   "specialty": "toc_do",
+   "base": {
+    "hp": 661,
+    "atk": 108,
+    "def": 55,
+    "spd": 79,
+    "critBp": 800
+   },
+   "active": "whirlibird_ultimate@wind",
+   "passive": "p_whirlibird",
+   "evolvesTo": "pet_cyclonectar",
+   "divine": false,
+   "lore": {
+    "en": "Its wings beat so fast that it can stir a breeze strong enough to spin windmills. As Whirlibird, it has grown bolder and stronger.",
+    "vi": "Đôi cánh của nó đập nhanh đến mức tạo ra làn gió đủ quay cối xay. Khi trở thành Whirlibird, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_whirlibird.webp"
+  },
+  {
+   "id": "pet_cyclonectar",
+   "family": "fam_hummbit",
+   "stage": 3,
+   "name": {
+    "vi": "Cyclonectar",
+    "en": "Cyclonectar"
+   },
+   "element": "loi",
+   "sourceElement": "wind",
+   "specialty": "toc_do",
+   "base": {
+    "hp": 866,
+    "atk": 141,
+    "def": 72,
+    "spd": 83,
+    "critBp": 900
+   },
+   "active": "cyclonectar_ultimate@wind",
+   "passive": "p_cyclonectar",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "Its wings beat so fast that it can stir a breeze strong enough to spin windmills. In its final form, Cyclonectar protects everything it loves.",
+    "vi": "Đôi cánh của nó đập nhanh đến mức tạo ra làn gió đủ quay cối xay. Ở hình thái cuối, Cyclonectar bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_cyclonectar.webp"
+  },
+  {
+   "id": "pet_glidelet",
+   "family": "fam_glidelet",
+   "stage": 1,
+   "name": {
+    "vi": "Glidelet",
+    "en": "Glidelet"
+   },
+   "element": "tho",
+   "sourceElement": "wind",
+   "specialty": "toc_do",
+   "base": {
+    "hp": 437,
+    "atk": 62,
+    "def": 51,
+    "spd": 67,
+    "critBp": 600
+   },
+   "active": "glidelet_skill@wind",
+   "passive": "p_glidelet",
+   "evolvesTo": "pet_skyglider",
+   "divine": false,
+   "lore": {
+    "en": "It glides from treetop to treetop delivering letters for the forest.",
+    "vi": "Nó lượn từ ngọn cây này sang ngọn cây khác để đưa thư cho cả khu rừng."
+   },
+   "sprite": "assets/pets/pet_glidelet.webp"
+  },
+  {
+   "id": "pet_skyglider",
+   "family": "fam_glidelet",
+   "stage": 2,
+   "name": {
+    "vi": "Skyglider",
+    "en": "Skyglider"
+   },
+   "element": "tho",
+   "sourceElement": "wind",
+   "specialty": "toc_do",
+   "base": {
+    "hp": 634,
+    "atk": 90,
+    "def": 74,
+    "spd": 71,
+    "critBp": 600
+   },
+   "active": "skyglider_ultimate@wind",
+   "passive": null,
+   "evolvesTo": "pet_aerogale",
+   "divine": false,
+   "lore": {
+    "en": "It glides from treetop to treetop delivering letters for the forest. As Skyglider, it has grown bolder and stronger.",
+    "vi": "Nó lượn từ ngọn cây này sang ngọn cây khác để đưa thư cho cả khu rừng. Khi trở thành Skyglider, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_skyglider.webp"
+  },
+  {
+   "id": "pet_aerogale",
+   "family": "fam_glidelet",
+   "stage": 3,
+   "name": {
+    "vi": "Aerogale",
+    "en": "Aerogale"
+   },
+   "element": "tho",
+   "sourceElement": "wind",
+   "specialty": "toc_do",
+   "base": {
+    "hp": 830,
+    "atk": 118,
+    "def": 97,
+    "spd": 75,
+    "critBp": 700
+   },
+   "active": "aerogale_ultimate@wind",
+   "passive": "p_aerogale",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "It glides from treetop to treetop delivering letters for the forest. In its final form, Aerogale protects everything it loves.",
+    "vi": "Nó lượn từ ngọn cây này sang ngọn cây khác để đưa thư cho cả khu rừng. Ở hình thái cuối, Aerogale bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_aerogale.webp"
+  },
+  {
+   "id": "pet_swiftlet",
+   "family": "fam_swiftlet",
+   "stage": 1,
+   "name": {
+    "vi": "Swiftlet",
+    "en": "Swiftlet"
+   },
+   "element": "quang",
+   "sourceElement": "wind",
+   "specialty": "toc_do",
+   "base": {
+    "hp": 460,
+    "atk": 72,
+    "def": 35,
+    "spd": 78,
+    "critBp": 900
+   },
+   "active": "swiftlet_skill@wind",
+   "passive": null,
+   "evolvesTo": "pet_galeswallow",
+   "divine": false,
+   "lore": {
+    "en": "It races the wind every morning and has never lost.",
+    "vi": "Nó chạy đua với gió mỗi sáng và chưa từng thua lần nào."
+   },
+   "sprite": "assets/pets/pet_swiftlet.webp"
+  },
+  {
+   "id": "pet_galeswallow",
+   "family": "fam_swiftlet",
+   "stage": 2,
+   "name": {
+    "vi": "Galeswallow",
+    "en": "Galeswallow"
+   },
+   "element": "quang",
+   "sourceElement": "wind",
+   "specialty": "toc_do",
+   "base": {
+    "hp": 667,
+    "atk": 105,
+    "def": 51,
+    "spd": 82,
+    "critBp": 900
+   },
+   "active": "galeswallow_ultimate@wind",
+   "passive": null,
+   "evolvesTo": "pet_tempestwing",
+   "divine": false,
+   "lore": {
+    "en": "It races the wind every morning and has never lost. As Galeswallow, it has grown bolder and stronger.",
+    "vi": "Nó chạy đua với gió mỗi sáng và chưa từng thua lần nào. Khi trở thành Galeswallow, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_galeswallow.webp"
+  },
+  {
+   "id": "pet_tempestwing",
+   "family": "fam_swiftlet",
+   "stage": 3,
+   "name": {
+    "vi": "Tempestwing",
+    "en": "Tempestwing"
+   },
+   "element": "quang",
+   "sourceElement": "wind",
+   "specialty": "toc_do",
+   "base": {
+    "hp": 874,
+    "atk": 137,
+    "def": 67,
+    "spd": 87,
+    "critBp": 1000
+   },
+   "active": "tempestwing_ultimate@wind",
+   "passive": "p_tempestwing",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "It races the wind every morning and has never lost. In its final form, Tempestwing protects everything it loves.",
+    "vi": "Nó chạy đua với gió mỗi sáng và chưa từng thua lần nào. Ở hình thái cuối, Tempestwing bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_tempestwing.webp"
+  },
+  {
+   "id": "pet_tumblepuff",
+   "family": "fam_tumblepuff",
+   "stage": 1,
+   "name": {
+    "vi": "Tumblepuff",
+    "en": "Tumblepuff"
+   },
+   "element": "am",
+   "sourceElement": "wind",
+   "specialty": "toc_do",
+   "base": {
+    "hp": 409,
+    "atk": 64,
+    "def": 44,
+    "spd": 88,
+    "critBp": 600
+   },
+   "active": "tumblepuff_skill@wind",
+   "passive": null,
+   "evolvesTo": "pet_dustwhirl",
+   "divine": false,
+   "lore": {
+    "en": "It rolls wherever the wind takes it, collecting stories along the way.",
+    "vi": "Nó lăn đi khắp nơi theo làn gió, góp nhặt chuyện kể dọc đường."
+   },
+   "sprite": "assets/pets/pet_tumblepuff.webp"
+  },
+  {
+   "id": "pet_dustwhirl",
+   "family": "fam_tumblepuff",
+   "stage": 2,
+   "name": {
+    "vi": "Dustwhirl",
+    "en": "Dustwhirl"
+   },
+   "element": "am",
+   "sourceElement": "wind",
+   "specialty": "toc_do",
+   "base": {
+    "hp": 593,
+    "atk": 93,
+    "def": 64,
+    "spd": 93,
+    "critBp": 600
+   },
+   "active": "dustwhirl_ultimate@wind",
+   "passive": "p_dustwhirl",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "It rolls wherever the wind takes it, collecting stories along the way. As Dustwhirl, it has grown bolder and stronger.",
+    "vi": "Nó lăn đi khắp nơi theo làn gió, góp nhặt chuyện kể dọc đường. Khi trở thành Dustwhirl, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_dustwhirl.webp"
+  },
+  {
+   "id": "pet_chimelet",
+   "family": "fam_chimelet",
+   "stage": 1,
+   "name": {
+    "vi": "Chimelet",
+    "en": "Chimelet"
+   },
+   "element": "loi",
+   "sourceElement": "wind",
+   "specialty": "toc_do",
+   "base": {
+    "hp": 470,
+    "atk": 66,
+    "def": 51,
+    "spd": 65,
+    "critBp": 500
+   },
+   "active": "chimelet_skill@wind",
+   "passive": "p_chimelet",
+   "evolvesTo": "pet_windchimera",
+   "divine": false,
+   "lore": {
+    "en": "Its chimes ring softly to warn of coming storms.",
+    "vi": "Tiếng chuông gió của nó khẽ ngân để báo hiệu cơn bão sắp tới."
+   },
+   "sprite": "assets/pets/pet_chimelet.webp"
+  },
+  {
+   "id": "pet_windchimera",
+   "family": "fam_chimelet",
+   "stage": 2,
+   "name": {
+    "vi": "Windchimera",
+    "en": "Windchimera"
+   },
+   "element": "loi",
+   "sourceElement": "wind",
+   "specialty": "toc_do",
+   "base": {
+    "hp": 682,
+    "atk": 95,
+    "def": 74,
+    "spd": 69,
+    "critBp": 500
+   },
+   "active": "windchimera_ultimate@wind",
+   "passive": "p_windchimera",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "Its chimes ring softly to warn of coming storms. As Windchimera, it has grown bolder and stronger.",
+    "vi": "Tiếng chuông gió của nó khẽ ngân để báo hiệu cơn bão sắp tới. Khi trở thành Windchimera, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_windchimera.webp"
+  },
+  {
+   "id": "pet_floatlet",
+   "family": "fam_floatlet",
+   "stage": 1,
+   "name": {
+    "vi": "Floatlet",
+    "en": "Floatlet"
+   },
+   "element": "tho",
+   "sourceElement": "wind",
+   "specialty": "toc_do",
+   "base": {
+    "hp": 424,
+    "atk": 73,
+    "def": 38,
+    "spd": 74,
+    "critBp": 700
+   },
+   "active": "floatlet_skill@wind",
+   "passive": null,
+   "evolvesTo": "pet_skymedusa",
+   "divine": false,
+   "lore": {
+    "en": "It drifts high above the clouds where only birds can see it.",
+    "vi": "Nó trôi tận trên mây, nơi chỉ có chim muông nhìn thấy."
+   },
+   "sprite": "assets/pets/pet_floatlet.webp"
+  },
+  {
+   "id": "pet_skymedusa",
+   "family": "fam_floatlet",
+   "stage": 2,
+   "name": {
+    "vi": "Skymedusa",
+    "en": "Skymedusa"
+   },
+   "element": "tho",
+   "sourceElement": "wind",
+   "specialty": "toc_do",
+   "base": {
+    "hp": 615,
+    "atk": 106,
+    "def": 55,
+    "spd": 79,
+    "critBp": 700
+   },
+   "active": "skymedusa_ultimate@wind",
+   "passive": "p_skymedusa",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "It drifts high above the clouds where only birds can see it. As Skymedusa, it has grown bolder and stronger.",
+    "vi": "Nó trôi tận trên mây, nơi chỉ có chim muông nhìn thấy. Khi trở thành Skymedusa, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_skymedusa.webp"
+  },
+  {
+   "id": "pet_aeolion",
+   "family": "fam_aeolion",
+   "stage": 1,
+   "name": {
+    "vi": "Aeolion",
+    "en": "Aeolion"
+   },
+   "element": "quang",
+   "sourceElement": "wind",
+   "specialty": "toc_do",
+   "base": {
+    "hp": 680,
+    "atk": 106,
+    "def": 59,
+    "spd": 87,
+    "critBp": 900
+   },
+   "active": "aeolion_ultimate@wind",
+   "passive": "p_aeolion",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "It is the guardian of the high winds, and it loves to play tag with clouds.",
+    "vi": "Nó là thần hộ vệ của những ngọn gió cao, và rất thích chơi đuổi bắt với mây."
+   },
+   "sprite": "assets/pets/pet_aeolion.webp"
+  },
+  {
+   "id": "pet_twinkbun",
+   "family": "fam_twinkbun",
+   "stage": 1,
+   "name": {
+    "vi": "Twinkbun",
+    "en": "Twinkbun"
+   },
+   "element": "quang",
+   "sourceElement": "light",
+   "specialty": "ho_tro",
+   "base": {
+    "hp": 456,
+    "atk": 64,
+    "def": 50,
+    "spd": 64,
+    "critBp": 500
+   },
+   "active": "twinkbun_skill@light",
+   "passive": "p_twinkbun",
+   "evolvesTo": "pet_starhare",
+   "divine": false,
+   "lore": {
+    "en": "On clear nights it traces new constellations across the sky.",
+    "vi": "Vào những đêm quang đãng, nó vẽ nên những chòm sao mới trên bầu trời."
+   },
+   "sprite": "assets/pets/pet_twinkbun.webp"
+  },
+  {
+   "id": "pet_starhare",
+   "family": "fam_twinkbun",
+   "stage": 2,
+   "name": {
+    "vi": "Starhare",
+    "en": "Starhare"
+   },
+   "element": "quang",
+   "sourceElement": "light",
+   "specialty": "ho_tro",
+   "base": {
+    "hp": 661,
+    "atk": 93,
+    "def": 72,
+    "spd": 68,
+    "critBp": 500
+   },
+   "active": "starhare_ultimate@light",
+   "passive": "p_starhare",
+   "evolvesTo": "pet_constellapin",
+   "divine": false,
+   "lore": {
+    "en": "On clear nights it traces new constellations across the sky. As Starhare, it has grown bolder and stronger.",
+    "vi": "Vào những đêm quang đãng, nó vẽ nên những chòm sao mới trên bầu trời. Khi trở thành Starhare, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_starhare.webp"
+  },
+  {
+   "id": "pet_constellapin",
+   "family": "fam_twinkbun",
+   "stage": 3,
+   "name": {
+    "vi": "Constellapin",
+    "en": "Constellapin"
+   },
+   "element": "quang",
+   "sourceElement": "light",
+   "specialty": "ho_tro",
+   "base": {
+    "hp": 866,
+    "atk": 121,
+    "def": 95,
+    "spd": 72,
+    "critBp": 600
+   },
+   "active": "constellapin_ultimate@light",
+   "passive": "p_constellapin",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "On clear nights it traces new constellations across the sky. In its final form, Constellapin protects everything it loves.",
+    "vi": "Vào những đêm quang đãng, nó vẽ nên những chòm sao mới trên bầu trời. Ở hình thái cuối, Constellapin bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_constellapin.webp"
+  },
+  {
+   "id": "pet_glintpupa",
+   "family": "fam_glintpupa",
+   "stage": 1,
+   "name": {
+    "vi": "Glintpupa",
+    "en": "Glintpupa"
+   },
+   "element": "quang",
+   "sourceElement": "light",
+   "specialty": "toan_nang",
+   "base": {
+    "hp": 424,
+    "atk": 78,
+    "def": 38,
+    "spd": 74,
+    "critBp": 600
+   },
+   "active": "glintpupa_skill@light",
+   "passive": "p_glintpupa",
+   "evolvesTo": "pet_prismwing",
+   "divine": false,
+   "lore": {
+    "en": "Rainbows appear wherever its wings catch the morning light.",
+    "vi": "Cầu vồng xuất hiện ở bất cứ nơi đâu đôi cánh nó đón nắng sớm."
+   },
+   "sprite": "assets/pets/pet_glintpupa.webp"
+  },
+  {
+   "id": "pet_prismwing",
+   "family": "fam_glintpupa",
+   "stage": 2,
+   "name": {
+    "vi": "Prismwing",
+    "en": "Prismwing"
+   },
+   "element": "quang",
+   "sourceElement": "light",
+   "specialty": "toan_nang",
+   "base": {
+    "hp": 615,
+    "atk": 114,
+    "def": 56,
+    "spd": 79,
+    "critBp": 600
+   },
+   "active": "prismwing_ultimate@light",
+   "passive": null,
+   "evolvesTo": "pet_aurorafly",
+   "divine": false,
+   "lore": {
+    "en": "Rainbows appear wherever its wings catch the morning light. As Prismwing, it has grown bolder and stronger.",
+    "vi": "Cầu vồng xuất hiện ở bất cứ nơi đâu đôi cánh nó đón nắng sớm. Khi trở thành Prismwing, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_prismwing.webp"
+  },
+  {
+   "id": "pet_aurorafly",
+   "family": "fam_glintpupa",
+   "stage": 3,
+   "name": {
+    "vi": "Aurorafly",
+    "en": "Aurorafly"
+   },
+   "element": "quang",
+   "sourceElement": "light",
+   "specialty": "toan_nang",
+   "base": {
+    "hp": 806,
+    "atk": 149,
+    "def": 73,
+    "spd": 83,
+    "critBp": 700
+   },
+   "active": "aurorafly_ultimate@light",
+   "passive": "p_aurorafly",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "Rainbows appear wherever its wings catch the morning light. In its final form, Aurorafly protects everything it loves.",
+    "vi": "Cầu vồng xuất hiện ở bất cứ nơi đâu đôi cánh nó đón nắng sớm. Ở hình thái cuối, Aurorafly bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_aurorafly.webp"
+  },
+  {
+   "id": "pet_dawnpup",
+   "family": "fam_dawnpup",
+   "stage": 1,
+   "name": {
+    "vi": "Dawnpup",
+    "en": "Dawnpup"
+   },
+   "element": "quang",
+   "sourceElement": "light",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 400,
+    "atk": 73,
+    "def": 38,
+    "spd": 74,
+    "critBp": 900
+   },
+   "active": "dawnpup_skill@light",
+   "passive": "p_dawnpup",
+   "evolvesTo": "pet_sunhound",
+   "divine": false,
+   "lore": {
+    "en": "It howls at sunrise to wake the world gently.",
+    "vi": "Nó tru lên lúc bình minh để đánh thức thế giới thật dịu dàng."
+   },
+   "sprite": "assets/pets/pet_dawnpup.webp"
+  },
+  {
+   "id": "pet_sunhound",
+   "family": "fam_dawnpup",
+   "stage": 2,
+   "name": {
+    "vi": "Sunhound",
+    "en": "Sunhound"
+   },
+   "element": "quang",
+   "sourceElement": "light",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 580,
+    "atk": 106,
+    "def": 55,
+    "spd": 79,
+    "critBp": 900
+   },
+   "active": "sunhound_ultimate@light",
+   "passive": "p_sunhound",
+   "evolvesTo": "pet_solarius",
+   "divine": false,
+   "lore": {
+    "en": "It howls at sunrise to wake the world gently. As Sunhound, it has grown bolder and stronger.",
+    "vi": "Nó tru lên lúc bình minh để đánh thức thế giới thật dịu dàng. Khi trở thành Sunhound, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_sunhound.webp"
+  },
+  {
+   "id": "pet_solarius",
+   "family": "fam_dawnpup",
+   "stage": 3,
+   "name": {
+    "vi": "Solarius",
+    "en": "Solarius"
+   },
+   "element": "quang",
+   "sourceElement": "light",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 760,
+    "atk": 138,
+    "def": 71,
+    "spd": 83,
+    "critBp": 1000
+   },
+   "active": "solarius_ultimate@light",
+   "passive": null,
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "It howls at sunrise to wake the world gently. In its final form, Solarius protects everything it loves.",
+    "vi": "Nó tru lên lúc bình minh để đánh thức thế giới thật dịu dàng. Ở hình thái cuối, Solarius bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_solarius.webp"
+  },
+  {
+   "id": "pet_gleamfoal",
+   "family": "fam_gleamfoal",
+   "stage": 1,
+   "name": {
+    "vi": "Gleamfoal",
+    "en": "Gleamfoal"
+   },
+   "element": "quang",
+   "sourceElement": "light",
+   "specialty": "phong_thu",
+   "base": {
+    "hp": 572,
+    "atk": 47,
+    "def": 59,
+    "spd": 55,
+    "critBp": 500
+   },
+   "active": "gleamfoal_skill@light",
+   "passive": null,
+   "evolvesTo": "pet_lumicorn",
+   "divine": false,
+   "lore": {
+    "en": "It is said that its horn can heal any broken heart.",
+    "vi": "Người ta nói chiếc sừng của nó có thể chữa lành mọi trái tim tan vỡ."
+   },
+   "sprite": "assets/pets/pet_gleamfoal.webp"
+  },
+  {
+   "id": "pet_lumicorn",
+   "family": "fam_gleamfoal",
+   "stage": 2,
+   "name": {
+    "vi": "Lumicorn",
+    "en": "Lumicorn"
+   },
+   "element": "quang",
+   "sourceElement": "light",
+   "specialty": "phong_thu",
+   "base": {
+    "hp": 830,
+    "atk": 68,
+    "def": 85,
+    "spd": 58,
+    "critBp": 500
+   },
+   "active": "lumicorn_ultimate@light",
+   "passive": null,
+   "evolvesTo": "pet_celestallion",
+   "divine": false,
+   "lore": {
+    "en": "It is said that its horn can heal any broken heart. As Lumicorn, it has grown bolder and stronger.",
+    "vi": "Người ta nói chiếc sừng của nó có thể chữa lành mọi trái tim tan vỡ. Khi trở thành Lumicorn, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_lumicorn.webp"
+  },
+  {
+   "id": "pet_celestallion",
+   "family": "fam_gleamfoal",
+   "stage": 3,
+   "name": {
+    "vi": "Celestallion",
+    "en": "Celestallion"
+   },
+   "element": "quang",
+   "sourceElement": "light",
+   "specialty": "phong_thu",
+   "base": {
+    "hp": 1088,
+    "atk": 89,
+    "def": 112,
+    "spd": 61,
+    "critBp": 600
+   },
+   "active": "celestallion_ultimate@light",
+   "passive": "p_celestallion",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "It is said that its horn can heal any broken heart. In its final form, Celestallion protects everything it loves.",
+    "vi": "Người ta nói chiếc sừng của nó có thể chữa lành mọi trái tim tan vỡ. Ở hình thái cuối, Celestallion bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_celestallion.webp"
+  },
+  {
+   "id": "pet_wisplet",
+   "family": "fam_wisplet",
+   "stage": 1,
+   "name": {
+    "vi": "Wisplet",
+    "en": "Wisplet"
+   },
+   "element": "quang",
+   "sourceElement": "light",
+   "specialty": "ho_tro",
+   "base": {
+    "hp": 475,
+    "atk": 60,
+    "def": 45,
+    "spd": 71,
+    "critBp": 500
+   },
+   "active": "wisplet_skill@light",
+   "passive": "p_wisplet",
+   "evolvesTo": "pet_lanternwisp",
+   "divine": false,
+   "lore": {
+    "en": "It guides lost children home with its tiny lantern.",
+    "vi": "Nó dẫn những em bé lạc đường về nhà bằng chiếc đèn lồng nhỏ."
+   },
+   "sprite": "assets/pets/pet_wisplet.webp"
+  },
+  {
+   "id": "pet_lanternwisp",
+   "family": "fam_wisplet",
+   "stage": 2,
+   "name": {
+    "vi": "Lanternwisp",
+    "en": "Lanternwisp"
+   },
+   "element": "quang",
+   "sourceElement": "light",
+   "specialty": "ho_tro",
+   "base": {
+    "hp": 688,
+    "atk": 86,
+    "def": 65,
+    "spd": 75,
+    "critBp": 500
+   },
+   "active": "lanternwisp_ultimate@light",
+   "passive": "p_lanternwisp",
+   "evolvesTo": "pet_sanctorch",
+   "divine": false,
+   "lore": {
+    "en": "It guides lost children home with its tiny lantern. As Lanternwisp, it has grown bolder and stronger.",
+    "vi": "Nó dẫn những em bé lạc đường về nhà bằng chiếc đèn lồng nhỏ. Khi trở thành Lanternwisp, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_lanternwisp.webp"
+  },
+  {
+   "id": "pet_sanctorch",
+   "family": "fam_wisplet",
+   "stage": 3,
+   "name": {
+    "vi": "Sanctorch",
+    "en": "Sanctorch"
+   },
+   "element": "quang",
+   "sourceElement": "light",
+   "specialty": "ho_tro",
+   "base": {
+    "hp": 902,
+    "atk": 113,
+    "def": 85,
+    "spd": 79,
+    "critBp": 600
+   },
+   "active": "sanctorch_ultimate@light",
+   "passive": null,
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "It guides lost children home with its tiny lantern. In its final form, Sanctorch protects everything it loves.",
+    "vi": "Nó dẫn những em bé lạc đường về nhà bằng chiếc đèn lồng nhỏ. Ở hình thái cuối, Sanctorch bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_sanctorch.webp"
+  },
+  {
+   "id": "pet_glowala",
+   "family": "fam_glowala",
+   "stage": 1,
+   "name": {
+    "vi": "Glowala",
+    "en": "Glowala"
+   },
+   "element": "quang",
+   "sourceElement": "light",
+   "specialty": "ho_tro",
+   "base": {
+    "hp": 456,
+    "atk": 66,
+    "def": 45,
+    "spd": 65,
+    "critBp": 600
+   },
+   "active": "glowala_skill@light",
+   "passive": "p_glowala",
+   "evolvesTo": "pet_lunarkoala",
+   "divine": false,
+   "lore": {
+    "en": "It sleeps all day and glows gently all night.",
+    "vi": "Nó ngủ cả ngày và tỏa sáng dịu dàng suốt đêm."
+   },
+   "sprite": "assets/pets/pet_glowala.webp"
+  },
+  {
+   "id": "pet_lunarkoala",
+   "family": "fam_glowala",
+   "stage": 2,
+   "name": {
+    "vi": "Lunarkoala",
+    "en": "Lunarkoala"
+   },
+   "element": "quang",
+   "sourceElement": "light",
+   "specialty": "ho_tro",
+   "base": {
+    "hp": 661,
+    "atk": 95,
+    "def": 65,
+    "spd": 69,
+    "critBp": 600
+   },
+   "active": "lunarkoala_ultimate@light",
+   "passive": null,
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "It sleeps all day and glows gently all night. As Lunarkoala, it has grown bolder and stronger.",
+    "vi": "Nó ngủ cả ngày và tỏa sáng dịu dàng suốt đêm. Khi trở thành Lunarkoala, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_lunarkoala.webp"
+  },
+  {
+   "id": "pet_mirrorshell",
+   "family": "fam_mirrorshell",
+   "stage": 1,
+   "name": {
+    "vi": "Mirrorshell",
+    "en": "Mirrorshell"
+   },
+   "element": "quang",
+   "sourceElement": "light",
+   "specialty": "phong_thu",
+   "base": {
+    "hp": 540,
+    "atk": 48,
+    "def": 61,
+    "spd": 51,
+    "critBp": 400
+   },
+   "active": "mirrorshell_skill@light",
+   "passive": "p_mirrorshell",
+   "evolvesTo": "pet_reflectortoise",
+   "divine": false,
+   "lore": {
+    "en": "Its mirror shell sends back any harm with a bright flash.",
+    "vi": "Chiếc mai gương của nó phản lại mọi đòn tấn công bằng một tia sáng chói."
+   },
+   "sprite": "assets/pets/pet_mirrorshell.webp"
+  },
+  {
+   "id": "pet_reflectortoise",
+   "family": "fam_mirrorshell",
+   "stage": 2,
+   "name": {
+    "vi": "Reflectortoise",
+    "en": "Reflectortoise"
+   },
+   "element": "quang",
+   "sourceElement": "light",
+   "specialty": "phong_thu",
+   "base": {
+    "hp": 783,
+    "atk": 69,
+    "def": 89,
+    "spd": 55,
+    "critBp": 400
+   },
+   "active": "reflectortoise_ultimate@light",
+   "passive": null,
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "Its mirror shell sends back any harm with a bright flash. As Reflectortoise, it has grown bolder and stronger.",
+    "vi": "Chiếc mai gương của nó phản lại mọi đòn tấn công bằng một tia sáng chói. Khi trở thành Reflectortoise, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_reflectortoise.webp"
+  },
+  {
+   "id": "pet_sunbee",
+   "family": "fam_sunbee",
+   "stage": 1,
+   "name": {
+    "vi": "Sunbee",
+    "en": "Sunbee"
+   },
+   "element": "quang",
+   "sourceElement": "light",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 417,
+    "atk": 74,
+    "def": 37,
+    "spd": 79,
+    "critBp": 1000
+   },
+   "active": "sunbee_skill@light",
+   "passive": null,
+   "evolvesTo": "pet_radiantqueen",
+   "divine": false,
+   "lore": {
+    "en": "Its honey glows and tastes like a sunny afternoon.",
+    "vi": "Mật của nó phát sáng và có vị như một buổi chiều nắng đẹp."
+   },
+   "sprite": "assets/pets/pet_sunbee.webp"
+  },
+  {
+   "id": "pet_radiantqueen",
+   "family": "fam_sunbee",
+   "stage": 2,
+   "name": {
+    "vi": "Radiantqueen",
+    "en": "Radiantqueen"
+   },
+   "element": "quang",
+   "sourceElement": "light",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 605,
+    "atk": 107,
+    "def": 53,
+    "spd": 84,
+    "critBp": 1000
+   },
+   "active": "radiantqueen_ultimate@light",
+   "passive": "p_radiantqueen",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "Its honey glows and tastes like a sunny afternoon. As Radiantqueen, it has grown bolder and stronger.",
+    "vi": "Mật của nó phát sáng và có vị như một buổi chiều nắng đẹp. Khi trở thành Radiantqueen, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_radiantqueen.webp"
+  },
+  {
+   "id": "pet_lumidrake",
+   "family": "fam_lumidrake",
+   "stage": 1,
+   "name": {
+    "vi": "Lumidrake",
+    "en": "Lumidrake"
+   },
+   "element": "quang",
+   "sourceElement": "light",
+   "specialty": "toan_nang",
+   "base": {
+    "hp": 644,
+    "atk": 107,
+    "def": 59,
+    "spd": 79,
+    "critBp": 600
+   },
+   "active": "lumidrake_ultimate@light",
+   "passive": "p_lumidrake",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "Legends say it was born from the first ray of light in the world.",
+    "vi": "Truyền thuyết kể rằng nó sinh ra từ tia sáng đầu tiên của thế giới."
+   },
+   "sprite": "assets/pets/pet_lumidrake.webp"
+  },
+  {
+   "id": "pet_duskit",
+   "family": "fam_duskit",
+   "stage": 1,
+   "name": {
+    "vi": "Duskit",
+    "en": "Duskit"
+   },
+   "element": "am",
+   "sourceElement": "dark",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 408,
+    "atk": 69,
+    "def": 37,
+    "spd": 80,
+    "critBp": 900
+   },
+   "active": "duskit_skill@dark",
+   "passive": "p_duskit",
+   "evolvesTo": "pet_umbracat",
+   "divine": false,
+   "lore": {
+    "en": "It only appears at dusk, and disappears the moment you blink.",
+    "vi": "Nó chỉ xuất hiện lúc hoàng hôn, và biến mất ngay khi bạn chớp mắt."
+   },
+   "sprite": "assets/pets/pet_duskit.webp"
+  },
+  {
+   "id": "pet_umbracat",
+   "family": "fam_duskit",
+   "stage": 2,
+   "name": {
+    "vi": "Umbracat",
+    "en": "Umbracat"
+   },
+   "element": "am",
+   "sourceElement": "dark",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 592,
+    "atk": 99,
+    "def": 53,
+    "spd": 85,
+    "critBp": 900
+   },
+   "active": "umbracat_ultimate@dark",
+   "passive": "p_umbracat",
+   "evolvesTo": "pet_noctyrant",
+   "divine": false,
+   "lore": {
+    "en": "It only appears at dusk, and disappears the moment you blink. As Umbracat, it has grown bolder and stronger.",
+    "vi": "Nó chỉ xuất hiện lúc hoàng hôn, và biến mất ngay khi bạn chớp mắt. Khi trở thành Umbracat, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_umbracat.webp"
+  },
+  {
+   "id": "pet_noctyrant",
+   "family": "fam_duskit",
+   "stage": 3,
+   "name": {
+    "vi": "Noctyrant",
+    "en": "Noctyrant"
+   },
+   "element": "am",
+   "sourceElement": "dark",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 776,
+    "atk": 130,
+    "def": 70,
+    "spd": 90,
+    "critBp": 1000
+   },
+   "active": "noctyrant_ultimate@dark",
+   "passive": null,
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "It only appears at dusk, and disappears the moment you blink. In its final form, Noctyrant protects everything it loves.",
+    "vi": "Nó chỉ xuất hiện lúc hoàng hôn, và biến mất ngay khi bạn chớp mắt. Ở hình thái cuối, Noctyrant bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_noctyrant.webp"
+  },
+  {
+   "id": "pet_flitbat",
+   "family": "fam_flitbat",
+   "stage": 1,
+   "name": {
+    "vi": "Flitbat",
+    "en": "Flitbat"
+   },
+   "element": "am",
+   "sourceElement": "dark",
+   "specialty": "khong_che",
+   "base": {
+    "hp": 471,
+    "atk": 64,
+    "def": 44,
+    "spd": 89,
+    "critBp": 600
+   },
+   "active": "flitbat_skill@dark",
+   "passive": null,
+   "evolvesTo": "pet_echowing",
+   "divine": false,
+   "lore": {
+    "en": "It sings lullabies that only the moon can hear.",
+    "vi": "Nó hát những khúc ru mà chỉ vầng trăng mới nghe thấy."
+   },
+   "sprite": "assets/pets/pet_flitbat.webp"
+  },
+  {
+   "id": "pet_echowing",
+   "family": "fam_flitbat",
+   "stage": 2,
+   "name": {
+    "vi": "Echowing",
+    "en": "Echowing"
+   },
+   "element": "am",
+   "sourceElement": "dark",
+   "specialty": "khong_che",
+   "base": {
+    "hp": 683,
+    "atk": 93,
+    "def": 63,
+    "spd": 94,
+    "critBp": 600
+   },
+   "active": "echowing_ultimate@dark",
+   "passive": "p_echowing",
+   "evolvesTo": "pet_vespergrave",
+   "divine": false,
+   "lore": {
+    "en": "It sings lullabies that only the moon can hear. As Echowing, it has grown bolder and stronger.",
+    "vi": "Nó hát những khúc ru mà chỉ vầng trăng mới nghe thấy. Khi trở thành Echowing, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_echowing.webp"
+  },
+  {
+   "id": "pet_vespergrave",
+   "family": "fam_flitbat",
+   "stage": 3,
+   "name": {
+    "vi": "Vespergrave",
+    "en": "Vespergrave"
+   },
+   "element": "am",
+   "sourceElement": "dark",
+   "specialty": "khong_che",
+   "base": {
+    "hp": 895,
+    "atk": 122,
+    "def": 83,
+    "spd": 100,
+    "critBp": 700
+   },
+   "active": "vespergrave_ultimate@dark",
+   "passive": null,
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "It sings lullabies that only the moon can hear. In its final form, Vespergrave protects everything it loves.",
+    "vi": "Nó hát những khúc ru mà chỉ vầng trăng mới nghe thấy. Ở hình thái cuối, Vespergrave bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_vespergrave.webp"
+  },
+  {
+   "id": "pet_corvlet",
+   "family": "fam_corvlet",
+   "stage": 1,
+   "name": {
+    "vi": "Corvlet",
+    "en": "Corvlet"
+   },
+   "element": "am",
+   "sourceElement": "dark",
+   "specialty": "toan_nang",
+   "base": {
+    "hp": 399,
+    "atk": 73,
+    "def": 39,
+    "spd": 71,
+    "critBp": 600
+   },
+   "active": "corvlet_skill@dark",
+   "passive": "p_corvlet",
+   "evolvesTo": "pet_ravenoir",
+   "divine": false,
+   "lore": {
+    "en": "It collects shiny secrets and never forgets a face.",
+    "vi": "Nó sưu tầm những bí mật lấp lánh và không bao giờ quên một gương mặt."
+   },
+   "sprite": "assets/pets/pet_corvlet.webp"
+  },
+  {
+   "id": "pet_ravenoir",
+   "family": "fam_corvlet",
+   "stage": 2,
+   "name": {
+    "vi": "Ravenoir",
+    "en": "Ravenoir"
+   },
+   "element": "am",
+   "sourceElement": "dark",
+   "specialty": "toan_nang",
+   "base": {
+    "hp": 579,
+    "atk": 105,
+    "def": 57,
+    "spd": 76,
+    "critBp": 600
+   },
+   "active": "ravenoir_ultimate@dark",
+   "passive": null,
+   "evolvesTo": "pet_corvonarch",
+   "divine": false,
+   "lore": {
+    "en": "It collects shiny secrets and never forgets a face. As Ravenoir, it has grown bolder and stronger.",
+    "vi": "Nó sưu tầm những bí mật lấp lánh và không bao giờ quên một gương mặt. Khi trở thành Ravenoir, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_ravenoir.webp"
+  },
+  {
+   "id": "pet_corvonarch",
+   "family": "fam_corvlet",
+   "stage": 3,
+   "name": {
+    "vi": "Corvonarch",
+    "en": "Corvonarch"
+   },
+   "element": "am",
+   "sourceElement": "dark",
+   "specialty": "toan_nang",
+   "base": {
+    "hp": 758,
+    "atk": 138,
+    "def": 74,
+    "spd": 80,
+    "critBp": 700
+   },
+   "active": "corvonarch_ultimate@dark",
+   "passive": "p_corvonarch",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "It collects shiny secrets and never forgets a face. In its final form, Corvonarch protects everything it loves.",
+    "vi": "Nó sưu tầm những bí mật lấp lánh và không bao giờ quên một gương mặt. Ở hình thái cuối, Corvonarch bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_corvonarch.webp"
+  },
+  {
+   "id": "pet_wispooky",
+   "family": "fam_wispooky",
+   "stage": 1,
+   "name": {
+    "vi": "Wispooky",
+    "en": "Wispooky"
+   },
+   "element": "am",
+   "sourceElement": "dark",
+   "specialty": "khong_che",
+   "base": {
+    "hp": 444,
+    "atk": 59,
+    "def": 43,
+    "spd": 81,
+    "critBp": 500
+   },
+   "active": "wispooky_skill@dark",
+   "passive": "p_wispooky",
+   "evolvesTo": "pet_phantomist",
+   "divine": false,
+   "lore": {
+    "en": "It loves to play hide-and-seek in old libraries.",
+    "vi": "Nó rất thích chơi trốn tìm trong những thư viện cũ."
+   },
+   "sprite": "assets/pets/pet_wispooky.webp"
+  },
+  {
+   "id": "pet_phantomist",
+   "family": "fam_wispooky",
+   "stage": 2,
+   "name": {
+    "vi": "Phantomist",
+    "en": "Phantomist"
+   },
+   "element": "am",
+   "sourceElement": "dark",
+   "specialty": "khong_che",
+   "base": {
+    "hp": 644,
+    "atk": 86,
+    "def": 62,
+    "spd": 86,
+    "critBp": 500
+   },
+   "active": "phantomist_ultimate@dark",
+   "passive": null,
+   "evolvesTo": "pet_spectreign",
+   "divine": false,
+   "lore": {
+    "en": "It loves to play hide-and-seek in old libraries. As Phantomist, it has grown bolder and stronger.",
+    "vi": "Nó rất thích chơi trốn tìm trong những thư viện cũ. Khi trở thành Phantomist, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_phantomist.webp"
+  },
+  {
+   "id": "pet_spectreign",
+   "family": "fam_wispooky",
+   "stage": 3,
+   "name": {
+    "vi": "Spectreign",
+    "en": "Spectreign"
+   },
+   "element": "am",
+   "sourceElement": "dark",
+   "specialty": "khong_che",
+   "base": {
+    "hp": 844,
+    "atk": 113,
+    "def": 81,
+    "spd": 91,
+    "critBp": 600
+   },
+   "active": "spectreign_ultimate@dark",
+   "passive": null,
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "It loves to play hide-and-seek in old libraries. In its final form, Spectreign protects everything it loves.",
+    "vi": "Nó rất thích chơi trốn tìm trong những thư viện cũ. Ở hình thái cuối, Spectreign bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_spectreign.webp"
+  },
+  {
+   "id": "pet_dreamlop",
+   "family": "fam_dreamlop",
+   "stage": 1,
+   "name": {
+    "vi": "Dreamlop",
+    "en": "Dreamlop"
+   },
+   "element": "am",
+   "sourceElement": "dark",
+   "specialty": "ho_tro",
+   "base": {
+    "hp": 498,
+    "atk": 58,
+    "def": 50,
+    "spd": 65,
+    "critBp": 400
+   },
+   "active": "dreamlop_skill@dark",
+   "passive": null,
+   "evolvesTo": "pet_somnihare",
+   "divine": false,
+   "lore": {
+    "en": "If you dream of it, you will wake up feeling brave.",
+    "vi": "Nếu bạn mơ thấy nó, bạn sẽ thức dậy với lòng dũng cảm."
+   },
+   "sprite": "assets/pets/pet_dreamlop.webp"
+  },
+  {
+   "id": "pet_somnihare",
+   "family": "fam_dreamlop",
+   "stage": 2,
+   "name": {
+    "vi": "Somnihare",
+    "en": "Somnihare"
+   },
+   "element": "am",
+   "sourceElement": "dark",
+   "specialty": "ho_tro",
+   "base": {
+    "hp": 722,
+    "atk": 85,
+    "def": 73,
+    "spd": 69,
+    "critBp": 400
+   },
+   "active": "somnihare_ultimate@dark",
+   "passive": "p_somnihare",
+   "evolvesTo": "pet_lunadream",
+   "divine": false,
+   "lore": {
+    "en": "If you dream of it, you will wake up feeling brave. As Somnihare, it has grown bolder and stronger.",
+    "vi": "Nếu bạn mơ thấy nó, bạn sẽ thức dậy với lòng dũng cảm. Khi trở thành Somnihare, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_somnihare.webp"
+  },
+  {
+   "id": "pet_lunadream",
+   "family": "fam_dreamlop",
+   "stage": 3,
+   "name": {
+    "vi": "Lunadream",
+    "en": "Lunadream"
+   },
+   "element": "am",
+   "sourceElement": "dark",
+   "specialty": "ho_tro",
+   "base": {
+    "hp": 947,
+    "atk": 111,
+    "def": 96,
+    "spd": 73,
+    "critBp": 500
+   },
+   "active": "lunadream_ultimate@dark",
+   "passive": "p_lunadream",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "If you dream of it, you will wake up feeling brave. In its final form, Lunadream protects everything it loves.",
+    "vi": "Nếu bạn mơ thấy nó, bạn sẽ thức dậy với lòng dũng cảm. Ở hình thái cuối, Lunadream bảo vệ mọi điều nó yêu quý."
+   },
+   "sprite": "assets/pets/pet_lunadream.webp"
+  },
+  {
+   "id": "pet_shadeleon",
+   "family": "fam_shadeleon",
+   "stage": 1,
+   "name": {
+    "vi": "Shadeleon",
+    "en": "Shadeleon"
+   },
+   "element": "am",
+   "sourceElement": "dark",
+   "specialty": "khong_che",
+   "base": {
+    "hp": 462,
+    "atk": 59,
+    "def": 47,
+    "spd": 80,
+    "critBp": 500
+   },
+   "active": "shadeleon_skill@dark",
+   "passive": null,
+   "evolvesTo": "pet_voidchameleon",
+   "divine": false,
+   "lore": {
+    "en": "It can vanish into any shadow, even the one under your bed.",
+    "vi": "Nó có thể biến mất vào bất kỳ bóng tối nào, kể cả bóng dưới gầm giường bạn."
+   },
+   "sprite": "assets/pets/pet_shadeleon.webp"
+  },
+  {
+   "id": "pet_voidchameleon",
+   "family": "fam_shadeleon",
+   "stage": 2,
+   "name": {
+    "vi": "Voidchameleon",
+    "en": "Voidchameleon"
+   },
+   "element": "am",
+   "sourceElement": "dark",
+   "specialty": "khong_che",
+   "base": {
+    "hp": 670,
+    "atk": 85,
+    "def": 68,
+    "spd": 85,
+    "critBp": 500
+   },
+   "active": "voidchameleon_ultimate@dark",
+   "passive": "p_voidchameleon",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "It can vanish into any shadow, even the one under your bed. As Voidchameleon, it has grown bolder and stronger.",
+    "vi": "Nó có thể biến mất vào bất kỳ bóng tối nào, kể cả bóng dưới gầm giường bạn. Khi trở thành Voidchameleon, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_voidchameleon.webp"
+  },
+  {
+   "id": "pet_snuffwick",
+   "family": "fam_snuffwick",
+   "stage": 1,
+   "name": {
+    "vi": "Snuffwick",
+    "en": "Snuffwick"
+   },
+   "element": "am",
+   "sourceElement": "dark",
+   "specialty": "toan_nang",
+   "base": {
+    "hp": 395,
+    "atk": 77,
+    "def": 40,
+    "spd": 72,
+    "critBp": 700
+   },
+   "active": "snuffwick_skill@dark",
+   "passive": null,
+   "evolvesTo": "pet_gloomcandle",
+   "divine": false,
+   "lore": {
+    "en": "Its blue flame burns cold and casts dancing shadows.",
+    "vi": "Ngọn lửa xanh của nó cháy lạnh và vẽ nên những chiếc bóng nhảy múa."
+   },
+   "sprite": "assets/pets/pet_snuffwick.webp"
+  },
+  {
+   "id": "pet_gloomcandle",
+   "family": "fam_snuffwick",
+   "stage": 2,
+   "name": {
+    "vi": "Gloomcandle",
+    "en": "Gloomcandle"
+   },
+   "element": "am",
+   "sourceElement": "dark",
+   "specialty": "toan_nang",
+   "base": {
+    "hp": 572,
+    "atk": 112,
+    "def": 59,
+    "spd": 76,
+    "critBp": 700
+   },
+   "active": "gloomcandle_ultimate@dark",
+   "passive": "p_gloomcandle",
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "Its blue flame burns cold and casts dancing shadows. As Gloomcandle, it has grown bolder and stronger.",
+    "vi": "Ngọn lửa xanh của nó cháy lạnh và vẽ nên những chiếc bóng nhảy múa. Khi trở thành Gloomcandle, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_gloomcandle.webp"
+  },
+  {
+   "id": "pet_webbit",
+   "family": "fam_webbit",
+   "stage": 1,
+   "name": {
+    "vi": "Webbit",
+    "en": "Webbit"
+   },
+   "element": "am",
+   "sourceElement": "dark",
+   "specialty": "khong_che",
+   "base": {
+    "hp": 466,
+    "atk": 56,
+    "def": 46,
+    "spd": 86,
+    "critBp": 700
+   },
+   "active": "webbit_skill@dark",
+   "passive": null,
+   "evolvesTo": "pet_nightweaver",
+   "divine": false,
+   "lore": {
+    "en": "Its webs catch morning dew that sparkles like diamonds.",
+    "vi": "Mạng nhện của nó hứng sương mai lấp lánh như kim cương."
+   },
+   "sprite": "assets/pets/pet_webbit.webp"
+  },
+  {
+   "id": "pet_nightweaver",
+   "family": "fam_webbit",
+   "stage": 2,
+   "name": {
+    "vi": "Nightweaver",
+    "en": "Nightweaver"
+   },
+   "element": "am",
+   "sourceElement": "dark",
+   "specialty": "khong_che",
+   "base": {
+    "hp": 676,
+    "atk": 82,
+    "def": 66,
+    "spd": 91,
+    "critBp": 700
+   },
+   "active": "nightweaver_ultimate@dark",
+   "passive": null,
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "Its webs catch morning dew that sparkles like diamonds. As Nightweaver, it has grown bolder and stronger.",
+    "vi": "Mạng nhện của nó hứng sương mai lấp lánh như kim cương. Khi trở thành Nightweaver, nó dạn dĩ và mạnh mẽ hơn."
+   },
+   "sprite": "assets/pets/pet_nightweaver.webp"
+  },
+  {
+   "id": "pet_eclipsar",
+   "family": "fam_eclipsar",
+   "stage": 1,
+   "name": {
+    "vi": "Eclipsar",
+    "en": "Eclipsar"
+   },
+   "element": "am",
+   "sourceElement": "dark",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 693,
+    "atk": 116,
+    "def": 61,
+    "spd": 88,
+    "critBp": 800
+   },
+   "active": "eclipsar_ultimate@dark",
+   "passive": null,
+   "evolvesTo": null,
+   "divine": false,
+   "lore": {
+    "en": "It only howls during an eclipse, and the stars answer back.",
+    "vi": "Nó chỉ tru lên khi có nhật thực, và những vì sao đáp lời."
+   },
+   "sprite": "assets/pets/pet_eclipsar.webp"
+  },
+  {
+   "id": "pet_dv_aurelion",
+   "family": "fam_dv_aurelion",
+   "stage": 1,
+   "name": {
+    "vi": "Kim Sư Aurelion",
+    "en": "Aurelion"
+   },
+   "element": "quang",
+   "sourceElement": "light",
+   "specialty": "phong_thu",
+   "base": {
+    "hp": 1089,
+    "atk": 101,
+    "def": 115,
+    "spd": 70,
+    "critBp": 600
+   },
+   "active": "dv_aurelion_u@light",
+   "passive": "p_dv_aurelion",
+   "evolvesTo": null,
+   "divine": true,
+   "lore": {
+    "en": "Aurelion's diamond mane refracts sunlight into shields for its friends.",
+    "vi": "Bờm kim cương của Aurelion khúc xạ ánh nắng thành tấm khiên che chở đồng đội."
+   },
+   "sprite": "assets/pets/pet_dv_aurelion.webp"
+  },
+  {
+   "id": "pet_dv_diamaris",
+   "family": "fam_dv_diamaris",
+   "stage": 1,
+   "name": {
+    "vi": "Ngọc Hồ Diamaris",
+    "en": "Diamaris"
+   },
+   "element": "thuy",
+   "sourceElement": "water",
+   "specialty": "toan_nang",
+   "base": {
+    "hp": 919,
+    "atk": 138,
+    "def": 81,
+    "spd": 86,
+    "critBp": 800
+   },
+   "active": "dv_diamaris_u@water",
+   "passive": "p_dv_diamaris",
+   "evolvesTo": null,
+   "divine": true,
+   "lore": {
+    "en": "Every tail of Diamaris holds a drop of the deepest ocean, cut like a jewel.",
+    "vi": "Mỗi chiếc đuôi của Diamaris chứa một giọt đại dương sâu thẳm, được mài như ngọc quý."
+   },
+   "sprite": "assets/pets/pet_dv_diamaris.webp"
+  },
+  {
+   "id": "pet_dv_regalwing",
+   "family": "fam_dv_regalwing",
+   "stage": 1,
+   "name": {
+    "vi": "Phượng Kim Regalwing",
+    "en": "Regalwing"
+   },
+   "element": "hoa",
+   "sourceElement": "fire",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 885,
+    "atk": 146,
+    "def": 74,
+    "spd": 98,
+    "critBp": 1200
+   },
+   "active": "dv_regalwing_u@fire",
+   "passive": null,
+   "evolvesTo": null,
+   "divine": true,
+   "lore": {
+    "en": "Regalwing's feathers are said to be minted from the first sunrise.",
+    "vi": "Người ta nói lông vũ của Regalwing được đúc từ bình minh đầu tiên."
+   },
+   "sprite": "assets/pets/pet_dv_regalwing.webp"
+  },
+  {
+   "id": "pet_dv_opulynx",
+   "family": "fam_dv_opulynx",
+   "stage": 1,
+   "name": {
+    "vi": "Linh Miêu Hoàng Ngọc",
+    "en": "Opulynx"
+   },
+   "element": "loi",
+   "sourceElement": "lightning",
+   "specialty": "khong_che",
+   "base": {
+    "hp": 917,
+    "atk": 126,
+    "def": 86,
+    "spd": 102,
+    "critBp": 900
+   },
+   "active": "dv_opulynx_u@lightning",
+   "passive": null,
+   "evolvesTo": null,
+   "divine": true,
+   "lore": {
+    "en": "Opulynx moves so fast that only a gold afterimage remains.",
+    "vi": "Opulynx di chuyển nhanh đến mức chỉ còn lại một vệt sáng vàng."
+   },
+   "sprite": "assets/pets/pet_dv_opulynx.webp"
+  },
+  {
+   "id": "pet_dv_jadeheart",
+   "family": "fam_dv_jadeheart",
+   "stage": 1,
+   "name": {
+    "vi": "Rùa Ngọc Bích",
+    "en": "Jadeheart"
+   },
+   "element": "moc",
+   "sourceElement": "nature",
+   "specialty": "ho_tro",
+   "base": {
+    "hp": 1040,
+    "atk": 110,
+    "def": 100,
+    "spd": 74,
+    "critBp": 500
+   },
+   "active": "dv_jadeheart_u@nature",
+   "passive": "p_dv_jadeheart",
+   "evolvesTo": null,
+   "divine": true,
+   "lore": {
+    "en": "Jadeheart's shell glows warmly whenever a friend is hurt.",
+    "vi": "Mai rùa của Jadeheart tỏa sáng ấm áp mỗi khi đồng đội bị thương."
+   },
+   "sprite": "assets/pets/pet_dv_jadeheart.webp"
+  },
+  {
+   "id": "pet_dv_lanternix",
+   "family": "fam_dv_lanternix",
+   "stage": 1,
+   "name": {
+    "vi": "Hồ Ly Đèn Lồng",
+    "en": "Lanternix"
+   },
+   "element": "hoa",
+   "sourceElement": "fire",
+   "specialty": "ho_tro",
+   "base": {
+    "hp": 1036,
+    "atk": 125,
+    "def": 97,
+    "spd": 84,
+    "critBp": 600
+   },
+   "active": "dv_lanternix_u@fire",
+   "passive": "p_dv_lanternix",
+   "evolvesTo": null,
+   "divine": true,
+   "lore": {
+    "en": "Lanternix appears on festival nights, guiding lost travellers home.",
+    "vi": "Lanternix xuất hiện trong những đêm hội, dẫn lối người lạc trở về nhà."
+   },
+   "sprite": "assets/pets/pet_dv_lanternix.webp"
+  },
+  {
+   "id": "pet_dv_frostbloom",
+   "family": "fam_dv_frostbloom",
+   "stage": 1,
+   "name": {
+    "vi": "Tuần Lộc Hoa Tuyết",
+    "en": "Frostbloom"
+   },
+   "element": "thuy",
+   "sourceElement": "water",
+   "specialty": "phong_thu",
+   "base": {
+    "hp": 1129,
+    "atk": 103,
+    "def": 123,
+    "spd": 68,
+    "critBp": 500
+   },
+   "active": "dv_frostbloom_u@water",
+   "passive": null,
+   "evolvesTo": null,
+   "divine": true,
+   "lore": {
+    "en": "Wherever Frostbloom steps, snow-white blossoms bloom for a single night.",
+    "vi": "Nơi Frostbloom bước qua, những đóa hoa tuyết trắng nở rộ trong một đêm."
+   },
+   "sprite": "assets/pets/pet_dv_frostbloom.webp"
+  },
+  {
+   "id": "pet_dv_sakuranne",
+   "family": "fam_dv_sakuranne",
+   "stage": 1,
+   "name": {
+    "vi": "Thỏ Anh Đào",
+    "en": "Sakuranne"
+   },
+   "element": "moc",
+   "sourceElement": "nature",
+   "specialty": "toan_nang",
+   "base": {
+    "hp": 947,
+    "atk": 146,
+    "def": 83,
+    "spd": 88,
+    "critBp": 800
+   },
+   "active": "dv_sakuranne_u@nature",
+   "passive": "p_dv_sakuranne",
+   "evolvesTo": null,
+   "divine": true,
+   "lore": {
+    "en": "Sakuranne's sneeze scatters a storm of spring petals.",
+    "vi": "Một cái hắt hơi của Sakuranne làm bung ra cơn bão cánh hoa mùa xuân."
+   },
+   "sprite": "assets/pets/pet_dv_sakuranne.webp"
+  },
+  {
+   "id": "pet_dv_galekite",
+   "family": "fam_dv_galekite",
+   "stage": 1,
+   "name": {
+    "vi": "Diều Gió Hạ",
+    "en": "Galekite"
+   },
+   "element": "am",
+   "sourceElement": "wind",
+   "specialty": "toc_do",
+   "base": {
+    "hp": 924,
+    "atk": 152,
+    "def": 76,
+    "spd": 104,
+    "critBp": 1100
+   },
+   "active": "dv_galekite_u@wind",
+   "passive": null,
+   "evolvesTo": null,
+   "divine": true,
+   "lore": {
+    "en": "Galekite rides the summer breeze higher than any kite.",
+    "vi": "Galekite cưỡi gió hè bay cao hơn mọi cánh diều."
+   },
+   "sprite": "assets/pets/pet_dv_galekite.webp"
+  },
+  {
+   "id": "pet_dv_harvestmoon",
+   "family": "fam_dv_harvestmoon",
+   "stage": 1,
+   "name": {
+    "vi": "Cú Trăng Thu",
+    "en": "Harvestmoon"
+   },
+   "element": "am",
+   "sourceElement": "dark",
+   "specialty": "khong_che",
+   "base": {
+    "hp": 961,
+    "atk": 129,
+    "def": 91,
+    "spd": 92,
+    "critBp": 800
+   },
+   "active": "dv_harvestmoon_u@dark",
+   "passive": null,
+   "evolvesTo": null,
+   "divine": true,
+   "lore": {
+    "en": "Harvestmoon keeps watch over the fields on the longest autumn night.",
+    "vi": "Harvestmoon canh giữ cánh đồng trong đêm thu dài nhất."
+   },
+   "sprite": "assets/pets/pet_dv_harvestmoon.webp"
+  },
+  {
+   "id": "pet_dv_nebulon",
+   "family": "fam_dv_nebulon",
+   "stage": 1,
+   "name": {
+    "vi": "Long Tinh Vân",
+    "en": "Nebulon"
+   },
+   "element": "am",
+   "sourceElement": "dark",
+   "specialty": "tan_cong",
+   "base": {
+    "hp": 853,
+    "atk": 140,
+    "def": 72,
+    "spd": 96,
+    "critBp": 1200
+   },
+   "active": "dv_nebulon_u@dark",
+   "passive": "p_dv_nebulon",
+   "evolvesTo": null,
+   "divine": true,
+   "lore": {
+    "en": "Nebulon was hatched from a falling star and still hums with its light.",
+    "vi": "Nebulon nở ra từ một ngôi sao băng và vẫn ngân vang ánh sáng của nó."
+   },
+   "sprite": "assets/pets/pet_dv_nebulon.webp"
+  },
+  {
+   "id": "pet_dv_astravel",
+   "family": "fam_dv_astravel",
+   "stage": 1,
+   "name": {
+    "vi": "Kỳ Lân Sao Băng",
+    "en": "Astravel"
+   },
+   "element": "quang",
+   "sourceElement": "light",
+   "specialty": "ho_tro",
+   "base": {
+    "hp": 973,
+    "atk": 111,
+    "def": 93,
+    "spd": 86,
+    "critBp": 600
+   },
+   "active": "dv_astravel_u@light",
+   "passive": "p_dv_astravel",
+   "evolvesTo": null,
+   "divine": true,
+   "lore": {
+    "en": "Make a wish when Astravel gallops across the night sky.",
+    "vi": "Hãy ước khi Astravel phi nước đại qua bầu trời đêm."
+   },
+   "sprite": "assets/pets/pet_dv_astravel.webp"
+  },
+  {
+   "id": "pet_dv_quasark",
+   "family": "fam_dv_quasark",
+   "stage": 1,
+   "name": {
+    "vi": "Cá Voi Ngân Hà",
+    "en": "Quasark"
+   },
+   "element": "thuy",
+   "sourceElement": "water",
+   "specialty": "phong_thu",
+   "base": {
+    "hp": 1079,
+    "atk": 94,
+    "def": 109,
+    "spd": 66,
+    "critBp": 500
+   },
+   "active": "dv_quasark_u@water",
+   "passive": "p_dv_quasark",
+   "evolvesTo": null,
+   "divine": true,
+   "lore": {
+    "en": "Quasark swims between the stars, carrying lost comets home.",
+    "vi": "Quasark bơi giữa các vì sao, mang những sao chổi lạc lối trở về."
+   },
+   "sprite": "assets/pets/pet_dv_quasark.webp"
+  },
+  {
+   "id": "pet_dv_solflare",
+   "family": "fam_dv_solflare",
+   "stage": 1,
+   "name": {
+    "vi": "Hỏa Tinh Solflare",
+    "en": "Solflare"
+   },
+   "element": "hoa",
+   "sourceElement": "fire",
+   "specialty": "toan_nang",
+   "base": {
+    "hp": 862,
+    "atk": 136,
+    "def": 76,
+    "spd": 90,
+    "critBp": 900
+   },
+   "active": "dv_solflare_u@fire",
+   "passive": "p_dv_solflare",
+   "evolvesTo": null,
+   "divine": true,
+   "lore": {
+    "en": "Solflare is a fragment of a distant sun that decided to be a pet.",
+    "vi": "Solflare là mảnh vỡ của một mặt trời xa xôi quyết định trở thành thú cưng."
+   },
+   "sprite": "assets/pets/pet_dv_solflare.webp"
+  },
+  {
+   "id": "pet_dv_orbiwisp",
+   "family": "fam_dv_orbiwisp",
+   "stage": 1,
+   "name": {
+    "vi": "Linh Thể Quỹ Đạo",
+    "en": "Orbiwisp"
+   },
+   "element": "loi",
+   "sourceElement": "lightning",
+   "specialty": "khong_che",
+   "base": {
+    "hp": 880,
+    "atk": 121,
+    "def": 82,
+    "spd": 100,
+    "critBp": 900
+   },
+   "active": "dv_orbiwisp_u@lightning",
+   "passive": null,
+   "evolvesTo": null,
+   "divine": true,
+   "lore": {
+    "en": "Orbiwisp's rings hum faster the closer a storm comes.",
+    "vi": "Vòng quỹ đạo của Orbiwisp ngân càng nhanh khi giông bão đến gần."
+   },
+   "sprite": "assets/pets/pet_dv_orbiwisp.webp"
+  }
+ ]
+}

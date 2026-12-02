@@ -1,0 +1,5718 @@
+{
+ "version": "skills-1",
+ "skills": {
+  "ember_pounce@fire": {
+   "id": "ember_pounce@fire",
+   "name": {
+    "en": "Ember Pounce",
+    "vi": "Vồ Than Hồng"
+   },
+   "kind": "skill",
+   "cost": 20,
+   "cooldown": 0,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 150
+    },
+    {
+     "op": "status",
+     "status": "burn",
+     "chance": 30,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "lynx_flare_rush@fire": {
+   "id": "lynx_flare_rush@fire",
+   "name": {
+    "en": "Lynx Flare Rush",
+    "vi": "Lao Lửa Linh Miêu"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 136
+    }
+   ]
+  },
+  "sunfall_blaze@fire": {
+   "id": "sunfall_blaze@fire",
+   "name": {
+    "en": "Sunfall Blaze",
+    "vi": "Mặt Trời Rực Cháy"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 140
+    },
+    {
+     "op": "status",
+     "status": "burn",
+     "chance": 40,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "bubble_guard@water": {
+   "id": "bubble_guard@water",
+   "name": {
+    "en": "Bubble Guard",
+    "vi": "Khiên Bong Bóng"
+   },
+   "kind": "skill",
+   "cost": 20,
+   "cooldown": 0,
+   "priority": 1,
+   "target": "self",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "shield",
+     "power": 160,
+     "scale": "def"
+    }
+   ]
+  },
+  "tidal_taunt@water": {
+   "id": "tidal_taunt@water",
+   "name": {
+    "en": "Tidal Taunt",
+    "vi": "Thủy Triều Khiêu Chiến"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 1,
+   "target": "self",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "status",
+     "status": "taunt",
+     "chance": 100,
+     "turns": 2,
+     "on": "self"
+    },
+    {
+     "op": "status",
+     "status": "counter",
+     "chance": 100,
+     "turns": 2,
+     "on": "self"
+    },
+    {
+     "op": "shield",
+     "power": 220,
+     "scale": "def"
+    }
+   ]
+  },
+  "crown_of_tides@water": {
+   "id": "crown_of_tides@water",
+   "name": {
+    "en": "Crown of Tides",
+    "vi": "Vương Miện Thủy Triều"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 100
+    },
+    {
+     "op": "shield",
+     "power": 80,
+     "scale": "def"
+    }
+   ]
+  },
+  "static_nibble@lightning": {
+   "id": "static_nibble@lightning",
+   "name": {
+    "en": "Static Nibble",
+    "vi": "Cắn Tĩnh Điện"
+   },
+   "kind": "skill",
+   "cost": 20,
+   "cooldown": 0,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 120
+    },
+    {
+     "op": "status",
+     "status": "stun",
+     "chance": 25,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "storm_acorn@lightning": {
+   "id": "storm_acorn@lightning",
+   "name": {
+    "en": "Storm Acorn",
+    "vi": "Hạt Dẻ Bão Tố"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 220
+    },
+    {
+     "op": "status",
+     "status": "stun",
+     "chance": 60,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "halo_sanctuary@light": {
+   "id": "halo_sanctuary@light",
+   "name": {
+    "en": "Halo Sanctuary",
+    "vi": "Thánh Địa Hào Quang"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "ally_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 100
+    },
+    {
+     "op": "status",
+     "status": "regen",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    },
+    {
+     "op": "cleanse"
+    }
+   ]
+  },
+  "eclipse_veil@dark": {
+   "id": "eclipse_veil@dark",
+   "name": {
+    "en": "Eclipse Veil",
+    "vi": "Màn Che Nhật Thực"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 150
+    },
+    {
+     "op": "status",
+     "status": "silence",
+     "chance": 50,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "teapip_skill@fire": {
+   "id": "teapip_skill@fire",
+   "name": {
+    "en": "Teapip Nova",
+    "vi": "Tân Tinh Teapip"
+   },
+   "kind": "skill",
+   "cost": 30,
+   "cooldown": 1,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 75
+    },
+    {
+     "op": "status",
+     "status": "burn",
+     "chance": 35,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "kettlewyrm_ultimate@fire": {
+   "id": "kettlewyrm_ultimate@fire",
+   "name": {
+    "en": "Kettlewyrm Ultimate: Spell",
+    "vi": "Tuyệt Kỹ Phép Kettlewyrm"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 155
+    },
+    {
+     "op": "status",
+     "status": "burn",
+     "chance": 50,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "samovaragon_ultimate@fire": {
+   "id": "samovaragon_ultimate@fire",
+   "name": {
+    "en": "Samovaragon Ultimate: Burst",
+    "vi": "Tuyệt Kỹ Bùng Nổ Samovaragon"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 170
+    },
+    {
+     "op": "status",
+     "status": "burn",
+     "chance": 60,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "wickling_skill@fire": {
+   "id": "wickling_skill@fire",
+   "name": {
+    "en": "Wickling Hymn",
+    "vi": "Thánh Ca Wickling"
+   },
+   "kind": "skill",
+   "cost": 30,
+   "cooldown": 1,
+   "priority": 0,
+   "target": "ally_lowest",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 150
+    }
+   ]
+  },
+  "waxsala_ultimate@fire": {
+   "id": "waxsala_ultimate@fire",
+   "name": {
+    "en": "Waxsala Ultimate: Grace",
+    "vi": "Tuyệt Kỹ Ân Điển Waxsala"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "ally_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 115
+    },
+    {
+     "op": "status",
+     "status": "regen",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    },
+    {
+     "op": "cleanse"
+    }
+   ]
+  },
+  "chandelord_ultimate@fire": {
+   "id": "chandelord_ultimate@fire",
+   "name": {
+    "en": "Chandelord Ultimate: Blessing",
+    "vi": "Tuyệt Kỹ Phúc Lành Chandelord"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "ally_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 130
+    },
+    {
+     "op": "status",
+     "status": "regen",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    },
+    {
+     "op": "cleanse"
+    }
+   ]
+  },
+  "chilipop_skill@fire": {
+   "id": "chilipop_skill@fire",
+   "name": {
+    "en": "Chilipop Slash",
+    "vi": "Chém Chilipop"
+   },
+   "kind": "skill",
+   "cost": 20,
+   "cooldown": 0,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 89
+    },
+    {
+     "op": "status",
+     "status": "burn",
+     "chance": 30,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "pepperquill_ultimate@fire": {
+   "id": "pepperquill_ultimate@fire",
+   "name": {
+    "en": "Pepperquill Ultimate: Rush",
+    "vi": "Tuyệt Kỹ Lao Tới Pepperquill"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 285
+    },
+    {
+     "op": "status",
+     "status": "burn",
+     "chance": 50,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "habanerox_ultimate@fire": {
+   "id": "habanerox_ultimate@fire",
+   "name": {
+    "en": "Habanerox Ultimate: Fang",
+    "vi": "Tuyệt Kỹ Nanh Habanerox"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 300
+    },
+    {
+     "op": "status",
+     "status": "burn",
+     "chance": 60,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "magmite_skill@fire": {
+   "id": "magmite_skill@fire",
+   "name": {
+    "en": "Magmite Guard",
+    "vi": "Hộ Thể Magmite"
+   },
+   "kind": "skill",
+   "cost": 20,
+   "cooldown": 0,
+   "priority": 1,
+   "target": "self",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "shield",
+     "power": 150,
+     "scale": "def"
+    },
+    {
+     "op": "status",
+     "status": "haste",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    }
+   ]
+  },
+  "cratortle_ultimate@fire": {
+   "id": "cratortle_ultimate@fire",
+   "name": {
+    "en": "Cratortle Ultimate: Ward",
+    "vi": "Tuyệt Kỹ Phòng Ngự Cratortle"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 1,
+   "target": "self",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "status",
+     "status": "taunt",
+     "chance": 100,
+     "turns": 2,
+     "on": "self"
+    },
+    {
+     "op": "status",
+     "status": "counter",
+     "chance": 100,
+     "turns": 2,
+     "on": "self"
+    },
+    {
+     "op": "shield",
+     "power": 220,
+     "scale": "def"
+    },
+    {
+     "op": "status",
+     "status": "haste",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    }
+   ]
+  },
+  "calderon_ultimate@fire": {
+   "id": "calderon_ultimate@fire",
+   "name": {
+    "en": "Calderon Ultimate: Bulwark",
+    "vi": "Tuyệt Kỹ Thành Lũy Calderon"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 1,
+   "target": "self",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "status",
+     "status": "taunt",
+     "chance": 100,
+     "turns": 2,
+     "on": "self"
+    },
+    {
+     "op": "status",
+     "status": "counter",
+     "chance": 100,
+     "turns": 2,
+     "on": "self"
+    },
+    {
+     "op": "shield",
+     "power": 240,
+     "scale": "def"
+    },
+    {
+     "op": "status",
+     "status": "haste",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    }
+   ]
+  },
+  "flickfinch_skill@fire": {
+   "id": "flickfinch_skill@fire",
+   "name": {
+    "en": "Flickfinch Slash",
+    "vi": "Chém Flickfinch"
+   },
+   "kind": "skill",
+   "cost": 20,
+   "cooldown": 0,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 93
+    },
+    {
+     "op": "status",
+     "status": "burn",
+     "chance": 30,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "pyrewing_ultimate@fire": {
+   "id": "pyrewing_ultimate@fire",
+   "name": {
+    "en": "Pyrewing Ultimate: Rush",
+    "vi": "Tuyệt Kỹ Lao Tới Pyrewing"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 290
+    },
+    {
+     "op": "status",
+     "status": "burn",
+     "chance": 50,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "solarquill_ultimate@fire": {
+   "id": "solarquill_ultimate@fire",
+   "name": {
+    "en": "Solarquill Ultimate: Fang",
+    "vi": "Tuyệt Kỹ Nanh Solarquill"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 305
+    },
+    {
+     "op": "status",
+     "status": "burn",
+     "chance": 60,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "coalcub_skill@fire": {
+   "id": "coalcub_skill@fire",
+   "name": {
+    "en": "Coalcub Aegis",
+    "vi": "Khiên Thần Coalcub"
+   },
+   "kind": "skill",
+   "cost": 20,
+   "cooldown": 0,
+   "priority": 1,
+   "target": "ally_all",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "shield",
+     "power": 65,
+     "scale": "def"
+    },
+    {
+     "op": "status",
+     "status": "haste",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    }
+   ]
+  },
+  "hearthursa_ultimate@fire": {
+   "id": "hearthursa_ultimate@fire",
+   "name": {
+    "en": "Hearthursa Ultimate: Bulwark",
+    "vi": "Tuyệt Kỹ Thành Lũy Hearthursa"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 1,
+   "target": "enemy_all",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 110
+    },
+    {
+     "op": "shield",
+     "power": 85,
+     "scale": "def"
+    },
+    {
+     "op": "status",
+     "status": "haste",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    }
+   ]
+  },
+  "kilnbear_ultimate@fire": {
+   "id": "kilnbear_ultimate@fire",
+   "name": {
+    "en": "Kilnbear Ultimate: Guard",
+    "vi": "Tuyệt Kỹ Hộ Thể Kilnbear"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 1,
+   "target": "enemy_all",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 125
+    },
+    {
+     "op": "shield",
+     "power": 95,
+     "scale": "def"
+    },
+    {
+     "op": "status",
+     "status": "haste",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    }
+   ]
+  },
+  "blazelamb_skill@fire": {
+   "id": "blazelamb_skill@fire",
+   "name": {
+    "en": "Blazelamb Hex",
+    "vi": "Ếm Blazelamb"
+   },
+   "kind": "skill",
+   "cost": 20,
+   "cooldown": 0,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 115
+    },
+    {
+     "op": "status",
+     "status": "stun",
+     "chance": 30,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "forgeram_ultimate@fire": {
+   "id": "forgeram_ultimate@fire",
+   "name": {
+    "en": "Forgeram Ultimate: Lock",
+    "vi": "Tuyệt Kỹ Khóa Forgeram"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 215
+    },
+    {
+     "op": "status",
+     "status": "stun",
+     "chance": 65,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "toastbun_skill@fire": {
+   "id": "toastbun_skill@fire",
+   "name": {
+    "en": "Toastbun Hymn",
+    "vi": "Thánh Ca Toastbun"
+   },
+   "kind": "skill",
+   "cost": 30,
+   "cooldown": 1,
+   "priority": 0,
+   "target": "ally_lowest",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 155
+    }
+   ]
+  },
+  "bakeburrow_ultimate@fire": {
+   "id": "bakeburrow_ultimate@fire",
+   "name": {
+    "en": "Bakeburrow Ultimate: Grace",
+    "vi": "Tuyệt Kỹ Ân Điển Bakeburrow"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "ally_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 120
+    },
+    {
+     "op": "status",
+     "status": "regen",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    },
+    {
+     "op": "cleanse"
+    }
+   ]
+  },
+  "furnacrab_ultimate@fire": {
+   "id": "furnacrab_ultimate@fire",
+   "name": {
+    "en": "Furnacrab Ultimate: Aegis",
+    "vi": "Tuyệt Kỹ Khiên Thần Furnacrab"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 1,
+   "target": "self",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "status",
+     "status": "taunt",
+     "chance": 100,
+     "turns": 2,
+     "on": "self"
+    },
+    {
+     "op": "status",
+     "status": "counter",
+     "chance": 100,
+     "turns": 2,
+     "on": "self"
+    },
+    {
+     "op": "shield",
+     "power": 230,
+     "scale": "def"
+    },
+    {
+     "op": "status",
+     "status": "haste",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    }
+   ]
+  },
+  "jellume_skill@water": {
+   "id": "jellume_skill@water",
+   "name": {
+    "en": "Jellume Blessing",
+    "vi": "Phúc Lành Jellume"
+   },
+   "kind": "skill",
+   "cost": 30,
+   "cooldown": 1,
+   "priority": 0,
+   "target": "ally_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 65
+    },
+    {
+     "op": "status",
+     "status": "regen",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    },
+    {
+     "op": "shield",
+     "power": 55,
+     "scale": "atk"
+    }
+   ]
+  },
+  "medulamp_ultimate@water": {
+   "id": "medulamp_ultimate@water",
+   "name": {
+    "en": "Medulamp Ultimate: Mend",
+    "vi": "Tuyệt Kỹ Hồi Phục Medulamp"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "ally_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 100
+    },
+    {
+     "op": "status",
+     "status": "regen",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    },
+    {
+     "op": "energy",
+     "amount": 20
+    }
+   ]
+  },
+  "abyssalume_ultimate@water": {
+   "id": "abyssalume_ultimate@water",
+   "name": {
+    "en": "Abyssalume Ultimate: Grace",
+    "vi": "Tuyệt Kỹ Ân Điển Abyssalume"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "ally_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 115
+    },
+    {
+     "op": "status",
+     "status": "regen",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    },
+    {
+     "op": "energy",
+     "amount": 20
+    }
+   ]
+  },
+  "pupsplash_skill@water": {
+   "id": "pupsplash_skill@water",
+   "name": {
+    "en": "Pupsplash Guard",
+    "vi": "Hộ Thể Pupsplash"
+   },
+   "kind": "skill",
+   "cost": 20,
+   "cooldown": 0,
+   "priority": 1,
+   "target": "self",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "shield",
+     "power": 155,
+     "scale": "def"
+    }
+   ]
+  },
+  "floeseal_ultimate@water": {
+   "id": "floeseal_ultimate@water",
+   "name": {
+    "en": "Floeseal Ultimate: Ward",
+    "vi": "Tuyệt Kỹ Phòng Ngự Floeseal"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 1,
+   "target": "self",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "status",
+     "status": "taunt",
+     "chance": 100,
+     "turns": 2,
+     "on": "self"
+    },
+    {
+     "op": "status",
+     "status": "counter",
+     "chance": 100,
+     "turns": 2,
+     "on": "self"
+    },
+    {
+     "op": "shield",
+     "power": 220,
+     "scale": "def"
+    }
+   ]
+  },
+  "glaciarch_ultimate@water": {
+   "id": "glaciarch_ultimate@water",
+   "name": {
+    "en": "Glaciarch Ultimate: Bulwark",
+    "vi": "Tuyệt Kỹ Thành Lũy Glaciarch"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 1,
+   "target": "self",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "status",
+     "status": "taunt",
+     "chance": 100,
+     "turns": 2,
+     "on": "self"
+    },
+    {
+     "op": "status",
+     "status": "counter",
+     "chance": 100,
+     "turns": 2,
+     "on": "self"
+    },
+    {
+     "op": "shield",
+     "power": 240,
+     "scale": "def"
+    }
+   ]
+  },
+  "seacolt_skill@water": {
+   "id": "seacolt_skill@water",
+   "name": {
+    "en": "Seacolt Slash",
+    "vi": "Chém Seacolt"
+   },
+   "kind": "skill",
+   "cost": 20,
+   "cooldown": 0,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 89
+    },
+    {
+     "op": "status",
+     "status": "weaken",
+     "chance": 30,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "wavestallion_ultimate@water": {
+   "id": "wavestallion_ultimate@water",
+   "name": {
+    "en": "Wavestallion Ultimate: Rush",
+    "vi": "Tuyệt Kỹ Lao Tới Wavestallion"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 285
+    },
+    {
+     "op": "status",
+     "status": "weaken",
+     "chance": 50,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "tsunamare_ultimate@water": {
+   "id": "tsunamare_ultimate@water",
+   "name": {
+    "en": "Tsunamare Ultimate: Fang",
+    "vi": "Tuyệt Kỹ Nanh Tsunamare"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 300
+    },
+    {
+     "op": "status",
+     "status": "weaken",
+     "chance": 60,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "shellotter_skill@water": {
+   "id": "shellotter_skill@water",
+   "name": {
+    "en": "Shellotter Lock",
+    "vi": "Khóa Shellotter"
+   },
+   "kind": "skill",
+   "cost": 20,
+   "cooldown": 0,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 110
+    },
+    {
+     "op": "status",
+     "status": "weaken",
+     "chance": 45,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "riverine_ultimate@water": {
+   "id": "riverine_ultimate@water",
+   "name": {
+    "en": "Riverine Ultimate: Hex",
+    "vi": "Tuyệt Kỹ Ếm Riverine"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 131
+    },
+    {
+     "op": "status",
+     "status": "weaken",
+     "chance": 60,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "torrentter_ultimate@water": {
+   "id": "torrentter_ultimate@water",
+   "name": {
+    "en": "Torrentter Ultimate: Jolt",
+    "vi": "Tuyệt Kỹ Chấn Torrentter"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 144
+    },
+    {
+     "op": "status",
+     "status": "weaken",
+     "chance": 70,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "puddleap_skill@water": {
+   "id": "puddleap_skill@water",
+   "name": {
+    "en": "Puddleap Nova",
+    "vi": "Tân Tinh Puddleap"
+   },
+   "kind": "skill",
+   "cost": 30,
+   "cooldown": 1,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 75
+    },
+    {
+     "op": "status",
+     "status": "weaken",
+     "chance": 35,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "raincroak_ultimate@water": {
+   "id": "raincroak_ultimate@water",
+   "name": {
+    "en": "Raincroak Ultimate: Spell",
+    "vi": "Tuyệt Kỹ Phép Raincroak"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 155
+    },
+    {
+     "op": "status",
+     "status": "weaken",
+     "chance": 50,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "stormtoad_ultimate@water": {
+   "id": "stormtoad_ultimate@water",
+   "name": {
+    "en": "Stormtoad Ultimate: Burst",
+    "vi": "Tuyệt Kỹ Bùng Nổ Stormtoad"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 170
+    },
+    {
+     "op": "status",
+     "status": "weaken",
+     "chance": 60,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "inklet_skill@water": {
+   "id": "inklet_skill@water",
+   "name": {
+    "en": "Inklet Nova",
+    "vi": "Tân Tinh Inklet"
+   },
+   "kind": "skill",
+   "cost": 30,
+   "cooldown": 1,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 80
+    },
+    {
+     "op": "status",
+     "status": "weaken",
+     "chance": 35,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "scribopus_ultimate@water": {
+   "id": "scribopus_ultimate@water",
+   "name": {
+    "en": "Scribopus Ultimate: Spell",
+    "vi": "Tuyệt Kỹ Phép Scribopus"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 160
+    },
+    {
+     "op": "status",
+     "status": "weaken",
+     "chance": 50,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "calligrapus_ultimate@water": {
+   "id": "calligrapus_ultimate@water",
+   "name": {
+    "en": "Calligrapus Ultimate: Burst",
+    "vi": "Tuyệt Kỹ Bùng Nổ Calligrapus"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 175
+    },
+    {
+     "op": "status",
+     "status": "weaken",
+     "chance": 60,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "raylet_skill@water": {
+   "id": "raylet_skill@water",
+   "name": {
+    "en": "Raylet Lock",
+    "vi": "Khóa Raylet"
+   },
+   "kind": "skill",
+   "cost": 20,
+   "cooldown": 0,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 115
+    },
+    {
+     "op": "status",
+     "status": "weaken",
+     "chance": 45,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "mantaroyal_ultimate@water": {
+   "id": "mantaroyal_ultimate@water",
+   "name": {
+    "en": "Mantaroyal Ultimate: Hex",
+    "vi": "Tuyệt Kỹ Ếm Mantaroyal"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 136
+    },
+    {
+     "op": "status",
+     "status": "weaken",
+     "chance": 60,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "clamby_skill@water": {
+   "id": "clamby_skill@water",
+   "name": {
+    "en": "Clamby Bulwark",
+    "vi": "Thành Lũy Clamby"
+   },
+   "kind": "skill",
+   "cost": 20,
+   "cooldown": 0,
+   "priority": 1,
+   "target": "ally_lowest",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "shield",
+     "power": 125,
+     "scale": "def"
+    }
+   ]
+  },
+  "pearlord_ultimate@water": {
+   "id": "pearlord_ultimate@water",
+   "name": {
+    "en": "Pearlord Ultimate: Aegis",
+    "vi": "Tuyệt Kỹ Khiên Thần Pearlord"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 1,
+   "target": "self",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "shield",
+     "power": 295,
+     "scale": "def"
+    },
+    {
+     "op": "heal",
+     "power": 110
+    }
+   ]
+  },
+  "moonwhale_ultimate@water": {
+   "id": "moonwhale_ultimate@water",
+   "name": {
+    "en": "Moonwhale Ultimate: Torrent",
+    "vi": "Tuyệt Kỹ Cuồng Lưu Moonwhale"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 162
+    },
+    {
+     "op": "status",
+     "status": "weaken",
+     "chance": 55,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "sporelet_skill@nature": {
+   "id": "sporelet_skill@nature",
+   "name": {
+    "en": "Sporelet Grace",
+    "vi": "Ân Điển Sporelet"
+   },
+   "kind": "skill",
+   "cost": 30,
+   "cooldown": 1,
+   "priority": 0,
+   "target": "ally_lowest",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 140
+    },
+    {
+     "op": "status",
+     "status": "regen",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    },
+    {
+     "op": "cleanse"
+    }
+   ]
+  },
+  "mossbuck_ultimate@nature": {
+   "id": "mossbuck_ultimate@nature",
+   "name": {
+    "en": "Mossbuck Ultimate: Hymn",
+    "vi": "Tuyệt Kỹ Thánh Ca Mossbuck"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "ally_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 145
+    },
+    {
+     "op": "status",
+     "status": "regen",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    }
+   ]
+  },
+  "myceliord_ultimate@nature": {
+   "id": "myceliord_ultimate@nature",
+   "name": {
+    "en": "Myceliord Ultimate: Mend",
+    "vi": "Tuyệt Kỹ Hồi Phục Myceliord"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "ally_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 160
+    },
+    {
+     "op": "status",
+     "status": "regen",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    }
+   ]
+  },
+  "budbun_skill@nature": {
+   "id": "budbun_skill@nature",
+   "name": {
+    "en": "Budbun Slash",
+    "vi": "Chém Budbun"
+   },
+   "kind": "skill",
+   "cost": 20,
+   "cooldown": 0,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 89
+    },
+    {
+     "op": "status",
+     "status": "poison",
+     "chance": 30,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "bloomhare_ultimate@nature": {
+   "id": "bloomhare_ultimate@nature",
+   "name": {
+    "en": "Bloomhare Ultimate: Rush",
+    "vi": "Tuyệt Kỹ Lao Tới Bloomhare"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 285
+    },
+    {
+     "op": "status",
+     "status": "poison",
+     "chance": 50,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "verdantlop_ultimate@nature": {
+   "id": "verdantlop_ultimate@nature",
+   "name": {
+    "en": "Verdantlop Ultimate: Fang",
+    "vi": "Tuyệt Kỹ Nanh Verdantlop"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 300
+    },
+    {
+     "op": "status",
+     "status": "poison",
+     "chance": 60,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "pricklet_skill@nature": {
+   "id": "pricklet_skill@nature",
+   "name": {
+    "en": "Pricklet Guard",
+    "vi": "Hộ Thể Pricklet"
+   },
+   "kind": "skill",
+   "cost": 20,
+   "cooldown": 0,
+   "priority": 1,
+   "target": "self",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "shield",
+     "power": 165,
+     "scale": "def"
+    }
+   ]
+  },
+  "cactabby_ultimate@nature": {
+   "id": "cactabby_ultimate@nature",
+   "name": {
+    "en": "Cactabby Ultimate: Ward",
+    "vi": "Tuyệt Kỹ Phòng Ngự Cactabby"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 1,
+   "target": "self",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "status",
+     "status": "taunt",
+     "chance": 100,
+     "turns": 2,
+     "on": "self"
+    },
+    {
+     "op": "status",
+     "status": "counter",
+     "chance": 100,
+     "turns": 2,
+     "on": "self"
+    },
+    {
+     "op": "shield",
+     "power": 220,
+     "scale": "def"
+    }
+   ]
+  },
+  "saguaroar_ultimate@nature": {
+   "id": "saguaroar_ultimate@nature",
+   "name": {
+    "en": "Saguaroar Ultimate: Bulwark",
+    "vi": "Tuyệt Kỹ Thành Lũy Saguaroar"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 1,
+   "target": "self",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "status",
+     "status": "taunt",
+     "chance": 100,
+     "turns": 2,
+     "on": "self"
+    },
+    {
+     "op": "status",
+     "status": "counter",
+     "chance": 100,
+     "turns": 2,
+     "on": "self"
+    },
+    {
+     "op": "shield",
+     "power": 240,
+     "scale": "def"
+    }
+   ]
+  },
+  "ladyling_skill@nature": {
+   "id": "ladyling_skill@nature",
+   "name": {
+    "en": "Ladyling Snare",
+    "vi": "Trói Buộc Ladyling"
+   },
+   "kind": "skill",
+   "cost": 20,
+   "cooldown": 0,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 75
+    },
+    {
+     "op": "status",
+     "status": "poison",
+     "chance": 30,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "elytrix_ultimate@nature": {
+   "id": "elytrix_ultimate@nature",
+   "name": {
+    "en": "Elytrix Ultimate: Jolt",
+    "vi": "Tuyệt Kỹ Chấn Elytrix"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 140
+    },
+    {
+     "op": "status",
+     "status": "poison",
+     "chance": 60,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "scarabelle_ultimate@nature": {
+   "id": "scarabelle_ultimate@nature",
+   "name": {
+    "en": "Scarabelle Ultimate: Lock",
+    "vi": "Tuyệt Kỹ Khóa Scarabelle"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 155
+    },
+    {
+     "op": "status",
+     "status": "poison",
+     "chance": 70,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "matchub_skill@nature": {
+   "id": "matchub_skill@nature",
+   "name": {
+    "en": "Matchub Mend",
+    "vi": "Hồi Phục Matchub"
+   },
+   "kind": "skill",
+   "cost": 30,
+   "cooldown": 1,
+   "priority": 0,
+   "target": "ally_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 65
+    },
+    {
+     "op": "status",
+     "status": "regen",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    }
+   ]
+  },
+  "bambrew_ultimate@nature": {
+   "id": "bambrew_ultimate@nature",
+   "name": {
+    "en": "Bambrew Ultimate: Blessing",
+    "vi": "Tuyệt Kỹ Phúc Lành Bambrew"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "ally_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 100
+    },
+    {
+     "op": "status",
+     "status": "regen",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    },
+    {
+     "op": "shield",
+     "power": 75,
+     "scale": "atk"
+    }
+   ]
+  },
+  "pandaroma_ultimate@nature": {
+   "id": "pandaroma_ultimate@nature",
+   "name": {
+    "en": "Pandaroma Ultimate: Hymn",
+    "vi": "Tuyệt Kỹ Thánh Ca Pandaroma"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "ally_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 115
+    },
+    {
+     "op": "status",
+     "status": "regen",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    },
+    {
+     "op": "shield",
+     "power": 85,
+     "scale": "atk"
+    }
+   ]
+  },
+  "snailbloom_skill@nature": {
+   "id": "snailbloom_skill@nature",
+   "name": {
+    "en": "Snailbloom Guard",
+    "vi": "Hộ Thể Snailbloom"
+   },
+   "kind": "skill",
+   "cost": 20,
+   "cooldown": 0,
+   "priority": 1,
+   "target": "self",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "shield",
+     "power": 170,
+     "scale": "def"
+    }
+   ]
+  },
+  "gardenshell_ultimate@nature": {
+   "id": "gardenshell_ultimate@nature",
+   "name": {
+    "en": "Gardenshell Ultimate: Ward",
+    "vi": "Tuyệt Kỹ Phòng Ngự Gardenshell"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 1,
+   "target": "self",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "status",
+     "status": "taunt",
+     "chance": 100,
+     "turns": 2,
+     "on": "self"
+    },
+    {
+     "op": "status",
+     "status": "counter",
+     "chance": 100,
+     "turns": 2,
+     "on": "self"
+    },
+    {
+     "op": "shield",
+     "power": 220,
+     "scale": "def"
+    }
+   ]
+  },
+  "topiaroth_ultimate@nature": {
+   "id": "topiaroth_ultimate@nature",
+   "name": {
+    "en": "Topiaroth Ultimate: Bulwark",
+    "vi": "Tuyệt Kỹ Thành Lũy Topiaroth"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 1,
+   "target": "self",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "status",
+     "status": "taunt",
+     "chance": 100,
+     "turns": 2,
+     "on": "self"
+    },
+    {
+     "op": "status",
+     "status": "counter",
+     "chance": 100,
+     "turns": 2,
+     "on": "self"
+    },
+    {
+     "op": "shield",
+     "power": 240,
+     "scale": "def"
+    }
+   ]
+  },
+  "pollibee_skill@nature": {
+   "id": "pollibee_skill@nature",
+   "name": {
+    "en": "Pollibee Strike",
+    "vi": "Đòn Pollibee"
+   },
+   "kind": "skill",
+   "cost": 20,
+   "cooldown": 0,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 160
+    },
+    {
+     "op": "status",
+     "status": "poison",
+     "chance": 35,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "honeyquill_ultimate@nature": {
+   "id": "honeyquill_ultimate@nature",
+   "name": {
+    "en": "Honeyquill Ultimate: Fang",
+    "vi": "Tuyệt Kỹ Nanh Honeyquill"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 155
+    },
+    {
+     "op": "status",
+     "status": "poison",
+     "chance": 55,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "hivemonarch_ultimate@nature": {
+   "id": "hivemonarch_ultimate@nature",
+   "name": {
+    "en": "Hivemonarch Ultimate: Slash",
+    "vi": "Tuyệt Kỹ Chém Hivemonarch"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 170
+    },
+    {
+     "op": "status",
+     "status": "poison",
+     "chance": 65,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "lotusling_skill@nature": {
+   "id": "lotusling_skill@nature",
+   "name": {
+    "en": "Lotusling Torrent",
+    "vi": "Cuồng Lưu Lotusling"
+   },
+   "kind": "skill",
+   "cost": 30,
+   "cooldown": 1,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 85
+    },
+    {
+     "op": "status",
+     "status": "poison",
+     "chance": 35,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "lilykoi_ultimate@nature": {
+   "id": "lilykoi_ultimate@nature",
+   "name": {
+    "en": "Lilykoi Ultimate: Burst",
+    "vi": "Tuyệt Kỹ Bùng Nổ Lilykoi"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 150
+    },
+    {
+     "op": "status",
+     "status": "poison",
+     "chance": 55,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "tendrilly_skill@nature": {
+   "id": "tendrilly_skill@nature",
+   "name": {
+    "en": "Tendrilly Lock",
+    "vi": "Khóa Tendrilly"
+   },
+   "kind": "skill",
+   "cost": 20,
+   "cooldown": 0,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 110
+    },
+    {
+     "op": "status",
+     "status": "poison",
+     "chance": 45,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "ivyserpent_ultimate@nature": {
+   "id": "ivyserpent_ultimate@nature",
+   "name": {
+    "en": "Ivyserpent Ultimate: Hex",
+    "vi": "Tuyệt Kỹ Ếm Ivyserpent"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 131
+    },
+    {
+     "op": "status",
+     "status": "poison",
+     "chance": 60,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "elderbark_ultimate@nature": {
+   "id": "elderbark_ultimate@nature",
+   "name": {
+    "en": "Elderbark Ultimate: Guard",
+    "vi": "Tuyệt Kỹ Hộ Thể Elderbark"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 1,
+   "target": "self",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "shield",
+     "power": 305,
+     "scale": "def"
+    },
+    {
+     "op": "heal",
+     "power": 117
+    },
+    {
+     "op": "status",
+     "status": "regen",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    }
+   ]
+  },
+  "gemhog_skill@earth": {
+   "id": "gemhog_skill@earth",
+   "name": {
+    "en": "Gemhog Guard",
+    "vi": "Hộ Thể Gemhog"
+   },
+   "kind": "skill",
+   "cost": 20,
+   "cooldown": 0,
+   "priority": 1,
+   "target": "self",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "shield",
+     "power": 175,
+     "scale": "def"
+    }
+   ]
+  },
+  "quartzpine_ultimate@earth": {
+   "id": "quartzpine_ultimate@earth",
+   "name": {
+    "en": "Quartzpine Ultimate: Ward",
+    "vi": "Tuyệt Kỹ Phòng Ngự Quartzpine"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 1,
+   "target": "self",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "status",
+     "status": "taunt",
+     "chance": 100,
+     "turns": 2,
+     "on": "self"
+    },
+    {
+     "op": "status",
+     "status": "counter",
+     "chance": 100,
+     "turns": 2,
+     "on": "self"
+    },
+    {
+     "op": "shield",
+     "power": 220,
+     "scale": "def"
+    }
+   ]
+  },
+  "geodehog_ultimate@earth": {
+   "id": "geodehog_ultimate@earth",
+   "name": {
+    "en": "Geodehog Ultimate: Bulwark",
+    "vi": "Tuyệt Kỹ Thành Lũy Geodehog"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 1,
+   "target": "self",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "status",
+     "status": "taunt",
+     "chance": 100,
+     "turns": 2,
+     "on": "self"
+    },
+    {
+     "op": "status",
+     "status": "counter",
+     "chance": 100,
+     "turns": 2,
+     "on": "self"
+    },
+    {
+     "op": "shield",
+     "power": 240,
+     "scale": "def"
+    }
+   ]
+  },
+  "molepip_skill@earth": {
+   "id": "molepip_skill@earth",
+   "name": {
+    "en": "Molepip Jolt",
+    "vi": "Chấn Molepip"
+   },
+   "kind": "skill",
+   "cost": 20,
+   "cooldown": 0,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 76
+    },
+    {
+     "op": "status",
+     "status": "weaken",
+     "chance": 25,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "lanternmole_ultimate@earth": {
+   "id": "lanternmole_ultimate@earth",
+   "name": {
+    "en": "Lanternmole Ultimate: Snare",
+    "vi": "Tuyệt Kỹ Trói Buộc Lanternmole"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 120
+    },
+    {
+     "op": "status",
+     "status": "weaken",
+     "chance": 45,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "drillmajor_ultimate@earth": {
+   "id": "drillmajor_ultimate@earth",
+   "name": {
+    "en": "Drillmajor Ultimate: Hex",
+    "vi": "Tuyệt Kỹ Ếm Drillmajor"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 135
+    },
+    {
+     "op": "status",
+     "status": "weaken",
+     "chance": 55,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "pebblet_skill@earth": {
+   "id": "pebblet_skill@earth",
+   "name": {
+    "en": "Pebblet Strike",
+    "vi": "Đòn Pebblet"
+   },
+   "kind": "skill",
+   "cost": 20,
+   "cooldown": 0,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 160
+    },
+    {
+     "op": "status",
+     "status": "weaken",
+     "chance": 35,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "rockhound_ultimate@earth": {
+   "id": "rockhound_ultimate@earth",
+   "name": {
+    "en": "Rockhound Ultimate: Fang",
+    "vi": "Tuyệt Kỹ Nanh Rockhound"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 155
+    },
+    {
+     "op": "status",
+     "status": "weaken",
+     "chance": 55,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "cragmastiff_ultimate@earth": {
+   "id": "cragmastiff_ultimate@earth",
+   "name": {
+    "en": "Cragmastiff Ultimate: Slash",
+    "vi": "Tuyệt Kỹ Chém Cragmastiff"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 170
+    },
+    {
+     "op": "status",
+     "status": "weaken",
+     "chance": 65,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "rollpip_skill@earth": {
+   "id": "rollpip_skill@earth",
+   "name": {
+    "en": "Rollpip Bulwark",
+    "vi": "Thành Lũy Rollpip"
+   },
+   "kind": "skill",
+   "cost": 20,
+   "cooldown": 0,
+   "priority": 1,
+   "target": "ally_lowest",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "shield",
+     "power": 130,
+     "scale": "def"
+    }
+   ]
+  },
+  "armadune_ultimate@earth": {
+   "id": "armadune_ultimate@earth",
+   "name": {
+    "en": "Armadune Ultimate: Aegis",
+    "vi": "Tuyệt Kỹ Khiên Thần Armadune"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 1,
+   "target": "self",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "shield",
+     "power": 300,
+     "scale": "def"
+    },
+    {
+     "op": "heal",
+     "power": 110
+    }
+   ]
+  },
+  "fortadillo_ultimate@earth": {
+   "id": "fortadillo_ultimate@earth",
+   "name": {
+    "en": "Fortadillo Ultimate: Ward",
+    "vi": "Tuyệt Kỹ Phòng Ngự Fortadillo"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 1,
+   "target": "self",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "shield",
+     "power": 315,
+     "scale": "def"
+    },
+    {
+     "op": "heal",
+     "power": 125
+    }
+   ]
+  },
+  "sandmeer_skill@earth": {
+   "id": "sandmeer_skill@earth",
+   "name": {
+    "en": "Sandmeer Blessing",
+    "vi": "Phúc Lành Sandmeer"
+   },
+   "kind": "skill",
+   "cost": 30,
+   "cooldown": 1,
+   "priority": 0,
+   "target": "ally_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 70
+    },
+    {
+     "op": "status",
+     "status": "regen",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    },
+    {
+     "op": "shield",
+     "power": 55,
+     "scale": "atk"
+    }
+   ]
+  },
+  "dunewatch_ultimate@earth": {
+   "id": "dunewatch_ultimate@earth",
+   "name": {
+    "en": "Dunewatch Ultimate: Mend",
+    "vi": "Tuyệt Kỹ Hồi Phục Dunewatch"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "ally_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 105
+    },
+    {
+     "op": "status",
+     "status": "regen",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    },
+    {
+     "op": "energy",
+     "amount": 20
+    }
+   ]
+  },
+  "mirasentry_ultimate@earth": {
+   "id": "mirasentry_ultimate@earth",
+   "name": {
+    "en": "Mirasentry Ultimate: Grace",
+    "vi": "Tuyệt Kỹ Ân Điển Mirasentry"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "ally_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 120
+    },
+    {
+     "op": "status",
+     "status": "regen",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    },
+    {
+     "op": "energy",
+     "amount": 20
+    }
+   ]
+  },
+  "pebblehorn_skill@earth": {
+   "id": "pebblehorn_skill@earth",
+   "name": {
+    "en": "Pebblehorn Strike",
+    "vi": "Đòn Pebblehorn"
+   },
+   "kind": "skill",
+   "cost": 20,
+   "cooldown": 0,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 165
+    },
+    {
+     "op": "status",
+     "status": "weaken",
+     "chance": 35,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "rhinostone_ultimate@earth": {
+   "id": "rhinostone_ultimate@earth",
+   "name": {
+    "en": "Rhinostone Ultimate: Fang",
+    "vi": "Tuyệt Kỹ Nanh Rhinostone"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 160
+    },
+    {
+     "op": "status",
+     "status": "weaken",
+     "chance": 55,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "basaltusk_ultimate@earth": {
+   "id": "basaltusk_ultimate@earth",
+   "name": {
+    "en": "Basaltusk Ultimate: Slash",
+    "vi": "Tuyệt Kỹ Chém Basaltusk"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 175
+    },
+    {
+     "op": "status",
+     "status": "weaken",
+     "chance": 65,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "orelet_skill@earth": {
+   "id": "orelet_skill@earth",
+   "name": {
+    "en": "Orelet Ward",
+    "vi": "Phòng Ngự Orelet"
+   },
+   "kind": "skill",
+   "cost": 20,
+   "cooldown": 0,
+   "priority": 1,
+   "target": "self",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "shield",
+     "power": 140,
+     "scale": "def"
+    },
+    {
+     "op": "status",
+     "status": "taunt",
+     "chance": 100,
+     "turns": 1,
+     "on": "self"
+    },
+    {
+     "op": "status",
+     "status": "counter",
+     "chance": 100,
+     "turns": 1,
+     "on": "self"
+    }
+   ]
+  },
+  "ironboar_ultimate@earth": {
+   "id": "ironboar_ultimate@earth",
+   "name": {
+    "en": "Ironboar Ultimate: Guard",
+    "vi": "Tuyệt Kỹ Hộ Thể Ironboar"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 1,
+   "target": "ally_all",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "shield",
+     "power": 125,
+     "scale": "def"
+    },
+    {
+     "op": "cleanse"
+    }
+   ]
+  },
+  "mythrilboar_ultimate@earth": {
+   "id": "mythrilboar_ultimate@earth",
+   "name": {
+    "en": "Mythrilboar Ultimate: Aegis",
+    "vi": "Tuyệt Kỹ Khiên Thần Mythrilboar"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 1,
+   "target": "ally_all",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "shield",
+     "power": 140,
+     "scale": "def"
+    },
+    {
+     "op": "cleanse"
+    }
+   ]
+  },
+  "fossilet_skill@earth": {
+   "id": "fossilet_skill@earth",
+   "name": {
+    "en": "Fossilet Spell",
+    "vi": "Phép Fossilet"
+   },
+   "kind": "skill",
+   "cost": 30,
+   "cooldown": 1,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 170
+    },
+    {
+     "op": "status",
+     "status": "weaken",
+     "chance": 55,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "ambersaur_ultimate@earth": {
+   "id": "ambersaur_ultimate@earth",
+   "name": {
+    "en": "Ambersaur Ultimate: Nova",
+    "vi": "Tuyệt Kỹ Tân Tinh Ambersaur"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 305
+    },
+    {
+     "op": "status",
+     "status": "weaken",
+     "chance": 60,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "terrapot_skill@earth": {
+   "id": "terrapot_skill@earth",
+   "name": {
+    "en": "Terrapot Hymn",
+    "vi": "Thánh Ca Terrapot"
+   },
+   "kind": "skill",
+   "cost": 30,
+   "cooldown": 1,
+   "priority": 0,
+   "target": "ally_lowest",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 175
+    }
+   ]
+  },
+  "pithos_ultimate@earth": {
+   "id": "pithos_ultimate@earth",
+   "name": {
+    "en": "Pithos Ultimate: Grace",
+    "vi": "Tuyệt Kỹ Ân Điển Pithos"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "ally_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 125
+    },
+    {
+     "op": "status",
+     "status": "regen",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    },
+    {
+     "op": "cleanse"
+    }
+   ]
+  },
+  "peakwarden_ultimate@earth": {
+   "id": "peakwarden_ultimate@earth",
+   "name": {
+    "en": "Peakwarden Ultimate: Ward",
+    "vi": "Tuyệt Kỹ Phòng Ngự Peakwarden"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 1,
+   "target": "enemy_all",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 118
+    },
+    {
+     "op": "shield",
+     "power": 90,
+     "scale": "def"
+    }
+   ]
+  },
+  "plugsnap_skill@lightning": {
+   "id": "plugsnap_skill@lightning",
+   "name": {
+    "en": "Plugsnap Slash",
+    "vi": "Chém Plugsnap"
+   },
+   "kind": "skill",
+   "cost": 20,
+   "cooldown": 0,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 89
+    },
+    {
+     "op": "status",
+     "status": "stun",
+     "chance": 30,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "socketail_ultimate@lightning": {
+   "id": "socketail_ultimate@lightning",
+   "name": {
+    "en": "Socketail Ultimate: Rush",
+    "vi": "Tuyệt Kỹ Lao Tới Socketail"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 285
+    },
+    {
+     "op": "status",
+     "status": "stun",
+     "chance": 50,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "gridraptor_ultimate@lightning": {
+   "id": "gridraptor_ultimate@lightning",
+   "name": {
+    "en": "Gridraptor Ultimate: Fang",
+    "vi": "Tuyệt Kỹ Nanh Gridraptor"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 300
+    },
+    {
+     "op": "status",
+     "status": "stun",
+     "chance": 60,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "staticlamb_skill@lightning": {
+   "id": "staticlamb_skill@lightning",
+   "name": {
+    "en": "Staticlamb Lock",
+    "vi": "Khóa Staticlamb"
+   },
+   "kind": "skill",
+   "cost": 20,
+   "cooldown": 0,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 110
+    },
+    {
+     "op": "status",
+     "status": "stun",
+     "chance": 45,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "voltewe_ultimate@lightning": {
+   "id": "voltewe_ultimate@lightning",
+   "name": {
+    "en": "Voltewe Ultimate: Hex",
+    "vi": "Tuyệt Kỹ Ếm Voltewe"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 131
+    },
+    {
+     "op": "status",
+     "status": "stun",
+     "chance": 60,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "tempestram_ultimate@lightning": {
+   "id": "tempestram_ultimate@lightning",
+   "name": {
+    "en": "Tempestram Ultimate: Jolt",
+    "vi": "Tuyệt Kỹ Chấn Tempestram"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 144
+    },
+    {
+     "op": "status",
+     "status": "stun",
+     "chance": 70,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "coilbug_skill@lightning": {
+   "id": "coilbug_skill@lightning",
+   "name": {
+    "en": "Coilbug Burst",
+    "vi": "Bùng Nổ Coilbug"
+   },
+   "kind": "skill",
+   "cost": 30,
+   "cooldown": 1,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 85
+    },
+    {
+     "op": "status",
+     "status": "stun",
+     "chance": 65,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "teslaphid_ultimate@lightning": {
+   "id": "teslaphid_ultimate@lightning",
+   "name": {
+    "en": "Teslaphid Ultimate: Torrent",
+    "vi": "Tuyệt Kỹ Cuồng Lưu Teslaphid"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 178
+    },
+    {
+     "op": "status",
+     "status": "stun",
+     "chance": 65,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "arcbeetle_ultimate@lightning": {
+   "id": "arcbeetle_ultimate@lightning",
+   "name": {
+    "en": "Arcbeetle Ultimate: Spell",
+    "vi": "Tuyệt Kỹ Phép Arcbeetle"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 191
+    },
+    {
+     "op": "status",
+     "status": "stun",
+     "chance": 75,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "kitezap_skill@lightning": {
+   "id": "kitezap_skill@lightning",
+   "name": {
+    "en": "Kitezap Rush",
+    "vi": "Lao Tới Kitezap"
+   },
+   "kind": "skill",
+   "cost": 20,
+   "cooldown": 0,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 145
+    },
+    {
+     "op": "status",
+     "status": "stun",
+     "chance": 20,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "joltkite_ultimate@lightning": {
+   "id": "joltkite_ultimate@lightning",
+   "name": {
+    "en": "Joltkite Ultimate: Slash",
+    "vi": "Tuyệt Kỹ Chém Joltkite"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 140
+    },
+    {
+     "op": "status",
+     "status": "stun",
+     "chance": 40,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "stormkestrel_ultimate@lightning": {
+   "id": "stormkestrel_ultimate@lightning",
+   "name": {
+    "en": "Stormkestrel Ultimate: Strike",
+    "vi": "Tuyệt Kỹ Đòn Stormkestrel"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 153
+    },
+    {
+     "op": "status",
+     "status": "stun",
+     "chance": 50,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "boltcub_skill@lightning": {
+   "id": "boltcub_skill@lightning",
+   "name": {
+    "en": "Boltcub Slash",
+    "vi": "Chém Boltcub"
+   },
+   "kind": "skill",
+   "cost": 20,
+   "cooldown": 0,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 93
+    },
+    {
+     "op": "status",
+     "status": "stun",
+     "chance": 30,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "voltabby_ultimate@lightning": {
+   "id": "voltabby_ultimate@lightning",
+   "name": {
+    "en": "Voltabby Ultimate: Rush",
+    "vi": "Tuyệt Kỹ Lao Tới Voltabby"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 290
+    },
+    {
+     "op": "status",
+     "status": "stun",
+     "chance": 50,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "thundertora_ultimate@lightning": {
+   "id": "thundertora_ultimate@lightning",
+   "name": {
+    "en": "Thundertora Ultimate: Fang",
+    "vi": "Tuyệt Kỹ Nanh Thundertora"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 305
+    },
+    {
+     "op": "status",
+     "status": "stun",
+     "chance": 60,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "glowgecko_skill@lightning": {
+   "id": "glowgecko_skill@lightning",
+   "name": {
+    "en": "Glowgecko Lock",
+    "vi": "Khóa Glowgecko"
+   },
+   "kind": "skill",
+   "cost": 20,
+   "cooldown": 0,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 115
+    },
+    {
+     "op": "status",
+     "status": "stun",
+     "chance": 45,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "neonmonitor_ultimate@lightning": {
+   "id": "neonmonitor_ultimate@lightning",
+   "name": {
+    "en": "Neonmonitor Ultimate: Hex",
+    "vi": "Tuyệt Kỹ Ếm Neonmonitor"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 136
+    },
+    {
+     "op": "status",
+     "status": "stun",
+     "chance": 60,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "plasmadrake_ultimate@lightning": {
+   "id": "plasmadrake_ultimate@lightning",
+   "name": {
+    "en": "Plasmadrake Ultimate: Jolt",
+    "vi": "Tuyệt Kỹ Chấn Plasmadrake"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 148
+    },
+    {
+     "op": "status",
+     "status": "stun",
+     "chance": 70,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "zeelet_skill@lightning": {
+   "id": "zeelet_skill@lightning",
+   "name": {
+    "en": "Zeelet Torrent",
+    "vi": "Cuồng Lưu Zeelet"
+   },
+   "kind": "skill",
+   "cost": 30,
+   "cooldown": 1,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 85
+    },
+    {
+     "op": "status",
+     "status": "stun",
+     "chance": 35,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "lampreel_ultimate@lightning": {
+   "id": "lampreel_ultimate@lightning",
+   "name": {
+    "en": "Lampreel Ultimate: Burst",
+    "vi": "Tuyệt Kỹ Bùng Nổ Lampreel"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 150
+    },
+    {
+     "op": "status",
+     "status": "stun",
+     "chance": 55,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "antennut_skill@lightning": {
+   "id": "antennut_skill@lightning",
+   "name": {
+    "en": "Antennut Blessing",
+    "vi": "Phúc Lành Antennut"
+   },
+   "kind": "skill",
+   "cost": 30,
+   "cooldown": 1,
+   "priority": 0,
+   "target": "ally_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 75
+    },
+    {
+     "op": "status",
+     "status": "regen",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    },
+    {
+     "op": "shield",
+     "power": 55,
+     "scale": "atk"
+    },
+    {
+     "op": "status",
+     "status": "haste",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    }
+   ]
+  },
+  "signalcrab_ultimate@lightning": {
+   "id": "signalcrab_ultimate@lightning",
+   "name": {
+    "en": "Signalcrab Ultimate: Mend",
+    "vi": "Tuyệt Kỹ Hồi Phục Signalcrab"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "ally_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 110
+    },
+    {
+     "op": "status",
+     "status": "regen",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    },
+    {
+     "op": "energy",
+     "amount": 20
+    }
+   ]
+  },
+  "stormherald_ultimate@lightning": {
+   "id": "stormherald_ultimate@lightning",
+   "name": {
+    "en": "Stormherald Ultimate: Nova",
+    "vi": "Tuyệt Kỹ Tân Tinh Stormherald"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 184
+    },
+    {
+     "op": "status",
+     "status": "stun",
+     "chance": 70,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "puffwool_skill@wind": {
+   "id": "puffwool_skill@wind",
+   "name": {
+    "en": "Puffwool Hymn",
+    "vi": "Thánh Ca Puffwool"
+   },
+   "kind": "skill",
+   "cost": 30,
+   "cooldown": 1,
+   "priority": 0,
+   "target": "ally_lowest",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 190
+    }
+   ]
+  },
+  "cumulamb_ultimate@wind": {
+   "id": "cumulamb_ultimate@wind",
+   "name": {
+    "en": "Cumulamb Ultimate: Grace",
+    "vi": "Tuyệt Kỹ Ân Điển Cumulamb"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "ally_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 135
+    },
+    {
+     "op": "status",
+     "status": "regen",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    },
+    {
+     "op": "cleanse"
+    }
+   ]
+  },
+  "nimbaram_ultimate@wind": {
+   "id": "nimbaram_ultimate@wind",
+   "name": {
+    "en": "Nimbaram Ultimate: Blessing",
+    "vi": "Tuyệt Kỹ Phúc Lành Nimbaram"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "ally_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 140
+    },
+    {
+     "op": "status",
+     "status": "regen",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    },
+    {
+     "op": "cleanse"
+    }
+   ]
+  },
+  "foldlet_skill@wind": {
+   "id": "foldlet_skill@wind",
+   "name": {
+    "en": "Foldlet Burst",
+    "vi": "Bùng Nổ Foldlet"
+   },
+   "kind": "skill",
+   "cost": 30,
+   "cooldown": 1,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 90
+    },
+    {
+     "op": "status",
+     "status": "freeze",
+     "chance": 65,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "papercrane_ultimate@wind": {
+   "id": "papercrane_ultimate@wind",
+   "name": {
+    "en": "Papercrane Ultimate: Torrent",
+    "vi": "Tuyệt Kỹ Cuồng Lưu Papercrane"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 182
+    },
+    {
+     "op": "status",
+     "status": "freeze",
+     "chance": 65,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "origamonarch_ultimate@wind": {
+   "id": "origamonarch_ultimate@wind",
+   "name": {
+    "en": "Origamonarch Ultimate: Spell",
+    "vi": "Tuyệt Kỹ Phép Origamonarch"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 195
+    },
+    {
+     "op": "status",
+     "status": "freeze",
+     "chance": 75,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "dandefluff_skill@wind": {
+   "id": "dandefluff_skill@wind",
+   "name": {
+    "en": "Dandefluff Snare",
+    "vi": "Trói Buộc Dandefluff"
+   },
+   "kind": "skill",
+   "cost": 20,
+   "cooldown": 0,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 75
+    },
+    {
+     "op": "status",
+     "status": "freeze",
+     "chance": 30,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "seedsoar_ultimate@wind": {
+   "id": "seedsoar_ultimate@wind",
+   "name": {
+    "en": "Seedsoar Ultimate: Jolt",
+    "vi": "Tuyệt Kỹ Chấn Seedsoar"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 140
+    },
+    {
+     "op": "status",
+     "status": "freeze",
+     "chance": 60,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "zephyrion_ultimate@wind": {
+   "id": "zephyrion_ultimate@wind",
+   "name": {
+    "en": "Zephyrion Ultimate: Lock",
+    "vi": "Tuyệt Kỹ Khóa Zephyrion"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 155
+    },
+    {
+     "op": "status",
+     "status": "freeze",
+     "chance": 70,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "hummbit_skill@wind": {
+   "id": "hummbit_skill@wind",
+   "name": {
+    "en": "Hummbit Rush",
+    "vi": "Lao Tới Hummbit"
+   },
+   "kind": "skill",
+   "cost": 20,
+   "cooldown": 0,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 150
+    },
+    {
+     "op": "status",
+     "status": "freeze",
+     "chance": 20,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "whirlibird_ultimate@wind": {
+   "id": "whirlibird_ultimate@wind",
+   "name": {
+    "en": "Whirlibird Ultimate: Slash",
+    "vi": "Tuyệt Kỹ Chém Whirlibird"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 144
+    },
+    {
+     "op": "status",
+     "status": "freeze",
+     "chance": 40,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "cyclonectar_ultimate@wind": {
+   "id": "cyclonectar_ultimate@wind",
+   "name": {
+    "en": "Cyclonectar Ultimate: Strike",
+    "vi": "Tuyệt Kỹ Đòn Cyclonectar"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 157
+    },
+    {
+     "op": "status",
+     "status": "freeze",
+     "chance": 50,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "glidelet_skill@wind": {
+   "id": "glidelet_skill@wind",
+   "name": {
+    "en": "Glidelet Mend",
+    "vi": "Hồi Phục Glidelet"
+   },
+   "kind": "skill",
+   "cost": 30,
+   "cooldown": 1,
+   "priority": 0,
+   "target": "ally_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 70
+    },
+    {
+     "op": "status",
+     "status": "regen",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    }
+   ]
+  },
+  "skyglider_ultimate@wind": {
+   "id": "skyglider_ultimate@wind",
+   "name": {
+    "en": "Skyglider Ultimate: Blessing",
+    "vi": "Tuyệt Kỹ Phúc Lành Skyglider"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "ally_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 105
+    },
+    {
+     "op": "status",
+     "status": "regen",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    },
+    {
+     "op": "shield",
+     "power": 75,
+     "scale": "atk"
+    },
+    {
+     "op": "status",
+     "status": "haste",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    }
+   ]
+  },
+  "aerogale_ultimate@wind": {
+   "id": "aerogale_ultimate@wind",
+   "name": {
+    "en": "Aerogale Ultimate: Hymn",
+    "vi": "Tuyệt Kỹ Thánh Ca Aerogale"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "ally_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 120
+    },
+    {
+     "op": "status",
+     "status": "regen",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    },
+    {
+     "op": "shield",
+     "power": 85,
+     "scale": "atk"
+    },
+    {
+     "op": "status",
+     "status": "haste",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    }
+   ]
+  },
+  "swiftlet_skill@wind": {
+   "id": "swiftlet_skill@wind",
+   "name": {
+    "en": "Swiftlet Strike",
+    "vi": "Đòn Swiftlet"
+   },
+   "kind": "skill",
+   "cost": 20,
+   "cooldown": 0,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 160
+    },
+    {
+     "op": "status",
+     "status": "freeze",
+     "chance": 35,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "galeswallow_ultimate@wind": {
+   "id": "galeswallow_ultimate@wind",
+   "name": {
+    "en": "Galeswallow Ultimate: Fang",
+    "vi": "Tuyệt Kỹ Nanh Galeswallow"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 155
+    },
+    {
+     "op": "status",
+     "status": "freeze",
+     "chance": 55,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "tempestwing_ultimate@wind": {
+   "id": "tempestwing_ultimate@wind",
+   "name": {
+    "en": "Tempestwing Ultimate: Slash",
+    "vi": "Tuyệt Kỹ Chém Tempestwing"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 170
+    },
+    {
+     "op": "status",
+     "status": "freeze",
+     "chance": 65,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "tumblepuff_skill@wind": {
+   "id": "tumblepuff_skill@wind",
+   "name": {
+    "en": "Tumblepuff Hex",
+    "vi": "Ếm Tumblepuff"
+   },
+   "kind": "skill",
+   "cost": 20,
+   "cooldown": 0,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 120
+    },
+    {
+     "op": "status",
+     "status": "freeze",
+     "chance": 30,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "dustwhirl_ultimate@wind": {
+   "id": "dustwhirl_ultimate@wind",
+   "name": {
+    "en": "Dustwhirl Ultimate: Lock",
+    "vi": "Tuyệt Kỹ Khóa Dustwhirl"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 220
+    },
+    {
+     "op": "status",
+     "status": "freeze",
+     "chance": 65,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "chimelet_skill@wind": {
+   "id": "chimelet_skill@wind",
+   "name": {
+    "en": "Chimelet Blessing",
+    "vi": "Phúc Lành Chimelet"
+   },
+   "kind": "skill",
+   "cost": 30,
+   "cooldown": 1,
+   "priority": 0,
+   "target": "ally_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 80
+    },
+    {
+     "op": "status",
+     "status": "regen",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    },
+    {
+     "op": "shield",
+     "power": 55,
+     "scale": "atk"
+    },
+    {
+     "op": "status",
+     "status": "haste",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    }
+   ]
+  },
+  "windchimera_ultimate@wind": {
+   "id": "windchimera_ultimate@wind",
+   "name": {
+    "en": "Windchimera Ultimate: Mend",
+    "vi": "Tuyệt Kỹ Hồi Phục Windchimera"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "ally_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 125
+    },
+    {
+     "op": "status",
+     "status": "regen",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    },
+    {
+     "op": "energy",
+     "amount": 20
+    }
+   ]
+  },
+  "floatlet_skill@wind": {
+   "id": "floatlet_skill@wind",
+   "name": {
+    "en": "Floatlet Burst",
+    "vi": "Bùng Nổ Floatlet"
+   },
+   "kind": "skill",
+   "cost": 30,
+   "cooldown": 1,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 95
+    },
+    {
+     "op": "status",
+     "status": "freeze",
+     "chance": 65,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "skymedusa_ultimate@wind": {
+   "id": "skymedusa_ultimate@wind",
+   "name": {
+    "en": "Skymedusa Ultimate: Torrent",
+    "vi": "Tuyệt Kỹ Cuồng Lưu Skymedusa"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 187
+    },
+    {
+     "op": "status",
+     "status": "freeze",
+     "chance": 65,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "aeolion_ultimate@wind": {
+   "id": "aeolion_ultimate@wind",
+   "name": {
+    "en": "Aeolion Ultimate: Fang",
+    "vi": "Tuyệt Kỹ Nanh Aeolion"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 147
+    },
+    {
+     "op": "status",
+     "status": "freeze",
+     "chance": 45,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "twinkbun_skill@light": {
+   "id": "twinkbun_skill@light",
+   "name": {
+    "en": "Twinkbun Blessing",
+    "vi": "Phúc Lành Twinkbun"
+   },
+   "kind": "skill",
+   "cost": 30,
+   "cooldown": 1,
+   "priority": 0,
+   "target": "ally_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 85
+    },
+    {
+     "op": "status",
+     "status": "regen",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    },
+    {
+     "op": "shield",
+     "power": 55,
+     "scale": "atk"
+    }
+   ]
+  },
+  "starhare_ultimate@light": {
+   "id": "starhare_ultimate@light",
+   "name": {
+    "en": "Starhare Ultimate: Mend",
+    "vi": "Tuyệt Kỹ Hồi Phục Starhare"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "ally_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 130
+    },
+    {
+     "op": "status",
+     "status": "regen",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    },
+    {
+     "op": "energy",
+     "amount": 20
+    }
+   ]
+  },
+  "constellapin_ultimate@light": {
+   "id": "constellapin_ultimate@light",
+   "name": {
+    "en": "Constellapin Ultimate: Grace",
+    "vi": "Tuyệt Kỹ Ân Điển Constellapin"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "ally_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 135
+    },
+    {
+     "op": "status",
+     "status": "regen",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    },
+    {
+     "op": "energy",
+     "amount": 20
+    }
+   ]
+  },
+  "glintpupa_skill@light": {
+   "id": "glintpupa_skill@light",
+   "name": {
+    "en": "Glintpupa Nova",
+    "vi": "Tân Tinh Glintpupa"
+   },
+   "kind": "skill",
+   "cost": 30,
+   "cooldown": 1,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 75
+    }
+   ]
+  },
+  "prismwing_ultimate@light": {
+   "id": "prismwing_ultimate@light",
+   "name": {
+    "en": "Prismwing Ultimate: Spell",
+    "vi": "Tuyệt Kỹ Phép Prismwing"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 155
+    }
+   ]
+  },
+  "aurorafly_ultimate@light": {
+   "id": "aurorafly_ultimate@light",
+   "name": {
+    "en": "Aurorafly Ultimate: Burst",
+    "vi": "Tuyệt Kỹ Bùng Nổ Aurorafly"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 170
+    }
+   ]
+  },
+  "dawnpup_skill@light": {
+   "id": "dawnpup_skill@light",
+   "name": {
+    "en": "Dawnpup Fang",
+    "vi": "Nanh Dawnpup"
+   },
+   "kind": "skill",
+   "cost": 20,
+   "cooldown": 0,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 150
+    }
+   ]
+  },
+  "sunhound_ultimate@light": {
+   "id": "sunhound_ultimate@light",
+   "name": {
+    "en": "Sunhound Ultimate: Strike",
+    "vi": "Tuyệt Kỹ Đòn Sunhound"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 140
+    }
+   ]
+  },
+  "solarius_ultimate@light": {
+   "id": "solarius_ultimate@light",
+   "name": {
+    "en": "Solarius Ultimate: Rush",
+    "vi": "Tuyệt Kỹ Lao Tới Solarius"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 160
+    }
+   ]
+  },
+  "gleamfoal_skill@light": {
+   "id": "gleamfoal_skill@light",
+   "name": {
+    "en": "Gleamfoal Ward",
+    "vi": "Phòng Ngự Gleamfoal"
+   },
+   "kind": "skill",
+   "cost": 20,
+   "cooldown": 0,
+   "priority": 1,
+   "target": "self",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "shield",
+     "power": 145,
+     "scale": "def"
+    },
+    {
+     "op": "status",
+     "status": "taunt",
+     "chance": 100,
+     "turns": 1,
+     "on": "self"
+    },
+    {
+     "op": "status",
+     "status": "counter",
+     "chance": 100,
+     "turns": 1,
+     "on": "self"
+    }
+   ]
+  },
+  "lumicorn_ultimate@light": {
+   "id": "lumicorn_ultimate@light",
+   "name": {
+    "en": "Lumicorn Ultimate: Guard",
+    "vi": "Tuyệt Kỹ Hộ Thể Lumicorn"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 1,
+   "target": "ally_all",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "shield",
+     "power": 130,
+     "scale": "def"
+    },
+    {
+     "op": "cleanse"
+    }
+   ]
+  },
+  "celestallion_ultimate@light": {
+   "id": "celestallion_ultimate@light",
+   "name": {
+    "en": "Celestallion Ultimate: Aegis",
+    "vi": "Tuyệt Kỹ Khiên Thần Celestallion"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 1,
+   "target": "ally_all",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "shield",
+     "power": 145,
+     "scale": "def"
+    },
+    {
+     "op": "cleanse"
+    }
+   ]
+  },
+  "wisplet_skill@light": {
+   "id": "wisplet_skill@light",
+   "name": {
+    "en": "Wisplet Hymn",
+    "vi": "Thánh Ca Wisplet"
+   },
+   "kind": "skill",
+   "cost": 30,
+   "cooldown": 1,
+   "priority": 0,
+   "target": "ally_lowest",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 205
+    }
+   ]
+  },
+  "lanternwisp_ultimate@light": {
+   "id": "lanternwisp_ultimate@light",
+   "name": {
+    "en": "Lanternwisp Ultimate: Grace",
+    "vi": "Tuyệt Kỹ Ân Điển Lanternwisp"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "ally_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 145
+    },
+    {
+     "op": "status",
+     "status": "regen",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    },
+    {
+     "op": "cleanse"
+    }
+   ]
+  },
+  "sanctorch_ultimate@light": {
+   "id": "sanctorch_ultimate@light",
+   "name": {
+    "en": "Sanctorch Ultimate: Blessing",
+    "vi": "Tuyệt Kỹ Phúc Lành Sanctorch"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "ally_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 150
+    },
+    {
+     "op": "status",
+     "status": "regen",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    },
+    {
+     "op": "cleanse"
+    }
+   ]
+  },
+  "glowala_skill@light": {
+   "id": "glowala_skill@light",
+   "name": {
+    "en": "Glowala Mend",
+    "vi": "Hồi Phục Glowala"
+   },
+   "kind": "skill",
+   "cost": 30,
+   "cooldown": 1,
+   "priority": 0,
+   "target": "ally_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 75
+    },
+    {
+     "op": "status",
+     "status": "regen",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    }
+   ]
+  },
+  "lunarkoala_ultimate@light": {
+   "id": "lunarkoala_ultimate@light",
+   "name": {
+    "en": "Lunarkoala Ultimate: Blessing",
+    "vi": "Tuyệt Kỹ Phúc Lành Lunarkoala"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "ally_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 110
+    },
+    {
+     "op": "status",
+     "status": "regen",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    },
+    {
+     "op": "shield",
+     "power": 75,
+     "scale": "atk"
+    }
+   ]
+  },
+  "mirrorshell_skill@light": {
+   "id": "mirrorshell_skill@light",
+   "name": {
+    "en": "Mirrorshell Aegis",
+    "vi": "Khiên Thần Mirrorshell"
+   },
+   "kind": "skill",
+   "cost": 20,
+   "cooldown": 0,
+   "priority": 1,
+   "target": "ally_all",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "shield",
+     "power": 70,
+     "scale": "def"
+    }
+   ]
+  },
+  "reflectortoise_ultimate@light": {
+   "id": "reflectortoise_ultimate@light",
+   "name": {
+    "en": "Reflectortoise Ultimate: Bulwark",
+    "vi": "Tuyệt Kỹ Thành Lũy Reflectortoise"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 1,
+   "target": "enemy_all",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 115
+    },
+    {
+     "op": "shield",
+     "power": 85,
+     "scale": "def"
+    }
+   ]
+  },
+  "sunbee_skill@light": {
+   "id": "sunbee_skill@light",
+   "name": {
+    "en": "Sunbee Rush",
+    "vi": "Lao Tới Sunbee"
+   },
+   "kind": "skill",
+   "cost": 20,
+   "cooldown": 0,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 145
+    }
+   ]
+  },
+  "radiantqueen_ultimate@light": {
+   "id": "radiantqueen_ultimate@light",
+   "name": {
+    "en": "Radiantqueen Ultimate: Slash",
+    "vi": "Tuyệt Kỹ Chém Radiantqueen"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 140
+    }
+   ]
+  },
+  "lumidrake_ultimate@light": {
+   "id": "lumidrake_ultimate@light",
+   "name": {
+    "en": "Lumidrake Ultimate: Nova",
+    "vi": "Tuyệt Kỹ Tân Tinh Lumidrake"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 184
+    }
+   ]
+  },
+  "duskit_skill@dark": {
+   "id": "duskit_skill@dark",
+   "name": {
+    "en": "Duskit Fang",
+    "vi": "Nanh Duskit"
+   },
+   "kind": "skill",
+   "cost": 20,
+   "cooldown": 0,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 150
+    },
+    {
+     "op": "status",
+     "status": "poison",
+     "chance": 25,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "umbracat_ultimate@dark": {
+   "id": "umbracat_ultimate@dark",
+   "name": {
+    "en": "Umbracat Ultimate: Strike",
+    "vi": "Tuyệt Kỹ Đòn Umbracat"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 140
+    },
+    {
+     "op": "status",
+     "status": "poison",
+     "chance": 45,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "noctyrant_ultimate@dark": {
+   "id": "noctyrant_ultimate@dark",
+   "name": {
+    "en": "Noctyrant Ultimate: Rush",
+    "vi": "Tuyệt Kỹ Lao Tới Noctyrant"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 160
+    },
+    {
+     "op": "status",
+     "status": "poison",
+     "chance": 55,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "flitbat_skill@dark": {
+   "id": "flitbat_skill@dark",
+   "name": {
+    "en": "Flitbat Hex",
+    "vi": "Ếm Flitbat"
+   },
+   "kind": "skill",
+   "cost": 20,
+   "cooldown": 0,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 115
+    },
+    {
+     "op": "status",
+     "status": "poison",
+     "chance": 30,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "echowing_ultimate@dark": {
+   "id": "echowing_ultimate@dark",
+   "name": {
+    "en": "Echowing Ultimate: Lock",
+    "vi": "Tuyệt Kỹ Khóa Echowing"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 215
+    },
+    {
+     "op": "status",
+     "status": "poison",
+     "chance": 65,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "vespergrave_ultimate@dark": {
+   "id": "vespergrave_ultimate@dark",
+   "name": {
+    "en": "Vespergrave Ultimate: Snare",
+    "vi": "Tuyệt Kỹ Trói Buộc Vespergrave"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 230
+    },
+    {
+     "op": "status",
+     "status": "poison",
+     "chance": 75,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "corvlet_skill@dark": {
+   "id": "corvlet_skill@dark",
+   "name": {
+    "en": "Corvlet Spell",
+    "vi": "Phép Corvlet"
+   },
+   "kind": "skill",
+   "cost": 30,
+   "cooldown": 1,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 170
+    },
+    {
+     "op": "status",
+     "status": "poison",
+     "chance": 55,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "ravenoir_ultimate@dark": {
+   "id": "ravenoir_ultimate@dark",
+   "name": {
+    "en": "Ravenoir Ultimate: Nova",
+    "vi": "Tuyệt Kỹ Tân Tinh Ravenoir"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 305
+    },
+    {
+     "op": "status",
+     "status": "poison",
+     "chance": 60,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "corvonarch_ultimate@dark": {
+   "id": "corvonarch_ultimate@dark",
+   "name": {
+    "en": "Corvonarch Ultimate: Torrent",
+    "vi": "Tuyệt Kỹ Cuồng Lưu Corvonarch"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 320
+    },
+    {
+     "op": "status",
+     "status": "poison",
+     "chance": 70,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "wispooky_skill@dark": {
+   "id": "wispooky_skill@dark",
+   "name": {
+    "en": "Wispooky Jolt",
+    "vi": "Chấn Wispooky"
+   },
+   "kind": "skill",
+   "cost": 20,
+   "cooldown": 0,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 76
+    },
+    {
+     "op": "status",
+     "status": "poison",
+     "chance": 25,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "phantomist_ultimate@dark": {
+   "id": "phantomist_ultimate@dark",
+   "name": {
+    "en": "Phantomist Ultimate: Snare",
+    "vi": "Tuyệt Kỹ Trói Buộc Phantomist"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 120
+    },
+    {
+     "op": "status",
+     "status": "poison",
+     "chance": 45,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "spectreign_ultimate@dark": {
+   "id": "spectreign_ultimate@dark",
+   "name": {
+    "en": "Spectreign Ultimate: Hex",
+    "vi": "Tuyệt Kỹ Ếm Spectreign"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 135
+    },
+    {
+     "op": "status",
+     "status": "poison",
+     "chance": 55,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "dreamlop_skill@dark": {
+   "id": "dreamlop_skill@dark",
+   "name": {
+    "en": "Dreamlop Grace",
+    "vi": "Ân Điển Dreamlop"
+   },
+   "kind": "skill",
+   "cost": 30,
+   "cooldown": 1,
+   "priority": 0,
+   "target": "ally_lowest",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 145
+    },
+    {
+     "op": "cleanse"
+    }
+   ]
+  },
+  "somnihare_ultimate@dark": {
+   "id": "somnihare_ultimate@dark",
+   "name": {
+    "en": "Somnihare Ultimate: Hymn",
+    "vi": "Tuyệt Kỹ Thánh Ca Somnihare"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "ally_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 150
+    },
+    {
+     "op": "status",
+     "status": "regen",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    }
+   ]
+  },
+  "lunadream_ultimate@dark": {
+   "id": "lunadream_ultimate@dark",
+   "name": {
+    "en": "Lunadream Ultimate: Mend",
+    "vi": "Tuyệt Kỹ Hồi Phục Lunadream"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "ally_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 165
+    },
+    {
+     "op": "status",
+     "status": "regen",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    }
+   ]
+  },
+  "shadeleon_skill@dark": {
+   "id": "shadeleon_skill@dark",
+   "name": {
+    "en": "Shadeleon Hex",
+    "vi": "Ếm Shadeleon"
+   },
+   "kind": "skill",
+   "cost": 20,
+   "cooldown": 0,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 120
+    },
+    {
+     "op": "status",
+     "status": "poison",
+     "chance": 30,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "voidchameleon_ultimate@dark": {
+   "id": "voidchameleon_ultimate@dark",
+   "name": {
+    "en": "Voidchameleon Ultimate: Lock",
+    "vi": "Tuyệt Kỹ Khóa Voidchameleon"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 220
+    },
+    {
+     "op": "status",
+     "status": "poison",
+     "chance": 65,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "snuffwick_skill@dark": {
+   "id": "snuffwick_skill@dark",
+   "name": {
+    "en": "Snuffwick Torrent",
+    "vi": "Cuồng Lưu Snuffwick"
+   },
+   "kind": "skill",
+   "cost": 30,
+   "cooldown": 1,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 93
+    },
+    {
+     "op": "status",
+     "status": "poison",
+     "chance": 35,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "gloomcandle_ultimate@dark": {
+   "id": "gloomcandle_ultimate@dark",
+   "name": {
+    "en": "Gloomcandle Ultimate: Burst",
+    "vi": "Tuyệt Kỹ Bùng Nổ Gloomcandle"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 165
+    },
+    {
+     "op": "status",
+     "status": "poison",
+     "chance": 55,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "webbit_skill@dark": {
+   "id": "webbit_skill@dark",
+   "name": {
+    "en": "Webbit Snare",
+    "vi": "Trói Buộc Webbit"
+   },
+   "kind": "skill",
+   "cost": 20,
+   "cooldown": 0,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 80
+    },
+    {
+     "op": "status",
+     "status": "poison",
+     "chance": 30,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "nightweaver_ultimate@dark": {
+   "id": "nightweaver_ultimate@dark",
+   "name": {
+    "en": "Nightweaver Ultimate: Jolt",
+    "vi": "Tuyệt Kỹ Chấn Nightweaver"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 145
+    },
+    {
+     "op": "status",
+     "status": "poison",
+     "chance": 60,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "eclipsar_ultimate@dark": {
+   "id": "eclipsar_ultimate@dark",
+   "name": {
+    "en": "Eclipsar Ultimate: Strike",
+    "vi": "Tuyệt Kỹ Đòn Eclipsar"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 293
+    },
+    {
+     "op": "status",
+     "status": "poison",
+     "chance": 55,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "dv_aurelion_u@light": {
+   "id": "dv_aurelion_u@light",
+   "name": {
+    "en": "Regal Roar",
+    "vi": "Gầm Vương Giả"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "self",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "status",
+     "status": "taunt",
+     "chance": 100,
+     "turns": 2,
+     "on": "self"
+    },
+    {
+     "op": "status",
+     "status": "counter",
+     "chance": 100,
+     "turns": 2,
+     "on": "self"
+    },
+    {
+     "op": "shield",
+     "power": 260,
+     "scale": "def"
+    },
+    {
+     "op": "damage",
+     "power": 90
+    }
+   ]
+  },
+  "dv_diamaris_u@water": {
+   "id": "dv_diamaris_u@water",
+   "name": {
+    "en": "Brilliant Cascade",
+    "vi": "Thác Ngọc Rực Rỡ"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 180
+    },
+    {
+     "op": "status",
+     "status": "weaken",
+     "chance": 50,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "dv_regalwing_u@fire": {
+   "id": "dv_regalwing_u@fire",
+   "name": {
+    "en": "Sovereign Blaze",
+    "vi": "Hỏa Diễm Đế Vương"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 305
+    },
+    {
+     "op": "status",
+     "status": "burn",
+     "chance": 60,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "dv_opulynx_u@lightning": {
+   "id": "dv_opulynx_u@lightning",
+   "name": {
+    "en": "Gilded Storm",
+    "vi": "Bão Mạ Vàng"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 136
+    },
+    {
+     "op": "status",
+     "status": "weaken",
+     "chance": 60,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "dv_jadeheart_u@nature": {
+   "id": "dv_jadeheart_u@nature",
+   "name": {
+    "en": "Emerald Blessing",
+    "vi": "Phúc Lành Ngọc Lục"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "ally_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 120
+    },
+    {
+     "op": "status",
+     "status": "regen",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    },
+    {
+     "op": "cleanse"
+    }
+   ]
+  },
+  "dv_lanternix_u@fire": {
+   "id": "dv_lanternix_u@fire",
+   "name": {
+    "en": "Thousand Lanterns",
+    "vi": "Ngàn Đèn Lồng"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "ally_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 115
+    },
+    {
+     "op": "status",
+     "status": "regen",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    },
+    {
+     "op": "energy",
+     "amount": 20
+    }
+   ]
+  },
+  "dv_frostbloom_u@water": {
+   "id": "dv_frostbloom_u@water",
+   "name": {
+    "en": "Winter Bastion",
+    "vi": "Thành Đông"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "self",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "status",
+     "status": "taunt",
+     "chance": 100,
+     "turns": 2,
+     "on": "self"
+    },
+    {
+     "op": "status",
+     "status": "counter",
+     "chance": 100,
+     "turns": 2,
+     "on": "self"
+    },
+    {
+     "op": "shield",
+     "power": 240,
+     "scale": "def"
+    }
+   ]
+  },
+  "dv_sakuranne_u@nature": {
+   "id": "dv_sakuranne_u@nature",
+   "name": {
+    "en": "Hanami Tempest",
+    "vi": "Bão Ngắm Hoa"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 175
+    },
+    {
+     "op": "status",
+     "status": "poison",
+     "chance": 50,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "dv_galekite_u@wind": {
+   "id": "dv_galekite_u@wind",
+   "name": {
+    "en": "Summer Squall",
+    "vi": "Giông Hạ"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 300
+    }
+   ]
+  },
+  "dv_harvestmoon_u@dark": {
+   "id": "dv_harvestmoon_u@dark",
+   "name": {
+    "en": "Harvest Eclipse",
+    "vi": "Nguyệt Thực Mùa Gặt"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 140
+    },
+    {
+     "op": "status",
+     "status": "stun",
+     "chance": 30,
+     "turns": 1,
+     "on": "enemy"
+    }
+   ]
+  },
+  "dv_nebulon_u@dark": {
+   "id": "dv_nebulon_u@dark",
+   "name": {
+    "en": "Supernova Dive",
+    "vi": "Lao Siêu Tân Tinh"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_single",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 310
+    }
+   ]
+  },
+  "dv_astravel_u@light": {
+   "id": "dv_astravel_u@light",
+   "name": {
+    "en": "Wishing Star",
+    "vi": "Ngôi Sao Ước Nguyện"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "ally_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "heal",
+     "power": 125
+    },
+    {
+     "op": "status",
+     "status": "regen",
+     "chance": 100,
+     "turns": 2,
+     "on": "ally"
+    },
+    {
+     "op": "cleanse"
+    }
+   ]
+  },
+  "dv_quasark_u@water": {
+   "id": "dv_quasark_u@water",
+   "name": {
+    "en": "Galactic Tide",
+    "vi": "Thủy Triều Ngân Hà"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "phys",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 120
+    },
+    {
+     "op": "shield",
+     "power": 95,
+     "scale": "def"
+    }
+   ]
+  },
+  "dv_solflare_u@fire": {
+   "id": "dv_solflare_u@fire",
+   "name": {
+    "en": "Solar Flare",
+    "vi": "Bão Mặt Trời"
+   },
+   "kind": "ultimate",
+   "cost": 60,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 180
+    },
+    {
+     "op": "status",
+     "status": "burn",
+     "chance": 50,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  },
+  "dv_orbiwisp_u@lightning": {
+   "id": "dv_orbiwisp_u@lightning",
+   "name": {
+    "en": "Gravity Pulse",
+    "vi": "Xung Hấp Dẫn"
+   },
+   "kind": "ultimate",
+   "cost": 50,
+   "cooldown": 3,
+   "priority": 0,
+   "target": "enemy_all",
+   "dmg": "mag",
+   "effects": [
+    {
+     "op": "damage",
+     "power": 144
+    },
+    {
+     "op": "status",
+     "status": "weaken",
+     "chance": 60,
+     "turns": 2,
+     "on": "enemy"
+    }
+   ]
+  }
+ }
+}

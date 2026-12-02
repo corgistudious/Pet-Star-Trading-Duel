@@ -1,0 +1,2 @@
+{"ts": "2026-12-02T05:36:17Z", "type": "reserve", "id": "ede16283e27a4d76ac5929f3df877cdf", "category": "ui", "amount": 0.07, "note": "bg_home_loft"}
+{"ts": "2026-12-02T05:36:19Z", "type": "release", "id": "ede16283e27a4d76ac5929f3df877cdf", "reason": "HTTP 400: {\n  \"error\": {\n    \"message\": \"The model 'gpt-image-1.5' does not exist.\",\n    \"type\": \"image_generation_user_error\",\n    \"param\": \"model\",\n    \"code\": \"invalid_value\"\n  }\n}"}

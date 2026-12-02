@@ -1,0 +1,3318 @@
+{
+ "version": 1,
+ "notes": "Every shipped asset with its origin. Pet Star assets: generated for the Pet Star project by the same owner with OpenAI gpt-image-1.5 from project-written prompts (see Pet Star docs/licenses.md + asset-manifests). No third-party game assets.",
+ "assets": [
+  {
+   "path": "assets/pets/pet_emberkit.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_emberkit.webp",
+   "sha256": "d1a1deae5804a38a374924ff7d7843dd5748b162c4055c47988a4692586868fd",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_cinderlynx.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_cinderlynx.webp",
+   "sha256": "5637c8aa17fb9eb51687ca5792321cc26845a64fc6bb6805ca98bef2d014635d",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_pyrelynx.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_pyrelynx.webp",
+   "sha256": "33c24030be18fab4e54125aadc41d6f9223b1b371fc04b49010e8cb45103e695",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_puddlotl.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_puddlotl.webp",
+   "sha256": "d87c4e33413fc4420f31f3d4979dae8ddd9945ef383524fbbf25cf4630369358",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_ripplotl.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_ripplotl.webp",
+   "sha256": "38588ec24ea6049d82d2d34ecfa6822668755c561e2834afc04a526f730710b9",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_tidecrown.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_tidecrown.webp",
+   "sha256": "4b4cf166906207ce6433380920393b8857cf0e48f17394c8cf96b9cd439fa7cd",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_zipmunk.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_zipmunk.webp",
+   "sha256": "65dccc11ddd45e147dbce63c4e445d046cb1c2f5a39ededfb57d5b34c435c01c",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_fulgurmunk.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_fulgurmunk.webp",
+   "sha256": "a96e875cdf298ee23817d8d16be986be5f2cfe96ba1313288b13e8449e3f8031",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_halowl.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_halowl.webp",
+   "sha256": "57383bfa03aa251bc8cac5541fa523a110d25bc711b2664902ad7ce124b84770",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_gloomoth.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_gloomoth.webp",
+   "sha256": "6feaa2110143e235782d7650cbb8cb2ad36a613d81b7583d2d5498122de3374e",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_teapip.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_teapip.webp",
+   "sha256": "a2b02d336b6a4d0465a184795ce493d95bdfcb6e4daef9aa38b11c7a9e736763",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_kettlewyrm.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_kettlewyrm.webp",
+   "sha256": "c225bce7477e86e399b334133781188cb60ca7e4d2338d0e9c0d472799843be3",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_samovaragon.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_samovaragon.webp",
+   "sha256": "859e5ff2f2e6232271eb47a5b3edb072659b4a4e2a9d24744414ecc338aa10d4",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_wickling.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_wickling.webp",
+   "sha256": "f03e7a4da7694d2ec9f26f207a14e88aa1a41f92a9101b736deb94868356aecc",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_waxsala.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_waxsala.webp",
+   "sha256": "917f011ed194dcef629ce26378b7939eeedcb5fb975be64d755545e9f8778797",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_chandelord.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_chandelord.webp",
+   "sha256": "46612817086a2c1182c8f84612842c9060831bc6d245cf15f79b09d6ad6ad222",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_chilipop.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_chilipop.webp",
+   "sha256": "32e830b3f7385217e109f0b87c370b00792af27af985b50dc98610b9aaee644e",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_pepperquill.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_pepperquill.webp",
+   "sha256": "906717fd27aaa117daa38e3d5ba65f1b3e367439c4fd483e11f6366cc5d57f9c",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_habanerox.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_habanerox.webp",
+   "sha256": "09b91424c2fb3671f97efad702b3cc5b31b191e2b6bcc0b07f22ab2e2b74894f",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_magmite.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_magmite.webp",
+   "sha256": "beff74dfb5c7d60fd49e5ed723a06a91cd3ec1daf2478decbdf3be93df0025b8",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_cratortle.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_cratortle.webp",
+   "sha256": "410629e6a6938c6685981d8bc97ff8138b8437bdc9700ec5abb284a06f0b8d48",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_calderon.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_calderon.webp",
+   "sha256": "3f905dc1e6f8e2459f6435cbe324fd15a763742aca55eba6185e01bb236355d7",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_flickfinch.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_flickfinch.webp",
+   "sha256": "13e0898a8193f8e3c5f2e455408365a352c91852cbc17e0e42be59feca8984ce",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_pyrewing.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_pyrewing.webp",
+   "sha256": "c60ccd37cde259aef885a1b4fe97c4de0adce050ed8039de5d898c21888d94ef",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_solarquill.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_solarquill.webp",
+   "sha256": "6d95f036a73bb4393c2737ca55060038aab494825725f87cbabf5e39b978f864",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_coalcub.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_coalcub.webp",
+   "sha256": "1194ef9510e1f1f5348582947de4c67ceea9733c5edb970c9e2415c7dd190d86",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_hearthursa.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_hearthursa.webp",
+   "sha256": "71f95e7f7aaa314b77f6881b8745ced922f7f89c6f3ab5937867ff560b955b25",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_kilnbear.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_kilnbear.webp",
+   "sha256": "eb2d8a26c593047c43aec70f2dd51297560f4e42514cedb7b15f5d4a90abc210",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_blazelamb.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_blazelamb.webp",
+   "sha256": "67260b9b615558daccd1cd37464c7d6359ef85ae312b99940314badb43bedd09",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_forgeram.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_forgeram.webp",
+   "sha256": "a0ac4370f329c590d01696d89ca5c68533f17a98a0b042fc580ab3af5f3ea593",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_toastbun.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_toastbun.webp",
+   "sha256": "6ff81b0a6ff82184c0a1a199d90e5aabaea81d0569b9f3c05ee68dd5e0b157ba",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_bakeburrow.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_bakeburrow.webp",
+   "sha256": "2afdecc7dfdb45f843cf46530b3ac5b02726a61189ae969d196111907cb51725",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_furnacrab.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_furnacrab.webp",
+   "sha256": "a58885489d1aeae171ee1f1df6b0820cb9de6cc5ac3c0eea9c72192ad3bd76a0",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_jellume.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_jellume.webp",
+   "sha256": "6806ae49ac904abec2426c31094394013710a4d83cb1f3cba8bf9dce3f93f9f7",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_medulamp.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_medulamp.webp",
+   "sha256": "10b89312a5c43a240995e405778f1b5c6a808d8cb635b2b8e4cbee6bd85636e4",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_abyssalume.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_abyssalume.webp",
+   "sha256": "3ff1806386b223c014020d7a63c07c83385ac19613d43b4911c59a3ed0f0bd1b",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_pupsplash.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_pupsplash.webp",
+   "sha256": "159983d5c55ac5482158e5929d78ce3f826690bb17ef77b03fa01ea1bec85ba1",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_floeseal.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_floeseal.webp",
+   "sha256": "4fafe74c5e2a5738b8ada3b90e2c644959966b7834b1a0833e0877f0b2e60e34",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_glaciarch.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_glaciarch.webp",
+   "sha256": "1b0485c0fb94af4a9186d6d54f0ba0903d8998ade6e6bd9bc4233858e611efc0",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_seacolt.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_seacolt.webp",
+   "sha256": "13e87ebbb60c744e1a3808d8c0e4d47887cd1407dc03aabd56b48e2e84390043",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_wavestallion.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_wavestallion.webp",
+   "sha256": "1ec51080aff37a2e2feb7d4d725e75878c0c00d0b5354fd5c68ea932e5b16a5a",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_tsunamare.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_tsunamare.webp",
+   "sha256": "5f59d1721286d7349d9d9ef55e5bbc1755766993e93585fea7387fb89cd68553",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_shellotter.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_shellotter.webp",
+   "sha256": "da69047353d6b0420c727bdd3dd41476e282bd104d8f2b42a502077b5cc4fe3e",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_riverine.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_riverine.webp",
+   "sha256": "c1c1647acfd526f1bfe847c6e0296498f014fe3fb4700d4d3371da473e59e8d5",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_torrentter.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_torrentter.webp",
+   "sha256": "c31b1de317a6c32447d37c9edc66b22a2985304ccb773b209e8d3ee4fc775604",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_puddleap.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_puddleap.webp",
+   "sha256": "4c54d160e5faadcd55c33c6540ff672202009b3f85d1a03266be7e2b691d4040",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_raincroak.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_raincroak.webp",
+   "sha256": "e36ebd2a82e467fd0acd350d3f70bcfad7de571b22f5753f31eb187cd7ab6589",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_stormtoad.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_stormtoad.webp",
+   "sha256": "e155ebf896b69d47e265e549a6c42ffc4231176b9cfd82a420bb717143a39ada",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_inklet.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_inklet.webp",
+   "sha256": "f0952740cd7fe7b68093db0a88dddddce3d51d5db4bbbd2abc74c0d453d77140",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_scribopus.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_scribopus.webp",
+   "sha256": "90b480a4fbb03e9daca1e2bfa30d4fda016fd475897e1b11b02b8bc81d30bc1f",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_calligrapus.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_calligrapus.webp",
+   "sha256": "5685bac0d602b572247a4b6c906d5228f99ed98a56511c23301d7d0fa3e869c5",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_raylet.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_raylet.webp",
+   "sha256": "5e4c96a5cec36f5f62c9d4ece24b726cdd6033d658482021421ecdc811fbe807",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_mantaroyal.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_mantaroyal.webp",
+   "sha256": "5d1f00d82c47ba3165b35827945bd6e64f733b0d902ebe2cd431796d5a8a2571",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_clamby.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_clamby.webp",
+   "sha256": "76b0c972d65008837df81666f31195b3c5f92f3b0f0b08c899d2e8a35533e3c7",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_pearlord.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_pearlord.webp",
+   "sha256": "2ac7dd9b48e1117e3b11c1311ec1309985d03e7659a08d7e308877acb8658b72",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_moonwhale.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_moonwhale.webp",
+   "sha256": "6c7ee26e20ab43a1c0e4354ae53b7ec614528424c627820a002f92f5f325cd07",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_sporelet.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_sporelet.webp",
+   "sha256": "7ee52bdbddace56284d2ff6b2aa0a57148987a0618a995628271d9b8bc7e2f9f",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_mossbuck.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_mossbuck.webp",
+   "sha256": "b96453659265d8a73dd6c6eeea3088bc218cdb96b54023daaac07aa6269a8ed9",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_myceliord.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_myceliord.webp",
+   "sha256": "8b382d34bf368a99bb7e21e9824ef7f47ae718804e86f1912d35dfd2a0ce9892",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_budbun.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_budbun.webp",
+   "sha256": "06a9e1c60270df4f70dd17ad9bccaad8333e91bca1d245a63fc5b3537bb38427",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_bloomhare.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_bloomhare.webp",
+   "sha256": "1665f6bb0b541ff3609045fae605169e21117d8663f1cf565a89b511b277da16",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_verdantlop.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_verdantlop.webp",
+   "sha256": "717d1557888222113d6653a6be067b86bdae83d877230864c4b1deb4776b6e5c",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_pricklet.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_pricklet.webp",
+   "sha256": "cfd9d3a51b0bb0f52cf8a7981974887028b284631afda66af9de01d076bbe7a9",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_cactabby.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_cactabby.webp",
+   "sha256": "3b7136375e58fcbb9e274c721904baaf42e4eb35e655a8ad988832eff33f8444",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_saguaroar.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_saguaroar.webp",
+   "sha256": "643093d57e084c5db2c7fd59025ae1b32e01b5a43da16b78489dbdc061020b59",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_ladyling.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_ladyling.webp",
+   "sha256": "9ffcfdde10968bab713d0f8dc7145cabd0fdea48e019511ef0f3e0e3355228b5",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_elytrix.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_elytrix.webp",
+   "sha256": "37126c9e92e59f95b39179225bc88d212811b3bcf45f58c0fca768037f3e22f5",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_scarabelle.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_scarabelle.webp",
+   "sha256": "ea245105e2739762529b57927d2f8434f7d052e435f133cd00065043cf31c83c",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_matchub.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_matchub.webp",
+   "sha256": "47fdafc2956cc5162cf5355fe0e13b6a09a383dbc1a0098fceaf77e5f2c867d6",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_bambrew.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_bambrew.webp",
+   "sha256": "89471969ce71726dbab0ac422684a5384f3857820a98d3d774631ceb8a51c407",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_pandaroma.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_pandaroma.webp",
+   "sha256": "17536dcc19b97ffe19179778b0e7fda467636d1c39a36dcf98c516c1e7a01bdc",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_snailbloom.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_snailbloom.webp",
+   "sha256": "cb86c574c5fef451e342827fe459d98f12f3c32846fd91ff813da8141b879d30",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_gardenshell.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_gardenshell.webp",
+   "sha256": "1087eaeca303faa56cc0861a3311f74aab5eab5cd865354794650380cd635372",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_topiaroth.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_topiaroth.webp",
+   "sha256": "abfbd893045ecf380a71e3cc841c86c511a9e9708dab9d94ff5e9c6cb6dd5103",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_pollibee.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_pollibee.webp",
+   "sha256": "893a5664ce3d8864fb3dfed316b526638e79f91102cf802b31df49fddbcf8a66",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_honeyquill.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_honeyquill.webp",
+   "sha256": "3efc135e633a7818f77888edae7918f9c5e81b6d18def198ab526b8cbdfbcd63",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_hivemonarch.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_hivemonarch.webp",
+   "sha256": "1f11bab0e078ca66f5f5ed664e97595a32b91acfcb2130cf6adb7070196d61f1",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_lotusling.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_lotusling.webp",
+   "sha256": "7e8e10e00eebd8346f06cefd75bbab6824039d3d7aaaa94f115b4d50110c08bb",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_lilykoi.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_lilykoi.webp",
+   "sha256": "ee6fe5e999c5ec3a38f2749793ec3d00409626b9e881846556165a98aa995493",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_tendrilly.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_tendrilly.webp",
+   "sha256": "356a6226fc62d3a55e28c38bd27cfb45ff6299048ce0a227bb8d5ef316472155",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_ivyserpent.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_ivyserpent.webp",
+   "sha256": "51810eafbd1873d8256a5789c59e120ff4bbb74b975c678ee34232453e2735ae",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_elderbark.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_elderbark.webp",
+   "sha256": "666c68fb3c99c1b598aa9fa31ddab1048fa288991fe889126dfb80c0b30c3acf",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_gemhog.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_gemhog.webp",
+   "sha256": "191991a402377c454c67ce0181cfa5645a2fdb31b78abc4873411d9819fe86bd",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_quartzpine.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_quartzpine.webp",
+   "sha256": "db67e162757fd87197c1fed65579f835516486cdc0cd9ca61375cfd7964585ed",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_geodehog.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_geodehog.webp",
+   "sha256": "6442f54598285297709eda9ba6629dbbd871a43b605701092cb4feaf5a295833",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_molepip.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_molepip.webp",
+   "sha256": "204b48c961191229fa4bf4c3affbc1c2996c3ec8486ea0c41105da4bdfb0d7c5",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_lanternmole.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_lanternmole.webp",
+   "sha256": "414d9505ba32bda3632ea4f1f3d0c1d0c1f388faf5c7a646422a5a89348a63e3",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_drillmajor.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_drillmajor.webp",
+   "sha256": "09f2fc2b256b0d9dab6ea044de4def0fc9c929a8638c71ebb65e338d7feb8cd6",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_pebblet.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_pebblet.webp",
+   "sha256": "2ec41683f06bb995a70c4f18af19673017a27a063013d6593d91706f92751dad",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_rockhound.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_rockhound.webp",
+   "sha256": "67dc0986468ffd2529fceefcb657d231adae7e2ffbf1c233b1356ccc11ead9f4",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_cragmastiff.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_cragmastiff.webp",
+   "sha256": "5003e9d42090916944aa4f944482e694a3dcb0751f9561d7f8825262233ec278",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_rollpip.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_rollpip.webp",
+   "sha256": "6979cff8038143fcbc8473730400ca3b5ae8e415ece4b2898e28a81d8d225522",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_armadune.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_armadune.webp",
+   "sha256": "93f750cb79309de88453604e9a96757fa19d7dc1c32a27239adbb6e07a72a9ab",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_fortadillo.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_fortadillo.webp",
+   "sha256": "0b08ff471cba6cd25d7233e97cbe95d6c5e77ede0faf218be8756b9fd924e129",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_sandmeer.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_sandmeer.webp",
+   "sha256": "06ec8366d65ea8a3e3da97a1edf0e69db0b2cd46854a366c2566b300bdc5fa18",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_dunewatch.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_dunewatch.webp",
+   "sha256": "d882cc6c80f4dba3b186a1466d37ad70a484e75148fb9ab93a1be779ba27aa7f",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_mirasentry.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_mirasentry.webp",
+   "sha256": "366ab588a6c7c77c1ab38e200cc72ffebe9bf90013174e924614770f8cf4fbce",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_pebblehorn.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_pebblehorn.webp",
+   "sha256": "83bebc97c61423023596d4097155b1b3e22f22017d227e9142e6b20d41b4501e",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_rhinostone.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_rhinostone.webp",
+   "sha256": "d0424e8c77173f0db696418ae1c445b49c0d2f4581c93da896929c4dd4590a16",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_basaltusk.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_basaltusk.webp",
+   "sha256": "f25869bc09da4cca50dc0e0c1fb51b79ffdcc515f4ec63eefcd8722e5033d4e8",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_orelet.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_orelet.webp",
+   "sha256": "ccd260871b644294fa1b9919ff034672b0e1e768c9bcce47294fd2e4a3d5da46",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_ironboar.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_ironboar.webp",
+   "sha256": "d1745a7c092b51263d5694d651e949bfa499c4ac675c4ba1e6f5a3b33eb404c2",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_mythrilboar.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_mythrilboar.webp",
+   "sha256": "fb9aa07ddad5380967d537ee0ad5cfbd0677482b97399ad17a2b896d9eb03337",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_fossilet.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_fossilet.webp",
+   "sha256": "50632e472970ec61be3e2c65fff033d4af11768877bdf8cdf366a19b99b501f0",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_ambersaur.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_ambersaur.webp",
+   "sha256": "a6bbc7b267eeeeffded62987bcdf42e65bcb87e1ea3bdeeb924329600adaf96b",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_terrapot.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_terrapot.webp",
+   "sha256": "ceb9d26f48400b7cfe90b6495c84c5a60eff9b06aa4af9dad421c61c727911fd",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_pithos.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_pithos.webp",
+   "sha256": "51beac6418653f23963094d1e7b3c2f8021f68355fcf9f0c546e127cb3b511d3",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_peakwarden.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_peakwarden.webp",
+   "sha256": "3e59f84f3744f250a36c3f6e5b6c5b13f3b0300c01675515df1fd40ae474bf15",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_plugsnap.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_plugsnap.webp",
+   "sha256": "af44b9cb1ed08479ea1f8389737007a15250dfaa4d3ef7fc9e56f8fa186194cc",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_socketail.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_socketail.webp",
+   "sha256": "2bfced969f01daa9224fe66e1c3161b1aea186c08a4d50b3d53113faba2b2632",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_gridraptor.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_gridraptor.webp",
+   "sha256": "b1f75b7f062894d8351471c132a38dedc76c4a82f4a33d902edabe374b47f810",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_staticlamb.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_staticlamb.webp",
+   "sha256": "ddfb8188a05f6e58507856763ac25cf641d348c84b875867cedc9dc3586473f3",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_voltewe.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_voltewe.webp",
+   "sha256": "a0dc9dbf6571893e303ee94575b44b0f43ee6092a032567416b062e2a8d0c0b8",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_tempestram.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_tempestram.webp",
+   "sha256": "2b9c4e392009a76f7eafaa970ebed5fe6a284de32dca099b793fdfd090ee0274",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_coilbug.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_coilbug.webp",
+   "sha256": "f919f7bd211c22297d39ece74994d3d98ec50b8bee9ba096a06a7053dc4058ab",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_teslaphid.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_teslaphid.webp",
+   "sha256": "1913e5b3207e91c57a5c7f1df77d79794331bc5efcd534d35707e5ef6912faad",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_arcbeetle.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_arcbeetle.webp",
+   "sha256": "162acfa9ef41153d649743123327de26a1a8f61e3309596bd8f7a1a9d46f9791",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_kitezap.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_kitezap.webp",
+   "sha256": "9797a195bba3926d3b6e536841ffbece188cfd4b33168a0577b32049715f3efd",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_joltkite.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_joltkite.webp",
+   "sha256": "19cfc4a9aff2c903536723f8729a92c42e014da1deebd1ca8d531bad54121437",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_stormkestrel.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_stormkestrel.webp",
+   "sha256": "0a916ce1fe08bcb586058137968a3f518d17d450d8d68a377dd8504ae18deda6",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_boltcub.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_boltcub.webp",
+   "sha256": "5295e1aed53bd6b314f47474eb9ff7f24141414beb2401b68446c0e134a7e8be",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_voltabby.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_voltabby.webp",
+   "sha256": "c987fc321749493699b76539396b5582731404fd277023f3169ac648e0f78482",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_thundertora.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_thundertora.webp",
+   "sha256": "b1845fa126d2f527b336ff637317708ef5a096362bb19a6272249601cdbd81b7",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_glowgecko.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_glowgecko.webp",
+   "sha256": "2d29afb7574bf8b92c99539ab40f1b96087c3fd5445e93184bde02a50fb02b29",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_neonmonitor.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_neonmonitor.webp",
+   "sha256": "574f3c714832e15226279ae7349fd850ff7db1dcaf26363513aa3b60596a2b92",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_plasmadrake.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_plasmadrake.webp",
+   "sha256": "234261ebf11be572365f4063a9e20c457454d69d89c659d36327df1a8ebda067",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_zeelet.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_zeelet.webp",
+   "sha256": "09adb789e66ca2759cad989d592249b8a6ece0625bc172a17427f8d33a909f2e",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_lampreel.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_lampreel.webp",
+   "sha256": "2f8666dec46706928c482a13400d07918b79fff1e328955f900ab5e5aacf30a2",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_antennut.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_antennut.webp",
+   "sha256": "e3fd2161caf0d58365c2735ca6d736e47e36f11d9d6eef6eca0d35b1713c31a8",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_signalcrab.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_signalcrab.webp",
+   "sha256": "415af0160618edb3de41e81b217e86cbb66bf4ebd891228bb4153e051c593428",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_stormherald.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_stormherald.webp",
+   "sha256": "a77d134aa6693ef7b98c8d974b76381412c206d4c69e85b2e7b1f54b894631e1",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_puffwool.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_puffwool.webp",
+   "sha256": "ea7569adf0ea4aa7e41c7d0123ed726bcad586cb6a341a593ae92bae8a662fcf",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_cumulamb.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_cumulamb.webp",
+   "sha256": "6d58a72ed1cf9ed95fa57fe37c2fb812075fc53eb1a91f0f482b24f826ccfb23",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_nimbaram.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_nimbaram.webp",
+   "sha256": "0ade8f1f22da68d6e064373a357809860dad55e6c8857c0bd3a3976ac7be8a83",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_foldlet.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_foldlet.webp",
+   "sha256": "28b38e4f2d3e658790f87078d1eff12e33794e421541b519cff40f66be9dc98a",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_papercrane.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_papercrane.webp",
+   "sha256": "1a4e3cb1fe6cc349fcd7ed5bfd1f26680f9e298d5980a227bab53f226565a5cd",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_origamonarch.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_origamonarch.webp",
+   "sha256": "2f171e4c84ba58682133b087f6e55d3247c07c9c00e870925e6c7db1e1dc3443",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_dandefluff.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_dandefluff.webp",
+   "sha256": "b760f3724627e4b79dc71c20b190120b41da2c1ae05b01816d1726af3b5dab5c",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_seedsoar.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_seedsoar.webp",
+   "sha256": "99b93232f9817264d3e4d42cd2329e6d78f5bafc1684e81470dcbb6a31f01f83",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_zephyrion.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_zephyrion.webp",
+   "sha256": "f8c30dbbdb65f759ce97b27951f58613f8e6e8532da4765701547863bf6b0dbb",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_hummbit.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_hummbit.webp",
+   "sha256": "24bbd8a19e648cd8b0712ba2824ee4b1b545f7d9ff42a6833089e5a60aeab211",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_whirlibird.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_whirlibird.webp",
+   "sha256": "ac26a90486c9857ec490f6c448f63cc68cc4244fd7442e61bbe7caa3291aaf8f",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_cyclonectar.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_cyclonectar.webp",
+   "sha256": "2a91863abca4e4924475f51865b0e77b88a979c0f6e2bc981d0772392833daba",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_glidelet.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_glidelet.webp",
+   "sha256": "819c6d359ee408a3729ef3c3bd1bf0974cca27a4ae638cb394a042907c1589df",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_skyglider.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_skyglider.webp",
+   "sha256": "11d91d4a9a25c2bcb7a4f33280143dc7c85d92d2c1e47ce5e69e4810a04ec6f8",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_aerogale.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_aerogale.webp",
+   "sha256": "08a43e42dd756bc5cd1f3d6de51a8bc6a21848568c0e2ec912e470bdc20acfa1",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_swiftlet.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_swiftlet.webp",
+   "sha256": "4fa3b5b0b2e8f3c0b7f98628edf3ed0a20d2eef5aae845acc86a9ceac0f5497b",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_galeswallow.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_galeswallow.webp",
+   "sha256": "7e74368652d6c2ae119b232a210f9e5d1c1ee777a36d97d7bbaf3eb200fda85b",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_tempestwing.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_tempestwing.webp",
+   "sha256": "ac52ffeff0cecd4fb6df58570db6ced2a8bf975c78f5e054c6a0bfb2b9e37caf",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_tumblepuff.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_tumblepuff.webp",
+   "sha256": "1e9ae8e63383a588844f266910b93b64e560ef8bd978c17aee3e53a03df80e10",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_dustwhirl.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_dustwhirl.webp",
+   "sha256": "a6bc63b3272bcc432ed22472886a66f951e4c08a11595bf4c53729453c5c5af1",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_chimelet.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_chimelet.webp",
+   "sha256": "a39eab293fc6973e5d10c7efc73d30494c63bfc0c87a8e05f1661a8491ff0585",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_windchimera.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_windchimera.webp",
+   "sha256": "a6df25843ae5fbba3bec22e1665ee43ed3312ad08b575322b03bdce955c64afa",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_floatlet.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_floatlet.webp",
+   "sha256": "47216a1e5b4041d0adf354adad8b993849886071d0fb4880d3c13ede7fd7dc39",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_skymedusa.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_skymedusa.webp",
+   "sha256": "e6ed901d9b88bfb62e605b83583953c4123d17e9a92b0beff2bf02a37af468f1",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_aeolion.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_aeolion.webp",
+   "sha256": "c82d6576b21253b5e9d29e20ac1bdb0aaa62ce545bbad39449b09a7f36ab36e0",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_twinkbun.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_twinkbun.webp",
+   "sha256": "c5c0597f94105ea573a0bca278405011792328c820376d9ea2a30a28871893a2",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_starhare.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_starhare.webp",
+   "sha256": "cb2243e2fd1f71340dcf1a33442e0afb2a0257127d9ab96d15291a97c1bdff31",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_constellapin.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_constellapin.webp",
+   "sha256": "cc971e71624c06cc824368716575a46992b6cabdda889db2a8e25f747a9591c5",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_glintpupa.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_glintpupa.webp",
+   "sha256": "52799543741086fd76d0d05ab318dc8835d07b4fc8d6cd8f42ffd7d0fb0724a4",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_prismwing.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_prismwing.webp",
+   "sha256": "fe23c427aa865012fa505aeaad905fda3f4e5987b4476fef9ac64060be7af8d4",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_aurorafly.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_aurorafly.webp",
+   "sha256": "4b4e47423c9407ea504e065fbc8fb99fa67b96e466d854e5290d767dd830677f",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_dawnpup.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_dawnpup.webp",
+   "sha256": "2a495e145917345cdfe57ce7ec3cc76a0e3bd0f65d4b66beeab9b3e097cc45ff",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_sunhound.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_sunhound.webp",
+   "sha256": "8db9c445a59d8142fe0631c496677fb93a258dbf05b643d2249016f8594ade08",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_solarius.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_solarius.webp",
+   "sha256": "edae5cd6ae3f8d338c90c36e8bf90df0c1326ed268de91777c5564421f0b6884",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_gleamfoal.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_gleamfoal.webp",
+   "sha256": "d44ceb138724888107dcadb2a35612dac6f57932b7647c6e6a4e51c5ceeb8d24",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_lumicorn.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_lumicorn.webp",
+   "sha256": "90e822e570aad7a237f4843d8a904b97c8bfc00e83359680997dac261c2140bb",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_celestallion.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_celestallion.webp",
+   "sha256": "59cb93c6402f0a5690583713e41bb54828e21e6e5b687b70f599337e3d2fc4e8",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_wisplet.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_wisplet.webp",
+   "sha256": "3580bc1211b43333d64face7af46fcac40a6c193b618c3edc3096d3be7c6a447",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_lanternwisp.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_lanternwisp.webp",
+   "sha256": "c4f75557fd171ecf53b85aef6a778078f5c02c4eccd86051916e5ea7c886300c",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_sanctorch.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_sanctorch.webp",
+   "sha256": "3e9452a1e2fcc3a6769d8d55294ff5da8f06b6b9ed47da78dbc6bf06542ce5ef",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_glowala.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_glowala.webp",
+   "sha256": "7699d124482232550af196104eab32752c13a468bee5d5cbe5a66dadd1e03eb0",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_lunarkoala.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_lunarkoala.webp",
+   "sha256": "63f30e5f27a951931c11c9459de393023b603eddb3d5b0fac43cfa0180fef12f",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_mirrorshell.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_mirrorshell.webp",
+   "sha256": "c9f5d558390e64aade139a7b750cefc75619b841da73c959aefb035b030e8ae8",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_reflectortoise.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_reflectortoise.webp",
+   "sha256": "f2f8982350ef185d7897c2ef65f31eeca2fc49d8b23ae3c2a9c4b551331ad7ee",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_sunbee.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_sunbee.webp",
+   "sha256": "2aa469db82be6742901a9e3f41a3e54188d61a280e3f354e772a515644560699",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_radiantqueen.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_radiantqueen.webp",
+   "sha256": "292db6d5a26415b53cafbb19224c791a9dad6f3722d2fcd2683a0c87e0a3015a",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_lumidrake.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_lumidrake.webp",
+   "sha256": "bae05a27637fd2c20903e8b8c1c8ab4b79129e53b202377270f929346e338d45",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_duskit.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_duskit.webp",
+   "sha256": "47c78a95e8814f1a937e3b7e671c834e920488c5d266e9550e8e29ef69b0ec72",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_umbracat.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_umbracat.webp",
+   "sha256": "d722af9b4675424681c1f0e1138634bfae021702cb08b7aa2a9e9b978d15f9c6",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_noctyrant.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_noctyrant.webp",
+   "sha256": "a26a3030754304347e8374ae39f3bd81931ac8722854fac2cdd208c6cb54d5b3",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_flitbat.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_flitbat.webp",
+   "sha256": "7cbc7d1214cdf4fd101d5a1f9ec0af6cfb99ed61e973f455a0bf709c3ad1bf30",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_echowing.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_echowing.webp",
+   "sha256": "c46c149b122d1a3d9609d40f08976b13ddfe7e3cf3d310b115f7b3ed75407871",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_vespergrave.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_vespergrave.webp",
+   "sha256": "65fdc8291455f6510bab8cfef4ff443ef78b373baab6f7b4a15d566b07a2d263",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_corvlet.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_corvlet.webp",
+   "sha256": "7a7539dfa9db6c0dbffe11fcdba5e028314cebbbd2b8de98ddb0b1aa3ea5f95b",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_ravenoir.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_ravenoir.webp",
+   "sha256": "016ef62e8a863ca9dc08d9521af4c1dbcd00bd868c1694e94bd0b7c798325d15",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_corvonarch.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_corvonarch.webp",
+   "sha256": "381a2cef224e539e5e1a2c0fb776a7dd54b90812ff1fa18746fb66ab68777aa6",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_wispooky.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_wispooky.webp",
+   "sha256": "9078ad7469ab8c25301f4607c64521feb1443165c4b8d47110ef20cdd74d57bb",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_phantomist.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_phantomist.webp",
+   "sha256": "c664dc30443628d433b6cdfd86aa3f2b3069ce0cbc83f0b3fec477a0202f9e00",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_spectreign.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_spectreign.webp",
+   "sha256": "be4085cddbc799b1254dbb065e1e7b8a9ed4f2a3af7cd40a44bb428b46deec28",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_dreamlop.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_dreamlop.webp",
+   "sha256": "e64546ec1a6317a0d0ebb22f12e44e7c316145c547f10c630629bb8d04bc4a18",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_somnihare.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_somnihare.webp",
+   "sha256": "f2adcd8f5b8641e6e5c2281075349ec8f0bb358b8d803aa030c07c01f7b570e8",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_lunadream.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_lunadream.webp",
+   "sha256": "2ca2f75fbfdf39b28ff87520930f9eb672d0055ec2516e14dad207c53e1ebd53",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_shadeleon.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_shadeleon.webp",
+   "sha256": "4748986582fd7407ee27bc0af6ce754f6338caac0ec6d869f087be3ba5bc22b6",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_voidchameleon.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_voidchameleon.webp",
+   "sha256": "b43b567de66cbe9d8909c52b2f5ff9b4e47489cf8d8f36ff175db337d94529bf",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_snuffwick.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_snuffwick.webp",
+   "sha256": "27f6b4336ad8498d10a0db722c0fdcbbbc19e19aa37df38d35ad5ce25dea8f85",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_gloomcandle.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_gloomcandle.webp",
+   "sha256": "70e2faa6541be45283021b0745568a25daea1322eeaccdc739e6b005c0c0147d",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_webbit.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_webbit.webp",
+   "sha256": "64ebb6eafc53656b562b0e82ec88af0b9cee2cbb1bebac693956e6722a3bfd8d",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_nightweaver.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_nightweaver.webp",
+   "sha256": "8fd5df0628ac3f91a25c6eb9c89ef72733499d2c4baae1b4b950a061d62e7c9a",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_eclipsar.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_eclipsar.webp",
+   "sha256": "5e7a7d3f814186c4ea620d5aa2adebc22d457639dc25f4707f620d938f273340",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_dv_aurelion.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_dv_aurelion.webp",
+   "sha256": "05fbaff89eb4febe871985a69fdc42e0c0bff27eb6641c2f1678e8fc305cff3b",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_dv_diamaris.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_dv_diamaris.webp",
+   "sha256": "9a5f05eebee1a0c324ec71f9810c4435b16c442a7d2ae4a8a28d4e0aef198d22",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_dv_regalwing.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_dv_regalwing.webp",
+   "sha256": "2c84cf8c5e78f640a84adb5fded31ffd80b21924d1740559bcb2560fb1f4e4a5",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_dv_opulynx.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_dv_opulynx.webp",
+   "sha256": "4470701f4a1367f1a99a951c715439fa56e12ba2d4f2aff0837de6d6454718fc",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_dv_jadeheart.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_dv_jadeheart.webp",
+   "sha256": "4074b4e6023578b8e7fee1d8e9d9fecb593a1d140e9a412c193fc2dff48856f2",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_dv_lanternix.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_dv_lanternix.webp",
+   "sha256": "2b2b813f1744f3655ac39480c573df863166bb2ff4a6e62fd5439e5e840f6996",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_dv_frostbloom.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_dv_frostbloom.webp",
+   "sha256": "96c71b2cad2f8e0b2658e98e6700b2eb5b68cb5839e53585b26ef9f7ba9ef05c",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_dv_sakuranne.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_dv_sakuranne.webp",
+   "sha256": "65077918e24828876118db8be42a40d3c52b26c39c4610333226e7d9beddd71f",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_dv_galekite.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_dv_galekite.webp",
+   "sha256": "db825b27907e71bc268451c88b30ac34a0130d6f154a72737649e1c6cee30cc0",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_dv_harvestmoon.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_dv_harvestmoon.webp",
+   "sha256": "e356da513c63290ac083ebac108b07954e376a766c37ab4a8cda662abcfb6d88",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_dv_nebulon.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_dv_nebulon.webp",
+   "sha256": "0250abb91ca5c35ba27cdb93af4cf60412fe5842bf6d5b491156655d99cc0e9c",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_dv_astravel.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_dv_astravel.webp",
+   "sha256": "ec9420204fd5afcbabf309eb737e8d56e56bf8edd1edc47982e2e463f73cc097",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_dv_quasark.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_dv_quasark.webp",
+   "sha256": "703b36b45382c59f76f35ca207f246ccdd2d3005947fcb9f5c8b8271ab9753aa",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_dv_solflare.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_dv_solflare.webp",
+   "sha256": "2d495ae40e735f23324989f5411696ce31f4026819b6cfb0e8d3e96ff07cbc19",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pets/pet_dv_orbiwisp.webp",
+   "kind": "pet_sprite",
+   "source": "pet-star:web-client/public/art/pets/pet_dv_orbiwisp.webp",
+   "sha256": "6140d6d4947967092115e20ebd69952bff4afc2f1ffcec8c8f05d4009306207b",
+   "size": [
+    512,
+    512
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ui/trainer_boy.webp",
+   "kind": "ui",
+   "source": "pet-star:web-client/public/art/ui/trainer_boy.webp",
+   "sha256": "c445f08fa28bdb86b724e2d60569afba04883e35a18c0907fc781e1d8e453e7a",
+   "size": [
+    733,
+    1100
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ui/trainer_boy_blink.webp",
+   "kind": "ui",
+   "source": "pet-star:web-client/public/art/ui/trainer_boy_blink.webp",
+   "sha256": "c9634d8aa33e4d787e371f10a804842c1c3bb025bda6c1204690494866be5b57",
+   "size": [
+    733,
+    1100
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ui/trainer_boy_happy.webp",
+   "kind": "ui",
+   "source": "pet-star:web-client/public/art/ui/trainer_boy_happy.webp",
+   "sha256": "8d18dc73ccd360a4aa4004fe0878865ec61ed7b2322adb1bcd378c4166fa4d78",
+   "size": [
+    733,
+    1100
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ui/trainer_girl.webp",
+   "kind": "ui",
+   "source": "pet-star:web-client/public/art/ui/trainer_girl.webp",
+   "sha256": "786e839e7c515e8db2fa3d9beded2c36c3e948ec9c5e079d26d9e41e52f2b252",
+   "size": [
+    733,
+    1100
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ui/trainer_girl_blink.webp",
+   "kind": "ui",
+   "source": "pet-star:web-client/public/art/ui/trainer_girl_blink.webp",
+   "sha256": "900c69bb3322f201b9969dcb508203e8025a39075be586cfce106d39ebc1d231",
+   "size": [
+    733,
+    1100
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ui/trainer_girl_happy.webp",
+   "kind": "ui",
+   "source": "pet-star:web-client/public/art/ui/trainer_girl_happy.webp",
+   "sha256": "b3e08ad2d9e0104c9233d86c14a77eef8d463c7cc66891743cb4e22ca3ae10e8",
+   "size": [
+    733,
+    1100
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ui/ui_currency_mini_green_bean.webp",
+   "kind": "ui",
+   "source": "pet-star:web-client/public/art/ui/ui_currency_mini_green_bean.webp",
+   "sha256": "bdb6c3be9a000253e7f938849f2e544731e59efe336c34f153b4147653cdefd5",
+   "size": [
+    256,
+    256
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ui/ui_currency_mini_green_bean_bag.webp",
+   "kind": "ui",
+   "source": "pet-star:web-client/public/art/ui/ui_currency_mini_green_bean_bag.webp",
+   "sha256": "b4c369982e64bc1380edd78bd16b34563a030ff9234d3b8821d90228d74c7f3b",
+   "size": [
+    256,
+    256
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ui/ui_currency_mini_green_bean_chest.webp",
+   "kind": "ui",
+   "source": "pet-star:web-client/public/art/ui/ui_currency_mini_green_bean_chest.webp",
+   "sha256": "b45bff81169798a899620ba7ebebe451dc945d0f4205a3327d1dda4936182e17",
+   "size": [
+    256,
+    256
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ui/ui_currency_rainbow_star.webp",
+   "kind": "ui",
+   "source": "pet-star:web-client/public/art/ui/ui_currency_rainbow_star.webp",
+   "sha256": "9e81f132128b1010b90ad9dc006c38163296a72179e239ac5d1a6caa6a3d0efd",
+   "size": [
+    256,
+    256
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ui/ui_currency_rainbow_star_bag.webp",
+   "kind": "ui",
+   "source": "pet-star:web-client/public/art/ui/ui_currency_rainbow_star_bag.webp",
+   "sha256": "d88ea1c234082c7acc38ebd001d1ac2b8ad1a6c0b9eb6f9309c6c0015ba2fceb",
+   "size": [
+    256,
+    256
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ui/ui_currency_rainbow_star_chest.webp",
+   "kind": "ui",
+   "source": "pet-star:web-client/public/art/ui/ui_currency_rainbow_star_chest.webp",
+   "sha256": "d7fc49dd26c3819209d3f8902800bbf15390bf4f8bf8a989bee1f8a2e31b1c5c",
+   "size": [
+    256,
+    256
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ui/ui_mat_awakening_crystal.webp",
+   "kind": "ui",
+   "source": "pet-star:web-client/public/art/ui/ui_mat_awakening_crystal.webp",
+   "sha256": "32530b791e9c2b9ea182a32a6d761699eb86445777b0b19c8b593c4d4dc05afb",
+   "size": [
+    256,
+    256
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ui/ui_mat_breakthrough_core.webp",
+   "kind": "ui",
+   "source": "pet-star:web-client/public/art/ui/ui_mat_breakthrough_core.webp",
+   "sha256": "10dcbffc570040b92b01c2926e149c5a9ee2bce2786fb8c81d64d46bd2979899",
+   "size": [
+    256,
+    256
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ui/ui_mat_enhance_stone.webp",
+   "kind": "ui",
+   "source": "pet-star:web-client/public/art/ui/ui_mat_enhance_stone.webp",
+   "sha256": "7acc4f89be1c317f20eceb318c8f552d134dac11d245ce8b68c919932bd7e874",
+   "size": [
+    256,
+    256
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ui/ui_mat_pet_shard.webp",
+   "kind": "ui",
+   "source": "pet-star:web-client/public/art/ui/ui_mat_pet_shard.webp",
+   "sha256": "4bb449155f468080e9903b54fc5a17924080eb769ca6c14c58ab132c87e72f82",
+   "size": [
+    256,
+    256
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ui/ui_mat_training_scroll.webp",
+   "kind": "ui",
+   "source": "pet-star:web-client/public/art/ui/ui_mat_training_scroll.webp",
+   "sha256": "3bdd97c19a46f088fac43407b6e2377ef0dd023fec25c77f001b7ca821d79bc4",
+   "size": [
+    256,
+    256
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ui/ui_mat_engraving_dust.webp",
+   "kind": "ui",
+   "source": "pet-star:web-client/public/art/ui/ui_mat_engraving_dust.webp",
+   "sha256": "9a65ee8636984f79c80c5fb27c35b92258d4697639775587dcf0cbd9c245791a",
+   "size": [
+    256,
+    256
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ui/bg_lobby_portrait.webp",
+   "kind": "ui",
+   "source": "pet-star:web-client/public/art/ui/bg_lobby_portrait.webp",
+   "sha256": "a5ebebc5f4f5f2be4e6a34e4fd7ccb02ff9f3ca3c8dc9d55b7aa51a7703cbec4",
+   "size": [
+    853,
+    1280
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "interim"
+  },
+  {
+   "path": "assets/ui/bg_pack_opening.webp",
+   "kind": "ui",
+   "source": "pet-star:web-client/public/art/ui/bg_pack_opening.webp",
+   "sha256": "f129a11e6f125cf1d7dbb182f11624f613085fea67697c5c05146bce8e62e043",
+   "size": [
+    853,
+    1280
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "interim"
+  },
+  {
+   "path": "assets/ui/bg_duel_board_portrait.webp",
+   "kind": "ui",
+   "source": "pet-star:web-client/public/art/ui/bg_duel_board_portrait.webp",
+   "sha256": "7f5e378fd980c6e1d522f9c361e9f131d6947d48f77a0ea5e6cf53bfc1b553e4",
+   "size": [
+    853,
+    1280
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "interim"
+  },
+  {
+   "path": "assets/ui/bg_duel_portrait.webp",
+   "kind": "ui",
+   "source": "pet-star:web-client/public/art/ui/bg_duel_portrait.webp",
+   "sha256": "686e8fe0003d754a7fa3b37f7f3b03065216786222bbacb29ccc7c1223416996",
+   "size": [
+    853,
+    1280
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "interim"
+  },
+  {
+   "path": "assets/ui/ui_podium.webp",
+   "kind": "ui",
+   "source": "pet-star:web-client/public/art/ui/ui_podium.webp",
+   "sha256": "58998081bcc43bfad33763432fe90923394b0cea81d303c326c9bc1084913c42",
+   "size": [
+    900,
+    472
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "interim"
+  },
+  {
+   "path": "assets/fonts/BeVietnamPro-Regular.ttf",
+   "kind": "font",
+   "source": "Be Vietnam Pro",
+   "sha256": "cd1ef6e9d7db28ad5cdb88a65ccbe693870e60d340b791f349d248342b4fe4c3",
+   "licence": "SIL Open Font License 1.1 (assets/fonts/OFL.txt)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/fonts/BeVietnamPro-SemiBold.ttf",
+   "kind": "font",
+   "source": "Be Vietnam Pro",
+   "sha256": "bd8e27eb02720b9d91e59e4f10a90878643219f25ce6a8d9a4f06a8a88d3bb71",
+   "licence": "SIL Open Font License 1.1 (assets/fonts/OFL.txt)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/fonts/BeVietnamPro-Bold.ttf",
+   "kind": "font",
+   "source": "Be Vietnam Pro",
+   "sha256": "7f738fe5c43c8872807b20e2d30d42163618de8a4daf7f48a939adac32c16847",
+   "licence": "SIL Open Font License 1.1 (assets/fonts/OFL.txt)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/fonts/BeVietnamPro-ExtraBold.ttf",
+   "kind": "font",
+   "source": "Be Vietnam Pro",
+   "sha256": "44dbfa01553d227bec76ba6446c5618870a76a4a3297f41630dde859d0650d02",
+   "licence": "SIL Open Font License 1.1 (assets/fonts/OFL.txt)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ui/icons/egg_cao_cap.png",
+   "kind": "ui_icon",
+   "source": "tools/icon_gen/make_icons.py (procedural, original)",
+   "sha256": "de7c6cf3eef6af45a4974fa5f35bd5b1a8dce8c81c73e6f405409cba79e254c9",
+   "size": [
+    128,
+    128
+   ],
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "interim"
+  },
+  {
+   "path": "assets/ui/icons/egg_than_bi.png",
+   "kind": "ui_icon",
+   "source": "tools/icon_gen/make_icons.py (procedural, original)",
+   "sha256": "241b4a427ab793c6a1c86788f91bdbe8da966183dad621829b966a27f5d5f2a2",
+   "size": [
+    128,
+    128
+   ],
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "interim"
+  },
+  {
+   "path": "assets/ui/icons/egg_thuong.png",
+   "kind": "ui_icon",
+   "source": "tools/icon_gen/make_icons.py (procedural, original)",
+   "sha256": "d73aea6ad1949f0e21c6a8892764f5c47363d16e4a4ac20d1ce6c56427271c9b",
+   "size": [
+    128,
+    128
+   ],
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "interim"
+  },
+  {
+   "path": "assets/ui/icons/ic_charm.png",
+   "kind": "ui_icon",
+   "source": "tools/icon_gen/make_icons.py (procedural, original)",
+   "sha256": "28f02efe1832406234ed58169cd928f5118a44546c6ad8bf4dea52a0fc58f413",
+   "size": [
+    128,
+    128
+   ],
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "interim"
+  },
+  {
+   "path": "assets/ui/icons/ic_check.png",
+   "kind": "ui_icon",
+   "source": "tools/icon_gen/make_icons.py (procedural, original)",
+   "sha256": "1cfbae2b5e3d572273a3e4619051b882f432dd0fdfbdd0fab807a6d92c64aaa9",
+   "size": [
+    128,
+    128
+   ],
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "interim"
+  },
+  {
+   "path": "assets/ui/icons/ic_lock.png",
+   "kind": "ui_icon",
+   "source": "tools/icon_gen/make_icons.py (procedural, original)",
+   "sha256": "8228a190a6d9575778c594c203208da999cbfadc9b89331531f51d8cd80823b4",
+   "size": [
+    128,
+    128
+   ],
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "interim"
+  },
+  {
+   "path": "assets/ui/icons/ic_power.png",
+   "kind": "ui_icon",
+   "source": "tools/icon_gen/make_icons.py (procedural, original)",
+   "sha256": "e933464a9e4db2551ee28023048da5c4588a13d5177c3a6b19fd3b56a03ce4e1",
+   "size": [
+    128,
+    128
+   ],
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "interim"
+  },
+  {
+   "path": "assets/ui/icons/ic_star.png",
+   "kind": "ui_icon",
+   "source": "tools/icon_gen/make_icons.py (procedural, original)",
+   "sha256": "750a8a40e2dda211e2267b96d21dacfdc2c15fbf53eca563e031387e387eff3b",
+   "size": [
+    128,
+    128
+   ],
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "interim"
+  },
+  {
+   "path": "assets/ui/icons/nav_adventure.png",
+   "kind": "ui_icon",
+   "source": "tools/icon_gen/make_icons.py (procedural, original)",
+   "sha256": "dd66ad4c0e0caa053d01df4c557410715d33515dad2f3e3ba5e8d46cdd287b2b",
+   "size": [
+    128,
+    128
+   ],
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "interim"
+  },
+  {
+   "path": "assets/ui/icons/nav_home.png",
+   "kind": "ui_icon",
+   "source": "tools/icon_gen/make_icons.py (procedural, original)",
+   "sha256": "93e034519221ce4cc33053d546e51e79e2a9d70a08a6d0467129160a6414225e",
+   "size": [
+    128,
+    128
+   ],
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "interim"
+  },
+  {
+   "path": "assets/ui/icons/nav_more.png",
+   "kind": "ui_icon",
+   "source": "tools/icon_gen/make_icons.py (procedural, original)",
+   "sha256": "280262bfa904992e64a982c93e65248c98a65c8d1e4300492036084864c71f72",
+   "size": [
+    128,
+    128
+   ],
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "interim"
+  },
+  {
+   "path": "assets/ui/icons/nav_pet.png",
+   "kind": "ui_icon",
+   "source": "tools/icon_gen/make_icons.py (procedural, original)",
+   "sha256": "a55697ac62e52f28d80f4727d11a67e66ec1af2ee2fb6d3e8e0a92ac0a85b6bf",
+   "size": [
+    128,
+    128
+   ],
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "interim"
+  },
+  {
+   "path": "assets/ui/icons/nav_shop.png",
+   "kind": "ui_icon",
+   "source": "tools/icon_gen/make_icons.py (procedural, original)",
+   "sha256": "ccfa164421d9eb61ac2ca54deceaf35585b3512d6e67206dbccb21416f99f9cd",
+   "size": [
+    128,
+    128
+   ],
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "interim"
+  },
+  {
+   "path": "assets/ui/icons/nav_tower.png",
+   "kind": "ui_icon",
+   "source": "tools/icon_gen/make_icons.py (procedural, original)",
+   "sha256": "84548c5bdb213b466953791897a93179e99c90e351883e17b42ef9a5c4339311",
+   "size": [
+    128,
+    128
+   ],
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "interim"
+  }
+ ]
+}
