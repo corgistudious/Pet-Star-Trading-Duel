@@ -13,6 +13,12 @@ NAMES = {
  'sheet_equipment': ['eq_vu_khi', 'eq_mu', 'eq_giap', 'eq_giay', 'eq_day_chuyen', 'eq_nhan'],
  'sheet_furniture_1': ['sofa_may', 'ban_tra', 'tham_sao', 'den_cay', 'giuong_meo', 'giuong_doi', 'cau_truot', 'bong_nhun'],
  'sheet_furniture_2': ['tu_trung_bay', 'be_vinh_danh', 'chau_cay', 'cay_dao', 'dong_ho', 'tranh_pet'],
+ 'sheet_fx_battle': ['fx_slash', 'fx_hoa', 'fx_thuy', 'fx_moc', 'fx_tho', 'fx_loi', 'fx_quang', 'fx_am'],
+ 'sheet_fx_misc': ['fx_heal', 'fx_shield', 'fx_levelup', 'fx_hatch', 'fx_evolve', 'fx_crit'],
+ 'sheet_crops': ['crop_co_ba_la_0', 'crop_ca_rot_sao_0', 'crop_bi_ngo_trang_0', 'crop_dua_cau_vong_0', 'crop_co_ba_la_1', 'crop_ca_rot_sao_1', 'crop_bi_ngo_trang_1', 'crop_dua_cau_vong_1'],
+ 'sheet_badges': ['badge_bronze', 'badge_silver', 'badge_gold', 'badge_platinum', 'badge_diamond', 'badge_master', 'badge_boss', 'badge_legend'],
+ 'sheet_academy': ['ac_tan_cong', 'ac_phong_thu', 'ac_ho_tro', 'ac_khong_che', 'ac_toan_nang', 'ac_toc_do'],
+ 'sheet_expedition': ['exp_forest', 'exp_cave', 'exp_desert', 'exp_sky'],
 }
 def slice_sheet(src: pathlib.Path, names, out_dir: pathlib.Path, size=256):
     im = Image.open(src).convert('RGBA'); a = np.array(im)[:, :, 3] > 24
@@ -40,7 +46,8 @@ def _main():
         files = sorted((ROOT / 'assets/ui/sheets').glob(f'{sheet}_v*.png'))
         if not files: print(sheet, 'missing'); continue
         out = ROOT / ('assets/ui/furniture' if 'furniture' in sheet else 'assets/ui/gen')
-        print(slice_grid(files[-1], names, 4, 4, out) if sheet == 'sheet_menu_icons' else slice_sheet(files[-1], names, out))
+        GRID = {'sheet_menu_icons': (4, 4), 'sheet_fx_battle': (4, 2), 'sheet_fx_misc': (3, 2), 'sheet_academy': (6, 1), 'sheet_expedition': (4, 1)}
+        print(slice_grid(files[-1], names, *GRID[sheet], out, haze=40 if 'fx' in sheet else 70) if sheet in GRID else slice_sheet(files[-1], names, out))
 
 def slice_grid(src: pathlib.Path, names, cols: int, rows: int, out_dir: pathlib.Path, size=256, haze=70):
     """For sheets laid out on a regular grid whose background carries a faint glow: drop alpha below `haze`, crop each cell, trim."""

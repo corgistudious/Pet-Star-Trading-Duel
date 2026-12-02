@@ -24,7 +24,6 @@ func build() -> void:
 			var shown := 0
 			for k in m.reward:
 				if shown < 3: Ui.reward_tile(h, k, m.reward[k], 84); shown += 1
-		Ui.label(body, "Phần thưởng mốc được trao ngay khi vượt tầng lần đầu (máy chủ ghi nhận, không nhận lặp).", 18, Color.WHITE)
 	elif tab == "daily":
 		var r := await Api.call_api("GET", "/v1/missions")
 		if not r.ok: show_err(r); return

@@ -2,8 +2,8 @@
 
 | Hạng mục | Trần | Đã chi (theo usage thực tế của API) |
 |---|---|---|
-| Tổng | 60 USD | **0,7826 USD** (21 lần gọi) |
-| Tài nguyên còn thiếu | 50 USD | 0,7826 |
+| Tổng | 60 USD | **2.0855 USD** (50 lần gọi) |
+| Tài nguyên còn thiếu | 50 USD | 2.0855 |
 | Dự phòng | 10 USD | 0 |
 
 - Bảng giá do chủ dự án xác nhận ngày 02/12/2026 (gpt-image-2.5/2.6 flare/sunburst, Standard): text input 5 USD/1M token, image input 8 USD/1M, image output 30 USD/1M. Môi trường này không truy cập được trang giá OpenAI (proxy chặn) nên không tự kiểm chứng lại.
@@ -11,3 +11,9 @@
 - Ảnh thử (n=1, medium, `gpt-image-2.5-flare`, nền trong suốt): 100 token text vào, 439 token ảnh ra → 0,0137 USD; PNG RGBA, alpha thật (0–254).
 - Đã tạo: 7 nền (2.6-flare, high) ~0,04 USD/ảnh; NPC, 3 trứng, bệ, băng-rôn chiến thắng; 8 sprite sheet (vật phẩm, rương, 16 icon menu, 6 icon điều hướng, 7 nguyên tố, 6 trang bị, 14 nội thất) → cắt thành 67 icon riêng.
 - Ảnh concept của chủ dự án chỉ có trong khung chat, không có trên đĩa → chưa dùng làm ảnh tham chiếu trực tiếp cho `/images/edits`; prompt mô tả chi tiết từng concept. Nếu chủ dự án đưa file concept vào repo, có thể dùng edits để bám sát hơn.
+
+## Đợt 2 (giao diện gọn + nhân vật mới + tính năng còn lại)
+- Nhân vật HD nam/nữ (chibi, nền trong suốt) + 8 trang phục tạo bằng `/images/edits` từ ảnh gốc để giữ nguyên khuôn mặt (~0,054 USD/ảnh).
+- `gpt-image-2.5-flare` không hỗ trợ tham số `input_fidelity` (HTTP 400 `invalid_input_fidelity_model`, không tính phí) → pipeline bỏ tham số này.
+- 10 nền mới: đăng nhập, lò rèn trang bị, học viện, vườn, thám hiểm, đấu trường, boss, bảo điển, sảnh nhiệm vụ, phòng trang trí (3 nền được tạo lại không có nhân vật để giao diện gọn hơn).
+- Sprite sheet: 8 hiệu ứng chiến đấu theo hệ, 6 hiệu ứng (hồi máu, khiên, lên cấp, nở trứng, tiến hóa, bạo kích), 8 cây trồng (mầm/chín), 8 huy hiệu hạng, 6 icon học viện, 4 điểm đến thám hiểm.

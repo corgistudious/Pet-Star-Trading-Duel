@@ -186,25 +186,31 @@ func reward_tile(parent: Node, key: String, count, size := 92, frame := Color("#
 	parent.add_child(p)
 	return p
 
-## Screen header like the concepts: glossy bar, round icon, outlined title, round "?" help.
+## Screen header like the concepts: slim glossy bar, round icon, outlined title, round "?" help.
 func header(parent: Node, title: String, icon_path: String, help := "") -> HBoxContainer:
 	var bar := PanelContainer.new()
-	var st := box(Color("#6b55c9"), 30, Color("#b9a6ff"), 3, 6); st.content_margin_left = 10; st.content_margin_right = 10; st.content_margin_top = 6; st.content_margin_bottom = 6
+	var st := box(Color("#6b55c9"), 26, Color("#b9a6ff"), 2, 4); st.content_margin_left = 8; st.content_margin_right = 8; st.content_margin_top = 2; st.content_margin_bottom = 2
 	bar.add_theme_stylebox_override("panel", st); parent.add_child(bar)
-	var h := hbox(bar, 10)
-	icon(h, icon_path, 58)
-	var t := outlined(h, title, 36, Color("#fff4c2")); t.size_flags_horizontal = Control.SIZE_EXPAND_FILL; t.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
-	var hb := Button.new(); hb.flat = true; hb.custom_minimum_size = Vector2(58, 58); hb.focus_mode = Control.FOCUS_NONE; hb.icon = Game.tex("res://assets/ui/icons/ic_help.png"); hb.expand_icon = true
+	var h := hbox(bar, 8)
+	icon(h, icon_path, 46)
+	var t := outlined(h, title, 28, Color("#fff4c2")); t.size_flags_horizontal = Control.SIZE_EXPAND_FILL; t.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	t.add_theme_constant_override("outline_size", 6)
+	var hb := Button.new(); hb.flat = true; hb.custom_minimum_size = Vector2(44, 44); hb.focus_mode = Control.FOCUS_NONE; hb.icon = Game.tex("res://assets/ui/icons/ic_help.png"); hb.expand_icon = true
 	hb.pressed.connect(func(): toast(help if help != "" else "Mọi kết quả do máy chủ quyết định. Tỷ lệ được công khai trong trò chơi."))
 	h.add_child(hb)
 	return h
 
-## Round side-menu button (icon + outlined caption) used on the left/right of feature screens.
-func side_button(parent: Node, caption: String, icon_path: String, cb: Callable, size := 96) -> Button:
-	var b := Button.new(); b.flat = true; b.custom_minimum_size = Vector2(size + 16, size + 30); b.focus_mode = Control.FOCUS_NONE
-	var v := VBoxContainer.new(); v.mouse_filter = Control.MOUSE_FILTER_IGNORE; fill(v); v.add_theme_constant_override("separation", -6); b.add_child(v)
-	var ic := icon(v, icon_path, size - 20); ic.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
-	var l := outlined(v, caption, 18); l.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; l.autowrap_mode = TextServer.AUTOWRAP_OFF
+## Compact side-menu button like the concept: icon with a small caption on a dark pill.
+func side_button(parent: Node, caption: String, icon_path: String, cb: Callable, size := 64) -> Button:
+	var b := Button.new(); b.flat = true; b.custom_minimum_size = Vector2(size + 22, size + 24); b.focus_mode = Control.FOCUS_NONE
+	var ic := TextureRect.new(); ic.texture = Game.tex(icon_path); ic.expand_mode = TextureRect.EXPAND_IGNORE_SIZE; ic.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+	ic.position = Vector2(11, 0); ic.size = Vector2(size, size); ic.mouse_filter = Control.MOUSE_FILTER_IGNORE; b.add_child(ic)
+	var cap := PanelContainer.new(); var cs := StyleBoxFlat.new(); cs.bg_color = Color(0.16, 0.1, 0.34, 0.78); cs.set_corner_radius_all(9)
+	cs.content_margin_left = 5; cs.content_margin_right = 5; cs.content_margin_top = 0; cs.content_margin_bottom = 1
+	cap.add_theme_stylebox_override("panel", cs); cap.mouse_filter = Control.MOUSE_FILTER_IGNORE; b.add_child(cap)
+	var l := Label.new(); l.text = caption.replace("\n", " "); l.add_theme_font_override("font", font_bold); l.add_theme_font_size_override("font_size", 14); l.add_theme_color_override("font_color", Color.WHITE)
+	l.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; cap.add_child(l)
+	cap.position = Vector2(0, size - 4); cap.custom_minimum_size = Vector2(size + 22, 0)
 	b.pressed.connect(func(): Sound.play("click"); cb.call())
 	parent.add_child(b)
 	return b

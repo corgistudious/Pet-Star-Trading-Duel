@@ -12,10 +12,10 @@ func build() -> void:
 	var stage := Control.new(); stage.position = Vector2(14, 104); stage.size = Vector2(692, 880); stage.mouse_filter = Control.MOUSE_FILTER_IGNORE; root.add_child(stage)
 	# left side menu
 	var side := Ui.vbox(stage, 2); side.position = Vector2(-6, 0)
-	Ui.side_button(side, "Thưởng\nTheo Mốc", ("res://assets/ui/gen/chest_gold.webp" if Game.tex("res://assets/ui/gen/chest_gold.webp") else "res://assets/ui/icons/chest_gold.png"), func(): Game.main.goto("tower_rewards"), 84)
-	Ui.side_button(side, "BXH", "res://assets/ui/ui_podium.webp", func(): Game.main.goto("more", {"tab": "board"}), 84)
-	Ui.side_button(side, "Cửa Hàng\nTháp", "res://assets/ui/gen/m_offer.webp" if Game.tex("res://assets/ui/gen/m_offer.webp") else "res://assets/ui/icons/nav_shop.png", func(): Game.main.goto("gear"), 84)
-	Ui.side_button(side, "Thành Tích", "res://assets/ui/gen/m_trophy.webp" if Game.tex("res://assets/ui/gen/m_trophy.webp") else "res://assets/ui/icons/ic_star.png", func(): Game.main.goto("missions", {"tab": "main"}), 84)
+	Ui.side_button(side, "Thưởng\nTheo Mốc", ("res://assets/ui/gen/chest_gold.webp" if Game.tex("res://assets/ui/gen/chest_gold.webp") else "res://assets/ui/icons/chest_gold.png"), func(): Game.main.goto("tower_rewards"))
+	Ui.side_button(side, "BXH", "res://assets/ui/ui_podium.webp", func(): Game.main.goto("more", {"tab": "board"}))
+	Ui.side_button(side, "Cửa Hàng\nTháp", "res://assets/ui/gen/m_offer.webp" if Game.tex("res://assets/ui/gen/m_offer.webp") else "res://assets/ui/icons/nav_shop.png", func(): Game.main.goto("gear"))
+	Ui.side_button(side, "Thành Tích", "res://assets/ui/gen/m_trophy.webp" if Game.tex("res://assets/ui/gen/m_trophy.webp") else "res://assets/ui/icons/ic_star.png", func(): Game.main.goto("missions", {"tab": "main"}))
 	# floor list: upcoming milestones (locked), the floor to challenge (gold), the last cleared floors (check)
 	var floors := Ui.vbox(stage, 10); floors.position = Vector2(205, 0)
 	var miles := []

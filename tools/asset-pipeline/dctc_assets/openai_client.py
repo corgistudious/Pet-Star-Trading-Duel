@@ -64,7 +64,8 @@ def edit(prompt: str, reference_paths: list, model: str, size: str, quality: str
          max_attempts: int = 2) -> tuple[bytes, dict | None, dict]:
     """Image edit / reference-guided generation (keeps a family of UI assets visually consistent)."""
     data = {"model": model, "prompt": prompt, "size": size, "quality": quality, "n": "1",
-            "output_format": "png", "input_fidelity": "high"}
+            "output_format": "png"}
+    if os.environ.get("DCTC_INPUT_FIDELITY"): data["input_fidelity"] = os.environ["DCTC_INPUT_FIDELITY"]   # not supported by gpt-image-2.5/2.6
     if background:
         data["background"] = background
     headers = {"Authorization": _headers()["Authorization"]}

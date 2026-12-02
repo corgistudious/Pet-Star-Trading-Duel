@@ -11,7 +11,7 @@ func build() -> void:
 	# walkable floor of the painted loft (open wooden floor around the paw rug), in background coordinates
 	var a := bg_point(300, 900); var b := bg_point(800, 1240); WALK = Rect2(a, b - a)
 	room = Control.new(); Ui.fill(room); room.mouse_filter = Control.MOUSE_FILTER_IGNORE; add_child(room)
-	_add_walker("res://assets/ui/trainer_%s.webp" % ("girl" if str(Game.me.get("gender")) == "nu" else "boy"), 300, true)
+	_add_walker(Game.trainer_path(), 330, true)
 	status_bar(); nav(); side_menus()
 	_load_team_walkers()
 	if args.get("welcome", false):
@@ -21,32 +21,31 @@ func build() -> void:
 func status_bar() -> void:
 	var m := Game.me
 	var av := PanelContainer.new(); av.position = Vector2(12, 12); av.add_theme_stylebox_override("panel", Ui.box(Color("#fff3d6"), 50, Ui.GOLD, 5, 4)); add_child(av)
-	Ui.icon(av, "res://assets/ui/trainer_%s.webp" % ("girl" if str(m.get("gender", "nam")) == "nu" else "boy"), 78)
+	var head := AtlasTexture.new(); head.atlas = Game.tex(Game.trainer_path())
+	if head.atlas: head.region = Rect2(head.atlas.get_width() * 0.2, 0, head.atlas.get_width() * 0.6, head.atlas.get_width() * 0.6)
+	var hi := TextureRect.new(); hi.texture = head; hi.custom_minimum_size = Vector2(78, 78); hi.expand_mode = TextureRect.EXPAND_IGNORE_SIZE; hi.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED; av.add_child(hi)
 	var nm := Ui.outlined(self, str(m.get("name", "")), 22); nm.position = Vector2(118, 12); nm.size = Vector2(300, 30); nm.autowrap_mode = TextServer.AUTOWRAP_OFF
 	var lp := PanelContainer.new(); lp.position = Vector2(118, 46); lp.add_theme_stylebox_override("panel", Ui.box(Color("#6c4fd6"), 10, Color.WHITE, 2, 0)); add_child(lp)
 	var ll := Ui.label(lp, "Lv.%d" % int(m.get("level", 1)), 16, Color.WHITE, true); ll.autowrap_mode = TextServer.AUTOWRAP_OFF
-	var xp := ProgressBar.new(); xp.position = Vector2(196, 54); xp.size = Vector2(150, 14); xp.show_percentage = false; xp.max_value = 100; xp.value = 35
-	var fg := StyleBoxFlat.new(); fg.bg_color = Color("#ffcf4a"); fg.set_corner_radius_all(7); var bgs := StyleBoxFlat.new(); bgs.bg_color = Color(0, 0, 0, 0.4); bgs.set_corner_radius_all(7)
-	xp.add_theme_stylebox_override("fill", fg); xp.add_theme_stylebox_override("background", bgs); add_child(xp)
-	var pw := Ui.icon_text(self, "ic_power", "Chiến Lực  %s" % Game.fmt(m.get("best_team_power", 0)), 19, Color("#ffe27a")); pw.position = Vector2(118, 76)
-	var x := 400.0
+	var pw := Ui.hbox(self, 4); pw.position = Vector2(196, 50); Ui.icon(pw, "res://assets/ui/icons/ic_power.png", 26); Ui.outlined(pw, Game.fmt(m.get("best_team_power", 0)), 20, Color("#ffe27a"))
+	var x := 372.0
 	for cur in [["BEAN", "ui_currency_mini_green_bean", "inventory"], ["STAR", "ui_currency_rainbow_star", "shop"]]:
-		var c := PanelContainer.new(); c.position = Vector2(x, 16); c.custom_minimum_size = Vector2(150, 50)
+		var c := PanelContainer.new(); c.position = Vector2(x, 18); c.custom_minimum_size = Vector2(166, 46); c.size = Vector2(166, 46)
 		c.add_theme_stylebox_override("panel", Ui.box(Color(0.15, 0.1, 0.35, 0.85), 26, Color("#b9a6ff"), 2, 3)); add_child(c)
 		var h := Ui.hbox(c, 4); Ui.icon(h, "res://assets/ui/%s.webp" % cur[1], 34)
 		var v := Ui.outlined(h, Game.fmt(Game.wallet.get(cur[0], 0)), 18); v.autowrap_mode = TextServer.AUTOWRAP_OFF; v.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		var plus := Button.new(); plus.text = "+"; plus.custom_minimum_size = Vector2(30, 30); plus.focus_mode = Control.FOCUS_NONE
 		plus.add_theme_stylebox_override("normal", Ui.box(Color("#5fcf6b"), 15, Color.WHITE, 2, 0)); plus.add_theme_font_override("font", Ui.font_bold); plus.add_theme_font_size_override("font_size", 20)
-		plus.size_flags_vertical = Control.SIZE_SHRINK_CENTER; plus.pressed.connect(func(): Game.main.goto(cur[2])); h.add_child(plus)
-		x += 160.0
+		plus.size_flags_vertical = Control.SIZE_SHRINK_CENTER; plus.add_theme_stylebox_override("hover", Ui.box(Color("#7fe08a"), 15, Color.WHITE, 2, 0)); plus.add_theme_stylebox_override("pressed", Ui.box(Color("#4fb85b"), 15, Color.WHITE, 2, 0)); plus.pressed.connect(func(): Game.main.goto(cur[2])); h.add_child(plus)
+		x += 174.0
 
 func _menu_icon(gen_id: String, fallback: String) -> String:
 	var p := "res://assets/ui/gen/%s.webp" % gen_id
 	return p if Game.tex(p) else fallback
 
 func side_menus() -> void:
-	var left := Ui.vbox(self, 0); left.position = Vector2(4, 132)
-	var right := Ui.vbox(self, 0); right.position = Vector2(600, 132)
+	var left := Ui.vbox(self, 2); left.position = Vector2(4, 128)
+	var right := Ui.vbox(self, 2); right.position = Vector2(630, 128)
 	var badges := {}
 	var ms := await Api.call_api("GET", "/v1/missions")
 	if ms.ok: for x in ms.data.missions: if x.claimable: badges["missions"] = true
@@ -60,10 +59,10 @@ func side_menus() -> void:
 			else: Game.main.goto(it[3], it[4]), 82)
 		if badges.has(it[3]):
 			var dot := Panel.new(); var ds := StyleBoxFlat.new(); ds.bg_color = Color("#ff3b4f"); ds.set_corner_radius_all(10); ds.border_color = Color.WHITE; ds.set_border_width_all(2)
-			dot.add_theme_stylebox_override("panel", ds); dot.position = Vector2(76, 4); dot.size = Vector2(20, 20); dot.mouse_filter = Control.MOUSE_FILTER_IGNORE; b.add_child(dot)
-	var deco := Ui.side_button(self, "Trang Trí", _menu_icon("m_decor", "res://assets/ui/icons/nav_home.png"), func(): Game.main.goto("decor"), 82); deco.position = Vector2(4, 990)
-	var visit := Ui.side_button(self, "Tham Quan", _menu_icon("m_visit", "res://assets/ui/icons/nav_home.png"), func(): Game.main.goto("more", {"tab": "social"}), 82); visit.position = Vector2(600, 990)
-	var charm := Ui.pill(self, "Hấp Dẫn: %s" % Game.fmt(Game.me.get("charm", 0)), "res://assets/ui/icons/ic_charm.png", Color(0.95, 0.42, 0.55, 0.92), 300); charm.position = Vector2(210, 1050)
+			dot.add_theme_stylebox_override("panel", ds); dot.position = Vector2(64, 0); dot.size = Vector2(16, 16); dot.size = Vector2(20, 20); dot.mouse_filter = Control.MOUSE_FILTER_IGNORE; b.add_child(dot)
+	var deco := Ui.side_button(self, "Trang Trí", _menu_icon("m_decor", "res://assets/ui/icons/nav_home.png"), func(): Game.main.goto("decor")); deco.position = Vector2(4, 1000)
+	var visit := Ui.side_button(self, "Tham Quan", _menu_icon("m_visit", "res://assets/ui/icons/nav_home.png"), func(): Game.main.goto("more", {"tab": "social"})); visit.position = Vector2(630, 1000)
+	var charm := Ui.pill(self, "Hấp Dẫn: %s" % Game.fmt(Game.me.get("charm", 0)), "res://assets/ui/icons/ic_charm.png", Color(0.95, 0.42, 0.55, 0.9), 250); charm.position = Vector2(235, 1062)
 
 func _claim_idle() -> void:
 	var r := await Api.call_api("POST", "/v1/idle/claim", null, true)

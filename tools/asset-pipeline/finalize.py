@@ -10,6 +10,8 @@ for f in list((ROOT / 'assets/ui/bg').glob('*_v*.png')) + list((ROOT / 'assets/u
 for name, (_, f) in sorted(latest.items()):
     im = Image.open(f); im = im.convert('RGBA') if im.mode in ('RGBA', 'LA', 'P') else im.convert('RGB')
     if name.startswith('bg_'): im = im.resize((1024, 1536), Image.LANCZOS)
+    if name.startswith('trainer_') and im.mode == 'RGBA':   # drop the faint glow halo some character renders carry
+        a = im.getchannel('A').point(lambda v: 0 if v < 40 else v); im.putalpha(a)
     im.save(OUT / f'{name}.webp', 'WEBP', quality=88, method=6)
 for d in ('gen', 'furniture'):
     for f in (ROOT / 'assets/ui' / d).glob('*.png'):

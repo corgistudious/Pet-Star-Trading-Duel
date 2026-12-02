@@ -8,6 +8,17 @@ var result := {}
 var kind := "adventure"
 var n := 1
 var round_label: Label
+var last_actor := 0
+
+## One-shot effect sprite (generated FX sheet) over a unit: pop in, fade out.
+func _fx(id: String, uid: int) -> void:
+	if skipping or not nodes.has(uid): return
+	var t: Texture2D = Game.art(id)
+	if t == null: return
+	var s := TextureRect.new(); s.texture = t; s.expand_mode = TextureRect.EXPAND_IGNORE_SIZE; s.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+	s.size = Vector2(170, 170); s.position = nodes[uid].holder.position + Vector2(0, -10); s.pivot_offset = Vector2(85, 85); s.scale = Vector2(0.4, 0.4); s.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	add_child(s)
+	var tw := s.create_tween(); tw.tween_property(s, "scale", Vector2(1.1, 1.1), 0.12 / speed); tw.tween_property(s, "modulate:a", 0.0, 0.25 / speed); tw.tween_callback(s.queue_free)
 
 func build() -> void:
 	kind = str(args.kind); n = int(args.get("n", 0))
@@ -53,6 +64,7 @@ func _play(log: Array) -> void:
 		match kind_e:
 			"round": round_label.text = "Hiệp %d" % int(e[0])
 			"basic", "skill":
+				last_actor = a
 				if nodes.has(a) and not skipping:
 					var sp: TextureRect = nodes[a].sprite
 					var tw := sp.create_tween(); var dir := -30.0 if units[a].side == 0 else 30.0
@@ -64,7 +76,7 @@ func _play(log: Array) -> void:
 				_hit(b, v, flag)
 				await _wait(0.12)
 			"heal", "regen":
-				units[b].hp = mini(int(units[b].maxHp), int(units[b].hp) + v); _bars(b); _float(b, "+%d" % v, Color("#7dff9a"))
+				units[b].hp = mini(int(units[b].maxHp), int(units[b].hp) + v); _bars(b); _float(b, "+%d" % v, Color("#7dff9a")); _fx("fx_heal", b)
 				await _wait(0.1)
 			"miss": _float(b, "Trượt", Color.WHITE); await _wait(0.1)
 			"down":
@@ -73,7 +85,9 @@ func _play(log: Array) -> void:
 				elif nodes.has(a): nodes[a].holder.modulate.a = 0.25
 			"skip": _float(a, "Choáng", Color("#c9b6ff")); await _wait(0.1)
 			_:
-				if kind_e.begins_with("status:"): _float(b, kind_e.substr(7), Color("#c9b6ff"))
+				if kind_e.begins_with("status:"):
+					_float(b, kind_e.substr(7), Color("#c9b6ff"))
+					if kind_e == "status:shield": _fx("fx_shield", b)
 	# final state (also when skipped)
 	for uid in nodes: _bars(uid)
 
@@ -86,6 +100,8 @@ func _hit(b: int, v: int, flag: int) -> void:
 	_bars(b)
 	if skipping: return
 	Sound.play("hit")
+	var atk_el := str(units.get(last_actor, {}).get("element", ""))
+	_fx("fx_crit" if flag & 1 else ("fx_" + atk_el if atk_el != "" else "fx_slash"), b)
 	_float(b, ("BẠO KÍCH -%d" if flag & 1 else "-%d") % v, Color("#ffcf4a") if flag & 1 else Color("#ff6060"))
 	var sp: TextureRect = nodes[b].sprite
 	var tw := sp.create_tween(); tw.tween_property(sp, "modulate", Color(1, 0.4, 0.4), 0.05); tw.tween_property(sp, "modulate", Color.WHITE, 0.15)

@@ -3,7 +3,8 @@ var gender := "nam"
 var cards := {}
 
 func build() -> void:
-	background("res://assets/ui/bg_lobby_portrait.webp", 0.25)
+	var lbg := "res://assets/ui/final/bg_login.webp"
+	background(lbg if Game.tex(lbg) else "res://assets/ui/bg_lobby_portrait.webp", 0.15)
 	var c := CenterContainer.new(); Ui.fill(c); add_child(c)
 	var p := Ui.panel(c); p.custom_minimum_size = Vector2(660, 0)
 	var v := Ui.vbox(p, 14)
@@ -12,7 +13,7 @@ func build() -> void:
 	for g in [["nam", "Nam", "trainer_boy"], ["nu", "Nữ", "trainer_girl"]]:
 		var b := Button.new(); b.custom_minimum_size = Vector2(280, 380); b.toggle_mode = true; b.focus_mode = Control.FOCUS_NONE
 		var vv := VBoxContainer.new(); vv.mouse_filter = Control.MOUSE_FILTER_IGNORE; Ui.fill(vv); b.add_child(vv)
-		Ui.icon(vv, "res://assets/ui/%s.webp" % g[2], 320)
+		Ui.icon(vv, Game.trainer_path(g[0], "thuong_ngay"), 320)
 		Ui.label(vv, g[1], 28, Ui.INK, true, HORIZONTAL_ALIGNMENT_CENTER)
 		b.pressed.connect(func(): gender = g[0]; _mark())
 		cards[g[0]] = b; row.add_child(b)

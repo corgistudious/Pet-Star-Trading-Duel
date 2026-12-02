@@ -25,7 +25,9 @@ func build() -> void:
 		else:
 			var crop: Dictionary = {}
 			for c in r.data.crops: if c.id == p.crop: crop = c
-			Ui.label(v, str(crop.get("name", p.crop)), 24, Color("#2f7a2a"), true, HORIZONTAL_ALIGNMENT_CENTER)
+			var ct: Texture2D = Game.art("crop_%s_%d" % [p.crop, 1 if p.ready else 0])
+			if ct: var ci := Ui.icon(v, "", 96); ci.texture = ct; ci.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
+			Ui.label(v, str(crop.get("name", p.crop)), 22, Color("#2f7a2a"), true, HORIZONTAL_ALIGNMENT_CENTER)
 			var t := Ui.label(v, "", 20, Ui.INK, true, HORIZONTAL_ALIGNMENT_CENTER); labels.append([t, str(p.readyAt)])
 			var h := Ui.hbox(v, 6)
 			if not p.watered: Ui.button(h, "Tưới", func():
@@ -36,7 +38,6 @@ func build() -> void:
 				var hv := await Api.call_api("POST", "/v1/garden/harvest", {"plot": i})
 				if not hv.ok: show_err(hv); return
 				Game.wallet = hv.data.wallet; Sound.play("reward"); Ui.toast("Thu hoạch: " + preload("res://screens/tower.gd")._items(hv.data.rewards)); Game.main.goto("garden"), "gold", 20, 60).size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	Ui.label(body, "Cho Pet ăn tại màn Chi tiết Pet để tăng Thân mật (+1% chỉ số mỗi 100 điểm).", 20, Color.WHITE)
 	_tick()
 
 func _plant(plot: int, crops: Array) -> void:

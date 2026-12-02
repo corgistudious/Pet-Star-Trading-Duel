@@ -6,7 +6,11 @@ func build() -> void:
 	if not r.ok:
 		show_err(r); return
 	var a: Dictionary = r.data
-	var head := Ui.panel(body, Color(0.15, 0.1, 0.35, 0.88)); var hv := Ui.vbox(head, 4)
+	var head := Ui.panel(body, Color(0.15, 0.1, 0.35, 0.88)); var hh := Ui.hbox(head, 10)
+	var tier := "badge_bronze" if int(a.rating) < 1100 else ("badge_silver" if int(a.rating) < 1300 else ("badge_gold" if int(a.rating) < 1600 else ("badge_platinum" if int(a.rating) < 1900 else "badge_diamond")))
+	var bt: Texture2D = Game.art(tier)
+	if bt: var bi := Ui.icon(hh, "", 96); bi.texture = bt
+	var hv := Ui.vbox(hh, 4); hv.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	Ui.label(hv, "Điểm: %d · Mùa %d · Thắng %d / Thua %d" % [int(a.rating), int(a.season), int(a.wins), int(a.losses)], 24, Color.WHITE, true)
 	Ui.label(hv, "Lượt khiêu chiến hôm nay: %d" % int(a.attacksLeft), 21, Color("#ffe9a8"))
 	var row := Ui.hbox(body, 10)

@@ -17,12 +17,9 @@ func build() -> void:
 	Ui.label(bubble, "Chào mừng đến với Tiệm Kì Thú! Chọn loại trứng bạn muốn khám phá nhé!", 21, Ui.INK, true)
 	# right side buttons
 	var side := Ui.vbox(root, 0); side.position = Vector2(604, 100)
-	Ui.side_button(side, "Tỷ Lệ", "res://assets/ui/gen/m_odds.webp", func(): _odds(Game.config.eggs[0]), 72)
-	Ui.side_button(side, "Danh Sách", "res://assets/ui/gen/m_list.webp", func(): Game.main.goto("codex"), 72)
-	Ui.side_button(side, "Đổi Mảnh", "res://assets/ui/gen/m_exchange.webp", func(): Game.main.goto("gear"), 72)
-	for b in side.get_children():
-		var ic: TextureRect = b.get_child(0).get_child(0)
-		if ic.texture == null: ic.texture = Game.tex("res://assets/ui/icons/ic_star.png")
+	Ui.side_button(side, "Tỷ Lệ", "res://assets/ui/gen/m_odds.webp", func(): _odds(Game.config.eggs[0]))
+	Ui.side_button(side, "Danh Sách", "res://assets/ui/gen/m_list.webp", func(): Game.main.goto("codex"))
+	Ui.side_button(side, "Đổi Mảnh", "res://assets/ui/gen/m_exchange.webp", func(): Game.main.goto("gear"))
 	# eggs on the painted pedestals
 	var eggs: Array = Game.config.get("eggs", [])
 	var ranges := {"trung_thuong": ["Trắng", "Lam"], "trung_cao_cap": ["Lục", "Đỏ"], "trung_than_bi": ["Lam", "Ngũ Sắc"]}
@@ -45,7 +42,7 @@ func build() -> void:
 		var price := Ui.button(cv, ("Vé ×%d" % tickets) if tickets > 0 else Game.fmt(e.price), func(): _open(e, 1), "green", 24, 70)
 		price.icon = Game.tex("res://assets/ui/ui_currency_mini_green_bean.webp" if e.currency == "BEAN" else "res://assets/ui/ui_currency_rainbow_star.webp"); price.expand_icon = false
 		price.add_theme_constant_override("icon_max_width", 40)
-		Ui.button(cv, "Mở ×10", func(): _open(e, 10), "purple", 18, 50)
+		Ui.button(cv, "Mở ×10", func(): _open(e, 10), "purple", 16, 42)
 	# accumulation banner (real pity progress of the Mystic Egg)
 	var pity := await Api.call_api("GET", "/v1/eggs/pity")
 	var banner := PanelContainer.new(); banner.position = Vector2(12, 994); banner.custom_minimum_size = Vector2(696, 132)
@@ -96,6 +93,9 @@ func _reveal(e: Dictionary, results: Array) -> void:
 	tw.tween_property(egg, "scale", Vector2(1.4, 1.4), 0.15); tw.parallel().tween_property(egg, "modulate:a", 0.0, 0.15)
 	await tw.finished
 	Sound.play("egg_reveal")
+	var burst := TextureRect.new(); burst.texture = Game.art("fx_hatch"); burst.expand_mode = TextureRect.EXPAND_IGNORE_SIZE; burst.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+	burst.size = Vector2(700, 700); burst.position = Vector2(10, 200); burst.pivot_offset = Vector2(350, 350); burst.mouse_filter = Control.MOUSE_FILTER_IGNORE; dim.add_child(burst)
+	var bt := burst.create_tween(); bt.tween_property(burst, "rotation", 0.6, 1.6); bt.parallel().tween_property(burst, "modulate:a", 0.35, 1.6)
 	var g := GridContainer.new(); g.columns = 5 if results.size() > 1 else 1; g.add_theme_constant_override("h_separation", 8); g.add_theme_constant_override("v_separation", 8)
 	g.position = Vector2(20 if results.size() > 1 else 240, 300); dim.add_child(g)
 	for i in results.size():

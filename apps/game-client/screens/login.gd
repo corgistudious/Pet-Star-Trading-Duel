@@ -1,7 +1,8 @@
 extends "res://screens/base.gd"
 
 func build() -> void:
-	background("res://assets/ui/bg_lobby_portrait.webp", 0.2)
+	var lbg := "res://assets/ui/final/bg_login.webp"
+	background(lbg if Game.tex(lbg) else "res://assets/ui/bg_lobby_portrait.webp", 0.1)
 	var c := CenterContainer.new(); Ui.fill(c); add_child(c)
 	var p := Ui.panel(c); p.custom_minimum_size = Vector2(600, 0)
 	var v := Ui.vbox(p, 16)

@@ -35,11 +35,14 @@ func build() -> void:
 				elif picked.size() < int(r.data.maxPets): picked.append(int(p.id)); c.modulate = Color(0.7, 1.0, 0.7))
 		var row := Ui.hbox(body, 8)
 		for hrs in r.data.durations:
-			Ui.button(row, "%d giờ" % int(hrs), func():
+			var eb := Ui.button(row, "%d giờ" % int(hrs), func():
 				if picked.is_empty(): Ui.toast("Hãy chọn Pet"); return
 				var s := await Api.call_api("POST", "/v1/expeditions", {"petIds": picked, "hours": int(hrs)}, true)
 				if not s.ok: show_err(s); return
-				Ui.toast("Đã xuất phát!"); Game.main.goto("expedition"), "gold", 22, 70).size_flags_horizontal = Control.SIZE_EXPAND_FILL
+				Ui.toast("Đã xuất phát!"); Game.main.goto("expedition"), "gold", 20, 120)
+			eb.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+			eb.icon = Game.art({1: "exp_forest", 4: "exp_cave", 8: "exp_desert", 12: "exp_sky"}.get(int(hrs), "exp_forest")); eb.expand_icon = false; eb.icon_alignment = HORIZONTAL_ALIGNMENT_CENTER
+			eb.vertical_icon_alignment = VERTICAL_ALIGNMENT_TOP; eb.add_theme_constant_override("icon_max_width", 64)
 	_tick()
 
 func _tick() -> void:

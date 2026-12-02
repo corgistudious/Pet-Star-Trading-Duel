@@ -48,7 +48,14 @@ func bg_point(ix: float, iy: float) -> Vector2:
 	return Vector2((vs.x - 1024.0 * k) / 2.0 + ix * k, (vs.y - 1536.0 * k) / 2.0 + iy * k)
 
 ## Feature page like the concepts: header bar (icon · title · ?) on top, scrollable body, bottom navigation. No status bar.
+const SCREEN_BG := {"gear": "bg_gear", "academy": "bg_academy", "garden": "bg_garden", "expedition": "bg_expedition", "arena": "bg_arena", "boss": "bg_boss", "codex": "bg_codex",
+	"missions": "bg_missions", "checkin": "bg_missions", "mail": "bg_missions", "inventory": "bg_missions", "decor": "bg_decor_room", "activities": "bg_login", "more": "bg_missions",
+	"pets": "bg_codex", "pet_detail": "bg_codex", "team": "bg_tower_floor", "login": "bg_login", "create": "bg_login", "visit": "bg_home_loft"}
+
 func page(title: String, bg := "res://assets/ui/bg_duel_portrait.webp", dim := 0.35) -> VBoxContainer:
+	var here0: String = get_script().resource_path.get_file().get_basename()
+	if SCREEN_BG.has(here0) and Game.tex("res://assets/ui/final/%s.webp" % SCREEN_BG[here0]):
+		bg = "res://assets/ui/final/%s.webp" % SCREEN_BG[here0]; dim = minf(dim, 0.25)
 	background(bg, dim)
 	var root := Ui.margin(self, 14, 14, 14, 150); Ui.fill(root)
 	var col := Ui.vbox(root, 12)
@@ -65,7 +72,7 @@ func top_bar() -> void:
 	var bar := Ui.margin(self, 14, 18, 14, 0); bar.set_anchors_and_offsets_preset(Control.PRESET_TOP_WIDE)
 	var row := Ui.hbox(bar, 10)
 	var av := PanelContainer.new(); av.add_theme_stylebox_override("panel", Ui.box(Color("#fff3d6"), 50, Ui.GOLD, 5, 4)); row.add_child(av)
-	Ui.icon(av, "res://assets/ui/trainer_%s.webp" % ("girl" if str(m.get("gender", "nam")) == "nu" else "boy"), 84)
+	Ui.icon(av, Game.trainer_path(), 84)
 	var info := PanelContainer.new(); info.add_theme_stylebox_override("panel", Ui.box(Color(0.15, 0.1, 0.35, 0.82), 20)); row.add_child(info)
 	info.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	var iv := Ui.vbox(info, 2)

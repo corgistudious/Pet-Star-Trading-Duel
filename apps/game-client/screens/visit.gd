@@ -10,7 +10,7 @@ func build() -> void:
 	Ui.outlined(body, "Nhà của %s · Lv.%d · Hấp dẫn %s%s" % [h.name, int(h.level), Game.fmt(h.charm), ("  · " + str(h.title)) if h.title != null else ""], 24)
 	var c := Control.new(); c.custom_minimum_size = Vector2(680, 130 + 26.0 * float(h.grid) + 40); body.add_child(c)
 	c.draw.connect(func(): preload("res://screens/decor.gd").draw_room(c, Vector2(340, 110), int(h.grid), h.layout, s.data.furniture))
-	var tr := Ui.icon(c, "res://assets/ui/trainer_%s.webp" % ("girl" if h.gender == "nu" else "boy"), 120); tr.position = Vector2(280, 120)
+	var tr := Ui.icon(c, Game.trainer_path(str(h.gender), str(h.get("outfit", ""))), 120); tr.position = Vector2(280, 120)
 	Ui.outlined(body, "Pet trưng bày", 24)
 	var g := GridContainer.new(); g.columns = 3; body.add_child(g)
 	for p in h.showcase: Ui.icon(g, "res://assets/pets/%s.webp" % p.formId, 150)

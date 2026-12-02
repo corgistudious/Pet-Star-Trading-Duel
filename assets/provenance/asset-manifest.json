@@ -1054,6 +1054,1329 @@
       },
       "reference": null,
       "history": []
+    },
+    "trainer_boy_hd": {
+      "assetId": "trainer_boy_hd",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. Character sprite for an isometric home and battles: full body from head to shoes, standing in a relaxed friendly idle pose, 3/4 view facing bottom-left, proportions 2.5 heads tall (chibi), big expressive anime eyes, clean silhouette, centered with empty margin, isolated on a fully transparent background. Character: energetic boy pet trainer, spiky chestnut-brown hair, aviator goggles on his head, white-and-yellow zip jacket over a black t-shirt, dark jeans, orange-and-white sneakers, confident smile.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1024x1536",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1024x1536",
+      "sha256": "3e808e9e202787a3b8d4efbc3bb7705ab42abfa490a90619dad4446b8cad5c7d",
+      "bytes": 1829200,
+      "version": 1,
+      "generationCost": 0.04212,
+      "usage": {
+        "input_tokens": 192,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 192
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 1564
+      },
+      "jobKey": "fe721d3eb3beb352",
+      "status": "generated",
+      "validation": {
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGBA",
+        "sha256": "3e808e9e202787a3b8d4efbc3bb7705ab42abfa490a90619dad4446b8cad5c7d",
+        "bytes": 1829200,
+        "alphaCoverage": 0.3168,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sprites/trainer_boy_hd_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T17:00:34Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": null,
+      "history": []
+    },
+    "trainer_girl_hd": {
+      "assetId": "trainer_girl_hd",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. Character sprite for an isometric home and battles: full body from head to shoes, standing in a relaxed friendly idle pose, 3/4 view facing bottom-left, proportions 2.5 heads tall (chibi), big expressive anime eyes, clean silhouette, centered with empty margin, isolated on a fully transparent background. Character: cheerful girl pet trainer, long pastel-pink twin tails with star hair clips, mint-green cropped hoodie with a paw badge, white pleated skirt, brown ankle boots, sweet smile.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1024x1536",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1024x1536",
+      "sha256": "64fd2ed18b568b8bf36c9d804392e38a57b803c8539e412ae4fecc6f78dced0f",
+      "bytes": 2036984,
+      "version": 1,
+      "generationCost": 0.042095,
+      "usage": {
+        "input_tokens": 187,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 187
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 1559
+      },
+      "jobKey": "1ce68731f37d10e5",
+      "status": "generated",
+      "validation": {
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGBA",
+        "sha256": "64fd2ed18b568b8bf36c9d804392e38a57b803c8539e412ae4fecc6f78dced0f",
+        "bytes": 2036984,
+        "alphaCoverage": 0.388,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sprites/trainer_girl_hd_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T17:00:59Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": null,
+      "history": []
+    },
+    "bg_login": {
+      "assetId": "bg_login",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. Scene: Title screen: a magical sky island with a cozy pet academy town, cherry blossoms, rainbow, floating crystals and cute pets silhouettes on a hill at sunrise; calm empty sky area in the upper third for a game logo and calm lower third for buttons.",
+      "model": "gpt-image-2.6-flare",
+      "size": "1024x1536",
+      "quality": "high",
+      "background": "opaque",
+      "dimensions": "1024x1536",
+      "sha256": "8355df757149f320f28c6a02f9ba72920aaab4ffab607e06b4ebc63bb7a8e90f",
+      "bytes": 2698718,
+      "version": 1,
+      "generationCost": 0.041265,
+      "usage": {
+        "input_tokens": 135,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 135
+        },
+        "output_tokens": 1353,
+        "output_tokens_details": {
+          "image_tokens": 1353,
+          "text_tokens": 0
+        },
+        "total_tokens": 1488
+      },
+      "jobKey": "3a4230d167e5e04e",
+      "status": "generated",
+      "validation": {
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGB",
+        "sha256": "8355df757149f320f28c6a02f9ba72920aaab4ffab607e06b4ebc63bb7a8e90f",
+        "bytes": 2698718,
+        "alphaCoverage": null,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/bg/bg_login_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T17:01:12Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": null,
+      "history": []
+    },
+    "bg_gear": {
+      "assetId": "bg_gear",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. Scene: Interior of a cozy magical forge and armory: glowing anvil with magic runes, weapon racks with shining swords and shields, crystal furnace with violet fire, wooden beams, warm light; open center for UI panels. Empty scene: no characters, no people, no creatures, no animals.",
+      "model": "gpt-image-2.6-flare",
+      "size": "1024x1536",
+      "quality": "high",
+      "background": "opaque",
+      "dimensions": "1024x1536",
+      "sha256": "f20b8201fbcc38fef5a34ab808f4a9a233f49dbb26450659018335fc1b819bb0",
+      "bytes": 2659610,
+      "version": 2,
+      "generationCost": 0.04131,
+      "usage": {
+        "input_tokens": 144,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 144
+        },
+        "output_tokens": 1353,
+        "output_tokens_details": {
+          "image_tokens": 1353,
+          "text_tokens": 0
+        },
+        "total_tokens": 1497
+      },
+      "jobKey": "6028ff16008fdb1a",
+      "status": "generated",
+      "validation": {
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGB",
+        "sha256": "f20b8201fbcc38fef5a34ab808f4a9a233f49dbb26450659018335fc1b819bb0",
+        "bytes": 2659610,
+        "alphaCoverage": null,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/bg/bg_gear_v2.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T17:17:45Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": null,
+      "history": [
+        {
+          "version": 1,
+          "sha256": "d0307d963c3d1aac3619b4af0dc6eb8530144f61c0e650a3747652ee402b2ad0",
+          "filePath": "assets/ui/bg/bg_gear_v1.png",
+          "status": "generated"
+        }
+      ]
+    },
+    "bg_academy": {
+      "assetId": "bg_academy",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. Scene: Interior of a pet academy classroom-library: tall bookshelves, a big blackboard with magic diagrams, floating books, training dummies, sunlight through arched windows; open center area.",
+      "model": "gpt-image-2.6-flare",
+      "size": "1024x1536",
+      "quality": "high",
+      "background": "opaque",
+      "dimensions": "1024x1536",
+      "sha256": "a16cf352825cc90d1e39b093828cc23f63c0e7db2f26c140617fbd95f7cdc4fb",
+      "bytes": 2971539,
+      "version": 1,
+      "generationCost": 0.0412,
+      "usage": {
+        "input_tokens": 122,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 122
+        },
+        "output_tokens": 1353,
+        "output_tokens_details": {
+          "image_tokens": 1353,
+          "text_tokens": 0
+        },
+        "total_tokens": 1475
+      },
+      "jobKey": "e7cc7d8f0069ddb2",
+      "status": "generated",
+      "validation": {
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGB",
+        "sha256": "a16cf352825cc90d1e39b093828cc23f63c0e7db2f26c140617fbd95f7cdc4fb",
+        "bytes": 2971539,
+        "alphaCoverage": null,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/bg/bg_academy_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T17:01:33Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": null,
+      "history": []
+    },
+    "bg_garden": {
+      "assetId": "bg_garden",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. Scene: A lush pet garden seen from a high angle: tidy tilled soil plots arranged in a 2x3 grid in the middle, white picket fence, flowers, a small greenhouse and watering can, butterflies, sunny pastel sky at the top.",
+      "model": "gpt-image-2.6-flare",
+      "size": "1024x1536",
+      "quality": "high",
+      "background": "opaque",
+      "dimensions": "1024x1536",
+      "sha256": "e21f3fe392b1eb69d4c0ad25c74c7775099d52906d933d4bd9e9047c30d9a444",
+      "bytes": 3250235,
+      "version": 1,
+      "generationCost": 0.041265,
+      "usage": {
+        "input_tokens": 135,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 135
+        },
+        "output_tokens": 1353,
+        "output_tokens_details": {
+          "image_tokens": 1353,
+          "text_tokens": 0
+        },
+        "total_tokens": 1488
+      },
+      "jobKey": "b33bf883d193c744",
+      "status": "generated",
+      "validation": {
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGB",
+        "sha256": "e21f3fe392b1eb69d4c0ad25c74c7775099d52906d933d4bd9e9047c30d9a444",
+        "bytes": 3250235,
+        "alphaCoverage": null,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/bg/bg_garden_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T17:01:41Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": null,
+      "history": []
+    },
+    "bg_expedition": {
+      "assetId": "bg_expedition",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. Scene: A mystical expedition camp at the entrance of ancient ruins: a glowing portal arch, map table with compass, tents and lanterns, misty forest and floating ruins in the background. Empty scene: no characters, no people, no creatures, no animals.",
+      "model": "gpt-image-2.6-flare",
+      "size": "1024x1536",
+      "quality": "high",
+      "background": "opaque",
+      "dimensions": "1024x1536",
+      "sha256": "83e60431a7ff82b5aaa399762ab770d71415628e160d9f45d43a7d71afab6d38",
+      "bytes": 3069182,
+      "version": 2,
+      "generationCost": 0.04127,
+      "usage": {
+        "input_tokens": 136,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 136
+        },
+        "output_tokens": 1353,
+        "output_tokens_details": {
+          "image_tokens": 1353,
+          "text_tokens": 0
+        },
+        "total_tokens": 1489
+      },
+      "jobKey": "e816c0616e41dd29",
+      "status": "generated",
+      "validation": {
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGB",
+        "sha256": "83e60431a7ff82b5aaa399762ab770d71415628e160d9f45d43a7d71afab6d38",
+        "bytes": 3069182,
+        "alphaCoverage": null,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/bg/bg_expedition_v2.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T17:17:54Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": null,
+      "history": [
+        {
+          "version": 1,
+          "sha256": "7e8ec683701a49e7087016652bfacb5409b00ee6c9e10777646b2f2aa3956fb6",
+          "filePath": "assets/ui/bg/bg_expedition_v1.png",
+          "status": "generated"
+        }
+      ]
+    },
+    "bg_arena": {
+      "assetId": "bg_arena",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. Scene: A grand pet colosseum arena seen from above: circular sand-and-stone battle floor with glowing emblem, stands with colorful banners, golden trophies on pillars, evening sky.",
+      "model": "gpt-image-2.6-flare",
+      "size": "1024x1536",
+      "quality": "high",
+      "background": "opaque",
+      "dimensions": "1024x1536",
+      "sha256": "76fcc4f499ba91a91a990787cb555f7a25d22dde3f1173ec47fe5cb1b90e8e04",
+      "bytes": 2791757,
+      "version": 1,
+      "generationCost": 0.04119,
+      "usage": {
+        "input_tokens": 120,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 120
+        },
+        "output_tokens": 1353,
+        "output_tokens_details": {
+          "image_tokens": 1353,
+          "text_tokens": 0
+        },
+        "total_tokens": 1473
+      },
+      "jobKey": "7d83beedf6542daf",
+      "status": "generated",
+      "validation": {
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGB",
+        "sha256": "76fcc4f499ba91a91a990787cb555f7a25d22dde3f1173ec47fe5cb1b90e8e04",
+        "bytes": 2791757,
+        "alphaCoverage": null,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/bg/bg_arena_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T17:02:01Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": null,
+      "history": []
+    },
+    "bg_boss": {
+      "assetId": "bg_boss",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. Scene: A dramatic cosmic boss lair: a vast starry nebula sky with a giant glowing moon, a floating dark crystal platform with violet energy, meteors and auroras; dark but colorful.",
+      "model": "gpt-image-2.6-flare",
+      "size": "1024x1536",
+      "quality": "high",
+      "background": "opaque",
+      "dimensions": "1024x1536",
+      "sha256": "34e9581b69eb34c8c7e7b01b55e7c5f4da274d57a94a9ed2a8c2b3233522d98f",
+      "bytes": 3397251,
+      "version": 1,
+      "generationCost": 0.04121,
+      "usage": {
+        "input_tokens": 124,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 124
+        },
+        "output_tokens": 1353,
+        "output_tokens_details": {
+          "image_tokens": 1353,
+          "text_tokens": 0
+        },
+        "total_tokens": 1477
+      },
+      "jobKey": "f2e4c5aa776dda26",
+      "status": "generated",
+      "validation": {
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGB",
+        "sha256": "34e9581b69eb34c8c7e7b01b55e7c5f4da274d57a94a9ed2a8c2b3233522d98f",
+        "bytes": 3397251,
+        "alphaCoverage": null,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/bg/bg_boss_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T17:02:10Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": null,
+      "history": []
+    },
+    "bg_codex": {
+      "assetId": "bg_codex",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. Scene: A magical bestiary library: an enormous round hall with towering shelves of glowing pet books, star map dome ceiling, floating crystal orbs showing creature silhouettes; open center. Empty scene: no characters, no people, no creatures, no animals.",
+      "model": "gpt-image-2.6-flare",
+      "size": "1024x1536",
+      "quality": "high",
+      "background": "opaque",
+      "dimensions": "1024x1536",
+      "sha256": "1128342b3005a0bdc73a6670f2ca642986ef846ab962134ff1fb04d60c733c0a",
+      "bytes": 3031921,
+      "version": 2,
+      "generationCost": 0.04126,
+      "usage": {
+        "input_tokens": 134,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 134
+        },
+        "output_tokens": 1353,
+        "output_tokens_details": {
+          "image_tokens": 1353,
+          "text_tokens": 0
+        },
+        "total_tokens": 1487
+      },
+      "jobKey": "8bb3058595ccb97a",
+      "status": "generated",
+      "validation": {
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGB",
+        "sha256": "1128342b3005a0bdc73a6670f2ca642986ef846ab962134ff1fb04d60c733c0a",
+        "bytes": 3031921,
+        "alphaCoverage": null,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/bg/bg_codex_v2.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T17:18:03Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": null,
+      "history": [
+        {
+          "version": 1,
+          "sha256": "995bd13ac04e5e0952e6bcb5e0d5680d6e332c48e63e19dd0933c70ede88a01b",
+          "filePath": "assets/ui/bg/bg_codex_v1.png",
+          "status": "generated"
+        }
+      ]
+    },
+    "bg_missions": {
+      "assetId": "bg_missions",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. Scene: A cozy adventurer guild hall: a big wooden quest board with pinned parchments, treasure chests, potted plants, warm lanterns, wooden floor; open center for a list.",
+      "model": "gpt-image-2.6-flare",
+      "size": "1024x1536",
+      "quality": "high",
+      "background": "opaque",
+      "dimensions": "1024x1536",
+      "sha256": "6c6af826b5ca285d9a5cce886dae364058a86ce546554a3c222547a67f4cb2b4",
+      "bytes": 2485448,
+      "version": 1,
+      "generationCost": 0.041205,
+      "usage": {
+        "input_tokens": 123,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 123
+        },
+        "output_tokens": 1353,
+        "output_tokens_details": {
+          "image_tokens": 1353,
+          "text_tokens": 0
+        },
+        "total_tokens": 1476
+      },
+      "jobKey": "d84ebdb8b9c3243b",
+      "status": "generated",
+      "validation": {
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGB",
+        "sha256": "6c6af826b5ca285d9a5cce886dae364058a86ce546554a3c222547a67f4cb2b4",
+        "bytes": 2485448,
+        "alphaCoverage": null,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/bg/bg_missions_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T17:02:29Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": null,
+      "history": []
+    },
+    "bg_decor_room": {
+      "assetId": "bg_decor_room",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. Scene: An empty isometric room interior for decorating: light wooden diamond-pattern floor occupying the lower two thirds, two back walls with soft cream wallpaper and big windows, no furniture, viewed from a high isometric angle.",
+      "model": "gpt-image-2.6-flare",
+      "size": "1024x1536",
+      "quality": "high",
+      "background": "opaque",
+      "dimensions": "1024x1536",
+      "sha256": "d89b9f0014fd8f395c03bb8f3d0fa89fcdd442e9cf7d11b14c19b4df060a9b7c",
+      "bytes": 2349924,
+      "version": 1,
+      "generationCost": 0.041225,
+      "usage": {
+        "input_tokens": 127,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 127
+        },
+        "output_tokens": 1353,
+        "output_tokens_details": {
+          "image_tokens": 1353,
+          "text_tokens": 0
+        },
+        "total_tokens": 1480
+      },
+      "jobKey": "c6a535a6152953f7",
+      "status": "generated",
+      "validation": {
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGB",
+        "sha256": "d89b9f0014fd8f395c03bb8f3d0fa89fcdd442e9cf7d11b14c19b4df060a9b7c",
+        "bytes": 2349924,
+        "alphaCoverage": null,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/bg/bg_decor_room_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T17:02:36Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": null,
+      "history": []
+    },
+    "sheet_fx_battle": {
+      "assetId": "sheet_fx_battle",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. A sprite sheet of 8 separate battle VFX in two rows of four with wide empty space between them: (1) white-orange slash arc, (2) fire burst explosion, (3) water splash ring, (4) green leaf whirlwind, (5) rock shards burst, (6) yellow lightning strike, (7) golden holy light star burst, (8) purple shadow smoke burst. Isolated on a fully transparent background.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "645e3d57bc2e046215e78ae10ab2a1ffe2be586f88b4b1e3ffee4e808c111765",
+      "bytes": 2582495,
+      "version": 1,
+      "generationCost": 0.042025,
+      "usage": {
+        "input_tokens": 173,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 173
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 1545
+      },
+      "jobKey": "4a4b890afc43d9e6",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "645e3d57bc2e046215e78ae10ab2a1ffe2be586f88b4b1e3ffee4e808c111765",
+        "bytes": 2582495,
+        "alphaCoverage": 0.3784,
+        "issues": [
+          "subject touches canvas edge (bbox (24, 68, 1517, 1024)) - possible crop"
+        ],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/sheet_fx_battle_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T17:03:03Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": null,
+      "history": []
+    },
+    "sheet_fx_misc": {
+      "assetId": "sheet_fx_misc",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. A sprite sheet of 6 separate effects in two rows of three with wide empty space: (1) green healing sparkles cross, (2) blue shield bubble, (3) golden level-up arrow burst, (4) rainbow egg-hatch light burst with confetti, (5) purple evolution swirl, (6) red critical-hit star burst. Isolated on a fully transparent background.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "9c65c263c9f926708861ff2dde9e72e79ba93e2486c910ee52156ab29784768f",
+      "bytes": 2417298,
+      "version": 1,
+      "generationCost": 0.041975,
+      "usage": {
+        "input_tokens": 163,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 163
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 1535
+      },
+      "jobKey": "e49e22682f9aa437",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "9c65c263c9f926708861ff2dde9e72e79ba93e2486c910ee52156ab29784768f",
+        "bytes": 2417298,
+        "alphaCoverage": 0.3994,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/sheet_fx_misc_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T17:03:30Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": null,
+      "history": []
+    },
+    "sheet_crops": {
+      "assetId": "sheet_crops",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. A sprite sheet of 8 separate garden crops in two rows of four with wide empty space: row 1 young sprouts: clover sprout, carrot sprout, pumpkin sprout, rainbow melon sprout; row 2 ripe: lucky clover bush, star-shaped carrot, moon-white pumpkin, rainbow striped melon. Isolated on a fully transparent background.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "05e3dad2dcba0ada224b66e6aa8a93a29c720e4fcc9e9f59b3cf84c00acf7923",
+      "bytes": 2049887,
+      "version": 1,
+      "generationCost": 0.04194,
+      "usage": {
+        "input_tokens": 156,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 156
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 1528
+      },
+      "jobKey": "e46aa01f33daf598",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "05e3dad2dcba0ada224b66e6aa8a93a29c720e4fcc9e9f59b3cf84c00acf7923",
+        "bytes": 2049887,
+        "alphaCoverage": 0.2842,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/sheet_crops_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T17:03:55Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": null,
+      "history": []
+    },
+    "sheet_badges": {
+      "assetId": "sheet_badges",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. A sprite sheet of 8 separate rank badges/emblems in two rows of four with wide space: bronze shield, silver shield, gold shield, platinum crystal shield, diamond winged shield, master crown emblem, boss skull-free monster horn emblem, legendary rainbow star emblem. Isolated on a fully transparent background.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "f1d142a7e0de0cdebd507081ced892fc79bc455b65f70be7dc3d04e2bc8911b2",
+      "bytes": 2476406,
+      "version": 1,
+      "generationCost": 0.041885,
+      "usage": {
+        "input_tokens": 145,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 145
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 1517
+      },
+      "jobKey": "9a53510732105298",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "f1d142a7e0de0cdebd507081ced892fc79bc455b65f70be7dc3d04e2bc8911b2",
+        "bytes": 2476406,
+        "alphaCoverage": 0.426,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/sheet_badges_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T17:04:19Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": null,
+      "history": []
+    },
+    "sheet_academy": {
+      "assetId": "sheet_academy",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. A sprite sheet of 6 separate academy skill icons in a single row with wide space: crossed swords (attack), large shield (defense), heart with plus (support), chains with stars (control), balanced yin-yang crystal (all-round), winged boot (speed). Glossy round gold frames. Isolated on a fully transparent background.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "17dd39df4cea9ea1718442ab3db00bd85f5b87bfaf517fa552f93a126cf02ecb",
+      "bytes": 1566950,
+      "version": 1,
+      "generationCost": 0.041925,
+      "usage": {
+        "input_tokens": 153,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 153
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 1525
+      },
+      "jobKey": "124d6f7104640fde",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "17dd39df4cea9ea1718442ab3db00bd85f5b87bfaf517fa552f93a126cf02ecb",
+        "bytes": 1566950,
+        "alphaCoverage": 0.1854,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/sheet_academy_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T17:04:42Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": null,
+      "history": []
+    },
+    "sheet_expedition": {
+      "assetId": "sheet_expedition",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. A sprite sheet of 4 separate round destination emblems in a single row with wide space: a forest grove, a crystal cave, a desert ruin pyramid, a floating sky temple; each in a glossy golden circular frame. Isolated on a fully transparent background.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "0c9ba4512229817de85446e09e71559f72fc930d719e48204eae75645ab5d253",
+      "bytes": 1821225,
+      "version": 1,
+      "generationCost": 0.04184,
+      "usage": {
+        "input_tokens": 136,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 136
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 1508
+      },
+      "jobKey": "7fec47ce45122ee8",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "0c9ba4512229817de85446e09e71559f72fc930d719e48204eae75645ab5d253",
+        "bytes": 1821225,
+        "alphaCoverage": 0.2689,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/sheet_expedition_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T17:05:04Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": null,
+      "history": []
+    },
+    "trainer_boy_thuy_thu": {
+      "assetId": "trainer_boy_thuy_thu",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Edit the reference character: keep exactly the same face, hairstyle, body proportions, pose, art style and line quality; change only the clothing to a cute sailor outfit: white sailor top with navy collar and red neckerchief, navy shorts/skirt, white socks, sailor cap. Full body visible, isolated on a fully transparent background, no text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1024x1536",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1024x1536",
+      "sha256": "78346e2becd5db625a0b0f74bcd946a7313ebd3eaf5222fd04f44762e566684a",
+      "bytes": 1718039,
+      "version": 1,
+      "generationCost": 0.053883,
+      "usage": {
+        "input_tokens": 1623,
+        "input_tokens_details": {
+          "image_tokens": 1536,
+          "text_tokens": 87
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2995
+      },
+      "jobKey": "9b615443884a66ff",
+      "status": "generated",
+      "validation": {
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGBA",
+        "sha256": "78346e2becd5db625a0b0f74bcd946a7313ebd3eaf5222fd04f44762e566684a",
+        "bytes": 1718039,
+        "alphaCoverage": 0.2977,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sprites/trainer_boy_thuy_thu_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T17:05:42Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "trainer_boy_hd",
+      "history": []
+    },
+    "trainer_boy_phu_thuy": {
+      "assetId": "trainer_boy_phu_thuy",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Edit the reference character: keep exactly the same face, hairstyle, body proportions, pose, art style and line quality; change only the clothing to a starry wizard outfit: deep purple cloak with golden star embroidery, pointed wizard hat with a moon charm, holding a small star wand. Full body visible, isolated on a fully transparent background, no text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1024x1536",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1024x1536",
+      "sha256": "94b94efdd8821b4579ec0d8aba40f84c43a4004095a96cc6cfff620b6dcc52d1",
+      "bytes": 2260986,
+      "version": 1,
+      "generationCost": 0.053883,
+      "usage": {
+        "input_tokens": 1623,
+        "input_tokens_details": {
+          "image_tokens": 1536,
+          "text_tokens": 87
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2995
+      },
+      "jobKey": "85b080fb1a6a902b",
+      "status": "generated",
+      "validation": {
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGBA",
+        "sha256": "94b94efdd8821b4579ec0d8aba40f84c43a4004095a96cc6cfff620b6dcc52d1",
+        "bytes": 2260986,
+        "alphaCoverage": 0.4579,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sprites/trainer_boy_phu_thuy_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T17:06:24Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "trainer_boy_hd",
+      "history": []
+    },
+    "trainer_boy_hiep_si": {
+      "assetId": "trainer_boy_hiep_si",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Edit the reference character: keep exactly the same face, hairstyle, body proportions, pose, art style and line quality; change only the clothing to a shining knight outfit: light silver-and-gold armor with a blue cape, a small sword at the hip, winged hair ornament. Full body visible, isolated on a fully transparent background, no text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1024x1536",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1024x1536",
+      "sha256": "1e05715274de331f82b4d14a5fa24efcd334372b831209794f1bd65cc3af9f7e",
+      "bytes": 2067777,
+      "version": 1,
+      "generationCost": 0.053883,
+      "usage": {
+        "input_tokens": 1623,
+        "input_tokens_details": {
+          "image_tokens": 1536,
+          "text_tokens": 87
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2995
+      },
+      "jobKey": "a6f8f686ce7b9a79",
+      "status": "generated",
+      "validation": {
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGBA",
+        "sha256": "1e05715274de331f82b4d14a5fa24efcd334372b831209794f1bd65cc3af9f7e",
+        "bytes": 2067777,
+        "alphaCoverage": 0.396,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sprites/trainer_boy_hiep_si_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T17:06:49Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "trainer_boy_hd",
+      "history": []
+    },
+    "trainer_boy_ao_dai": {
+      "assetId": "trainer_boy_ao_dai",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Edit the reference character: keep exactly the same face, hairstyle, body proportions, pose, art style and line quality; change only the clothing to a festive Vietnamese ao dai: elegant long red-and-gold silk tunic with lotus patterns over white trousers, khăn vấn style headband. Full body visible, isolated on a fully transparent background, no text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1024x1536",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1024x1536",
+      "sha256": "7280867ebb9f09ea61dd7326ad135d4e28f4054685bac9c131ad2fdea3636814",
+      "bytes": 1967590,
+      "version": 1,
+      "generationCost": 0.053883,
+      "usage": {
+        "input_tokens": 1623,
+        "input_tokens_details": {
+          "image_tokens": 1536,
+          "text_tokens": 87
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2995
+      },
+      "jobKey": "d9f377be6637b58b",
+      "status": "generated",
+      "validation": {
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGBA",
+        "sha256": "7280867ebb9f09ea61dd7326ad135d4e28f4054685bac9c131ad2fdea3636814",
+        "bytes": 1967590,
+        "alphaCoverage": 0.3271,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sprites/trainer_boy_ao_dai_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T17:07:13Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "trainer_boy_hd",
+      "history": []
+    },
+    "trainer_girl_thuy_thu": {
+      "assetId": "trainer_girl_thuy_thu",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Edit the reference character: keep exactly the same face, hairstyle, body proportions, pose, art style and line quality; change only the clothing to a cute sailor outfit: white sailor top with navy collar and red neckerchief, navy shorts/skirt, white socks, sailor cap. Full body visible, isolated on a fully transparent background, no text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1024x1536",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1024x1536",
+      "sha256": "a7a2bf956de2de20786d69213996f2d34303b5672741d974c6da2366027f59c2",
+      "bytes": 1885266,
+      "version": 1,
+      "generationCost": 0.053883,
+      "usage": {
+        "input_tokens": 1623,
+        "input_tokens_details": {
+          "image_tokens": 1536,
+          "text_tokens": 87
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2995
+      },
+      "jobKey": "2560d6d251a48a26",
+      "status": "generated",
+      "validation": {
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGBA",
+        "sha256": "a7a2bf956de2de20786d69213996f2d34303b5672741d974c6da2366027f59c2",
+        "bytes": 1885266,
+        "alphaCoverage": 0.3738,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sprites/trainer_girl_thuy_thu_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T17:07:36Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "trainer_girl_hd",
+      "history": []
+    },
+    "trainer_girl_phu_thuy": {
+      "assetId": "trainer_girl_phu_thuy",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Edit the reference character: keep exactly the same face, hairstyle, body proportions, pose, art style and line quality; change only the clothing to a starry wizard outfit: deep purple cloak with golden star embroidery, pointed wizard hat with a moon charm, holding a small star wand. Full body visible, isolated on a fully transparent background, no text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1024x1536",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1024x1536",
+      "sha256": "962b64852574a3d6a69096ff3f2b25e3574041b3775a5e976d85421d7365a70c",
+      "bytes": 2222578,
+      "version": 1,
+      "generationCost": 0.053883,
+      "usage": {
+        "input_tokens": 1623,
+        "input_tokens_details": {
+          "image_tokens": 1536,
+          "text_tokens": 87
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2995
+      },
+      "jobKey": "2190be7218b68ef9",
+      "status": "generated",
+      "validation": {
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGBA",
+        "sha256": "962b64852574a3d6a69096ff3f2b25e3574041b3775a5e976d85421d7365a70c",
+        "bytes": 2222578,
+        "alphaCoverage": 0.4661,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sprites/trainer_girl_phu_thuy_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T17:08:04Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "trainer_girl_hd",
+      "history": []
+    },
+    "trainer_girl_hiep_si": {
+      "assetId": "trainer_girl_hiep_si",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Edit the reference character: keep exactly the same face, hairstyle, body proportions, pose, art style and line quality; change only the clothing to a shining knight outfit: light silver-and-gold armor with a blue cape, a small sword at the hip, winged hair ornament. Full body visible, isolated on a fully transparent background, no text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1024x1536",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1024x1536",
+      "sha256": "bd5c5701e09c9bacedc6245c6c1f590bbc0ffd36ff60563d0eca94fe069b705d",
+      "bytes": 2236867,
+      "version": 1,
+      "generationCost": 0.053883,
+      "usage": {
+        "input_tokens": 1623,
+        "input_tokens_details": {
+          "image_tokens": 1536,
+          "text_tokens": 87
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2995
+      },
+      "jobKey": "530f89489eef53cb",
+      "status": "generated",
+      "validation": {
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGBA",
+        "sha256": "bd5c5701e09c9bacedc6245c6c1f590bbc0ffd36ff60563d0eca94fe069b705d",
+        "bytes": 2236867,
+        "alphaCoverage": 0.4383,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sprites/trainer_girl_hiep_si_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T17:08:29Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "trainer_girl_hd",
+      "history": []
+    },
+    "trainer_girl_ao_dai": {
+      "assetId": "trainer_girl_ao_dai",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Edit the reference character: keep exactly the same face, hairstyle, body proportions, pose, art style and line quality; change only the clothing to a festive Vietnamese ao dai: elegant long red-and-gold silk tunic with lotus patterns over white trousers, khăn vấn style headband. Full body visible, isolated on a fully transparent background, no text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1024x1536",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1024x1536",
+      "sha256": "b1eec538c772038efaedce9275434f704acdb42397b03f0638cce4d23fcfd638",
+      "bytes": 2168178,
+      "version": 1,
+      "generationCost": 0.053883,
+      "usage": {
+        "input_tokens": 1623,
+        "input_tokens_details": {
+          "image_tokens": 1536,
+          "text_tokens": 87
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2995
+      },
+      "jobKey": "9aec569de851b189",
+      "status": "generated",
+      "validation": {
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGBA",
+        "sha256": "b1eec538c772038efaedce9275434f704acdb42397b03f0638cce4d23fcfd638",
+        "bytes": 2168178,
+        "alphaCoverage": 0.4104,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sprites/trainer_girl_ao_dai_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T17:08:51Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "trainer_girl_hd",
+      "history": []
     }
   }
 }

@@ -27,21 +27,22 @@ func build() -> void:
 		var r := await Api.call_api("POST", "/v1/home/upgrade", null, true)
 		if not r.ok: show_err(r); return
 		Game.wallet = r.data.wallet; Game.main.goto("decor"), "purple", 22, 70).size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	Ui.label(body, "Chạm một món đã sở hữu rồi chạm ô trên sàn để đặt. Chạm món đã đặt để cất đi.", 18, Color.WHITE)
 	var g := GridContainer.new(); g.columns = 2; g.add_theme_constant_override("h_separation", 8); g.add_theme_constant_override("v_separation", 8); body.add_child(g)
 	for f in shop.furniture:
 		var owned := int(home.owned.get(f.id, 0)); var used := 0
 		for p in layout: if p.id == f.id: used += 1
 		var p := Ui.panel(g, Color("#fff8ee") if selected != f.id else Color("#ffe3a3")); p.custom_minimum_size.x = 330
-		var v := Ui.vbox(p, 2)
-		Ui.label(v, "%s (%dx%d)" % [f.name, int(f.w), int(f.h)], 19, Ui.PURPLE, true)
-		Ui.label(v, "Có %d · đã đặt %d · +%d hấp dẫn" % [owned, used, int(f.charm)], 16)
-		var h := Ui.hbox(v, 6)
-		Ui.button(h, "Chọn", func(): selected = f.id; Ui.toast("Chọn: " + str(f.name)), "blue", 17, 52).size_flags_horizontal = Control.SIZE_EXPAND_FILL
-		Ui.button(h, "Mua · " + preload("res://screens/tower.gd")._items(f.cost), func():
+		var h := Ui.hbox(p, 8)
+		var pick := Button.new(); pick.flat = true; pick.custom_minimum_size = Vector2(88, 88); pick.focus_mode = Control.FOCUS_NONE; pick.icon = Game.art(str(f.id)); pick.expand_icon = true
+		pick.pressed.connect(func(): selected = f.id; Sound.play("click"); Ui.toast("Đã chọn %s · chạm sàn để đặt" % f.name)); h.add_child(pick)
+		var v := Ui.vbox(h, 2); v.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		Ui.label(v, str(f.name), 18, Ui.PURPLE, true)
+		Ui.label(v, "%d/%d · +%d hấp dẫn" % [used, owned, int(f.charm)], 15, Color("#6a6290"))
+		var buy := Ui.button(v, Game.fmt(f.cost.values()[0]), func():
 			var r := await Api.call_api("POST", "/v1/home/buy", {"itemId": f.id, "count": 1}, true)
 			if not r.ok: show_err(r); return
-			Game.wallet = r.data.wallet; Sound.play("reward"); Game.main.goto("decor"), "gold", 15, 52).size_flags_horizontal = Control.SIZE_EXPAND_FILL
+			Game.wallet = r.data.wallet; Sound.play("reward"); Game.main.goto("decor"), "gold", 16, 44)
+		buy.icon = Game.tex("res://assets/ui/ui_currency_mini_green_bean.webp" if f.cost.has("BEAN") else "res://assets/ui/ui_currency_rainbow_star.webp"); buy.add_theme_constant_override("icon_max_width", 26)
 	Ui.outlined(body, "Thời trang nhân vật", 24)
 	for o in shop.outfits:
 		var p2 := Ui.panel(body); var h2 := Ui.hbox(p2, 8)
@@ -72,13 +73,12 @@ func _draw_home() -> void:
 
 static func draw_room(c: Control, o: Vector2, n: int, items: Array, catalog: Array) -> void:
 	var isof := func(x: float, y: float) -> Vector2: return o + Vector2((x - y) * TW / 2.0, (x + y) * TH / 2.0)
-	# walls + floor
-	c.draw_colored_polygon(PackedVector2Array([isof.call(0, 0), isof.call(0, 0) + Vector2(0, -90), isof.call(n, 0) + Vector2(0, -90), isof.call(n, 0)]), Color("#f7e3c8"))
-	c.draw_colored_polygon(PackedVector2Array([isof.call(0, 0), isof.call(0, 0) + Vector2(0, -90), isof.call(0, n) + Vector2(0, -90), isof.call(0, n)]), Color("#efd2b0"))
+	# floor grid only (the painted room is the background): soft translucent tiles for placement
 	for x in n:
 		for y in n:
-			var col := Color("#e8c99b") if (x + y) % 2 == 0 else Color("#dfbd8c")
+			var col := Color(1, 0.95, 0.85, 0.28) if (x + y) % 2 == 0 else Color(0.95, 0.85, 0.7, 0.2)
 			c.draw_colored_polygon(PackedVector2Array([isof.call(x, y), isof.call(x + 1, y), isof.call(x + 1, y + 1), isof.call(x, y + 1)]), col)
+	c.draw_polyline(PackedVector2Array([isof.call(0, 0), isof.call(n, 0), isof.call(n, n), isof.call(0, n), isof.call(0, 0)]), Color(1, 1, 1, 0.6), 2.0)
 	# furniture: back-to-front order (x + y), each an isometric block
 	var sorted := items.duplicate(); sorted.sort_custom(func(a, b): return int(a.x) + int(a.y) < int(b.x) + int(b.y))
 	var font: Font = Ui.font_bold

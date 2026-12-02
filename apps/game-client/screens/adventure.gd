@@ -21,9 +21,9 @@ func build() -> void:
 	Ui.button(tabs, "Phụ Bản Đặc Biệt", func(): Game.main.goto("activities"), "gray", 20, 58).size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	# left side menu
 	var side := Ui.vbox(root, 2); side.position = Vector2(0, 180)
-	Ui.side_button(side, "Thưởng\nVượt Ải", _ic("m_stage_reward", "chest_gold"), func(): Game.main.goto("missions", {"tab": "main"}), 80)
-	Ui.side_button(side, "Treo Máy", _ic("m_idle", "ic_star"), func(): _claim_idle(), 80)
-	Ui.side_button(side, "Đội Hình", _ic("m_team", "nav_pet"), func(): Game.main.goto("team", {"mode": "adventure", "back": "adventure"}), 80)
+	Ui.side_button(side, "Thưởng\nVượt Ải", _ic("m_stage_reward", "chest_gold"), func(): Game.main.goto("missions", {"tab": "main"}))
+	Ui.side_button(side, "Treo Máy", _ic("m_idle", "ic_star"), func(): _claim_idle())
+	Ui.side_button(side, "Đội Hình", _ic("m_team", "nav_pet"), func(): Game.main.goto("team", {"mode": "adventure", "back": "adventure"}))
 	# stage nodes of this chapter on the painted road
 	var first := (chapter - 1) * 10 + 1
 	for k in 10:

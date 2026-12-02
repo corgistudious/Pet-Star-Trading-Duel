@@ -89,6 +89,9 @@ func _act(route: String, b: Dictionary) -> void:
 		show_err(r); return
 	Game.wallet = r.data.wallet
 	Sound.play("upgrade")
+	var fxs := TextureRect.new(); fxs.texture = Game.art("fx_evolve" if route == "evolve" or route == "awaken" else "fx_levelup"); fxs.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+	fxs.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED; fxs.size = Vector2(420, 420); fxs.position = Vector2(150, 160); fxs.mouse_filter = Control.MOUSE_FILTER_IGNORE; add_child(fxs)
+	var ft := fxs.create_tween(); ft.tween_property(fxs, "modulate:a", 0.0, 1.0); ft.tween_callback(fxs.queue_free)
 	var fx := Ui.outlined(self, "Thành công!", 44, Color("#ffe27a")); fx.position = Vector2(220, 520)
 	var tw := fx.create_tween(); tw.tween_property(fx, "position:y", 440.0, 0.8); tw.parallel().tween_property(fx, "modulate:a", 0.0, 0.8); tw.tween_callback(fx.queue_free)
 	_load()

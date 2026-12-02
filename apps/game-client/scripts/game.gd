@@ -86,6 +86,14 @@ func quality(q: String) -> Dictionary:
 func quality_color(q: String) -> Color:
 	return Color.html(str(quality(q).color))
 
+## HD trainer sprite for a gender + outfit (falls back to the base HD sprite, then the old one).
+func trainer_path(gender := "", outfit := "") -> String:
+	var g := "girl" if (gender if gender != "" else str(me.get("gender", "nam"))) == "nu" else "boy"
+	var o := outfit if outfit != "" else str(me.get("outfit", "thuong_ngay"))
+	for p in ["res://assets/ui/final/trainer_%s_%s.webp" % [g, o], "res://assets/ui/final/trainer_%s_hd.webp" % g]:
+		if tex(p): return p
+	return "res://assets/ui/trainer_%s.webp" % g
+
 ## Generated art with a fallback (e.g. art("bg_tower", "res://assets/ui/bg_lobby_portrait.webp")).
 func art(id: String, fallback := "") -> Texture2D:
 	for p in ["res://assets/ui/final/%s.webp" % id, "res://assets/ui/gen/%s.webp" % id, "res://assets/ui/furniture/%s.webp" % id]:

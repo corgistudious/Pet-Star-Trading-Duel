@@ -7,6 +7,8 @@ func build() -> void:
 	Ui.label(body, "Mỗi cấp tăng %d%% Sinh lực, Tấn công, Phòng thủ cho mọi Pet thuộc chuyên môn đó khi chiến đấu." % int(r.data.pctPerLevel), 21, Color.WHITE)
 	for b in r.data.branches:
 		var p := Ui.panel(body); var h := Ui.hbox(p, 10)
+		var at: Texture2D = Game.art("ac_" + str(b.id))
+		if at: var ai := Ui.icon(h, "", 84); ai.texture = at
 		var v := Ui.vbox(h, 2); v.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		Ui.label(v, "%s · Cấp %d/%d" % [b.name, int(b.level), int(r.data.maxLevel)], 24, Ui.PURPLE, true)
 		Ui.label(v, "Đang cộng +%d%%" % int(b.bonusPct), 20)
