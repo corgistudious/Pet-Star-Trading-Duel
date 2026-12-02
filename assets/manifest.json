@@ -3552,7 +3552,7 @@
   {
    "path": "assets/ui/final/bg_academy.webp",
    "kind": "bg",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "7383e2e8811ebadb3abf2b56868e64e0c4f642818cb8756c8ba75a8aa3cd2ac4",
    "licence": "generated for this project",
    "status": "ok",
@@ -3561,8 +3561,8 @@
   {
    "path": "assets/ui/final/bg_adventure_map.webp",
    "kind": "bg",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
-   "sha256": "26c57a000c36f1c81207c11a1fff46d7f870c9f597c68fea2045fa87568d60b1",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "ca044230cd8913eeed1a7f7a87982a08ded40d69d7bce79c132b85d7f79c1cf2",
    "licence": "generated for this project",
    "status": "ok",
    "transparent": false
@@ -3570,7 +3570,7 @@
   {
    "path": "assets/ui/final/bg_arena.webp",
    "kind": "bg",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "354f514b81b9f01f24796eacb97a3ed054f26a86349d1bf16ec91fb4c21249fa",
    "licence": "generated for this project",
    "status": "ok",
@@ -3579,7 +3579,7 @@
   {
    "path": "assets/ui/final/bg_battle.webp",
    "kind": "bg",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "3e550a4cea73be71d6b98e0b4652d9578eb763d51235627f235f159959a025f3",
    "licence": "generated for this project",
    "status": "ok",
@@ -3588,7 +3588,7 @@
   {
    "path": "assets/ui/final/bg_boss.webp",
    "kind": "bg",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "a7dfcd884e5b9e59bfedb8b11669045074af08897711c28e15cbae6d1259674f",
    "licence": "generated for this project",
    "status": "ok",
@@ -3597,7 +3597,7 @@
   {
    "path": "assets/ui/final/bg_codex.webp",
    "kind": "bg",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "b04d6090965a86ab01d4af47b2c21a910b86065b6ea108f05ba6117090882e00",
    "licence": "generated for this project",
    "status": "ok",
@@ -3606,7 +3606,7 @@
   {
    "path": "assets/ui/final/bg_decor_room.webp",
    "kind": "bg",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "0a3918f84d8b4f671862394c50504484a66f5708a78e0c434ede78a5cdc524c7",
    "licence": "generated for this project",
    "status": "ok",
@@ -3615,8 +3615,8 @@
   {
    "path": "assets/ui/final/bg_egg_shop.webp",
    "kind": "bg",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
-   "sha256": "466f46ef5ab5aa22d0cbac8508031680bed81ad72455d31ccd04ba2a620c0858",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "59602572b58c59e2ffad4d4c5ffda27e5ac2a5801f1e6dcf265cbe4d223bc776",
    "licence": "generated for this project",
    "status": "ok",
    "transparent": false
@@ -3624,7 +3624,7 @@
   {
    "path": "assets/ui/final/bg_expedition.webp",
    "kind": "bg",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "f3e2d0a1432d541f63d31a487696d9455c9d955cf8cc6e78428a17c2baf61ae4",
    "licence": "generated for this project",
    "status": "ok",
@@ -3633,7 +3633,7 @@
   {
    "path": "assets/ui/final/bg_garden.webp",
    "kind": "bg",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "c247152b3ba37b0dac9e766d5fea1dedf12f5adb3e9edba5a8db874edbde3396",
    "licence": "generated for this project",
    "status": "ok",
@@ -3642,7 +3642,7 @@
   {
    "path": "assets/ui/final/bg_gear.webp",
    "kind": "bg",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "b12b6aa586a91b15b0433f67b835547e409b7a0f0601372fdd58f2230568fc41",
    "licence": "generated for this project",
    "status": "ok",
@@ -3651,8 +3651,8 @@
   {
    "path": "assets/ui/final/bg_home_loft.webp",
    "kind": "bg",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
-   "sha256": "9cbb32617e66d681fb61248956bf56f2deedf4b8a9cc3a0732cd0f18487c819f",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "ca202d4df5678443da064f800f64804e878a0b624699127e153c69768e43e68b",
    "licence": "generated for this project",
    "status": "ok",
    "transparent": false
@@ -3660,7 +3660,7 @@
   {
    "path": "assets/ui/final/bg_login.webp",
    "kind": "bg",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "dfa3886772f3ac8256c169ec81e724d413a6cb386e8ced606cb57becd147d96d",
    "licence": "generated for this project",
    "status": "ok",
@@ -3669,8 +3669,17 @@
   {
    "path": "assets/ui/final/bg_missions.webp",
    "kind": "bg",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "c4df8c931c6f233a1eeb9c1ac570f5e40fcce09df1d08efed61d348b26fca5f9",
+   "licence": "generated for this project",
+   "status": "ok",
+   "transparent": false
+  },
+  {
+   "path": "assets/ui/final/bg_pet.webp",
+   "kind": "bg",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "104e5bfc6ed731cd6bff5b7b04f8f4d73dc32a70e5328fc4c50b455fe2ed0e9d",
    "licence": "generated for this project",
    "status": "ok",
    "transparent": false
@@ -3678,8 +3687,8 @@
   {
    "path": "assets/ui/final/bg_tower.webp",
    "kind": "bg",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
-   "sha256": "7883761717c3312966bc7d56d2bf8f3090a8b34ff7a57bb69896bf7696ad8553",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "fa478af0be0429ba8e5dcd24a0bea00ed730a3a5f8d55147cc31cecf99fcfa87",
    "licence": "generated for this project",
    "status": "ok",
    "transparent": false
@@ -3687,8 +3696,8 @@
   {
    "path": "assets/ui/final/bg_tower_floor.webp",
    "kind": "bg",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
-   "sha256": "01f2f33e1d76a3d34d89954d6e4178b2a3a9b4900f9bb7bdba0b28a86cbffcfe",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "7c94ee9ac1c9927e40cb7103f021f85147e5705265e5b2c26eea5faab76843b7",
    "licence": "generated for this project",
    "status": "ok",
    "transparent": false
@@ -3696,8 +3705,8 @@
   {
    "path": "assets/ui/final/bg_victory.webp",
    "kind": "bg",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
-   "sha256": "d5e0713424a14817630733dae2ce41d150f0000844e3fdd1c37b6c98eb6027a1",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "599d4ed06203cd5706a34d71560ec6b76645dfa18ae4f3d8bd1a732b38c3f063",
    "licence": "generated for this project",
    "status": "ok",
    "transparent": false
@@ -3705,7 +3714,7 @@
   {
    "path": "assets/ui/final/egg_cao_cap.webp",
    "kind": "sprite",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "8c36ef28d7488124b84d7a5aef7fb8176ad80efa8958f9f11ada08ec8308ba5f",
    "licence": "generated for this project",
    "status": "ok",
@@ -3714,8 +3723,8 @@
   {
    "path": "assets/ui/final/egg_pedestal.webp",
    "kind": "sprite",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
-   "sha256": "d3fb700d9afad4e92f038462a0c68895fce829741c47727e26d1f0cc45d45d4d",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "f3e3988df0a67626e3a8365017ca4902140877dfda3f93d5464f53ef20af412e",
    "licence": "generated for this project",
    "status": "ok",
    "transparent": true
@@ -3723,7 +3732,7 @@
   {
    "path": "assets/ui/final/egg_than_bi.webp",
    "kind": "sprite",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "aed44edffd2cc7ac430bd8e6c61ce9ce5cabec5f99f31a37f4b79509680038d0",
    "licence": "generated for this project",
    "status": "ok",
@@ -3732,7 +3741,7 @@
   {
    "path": "assets/ui/final/egg_thuong.webp",
    "kind": "sprite",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "45e2c4b58c33a4d1fdf05953303ab996deb20dd4478bc9ef711d81e1aec5dda5",
    "licence": "generated for this project",
    "status": "ok",
@@ -3741,8 +3750,8 @@
   {
    "path": "assets/ui/final/npc_shopkeeper.webp",
    "kind": "sprite",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
-   "sha256": "a1d197f1fd754e2d6bee6dd5dca277b1243fd083477cde0b2d05483ebc123bb5",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "22135abda70f6e4013165136f0db777da30413fba17046f8b5840e9419bf4c8b",
    "licence": "generated for this project",
    "status": "ok",
    "transparent": true
@@ -3750,7 +3759,7 @@
   {
    "path": "assets/ui/final/trainer_boy_ao_dai.webp",
    "kind": "character",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "9617d951c53140769e13407b36d98d4c0915f47d1b263f2d2769feb86aa300bd",
    "licence": "generated for this project",
    "status": "ok",
@@ -3759,7 +3768,7 @@
   {
    "path": "assets/ui/final/trainer_boy_hd.webp",
    "kind": "character",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "dd3d0ea32487977d0decf426b956145e21f766fab7712c6485862ab71f2ff90d",
    "licence": "generated for this project",
    "status": "ok",
@@ -3768,7 +3777,7 @@
   {
    "path": "assets/ui/final/trainer_boy_hiep_si.webp",
    "kind": "character",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "a55f5f389b477fb6e25d15d754c8399d3d918107a2c8c623a0285fa83f173766",
    "licence": "generated for this project",
    "status": "ok",
@@ -3777,7 +3786,7 @@
   {
    "path": "assets/ui/final/trainer_boy_phu_thuy.webp",
    "kind": "character",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "443e1c29acd625833b417d4d49a9880572f3e2f62c2e64fd0c21a9588fdb03e1",
    "licence": "generated for this project",
    "status": "ok",
@@ -3786,7 +3795,7 @@
   {
    "path": "assets/ui/final/trainer_boy_thuy_thu.webp",
    "kind": "character",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "072ce40a663549cf74cfd1e74deb1cc0442c203bd39455e08f49c06a83b29cda",
    "licence": "generated for this project",
    "status": "ok",
@@ -3795,7 +3804,7 @@
   {
    "path": "assets/ui/final/trainer_girl_ao_dai.webp",
    "kind": "character",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "f947f262bdadeec447dfe9f14d8e16040e9cdc7411c609d3c2caff94ed73b814",
    "licence": "generated for this project",
    "status": "ok",
@@ -3804,7 +3813,7 @@
   {
    "path": "assets/ui/final/trainer_girl_hd.webp",
    "kind": "character",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "35036cf3343283eb058f1a58ac41331345e6ed4e2e9c223d82d41519107c158b",
    "licence": "generated for this project",
    "status": "ok",
@@ -3813,7 +3822,7 @@
   {
    "path": "assets/ui/final/trainer_girl_hiep_si.webp",
    "kind": "character",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "05ca48285c58c7d10145c528354f212eff6798f2567f83a10aba8ba033c686b3",
    "licence": "generated for this project",
    "status": "ok",
@@ -3822,7 +3831,7 @@
   {
    "path": "assets/ui/final/trainer_girl_phu_thuy.webp",
    "kind": "character",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "07326738704a1c9f859de3b6e6875f7a10cdbe81d318dedf09437f8da2f7170c",
    "licence": "generated for this project",
    "status": "ok",
@@ -3831,7 +3840,7 @@
   {
    "path": "assets/ui/final/trainer_girl_thuy_thu.webp",
    "kind": "character",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "bb96e0a3f9f5781e422c80149678b5c1f1d912fc767ae43d1aed911e843728f5",
    "licence": "generated for this project",
    "status": "ok",
@@ -3840,8 +3849,8 @@
   {
    "path": "assets/ui/final/victory_banner.webp",
    "kind": "sprite",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
-   "sha256": "078f2bebf8d810b38b8c89a0b4cf89fb07860e3e48ae43470234a9fa944a515f",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "2571ca252dba623703c9da715723d3e8c8db39dfa5d236da3c0c7b04df45aed0",
    "licence": "generated for this project",
    "status": "ok",
    "transparent": true
@@ -3849,7 +3858,7 @@
   {
    "path": "assets/ui/furniture/ban_tra.webp",
    "kind": "furniture",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "3bc14a637544d3e42d3c414ec8e5a76415a21ecd93f24995e8cba96a2fd9a9e7",
    "licence": "generated for this project",
    "status": "ok",
@@ -3858,7 +3867,7 @@
   {
    "path": "assets/ui/furniture/be_vinh_danh.webp",
    "kind": "furniture",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "7560b941fb7a576cc7e96bae7e0087152e4e2fc8aae3ccfdde64e90feb159def",
    "licence": "generated for this project",
    "status": "ok",
@@ -3867,7 +3876,7 @@
   {
    "path": "assets/ui/furniture/bong_nhun.webp",
    "kind": "furniture",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "1ae958673b2b675e3a068aa8a76c8cfe4a9e8b8a2b6012214d0d192aabf7fb6d",
    "licence": "generated for this project",
    "status": "ok",
@@ -3876,7 +3885,7 @@
   {
    "path": "assets/ui/furniture/cau_truot.webp",
    "kind": "furniture",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "01476109ff4fcf7fd9619d5b9264503f521a33529dc7bdf1c8e348d1495b2426",
    "licence": "generated for this project",
    "status": "ok",
@@ -3885,7 +3894,7 @@
   {
    "path": "assets/ui/furniture/cay_dao.webp",
    "kind": "furniture",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "b4eef4c20e0414335f3774176cdf27cedbd276e8df85d26cf4b6620d15370c72",
    "licence": "generated for this project",
    "status": "ok",
@@ -3894,7 +3903,7 @@
   {
    "path": "assets/ui/furniture/chau_cay.webp",
    "kind": "furniture",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "fb3a61a7f676c5c946e467295587cb12c6fabf2e3b8bb7a066f060e419bd234f",
    "licence": "generated for this project",
    "status": "ok",
@@ -3903,7 +3912,7 @@
   {
    "path": "assets/ui/furniture/den_cay.webp",
    "kind": "furniture",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "83d4baff8fa5cf864e53439bd6855737a3b3668f0b58dd40a0071ba22a66b8cd",
    "licence": "generated for this project",
    "status": "ok",
@@ -3912,7 +3921,7 @@
   {
    "path": "assets/ui/furniture/dong_ho.webp",
    "kind": "furniture",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "28ec05cea7614a37b1c9a34c1d02f71d8ea2d044aaf6e2ccba13c1379ae094ce",
    "licence": "generated for this project",
    "status": "ok",
@@ -3921,7 +3930,7 @@
   {
    "path": "assets/ui/furniture/giuong_doi.webp",
    "kind": "furniture",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "34aa15cff076913a754dab2b9d2e6b2c45bcf76486c157d0abe7988337f68d4d",
    "licence": "generated for this project",
    "status": "ok",
@@ -3930,7 +3939,7 @@
   {
    "path": "assets/ui/furniture/giuong_meo.webp",
    "kind": "furniture",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "dfa1f8849f67948e58648fbcd0790a8bce2a13c700ee40c598f89aecbbea550b",
    "licence": "generated for this project",
    "status": "ok",
@@ -3939,7 +3948,7 @@
   {
    "path": "assets/ui/furniture/sofa_may.webp",
    "kind": "furniture",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "6847698dedff9225e01f895d65bdbb78d4df64575567c07cfe57c20f4ecee386",
    "licence": "generated for this project",
    "status": "ok",
@@ -3948,7 +3957,7 @@
   {
    "path": "assets/ui/furniture/tham_sao.webp",
    "kind": "furniture",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "c0682fea6e57e1693e66025c87ca65c441b0d0a2e1da313b38ece2655e5d18c0",
    "licence": "generated for this project",
    "status": "ok",
@@ -3957,7 +3966,7 @@
   {
    "path": "assets/ui/furniture/tranh_pet.webp",
    "kind": "furniture",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "299d2f1b6a82b682664e5a3500cbd94e8e20f219d1f668915c1a5a18041705e1",
    "licence": "generated for this project",
    "status": "ok",
@@ -3966,7 +3975,7 @@
   {
    "path": "assets/ui/furniture/tu_trung_bay.webp",
    "kind": "furniture",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "77c831090e6b007990ee8ec582965b82521458a3f8634128ce4bce688236b782",
    "licence": "generated for this project",
    "status": "ok",
@@ -3975,7 +3984,7 @@
   {
    "path": "assets/ui/gen/ac_ho_tro.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "06c1ca7ad0de5705ba184a7dfc0f1cb45c921c1970019f8c829882752c81f118",
    "licence": "generated for this project",
    "status": "ok",
@@ -3984,7 +3993,7 @@
   {
    "path": "assets/ui/gen/ac_khong_che.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "3632a692ebcc49b9d4dd43d8124a29054e92db32b305aee0d2cf5b7f9e50db59",
    "licence": "generated for this project",
    "status": "ok",
@@ -3993,7 +4002,7 @@
   {
    "path": "assets/ui/gen/ac_phong_thu.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "8c8ce955b49bde3edcfa259c6463ffbbdb9b9539ad3aa64f8a85ceb8ca920661",
    "licence": "generated for this project",
    "status": "ok",
@@ -4002,7 +4011,7 @@
   {
    "path": "assets/ui/gen/ac_tan_cong.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "588268b6079ea200781d9b152c3003f52f3ff8d86244486815950bb3a373b551",
    "licence": "generated for this project",
    "status": "ok",
@@ -4011,7 +4020,7 @@
   {
    "path": "assets/ui/gen/ac_toan_nang.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "18601eb0a5bcc88ee69b660c895d337918793a4c8507a9cf903c6123552bc53a",
    "licence": "generated for this project",
    "status": "ok",
@@ -4020,7 +4029,7 @@
   {
    "path": "assets/ui/gen/ac_toc_do.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "d5c7b1235b44cf437a77d40f402a35dfaccfb2640093e47e43466f80ee34d30a",
    "licence": "generated for this project",
    "status": "ok",
@@ -4029,7 +4038,7 @@
   {
    "path": "assets/ui/gen/badge_boss.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "04277aac6fcc52a9d25e10bed9ae8c6db23fd2b48389cdb94f5a3b9abbd5b757",
    "licence": "generated for this project",
    "status": "ok",
@@ -4038,7 +4047,7 @@
   {
    "path": "assets/ui/gen/badge_bronze.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "ec3dcf5212335ee54bbdf690dfaac7edb9066aab3547c1b6cd016b080147b4db",
    "licence": "generated for this project",
    "status": "ok",
@@ -4047,7 +4056,7 @@
   {
    "path": "assets/ui/gen/badge_diamond.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "6492263692e3802a7768191cd639f9263e976b54d541a189a815db015effb525",
    "licence": "generated for this project",
    "status": "ok",
@@ -4056,7 +4065,7 @@
   {
    "path": "assets/ui/gen/badge_gold.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "4a276f69f83cdb9ea0ec27ffa2780e883df7ab0407c53925ac836249480a9447",
    "licence": "generated for this project",
    "status": "ok",
@@ -4065,7 +4074,7 @@
   {
    "path": "assets/ui/gen/badge_legend.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "ba5322b4f2e428dded046d759418a2300096c13263d8ecb021e849a02168e91d",
    "licence": "generated for this project",
    "status": "ok",
@@ -4074,7 +4083,7 @@
   {
    "path": "assets/ui/gen/badge_master.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "e5e43a30342270b51b915701875aa329e5a96f4ae40446e67d9286f5787abb8e",
    "licence": "generated for this project",
    "status": "ok",
@@ -4083,7 +4092,7 @@
   {
    "path": "assets/ui/gen/badge_platinum.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "fba71e1967b370076a1c7da409046be3dbf98e8c2c697d09935ef671c70ec201",
    "licence": "generated for this project",
    "status": "ok",
@@ -4092,7 +4101,7 @@
   {
    "path": "assets/ui/gen/badge_silver.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "8e09ae282feb75ac8407e86cdcb877cfc827dec36259c65d513fc49f00b2b561",
    "licence": "generated for this project",
    "status": "ok",
@@ -4101,7 +4110,7 @@
   {
    "path": "assets/ui/gen/chest_blue.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "5842c430c5a560f109efcfab50efd1cdaba296656567f4adc180b4f2e8177d10",
    "licence": "generated for this project",
    "status": "ok",
@@ -4110,7 +4119,7 @@
   {
    "path": "assets/ui/gen/chest_gold.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "b5f96baaa33cf144b108b8c1a218e96e307b83cd143d5a23380c8afcc20a9f89",
    "licence": "generated for this project",
    "status": "ok",
@@ -4119,7 +4128,7 @@
   {
    "path": "assets/ui/gen/chest_purple.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "01682d6bcf66e8eb2489692b0eebba045960bbd08901e9b80b0c5d496639be3b",
    "licence": "generated for this project",
    "status": "ok",
@@ -4128,7 +4137,7 @@
   {
    "path": "assets/ui/gen/crop_bi_ngo_trang_0.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "5473dc99d4be06b8485fb4598e7bb7c79cd08699a9d881a80d602f2fff2b934a",
    "licence": "generated for this project",
    "status": "ok",
@@ -4137,7 +4146,7 @@
   {
    "path": "assets/ui/gen/crop_bi_ngo_trang_1.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "012a44147531208d4feda248179ce07abe8ed93dd3cb8661ca48f6cce32ea31a",
    "licence": "generated for this project",
    "status": "ok",
@@ -4146,7 +4155,7 @@
   {
    "path": "assets/ui/gen/crop_ca_rot_sao_0.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "2219d24b5ead4eb0af6d140bf1147fca076de58263e41d8c74212d04e333dcc9",
    "licence": "generated for this project",
    "status": "ok",
@@ -4155,7 +4164,7 @@
   {
    "path": "assets/ui/gen/crop_ca_rot_sao_1.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "e4f9ab42c3e42a3714825fd61d4c90edc75c314245f3ad0e086d1b12445231d8",
    "licence": "generated for this project",
    "status": "ok",
@@ -4164,7 +4173,7 @@
   {
    "path": "assets/ui/gen/crop_co_ba_la_0.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "fe883c32dd04ea02b2acf26ea892b2ff14552091ed75a44492155eaac398bbda",
    "licence": "generated for this project",
    "status": "ok",
@@ -4173,7 +4182,7 @@
   {
    "path": "assets/ui/gen/crop_co_ba_la_1.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "da955e4b9a0cca0fed550d1badb052fd29257195bdab49180895b8ac50726ec9",
    "licence": "generated for this project",
    "status": "ok",
@@ -4182,7 +4191,7 @@
   {
    "path": "assets/ui/gen/crop_dua_cau_vong_0.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "2098556f3b31101ffa71e43b557b893d09fc69bf93a67336eefed336e578fb85",
    "licence": "generated for this project",
    "status": "ok",
@@ -4191,8 +4200,35 @@
   {
    "path": "assets/ui/gen/crop_dua_cau_vong_1.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "2f63d8ef6dfd738a325d994872fcba445d981d009131a3b239105f3dd650720a",
+   "licence": "generated for this project",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/egg_c_cao_cap.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "27ee0973441a174530f9af8dfbdb741d27b325b17555a8f3d3503f55950c5aa6",
+   "licence": "generated for this project",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/egg_c_than_bi.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "319c1056208469e6739be8fd4eb3ebf532e8cf9c57d984536e269cc6eb6b8578",
+   "licence": "generated for this project",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/egg_c_thuong.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "a1195f227101df0857781f2ea4f45975d720d084099f2b7eb9e2f9f81d0b9d04",
    "licence": "generated for this project",
    "status": "ok",
    "transparent": true
@@ -4200,7 +4236,7 @@
   {
    "path": "assets/ui/gen/el_am.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "5e991642b2345cb5d0a76765a4b3e2581c069f41ab1423c759b985b67be4fb21",
    "licence": "generated for this project",
    "status": "ok",
@@ -4209,7 +4245,7 @@
   {
    "path": "assets/ui/gen/el_hoa.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "a522f2afcdbb18f390d6090885f0548e13fb830de1578637f762b46d854db72f",
    "licence": "generated for this project",
    "status": "ok",
@@ -4218,7 +4254,7 @@
   {
    "path": "assets/ui/gen/el_loi.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "91b5f142a5f5df7b4ba97c24084c28f0d6a8b986b09ebaf3d0f47e6d95ababec",
    "licence": "generated for this project",
    "status": "ok",
@@ -4227,7 +4263,7 @@
   {
    "path": "assets/ui/gen/el_moc.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "d3ca756087c020816777839b3a3f8e67cb81877ee4b549a7d43461eac01a7d25",
    "licence": "generated for this project",
    "status": "ok",
@@ -4236,7 +4272,7 @@
   {
    "path": "assets/ui/gen/el_quang.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "73e4032867eec83caa4e439ef43c2af20c52574c5cd5254c092018d9aae6b98c",
    "licence": "generated for this project",
    "status": "ok",
@@ -4245,7 +4281,7 @@
   {
    "path": "assets/ui/gen/el_tho.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "6c9776b6dc29505a01ee82e97248266ed93c097da23b13bd8ff46dac4719fb1c",
    "licence": "generated for this project",
    "status": "ok",
@@ -4254,7 +4290,7 @@
   {
    "path": "assets/ui/gen/el_thuy.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "0f73993e87fdbe2bfbd87d551e4603a4521b34c735bf97d4d886b7b25755debd",
    "licence": "generated for this project",
    "status": "ok",
@@ -4263,7 +4299,7 @@
   {
    "path": "assets/ui/gen/eq_day_chuyen.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "5d1000d4fa1f810661e1010b89dc401976ef355ad53b57c1cafe8e6e2d4d9934",
    "licence": "generated for this project",
    "status": "ok",
@@ -4272,7 +4308,7 @@
   {
    "path": "assets/ui/gen/eq_giap.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "9fd8ec42f78fa3d95ce40646a81d27dcb478e0016778ba15273066374a6eb180",
    "licence": "generated for this project",
    "status": "ok",
@@ -4281,7 +4317,7 @@
   {
    "path": "assets/ui/gen/eq_giay.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "83248051a46fdf92e209858221bd2a66c8bb587b5e7588e8c5f6555ef71f58db",
    "licence": "generated for this project",
    "status": "ok",
@@ -4290,7 +4326,7 @@
   {
    "path": "assets/ui/gen/eq_mu.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "1acb55d3d67325a82ede704cb39d3ca35fcc8ed6c1e6c88e593251dc29386cb8",
    "licence": "generated for this project",
    "status": "ok",
@@ -4299,7 +4335,7 @@
   {
    "path": "assets/ui/gen/eq_nhan.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "07ae3ce618e36ca0ac98c0003c2f21fa76f802cfe10091c7010c8c4d16f6dbc3",
    "licence": "generated for this project",
    "status": "ok",
@@ -4308,7 +4344,7 @@
   {
    "path": "assets/ui/gen/eq_vu_khi.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "b9ea16c2938df36e8662889d6280d381485f9d80eb7e698b4a9563fbb1f2f17e",
    "licence": "generated for this project",
    "status": "ok",
@@ -4317,7 +4353,7 @@
   {
    "path": "assets/ui/gen/exp_cave.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "22ccd079e7ca3b77297f2cefe8f9cce20cb036a8615c684cd7bf5e29f9295215",
    "licence": "generated for this project",
    "status": "ok",
@@ -4326,7 +4362,7 @@
   {
    "path": "assets/ui/gen/exp_desert.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "7cbc0febaa61a736014d50dafc982b942d84c0c8a1fa6313abc6827ddb66a958",
    "licence": "generated for this project",
    "status": "ok",
@@ -4335,7 +4371,7 @@
   {
    "path": "assets/ui/gen/exp_forest.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "9a53d995f694a81dd739526a9eb17776f0420908d0df69fc918c00d83dc8aef2",
    "licence": "generated for this project",
    "status": "ok",
@@ -4344,7 +4380,7 @@
   {
    "path": "assets/ui/gen/exp_sky.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "9e2503152be5387a9c1f050bb58dce1ba4607c2657bb937f0931416dc40a8a41",
    "licence": "generated for this project",
    "status": "ok",
@@ -4353,7 +4389,7 @@
   {
    "path": "assets/ui/gen/fx_am.webp",
    "kind": "fx",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "8252ce9e102e2702f17993330cb253e95d73131026bc82325fd3e1cb1ad408b1",
    "licence": "generated for this project",
    "status": "ok",
@@ -4362,7 +4398,7 @@
   {
    "path": "assets/ui/gen/fx_crit.webp",
    "kind": "fx",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "bd59048fe99db5d7095dd376c8cee7ea15c337ab2a731241f147e9e140d04f37",
    "licence": "generated for this project",
    "status": "ok",
@@ -4371,7 +4407,7 @@
   {
    "path": "assets/ui/gen/fx_evolve.webp",
    "kind": "fx",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "7cd6719701f56164c33fea0dd28f505d8840600a27185a45b59b19e6851d9f49",
    "licence": "generated for this project",
    "status": "ok",
@@ -4380,7 +4416,7 @@
   {
    "path": "assets/ui/gen/fx_hatch.webp",
    "kind": "fx",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "9fbf0d846a30e4c1582b93707bf62b225cf7c2e450d57177bcad3f342e706fd0",
    "licence": "generated for this project",
    "status": "ok",
@@ -4389,7 +4425,7 @@
   {
    "path": "assets/ui/gen/fx_heal.webp",
    "kind": "fx",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "c5da013bc441b023a35aaabb8339c2fe4d34c47b5dcbf508b5f9688a6cf13ad0",
    "licence": "generated for this project",
    "status": "ok",
@@ -4398,7 +4434,7 @@
   {
    "path": "assets/ui/gen/fx_hoa.webp",
    "kind": "fx",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "c56d1057db5c8ee4facb94940bca1a28702a127e202cc0a770b88c1858095a73",
    "licence": "generated for this project",
    "status": "ok",
@@ -4407,7 +4443,7 @@
   {
    "path": "assets/ui/gen/fx_levelup.webp",
    "kind": "fx",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "5fadd204dc98d6294a0aa9cf0a201bc3ecdaa441b66f280d9d89f4a1681415fe",
    "licence": "generated for this project",
    "status": "ok",
@@ -4416,7 +4452,7 @@
   {
    "path": "assets/ui/gen/fx_loi.webp",
    "kind": "fx",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "f5bd5c73325bd442100a125d64f837d29bb7269e44336669f71d8ca889259809",
    "licence": "generated for this project",
    "status": "ok",
@@ -4425,7 +4461,7 @@
   {
    "path": "assets/ui/gen/fx_moc.webp",
    "kind": "fx",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "375c65e5fac8985a1cf2e14ebb7f6a7e63e3ba4cf577aac6aeb6c4de3f6400f1",
    "licence": "generated for this project",
    "status": "ok",
@@ -4434,7 +4470,7 @@
   {
    "path": "assets/ui/gen/fx_quang.webp",
    "kind": "fx",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "0be1d40ad8913797892343e1308cf2bc56bbe6905244a0a138b32aba488fdcc4",
    "licence": "generated for this project",
    "status": "ok",
@@ -4443,7 +4479,7 @@
   {
    "path": "assets/ui/gen/fx_shield.webp",
    "kind": "fx",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "4e9fefb8ecd6ac4d20c1c53dfd31437b0e9f410cb98cb7c32d867121ad9c7f41",
    "licence": "generated for this project",
    "status": "ok",
@@ -4452,7 +4488,7 @@
   {
    "path": "assets/ui/gen/fx_slash.webp",
    "kind": "fx",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "34a6c09aa0adca94c5b2bd93e654c054c648e1f45094f1ba457fbbc1f8de91d4",
    "licence": "generated for this project",
    "status": "ok",
@@ -4461,7 +4497,7 @@
   {
    "path": "assets/ui/gen/fx_tho.webp",
    "kind": "fx",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "1954338666f6832db7dcc2e68fec8b4b947477a75eca332eab7d5f7d385a7d41",
    "licence": "generated for this project",
    "status": "ok",
@@ -4470,7 +4506,7 @@
   {
    "path": "assets/ui/gen/fx_thuy.webp",
    "kind": "fx",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "cc509d79635f86a2d4729e90fc735ee5532ce60e81e5028ecdac7bb0b4574acf",
    "licence": "generated for this project",
    "status": "ok",
@@ -4479,7 +4515,7 @@
   {
    "path": "assets/ui/gen/item_amethyst.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "5ea98762e694d3a88f0f6ed93b7865d4ec875647d41c2e39c5eefd5a8505538b",
    "licence": "generated for this project",
    "status": "ok",
@@ -4488,7 +4524,7 @@
   {
    "path": "assets/ui/gen/item_coin.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "3eaeecdfc6959e1586df59e3ac55df8d25991b2ca617aa6e6f4ccf542701e1e7",
    "licence": "generated for this project",
    "status": "ok",
@@ -4497,7 +4533,7 @@
   {
    "path": "assets/ui/gen/item_crate.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "9df517411ff49f6391638bdb95e3437a23b515b04df476873fa2ea4c3a78a9c4",
    "licence": "generated for this project",
    "status": "ok",
@@ -4506,7 +4542,7 @@
   {
    "path": "assets/ui/gen/item_fire_shard.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "b0de8b5b6ffb4c09602dc228d913cdba7bf1a54673fa83b2e829fbdd1bd13b51",
    "licence": "generated for this project",
    "status": "ok",
@@ -4515,7 +4551,7 @@
   {
    "path": "assets/ui/gen/item_gem.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "243efd89a4b53b53adf3dc720fc093b82dd2082a0ece6ffb80aa3d81fd11636c",
    "licence": "generated for this project",
    "status": "ok",
@@ -4524,7 +4560,7 @@
   {
    "path": "assets/ui/gen/item_key.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "f472b35f2a21df4384640f6ca8020d8fa8949f91f17ef07bc9c37d6200220299",
    "licence": "generated for this project",
    "status": "ok",
@@ -4533,7 +4569,7 @@
   {
    "path": "assets/ui/gen/item_potion.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "e6f1570d20822f9575bb72165a9a984290cebcbafee018aae67383145d582fc9",
    "licence": "generated for this project",
    "status": "ok",
@@ -4542,7 +4578,7 @@
   {
    "path": "assets/ui/gen/item_rune.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "17f33873ac9863a6d06920226c49718df7a4a1e0eddad8b849bc136a0e1847ef",
    "licence": "generated for this project",
    "status": "ok",
@@ -4551,7 +4587,7 @@
   {
    "path": "assets/ui/gen/item_sun_medal.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "8096e92eac8b26ffdb435059afa77feaf8b538869d5b0754e21fc8c5b033387e",
    "licence": "generated for this project",
    "status": "ok",
@@ -4560,7 +4596,7 @@
   {
    "path": "assets/ui/gen/m_checkin.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "c79c0e9b2778e1421614612631fd65839fc9d5dc2edbb41388c932f43f173c7d",
    "licence": "generated for this project",
    "status": "ok",
@@ -4569,7 +4605,7 @@
   {
    "path": "assets/ui/gen/m_decor.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "c064e70239e2c0fe3f8212017dbd54531a418bb90d77886d874641b0378b3316",
    "licence": "generated for this project",
    "status": "ok",
@@ -4578,7 +4614,7 @@
   {
    "path": "assets/ui/gen/m_event.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "a362d1334e9f56015b03c2ad62a713aafc7000db19e2ca131ed0f25b7d5e54ee",
    "licence": "generated for this project",
    "status": "ok",
@@ -4587,7 +4623,7 @@
   {
    "path": "assets/ui/gen/m_exchange.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "7a6e3f8885fb0f5b4ffeeaaf1d541a9c2b3253465db69a47a6dd5d8bbc43f081",
    "licence": "generated for this project",
    "status": "ok",
@@ -4596,7 +4632,7 @@
   {
    "path": "assets/ui/gen/m_idle.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "064d8882c6455f8f863cf456526eeb5a6d7db5af8a1b6a490f23da994fb452fd",
    "licence": "generated for this project",
    "status": "ok",
@@ -4605,7 +4641,7 @@
   {
    "path": "assets/ui/gen/m_list.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "ceb0f43b19bc6e4409a6b8978829dec9d209959cd7b920e16c0c50ec410c4c39",
    "licence": "generated for this project",
    "status": "ok",
@@ -4614,7 +4650,7 @@
   {
    "path": "assets/ui/gen/m_mail.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "9c355b7ba789163acac0d81fd918e965f5151ff69420104c73fddfdcde6eb8b7",
    "licence": "generated for this project",
    "status": "ok",
@@ -4623,7 +4659,7 @@
   {
    "path": "assets/ui/gen/m_odds.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "17102f762728bf19430e8e5ea723b63b1d7783d7fe1017f69bef680988cbc0d6",
    "licence": "generated for this project",
    "status": "ok",
@@ -4632,7 +4668,7 @@
   {
    "path": "assets/ui/gen/m_offer.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "a2d8ef288223771ad13559cbae031928a8d405b821916aa457259cf65bf8ac3d",
    "licence": "generated for this project",
    "status": "ok",
@@ -4641,7 +4677,7 @@
   {
    "path": "assets/ui/gen/m_quest.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "805d498aedd0ae497970d68ab82d28552893d6739a9962359a63f5589f6bea6e",
    "licence": "generated for this project",
    "status": "ok",
@@ -4650,7 +4686,7 @@
   {
    "path": "assets/ui/gen/m_rank.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "b1ed37c1c3f905edb305d4f9e4db86990077b27e4af93d9fd57a573667d96fff",
    "licence": "generated for this project",
    "status": "ok",
@@ -4659,7 +4695,7 @@
   {
    "path": "assets/ui/gen/m_stage_reward.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "631f6bc344567c6ef377f99cbf396c1ea6a80e15a08433afeb1ecee69cf8631d",
    "licence": "generated for this project",
    "status": "ok",
@@ -4668,7 +4704,7 @@
   {
    "path": "assets/ui/gen/m_team.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "a19d00578ec4e6d346067f271eb1920a1628e362e29163432ed150f4745d9b3e",
    "licence": "generated for this project",
    "status": "ok",
@@ -4677,7 +4713,7 @@
   {
    "path": "assets/ui/gen/m_trophy.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "a81306c36e9f5f0fc2f3fa2416566a84eb641b2976d383b709cb79639b154667",
    "licence": "generated for this project",
    "status": "ok",
@@ -4686,7 +4722,7 @@
   {
    "path": "assets/ui/gen/m_visit.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "c5b4fd37205654e0166b88c8efd2bcb9346331391c5b1da3ea237fde66b0b216",
    "licence": "generated for this project",
    "status": "ok",
@@ -4695,7 +4731,7 @@
   {
    "path": "assets/ui/gen/m_welfare.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "189d9fc42356a6fb00457281b174ced1ae23f86fef22f58ec23595145178f8c6",
    "licence": "generated for this project",
    "status": "ok",
@@ -4704,7 +4740,7 @@
   {
    "path": "assets/ui/gen/nav_adventure.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "8e76461ca695cfadc7a6a700b761152e7ee71ddbb82ebe2198491dee5458fa4c",
    "licence": "generated for this project",
    "status": "ok",
@@ -4713,7 +4749,7 @@
   {
    "path": "assets/ui/gen/nav_home.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "bc18fc0696d08bc9bdb694bc73f7d0aaf8983489d73d76794ea8b12cc93294d1",
    "licence": "generated for this project",
    "status": "ok",
@@ -4722,7 +4758,7 @@
   {
    "path": "assets/ui/gen/nav_more.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "ddd8e201c3d87d37c1e44823040a27f96a24d408d44f5d9e23941a8494f52d7b",
    "licence": "generated for this project",
    "status": "ok",
@@ -4731,7 +4767,7 @@
   {
    "path": "assets/ui/gen/nav_pet.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "95e8f55f800edef1948e6937b412493c4381a1618e56e1c93a3c8f692f1a6a50",
    "licence": "generated for this project",
    "status": "ok",
@@ -4740,7 +4776,7 @@
   {
    "path": "assets/ui/gen/nav_shop.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "11ecd1931eea1f25de1284fbf0c9a7c9e3c114620a1333eb88aab851c421d32a",
    "licence": "generated for this project",
    "status": "ok",
@@ -4749,8 +4785,314 @@
   {
    "path": "assets/ui/gen/nav_tower.webp",
    "kind": "icon",
-   "source": "OpenAI Images API (gpt-image-2.6-flare / gpt-image-2.5-flare; outfits via /images/edits of the base trainer), owner-approved budget; costs in assets/provenance/cost-ledger.jsonl",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
    "sha256": "9e810b3b2743f6e90d720b57f0b58a08a24669785b164a45b4390e2babd0e47b",
+   "licence": "generated for this project",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/node_boss.webp",
+   "kind": "ui_kit",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "2f5ceb8178740a8a104df277adb5c596a4a12d056851ec303d24b088da731039",
+   "licence": "generated for this project",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/node_chapter.webp",
+   "kind": "ui_kit",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "3741d1ee7a90a306f73cdec1332b37b4aac0a37449edba176f7b91c8d9e766b8",
+   "licence": "generated for this project",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/node_disc.webp",
+   "kind": "ui_kit",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "a42f139ae727e4695111972d47949af654381c7555eb4bb172c3d31fb16652dc",
+   "licence": "generated for this project",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/node_fight.webp",
+   "kind": "ui_kit",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "ea7376d8598bf3dbba9165e350559100abd88f36d6611770d202e7b23a6f33ab",
+   "licence": "generated for this project",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/node_stars.webp",
+   "kind": "ui_kit",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "4ef75c43d6f79ad1ca153a5e1dad944120c4377322c770ee1a032fb8832c079c",
+   "licence": "generated for this project",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/pose_boy_happy.webp",
+   "kind": "animation",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "a854c2d83bba9cd1fbdfb0c3921b21c35848b706555a080bf79f63236e558004",
+   "licence": "generated for this project",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/pose_boy_pet.webp",
+   "kind": "animation",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "b5ffe73a303258d742de3c7a27f5c4fe65a1fc4a1fd9cca4c09ed19091c7aedc",
+   "licence": "generated for this project",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/pose_boy_sit.webp",
+   "kind": "animation",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "c8401f255dd8fd0bb404efd4bb9ca29b522e492dc7c93363527f4b8c14e3a981",
+   "licence": "generated for this project",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/pose_boy_sleep.webp",
+   "kind": "animation",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "6762a7d048b00022eaccf84d7175c00833752be7a46867bc47ac5e83a9ef65b9",
+   "licence": "generated for this project",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/pose_girl_happy.webp",
+   "kind": "animation",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "5a4b9ccf30c53ece6d018d7d061b3152945a044d738b7e5f52a12684098aafbd",
+   "licence": "generated for this project",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/pose_girl_pet.webp",
+   "kind": "animation",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "839e9d3f3ff2a3e05e202f3b306b517c63e6beee4efda9ad65b8da635456cf3b",
+   "licence": "generated for this project",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/pose_girl_sit.webp",
+   "kind": "animation",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "9b7bf2da573d4172b235470b090d52291e4a6807d3c5bfa95102bab17863d472",
+   "licence": "generated for this project",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/pose_girl_sleep.webp",
+   "kind": "animation",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "d0308f2baa61a14dacf8d2b273f2b088b6866136a738bf5a758da008e475e6e1",
+   "licence": "generated for this project",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/ui_btn_gold.webp",
+   "kind": "ui_kit",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "5549a52c6e6c2a4241140260a23810102fcee9e71b20276a59b24ea2ae3c0fb0",
+   "licence": "generated for this project",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/ui_header.webp",
+   "kind": "ui_kit",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "1eaaa4a17cd9bb0282e6af422c131e16291e0aaeac1ca93b35a59dca65f7ac46",
+   "licence": "generated for this project",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/ui_help.webp",
+   "kind": "ui_kit",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "015b4e00a41f85c7aa28870e05ed52474d9b22cf95770aff5cd29d0e94f2b4c0",
+   "licence": "generated for this project",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/ui_panel.webp",
+   "kind": "ui_kit",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "a934f8a593ff2cdbb51c8f9b28d5310c5f8d66f415b894ac9809974e31ff0c1d",
+   "licence": "generated for this project",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/ui_pill.webp",
+   "kind": "ui_kit",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "61f2fce18179a0e823941e01813e328595c0224d20854d5f2ab64f60cc8c2eac",
+   "licence": "generated for this project",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/ui_row.webp",
+   "kind": "ui_kit",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "d112932188ce085c35a0e9d023ffa22892ba672627119cf41cb3c5e564e6af94",
+   "licence": "generated for this project",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/ui_slot.webp",
+   "kind": "ui_kit",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "67107de24feb4fd5c10f1d30110efc5b1b1a10794f79e2bf7a07c7eb9dc625d9",
+   "licence": "generated for this project",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/ui_tab_off.webp",
+   "kind": "ui_kit",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "7b4a2a1ed1c02fe669327319731e0cec810f4170ad1d5056b65769cc4a0ff30e",
+   "licence": "generated for this project",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/ui_tab_on.webp",
+   "kind": "ui_kit",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "46a70592a268eb82ceccf39069fe045fb98765664654b868d929af98ea733c57",
+   "licence": "generated for this project",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/walk_boy_0.webp",
+   "kind": "animation",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "8c2a512896f8bd4ee8aea981e943047ff9ea50b7e7ec3b92c1e2902cd0d3fc71",
+   "licence": "generated for this project",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/walk_boy_1.webp",
+   "kind": "animation",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "d3e25c8dc819086cd6cf63c32ffed24873c77b7f901ec05a5e9c5d4331056297",
+   "licence": "generated for this project",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/walk_boy_2.webp",
+   "kind": "animation",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "d3704a93bfca16a630adc81e881e79b3f84a89be20c95013d1ca8e5ac829db00",
+   "licence": "generated for this project",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/walk_boy_3.webp",
+   "kind": "animation",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "4e96479b5fcff553672a5d6cada4f69b461a05e6ed2e604b7a96bdefb55acc39",
+   "licence": "generated for this project",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/walk_boy_4.webp",
+   "kind": "animation",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "ed7b136e1a26c84051768b7ab93928a1ca944c5d7c67a5ba57259f27cdba24a7",
+   "licence": "generated for this project",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/walk_boy_5.webp",
+   "kind": "animation",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "bdc1df1a2413f49f9fb5b6671bf80c32033fb9c4721c705d799f477f2156cf1d",
+   "licence": "generated for this project",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/walk_girl_0.webp",
+   "kind": "animation",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "d0a7ebfae60b2d114c4a478be4a84b083fec085b5eb719ebe53a1352c3cab496",
+   "licence": "generated for this project",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/walk_girl_1.webp",
+   "kind": "animation",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "a4b7433b9aaab15ef9beb03576dcdce4ae3caaf5a4fcfb266c8552cff0b5855b",
+   "licence": "generated for this project",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/walk_girl_2.webp",
+   "kind": "animation",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "38f7860e9396ef0aaef788ab8e6bd34e2ca36af582917751aeba18f8c61da46a",
+   "licence": "generated for this project",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/walk_girl_3.webp",
+   "kind": "animation",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "21939424599e849da8ba0e72462aa8d525554896ad6f181835b8d042eeb58107",
+   "licence": "generated for this project",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/walk_girl_4.webp",
+   "kind": "animation",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "cc42dcfe3f481706da8902b7da28c304b04a68cfc5c0857314dfd08e3e1a3e86",
+   "licence": "generated for this project",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/walk_girl_5.webp",
+   "kind": "animation",
+   "source": "OpenAI Images API; concept-faithful assets via /images/edits with the owner concept screens (design/references/) as reference; costs in assets/provenance/cost-ledger.jsonl",
+   "sha256": "26caa9c880f30c3b33d81cdeb00c08bd56f0a1e6c4391b4e0256ce2fc5dd17cc",
    "licence": "generated for this project",
    "status": "ok",
    "transparent": true

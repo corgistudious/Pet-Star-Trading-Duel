@@ -55,251 +55,286 @@
       "assetId": "bg_home_loft",
       "petId": null,
       "category": "ui",
-      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. Scene: cozy modern two-storey isometric 2D loft living room for a pet trainer, viewed from a high 3/4 isometric angle. Huge floor-to-ceiling windows on the back wall showing an evening city skyline with blue sky, a wooden staircase with glass railing on the left leading to a mezzanine with a trophy shelf and glowing paw-print wing emblem on the wall, a grey sofa with cushions and a small coffee table on the right, a large round aquarium on the lower left, potted monstera plants, warm pendant lights. A large open wooden floor in the center with a round soft rug with a paw print pattern, left empty for characters. Bright, inviting, detailed.",
+      "prompt": "Use the reference image as the exact target. Reproduce the SAME scene with identical composition, perspective, objects, colors, lighting and art style, at higher resolution and slightly taller portrait framing (extend the scene naturally at top and bottom). Remove ALL user-interface elements: the top status bar (avatar, name, level, power), the currency pills, every side menu icon and label on the left and right, the bottom navigation bar, the 'Hấp Dẫn' pill and the Trang Trí / Tham Quan buttons. Also remove the boy trainer and the three pets so the floor and the round paw-print rug are empty. Keep everything else exactly: the two-storey loft, staircase with glass railing, trophy shelves and glowing winged paw emblem, huge windows with the night city, sofa, coffee table, aquarium, plants, lamps. Do not add anything new. No text, no letters, no numbers, no UI.",
       "model": "gpt-image-2.6-flare",
       "size": "1024x1536",
       "quality": "high",
       "background": "opaque",
       "dimensions": "1024x1536",
-      "sha256": "37496de3a7f3b7073e028fcf4c8f47e322b54396b70e7627cf4df66d41686154",
-      "bytes": 2759298,
-      "version": 1,
-      "generationCost": 0.041715,
+      "sha256": "cb88ebdcc6188bf6c6e90fe922f8654910afa5547a357a807fa0be73943f27e3",
+      "bytes": 2460731,
+      "version": 2,
+      "generationCost": 0.049386,
       "usage": {
-        "input_tokens": 225,
+        "input_tokens": 1176,
         "input_tokens_details": {
-          "image_tokens": 0,
-          "text_tokens": 225
+          "image_tokens": 972,
+          "text_tokens": 204
         },
         "output_tokens": 1353,
         "output_tokens_details": {
           "image_tokens": 1353,
           "text_tokens": 0
         },
-        "total_tokens": 1578
+        "total_tokens": 2529
       },
-      "jobKey": "0ed28a5deead7a14",
+      "jobKey": "63b1cd2cd1ca6692",
       "status": "generated",
       "validation": {
         "width": 1024,
         "height": 1536,
         "mode": "RGB",
-        "sha256": "37496de3a7f3b7073e028fcf4c8f47e322b54396b70e7627cf4df66d41686154",
-        "bytes": 2759298,
+        "sha256": "cb88ebdcc6188bf6c6e90fe922f8654910afa5547a357a807fa0be73943f27e3",
+        "bytes": 2460731,
         "alphaCoverage": null,
         "issues": [],
         "passed": true
       },
-      "filePath": "assets/ui/bg/bg_home_loft_v1.png",
+      "filePath": "assets/ui/bg/bg_home_loft_v2.png",
       "provenance": {
         "provider": "OpenAI Images API",
-        "generatedAt": "2026-12-02T15:11:43Z",
+        "generatedAt": "2026-12-02T19:36:58Z",
         "revisedPrompt": null,
         "attempts": 1,
         "pipeline": "tools/asset-pipeline/dctc_assets"
       },
-      "reference": null,
-      "history": []
+      "reference": "concept_home",
+      "history": [
+        {
+          "version": 1,
+          "sha256": "37496de3a7f3b7073e028fcf4c8f47e322b54396b70e7627cf4df66d41686154",
+          "filePath": "assets/ui/bg/bg_home_loft_v1.png",
+          "status": "generated"
+        }
+      ]
     },
     "bg_egg_shop": {
       "assetId": "bg_egg_shop",
       "petId": null,
       "category": "ui",
-      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. Scene: interior of a magical pet egg shop seen from the front. Top: pink-and-cream striped awning, wooden shelves with glass jars, small potted plants and glowing crystals, warm fairy lights; a window with plants on the left. Middle: an elegant long wooden display counter with gold trim spanning the width, with three empty round golden display pedestals standing on it (left, center, right). Bottom area: soft purple marble floor fading darker. No characters.",
+      "prompt": "Use the reference image as the exact target. Reproduce the SAME scene with identical composition, perspective, objects, colors, lighting and art style, at higher resolution and slightly taller portrait framing (extend the scene naturally at top and bottom). Remove ALL user-interface elements: header bar, speech bubble, the right-side buttons, the three egg price cards with green buttons, the bottom banner with arrows. Also remove the shopkeeper girl and the three eggs, leaving the three golden pedestals on the counter empty. Keep exactly the striped awning, shelves with glass jars and candles, window with plants, the long display counter and the three pedestals. Do not add anything new. No text, no letters, no numbers, no UI.",
       "model": "gpt-image-2.6-flare",
       "size": "1024x1536",
       "quality": "high",
       "background": "opaque",
       "dimensions": "1024x1536",
-      "sha256": "61c67b494ecf1a23b5ce80248b0304dacb5d1808b5b1a6847c30e492b1326c4d",
-      "bytes": 2333727,
-      "version": 1,
-      "generationCost": 0.04149,
+      "sha256": "246909ac580a560b1b163070120da480905ba0f3764f42649eb97d8199af7dbb",
+      "bytes": 1999281,
+      "version": 2,
+      "generationCost": 0.049191,
       "usage": {
-        "input_tokens": 180,
+        "input_tokens": 1137,
         "input_tokens_details": {
-          "image_tokens": 0,
-          "text_tokens": 180
+          "image_tokens": 972,
+          "text_tokens": 165
         },
         "output_tokens": 1353,
         "output_tokens_details": {
           "image_tokens": 1353,
           "text_tokens": 0
         },
-        "total_tokens": 1533
+        "total_tokens": 2490
       },
-      "jobKey": "429b5d27800637d5",
+      "jobKey": "a89c89f1a2840c3f",
       "status": "generated",
       "validation": {
         "width": 1024,
         "height": 1536,
         "mode": "RGB",
-        "sha256": "61c67b494ecf1a23b5ce80248b0304dacb5d1808b5b1a6847c30e492b1326c4d",
-        "bytes": 2333727,
+        "sha256": "246909ac580a560b1b163070120da480905ba0f3764f42649eb97d8199af7dbb",
+        "bytes": 1999281,
         "alphaCoverage": null,
         "issues": [],
         "passed": true
       },
-      "filePath": "assets/ui/bg/bg_egg_shop_v1.png",
+      "filePath": "assets/ui/bg/bg_egg_shop_v2.png",
       "provenance": {
         "provider": "OpenAI Images API",
-        "generatedAt": "2026-12-02T15:11:51Z",
+        "generatedAt": "2026-12-02T19:37:22Z",
         "revisedPrompt": null,
         "attempts": 1,
         "pipeline": "tools/asset-pipeline/dctc_assets"
       },
-      "reference": null,
-      "history": []
+      "reference": "concept_shop",
+      "history": [
+        {
+          "version": 1,
+          "sha256": "61c67b494ecf1a23b5ce80248b0304dacb5d1808b5b1a6847c30e492b1326c4d",
+          "filePath": "assets/ui/bg/bg_egg_shop_v1.png",
+          "status": "generated"
+        }
+      ]
     },
     "bg_tower": {
       "assetId": "bg_tower",
       "petId": null,
       "category": "ui",
-      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. Scene: a tall fairy-tale crystal tower castle of white stone with lavender spires and glowing windows, with a golden spiral magic light rising around it, placed in the LEFT half of the image, reaching the top. Around: floating islands with tiny houses in a dreamy violet-pink sky, cherry blossom trees in full bloom at the bottom, a waterfall on the right, a stone path and glowing gate at the base. The right side has calmer sky for UI panels.",
+      "prompt": "Use the reference image as the exact target. Reproduce the SAME scene with identical composition, perspective, objects, colors, lighting and art style, at higher resolution and slightly taller portrait framing (extend the scene naturally at top and bottom). Remove ALL user-interface elements: header, the left side buttons, the column of floor labels with lock/check icons, the right progress panel and the bottom challenge button. Keep exactly the tall fairy tower with the golden spiral light, the gate and stairs, floating islands, cherry blossoms and waterfall. Do not add anything new. No text, no letters, no numbers, no UI.",
       "model": "gpt-image-2.6-flare",
       "size": "1024x1536",
       "quality": "high",
       "background": "opaque",
       "dimensions": "1024x1536",
-      "sha256": "c185fa4c3899ac0c983dea37cbd533fb8b7da8be7049d669cdb23e0f9dddfc1a",
-      "bytes": 2943015,
-      "version": 1,
-      "generationCost": 0.04148,
+      "sha256": "601f5d1cd8c2a2a0bb5d93022d0ed38b638ef60fd6cd13c842d9cb124c5689fc",
+      "bytes": 2646923,
+      "version": 2,
+      "generationCost": 0.049061,
       "usage": {
-        "input_tokens": 178,
+        "input_tokens": 1111,
         "input_tokens_details": {
-          "image_tokens": 0,
-          "text_tokens": 178
+          "image_tokens": 972,
+          "text_tokens": 139
         },
         "output_tokens": 1353,
         "output_tokens_details": {
           "image_tokens": 1353,
           "text_tokens": 0
         },
-        "total_tokens": 1531
+        "total_tokens": 2464
       },
-      "jobKey": "1f5c9057e2d8cb0b",
+      "jobKey": "8988488dae8c36ca",
       "status": "generated",
       "validation": {
         "width": 1024,
         "height": 1536,
         "mode": "RGB",
-        "sha256": "c185fa4c3899ac0c983dea37cbd533fb8b7da8be7049d669cdb23e0f9dddfc1a",
-        "bytes": 2943015,
+        "sha256": "601f5d1cd8c2a2a0bb5d93022d0ed38b638ef60fd6cd13c842d9cb124c5689fc",
+        "bytes": 2646923,
         "alphaCoverage": null,
         "issues": [],
         "passed": true
       },
-      "filePath": "assets/ui/bg/bg_tower_v1.png",
+      "filePath": "assets/ui/bg/bg_tower_v2.png",
       "provenance": {
         "provider": "OpenAI Images API",
-        "generatedAt": "2026-12-02T15:12:01Z",
+        "generatedAt": "2026-12-02T19:37:41Z",
         "revisedPrompt": null,
         "attempts": 1,
         "pipeline": "tools/asset-pipeline/dctc_assets"
       },
-      "reference": null,
-      "history": []
+      "reference": "concept_tower",
+      "history": [
+        {
+          "version": 1,
+          "sha256": "c185fa4c3899ac0c983dea37cbd533fb8b7da8be7049d669cdb23e0f9dddfc1a",
+          "filePath": "assets/ui/bg/bg_tower_v1.png",
+          "status": "generated"
+        }
+      ]
     },
     "bg_tower_floor": {
       "assetId": "bg_tower_floor",
       "petId": null,
       "category": "ui",
-      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. Scene: grand interior hall of a magical tower floor: tall stone arches with violet light, hanging red-and-gold banners on both sides, a lit golden brazier on the right, a round engraved stone battle stage in the upper-middle of the image, deep purple marble floor below. Empty, no characters.",
+      "prompt": "Use the reference image as the exact target. Reproduce the SAME scene with identical composition, perspective, objects, colors, lighting and art style, at higher resolution and slightly taller portrait framing (extend the scene naturally at top and bottom). Remove ALL user-interface elements: header, the info panel, the BOSS badge, the boss name label, the details button, the whole team panel with six pet cards and side buttons, the team power line and the challenge button. Also remove the rock monster boss so the round stone stage is empty. Keep exactly the arched hall, the banners, the brazier and the glowing round stage. Do not add anything new. No text, no letters, no numbers, no UI.",
       "model": "gpt-image-2.6-flare",
       "size": "1024x1536",
       "quality": "high",
       "background": "opaque",
       "dimensions": "1024x1536",
-      "sha256": "f3973a964a12550be73d525756a44acb56732d4bf549b319a0f8e84875c53ede",
-      "bytes": 2486319,
-      "version": 1,
-      "generationCost": 0.041315,
+      "sha256": "137b9deb2ac08795eb108102d2e04d4f547b01f990c3d99f979ca7889f3b9815",
+      "bytes": 2048061,
+      "version": 2,
+      "generationCost": 0.049171,
       "usage": {
-        "input_tokens": 145,
+        "input_tokens": 1133,
         "input_tokens_details": {
-          "image_tokens": 0,
-          "text_tokens": 145
+          "image_tokens": 972,
+          "text_tokens": 161
         },
         "output_tokens": 1353,
         "output_tokens_details": {
           "image_tokens": 1353,
           "text_tokens": 0
         },
-        "total_tokens": 1498
+        "total_tokens": 2486
       },
-      "jobKey": "d60bcc1b2217a382",
+      "jobKey": "fc4e7fa68253c8c0",
       "status": "generated",
       "validation": {
         "width": 1024,
         "height": 1536,
         "mode": "RGB",
-        "sha256": "f3973a964a12550be73d525756a44acb56732d4bf549b319a0f8e84875c53ede",
-        "bytes": 2486319,
+        "sha256": "137b9deb2ac08795eb108102d2e04d4f547b01f990c3d99f979ca7889f3b9815",
+        "bytes": 2048061,
         "alphaCoverage": null,
         "issues": [],
         "passed": true
       },
-      "filePath": "assets/ui/bg/bg_tower_floor_v1.png",
+      "filePath": "assets/ui/bg/bg_tower_floor_v2.png",
       "provenance": {
         "provider": "OpenAI Images API",
-        "generatedAt": "2026-12-02T15:12:09Z",
+        "generatedAt": "2026-12-02T19:37:50Z",
         "revisedPrompt": null,
         "attempts": 1,
         "pipeline": "tools/asset-pipeline/dctc_assets"
       },
-      "reference": null,
-      "history": []
+      "reference": "concept_tower_floor",
+      "history": [
+        {
+          "version": 1,
+          "sha256": "f3973a964a12550be73d525756a44acb56732d4bf549b319a0f8e84875c53ede",
+          "filePath": "assets/ui/bg/bg_tower_floor_v1.png",
+          "status": "generated"
+        }
+      ]
     },
     "bg_adventure_map": {
       "assetId": "bg_adventure_map",
       "petId": null,
       "category": "ui",
-      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. Scene: vertical fantasy world map seen from above at an angle: a winding light-stone road zig-zagging from the bottom to the top across green cliffs and floating rock plateaus, waterfalls cascading into a turquoise river, pink cherry blossom trees, and a shining white-and-gold crystal castle on the cliff at the top. Clouds and sparkles. No markers, no numbers.",
+      "prompt": "Use the reference image as the exact target. Reproduce the SAME scene with identical composition, perspective, objects, colors, lighting and art style, at higher resolution and slightly taller portrait framing (extend the scene naturally at top and bottom). Remove ALL user-interface elements: header, the two tabs, the left side buttons, every numbered stage disc, the stars, the BOSS badges, the chapter selector at the bottom and the round fight button. Keep exactly the winding stone road over the cliffs, waterfalls, river, cherry blossom trees and the crystal castle at the top. Do not add anything new. No text, no letters, no numbers, no UI.",
       "model": "gpt-image-2.6-flare",
       "size": "1024x1536",
       "quality": "high",
       "background": "opaque",
       "dimensions": "1024x1536",
-      "sha256": "3beebc030347a763a643fc702470ba7e971a9aa1c063948455cad5819903a6f2",
-      "bytes": 3151921,
-      "version": 1,
-      "generationCost": 0.04139,
+      "sha256": "01cda55b9be6c4d619a3f075778032987cc494859e78bd23e96fe0f1d0dd1e31",
+      "bytes": 2734990,
+      "version": 2,
+      "generationCost": 0.049106,
       "usage": {
-        "input_tokens": 160,
+        "input_tokens": 1120,
         "input_tokens_details": {
-          "image_tokens": 0,
-          "text_tokens": 160
+          "image_tokens": 972,
+          "text_tokens": 148
         },
         "output_tokens": 1353,
         "output_tokens_details": {
           "image_tokens": 1353,
           "text_tokens": 0
         },
-        "total_tokens": 1513
+        "total_tokens": 2473
       },
-      "jobKey": "9858f9e9447b5383",
+      "jobKey": "62dd00e663b7b7df",
       "status": "generated",
       "validation": {
         "width": 1024,
         "height": 1536,
         "mode": "RGB",
-        "sha256": "3beebc030347a763a643fc702470ba7e971a9aa1c063948455cad5819903a6f2",
-        "bytes": 3151921,
+        "sha256": "01cda55b9be6c4d619a3f075778032987cc494859e78bd23e96fe0f1d0dd1e31",
+        "bytes": 2734990,
         "alphaCoverage": null,
         "issues": [],
         "passed": true
       },
-      "filePath": "assets/ui/bg/bg_adventure_map_v1.png",
+      "filePath": "assets/ui/bg/bg_adventure_map_v2.png",
       "provenance": {
         "provider": "OpenAI Images API",
-        "generatedAt": "2026-12-02T15:12:21Z",
+        "generatedAt": "2026-12-02T19:37:33Z",
         "revisedPrompt": null,
         "attempts": 1,
         "pipeline": "tools/asset-pipeline/dctc_assets"
       },
-      "reference": null,
-      "history": []
+      "reference": "concept_adventure",
+      "history": [
+        {
+          "version": 1,
+          "sha256": "3beebc030347a763a643fc702470ba7e971a9aa1c063948455cad5819903a6f2",
+          "filePath": "assets/ui/bg/bg_adventure_map_v1.png",
+          "status": "generated"
+        }
+      ]
     },
     "bg_battle": {
       "assetId": "bg_battle",
@@ -355,103 +390,115 @@
       "assetId": "bg_victory",
       "petId": null,
       "category": "ui",
-      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. Scene: majestic violet throne-hall interior with tall arches, beams of golden light streaming down from above onto a glowing circular rune platform, floating sparkles. Empty center for a result panel.",
+      "prompt": "Use the reference image as the exact target. Reproduce the SAME scene with identical composition, perspective, objects, colors, lighting and art style, at higher resolution and slightly taller portrait framing (extend the scene naturally at top and bottom). Remove ALL user-interface elements: the winged title banner, the subtitle pill, the reward panel with item slots and both buttons. Keep exactly the violet hall with arches, the golden light beams and the glowing rune circle on the floor. Do not add anything new. No text, no letters, no numbers, no UI.",
       "model": "gpt-image-2.6-flare",
       "size": "1024x1536",
-      "quality": "medium",
+      "quality": "high",
       "background": "opaque",
       "dimensions": "1024x1536",
-      "sha256": "ba19b3f220a4af3c8bf28323983890125c6460f6210cf48a53b3f50a91978a41",
-      "bytes": 2553763,
-      "version": 1,
-      "generationCost": 0.034565,
+      "sha256": "3a13d797f951d88e5f3c3c67d5694a0396a052e27f230760e84457d22200fd7e",
+      "bytes": 1898185,
+      "version": 2,
+      "generationCost": 0.049006,
       "usage": {
-        "input_tokens": 121,
+        "input_tokens": 1100,
         "input_tokens_details": {
-          "image_tokens": 0,
-          "text_tokens": 121
+          "image_tokens": 972,
+          "text_tokens": 128
         },
-        "output_tokens": 1132,
+        "output_tokens": 1353,
         "output_tokens_details": {
-          "image_tokens": 1132,
+          "image_tokens": 1353,
           "text_tokens": 0
         },
-        "total_tokens": 1253
+        "total_tokens": 2453
       },
-      "jobKey": "51493d163d85728b",
+      "jobKey": "c6430eff37547cdf",
       "status": "generated",
       "validation": {
         "width": 1024,
         "height": 1536,
         "mode": "RGB",
-        "sha256": "ba19b3f220a4af3c8bf28323983890125c6460f6210cf48a53b3f50a91978a41",
-        "bytes": 2553763,
+        "sha256": "3a13d797f951d88e5f3c3c67d5694a0396a052e27f230760e84457d22200fd7e",
+        "bytes": 1898185,
         "alphaCoverage": null,
         "issues": [],
         "passed": true
       },
-      "filePath": "assets/ui/bg/bg_victory_v1.png",
+      "filePath": "assets/ui/bg/bg_victory_v2.png",
       "provenance": {
         "provider": "OpenAI Images API",
-        "generatedAt": "2026-12-02T15:12:35Z",
+        "generatedAt": "2026-12-02T19:37:57Z",
         "revisedPrompt": null,
         "attempts": 1,
         "pipeline": "tools/asset-pipeline/dctc_assets"
       },
-      "reference": null,
-      "history": []
+      "reference": "concept_victory",
+      "history": [
+        {
+          "version": 1,
+          "sha256": "ba19b3f220a4af3c8bf28323983890125c6460f6210cf48a53b3f50a91978a41",
+          "filePath": "assets/ui/bg/bg_victory_v1.png",
+          "status": "generated"
+        }
+      ]
     },
     "npc_shopkeeper": {
       "assetId": "npc_shopkeeper",
       "petId": null,
       "category": "ui",
-      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. Character: friendly chibi shopkeeper girl, upper body and waist visible, long wavy pink hair, big violet eyes, cute black beret with a red ribbon bow, white frilly blouse with a black corset-style vest and small gold buttons, smiling with mouth open, one hand raised in a welcoming wave and the other gesturing to the side. Full character visible, isolated on a fully transparent background.",
+      "prompt": "Isolate ONLY the pink-haired shopkeeper girl from the reference (black beret with red bow, white blouse, black vest) exactly as drawn: same face, outfit, pose with the waving hand. Show her upper body to the waist, complete and clean. Everything else removed: fully transparent background. No text.",
       "model": "gpt-image-2.5-flare",
       "size": "1024x1536",
       "quality": "high",
       "background": "transparent",
       "dimensions": "1024x1536",
-      "sha256": "a7c6625fff1a494bbcbd154148f9ee5f0b9e25c6b62f153c1ee49fe922498c71",
-      "bytes": 2373703,
-      "version": 1,
-      "generationCost": 0.04199,
+      "sha256": "b4ebed81530cc04e867407db0190b0daac958add464e5dde6eb487d5c5f7e45f",
+      "bytes": 1863181,
+      "version": 2,
+      "generationCost": 0.049336,
       "usage": {
-        "input_tokens": 166,
+        "input_tokens": 1052,
         "input_tokens_details": {
-          "image_tokens": 0,
-          "text_tokens": 166
+          "image_tokens": 972,
+          "text_tokens": 80
         },
         "output_tokens": 1372,
         "output_tokens_details": {
           "image_tokens": 1372,
           "text_tokens": 0
         },
-        "total_tokens": 1538
+        "total_tokens": 2424
       },
-      "jobKey": "1ff285b941061876",
+      "jobKey": "430b0b151a5937bd",
       "status": "generated",
       "validation": {
         "width": 1024,
         "height": 1536,
         "mode": "RGBA",
-        "sha256": "a7c6625fff1a494bbcbd154148f9ee5f0b9e25c6b62f153c1ee49fe922498c71",
-        "bytes": 2373703,
-        "alphaCoverage": 0.6898,
-        "issues": [
-          "subject touches canvas edge (bbox (10, 3, 1018, 1536)) - possible crop"
-        ],
+        "sha256": "b4ebed81530cc04e867407db0190b0daac958add464e5dde6eb487d5c5f7e45f",
+        "bytes": 1863181,
+        "alphaCoverage": 0.5211,
+        "issues": [],
         "passed": true
       },
-      "filePath": "assets/ui/sprites/npc_shopkeeper_v1.png",
+      "filePath": "assets/ui/sprites/npc_shopkeeper_v2.png",
       "provenance": {
         "provider": "OpenAI Images API",
-        "generatedAt": "2026-12-02T15:13:03Z",
+        "generatedAt": "2026-12-02T19:38:29Z",
         "revisedPrompt": null,
         "attempts": 1,
         "pipeline": "tools/asset-pipeline/dctc_assets"
       },
-      "reference": null,
-      "history": []
+      "reference": "concept_shop",
+      "history": [
+        {
+          "version": 1,
+          "sha256": "a7c6625fff1a494bbcbd154148f9ee5f0b9e25c6b62f153c1ee49fe922498c71",
+          "filePath": "assets/ui/sprites/npc_shopkeeper_v1.png",
+          "status": "generated"
+        }
+      ]
     },
     "egg_cao_cap": {
       "assetId": "egg_cao_cap",
@@ -557,101 +604,115 @@
       "assetId": "egg_pedestal",
       "petId": null,
       "category": "ui",
-      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. Game prop: an empty round golden display pedestal with a soft glowing cyan top plate and engraved rim, seen slightly from above, for showing an egg. Centered, isolated on a fully transparent background.",
+      "prompt": "Isolate ONLY one of the golden round display pedestals from the reference exactly as drawn, empty (without the egg), centered. Fully transparent background. No text.",
       "model": "gpt-image-2.5-flare",
       "size": "1024x1024",
-      "quality": "medium",
+      "quality": "high",
       "background": "transparent",
       "dimensions": "1024x1024",
-      "sha256": "4d7e489bd1eaf940ca90e809ef2eb5b1435541cb4a9ea62e71187b19b19340e0",
-      "bytes": 1202656,
-      "version": 1,
-      "generationCost": 0.013785,
+      "sha256": "37b9b50df62e30483ac887241adc625b37623eeb0cc6aa9be0d784a45c817f53",
+      "bytes": 844999,
+      "version": 2,
+      "generationCost": 0.060706,
       "usage": {
-        "input_tokens": 123,
+        "input_tokens": 1022,
         "input_tokens_details": {
-          "image_tokens": 0,
-          "text_tokens": 123
+          "image_tokens": 972,
+          "text_tokens": 50
         },
-        "output_tokens": 439,
+        "output_tokens": 1756,
         "output_tokens_details": {
-          "image_tokens": 439,
+          "image_tokens": 1756,
           "text_tokens": 0
         },
-        "total_tokens": 562
+        "total_tokens": 2778
       },
-      "jobKey": "2abf90176176b32e",
+      "jobKey": "12e15ded5de6c8d1",
       "status": "generated",
       "validation": {
         "width": 1024,
         "height": 1024,
         "mode": "RGBA",
-        "sha256": "4d7e489bd1eaf940ca90e809ef2eb5b1435541cb4a9ea62e71187b19b19340e0",
-        "bytes": 1202656,
-        "alphaCoverage": 0.4129,
+        "sha256": "37b9b50df62e30483ac887241adc625b37623eeb0cc6aa9be0d784a45c817f53",
+        "bytes": 844999,
+        "alphaCoverage": 0.2646,
         "issues": [],
         "passed": true
       },
-      "filePath": "assets/ui/sprites/egg_pedestal_v1.png",
+      "filePath": "assets/ui/sprites/egg_pedestal_v2.png",
       "provenance": {
         "provider": "OpenAI Images API",
-        "generatedAt": "2026-12-02T15:13:45Z",
+        "generatedAt": "2026-12-02T19:39:16Z",
         "revisedPrompt": null,
         "attempts": 1,
         "pipeline": "tools/asset-pipeline/dctc_assets"
       },
-      "reference": null,
-      "history": []
+      "reference": "concept_shop",
+      "history": [
+        {
+          "version": 1,
+          "sha256": "4d7e489bd1eaf940ca90e809ef2eb5b1435541cb4a9ea62e71187b19b19340e0",
+          "filePath": "assets/ui/sprites/egg_pedestal_v1.png",
+          "status": "generated"
+        }
+      ]
     },
     "victory_banner": {
       "assetId": "victory_banner",
       "petId": null,
       "category": "ui",
-      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. UI ornament: a grand victory emblem: a large ornate golden frame with a deep red glossy plaque in the middle left completely EMPTY (no text), a golden crown-like crest on top, big white feathered angel wings spreading on both sides, golden laurel leaves, sparkles. Centered, isolated on a fully transparent background.",
+      "prompt": "Isolate ONLY the winged title emblem from the reference exactly as drawn (golden frame, white angel wings, red plaque, golden crown crest), but with the red plaque completely EMPTY — remove the words. Fully transparent background.",
       "model": "gpt-image-2.5-flare",
       "size": "1536x1024",
       "quality": "high",
       "background": "transparent",
       "dimensions": "1536x1024",
-      "sha256": "ac41ff158e3b36db9dfde9f837eb6e71e640925ebf6cd17d22f4a2f67c2fc6ac",
-      "bytes": 2218211,
-      "version": 1,
-      "generationCost": 0.041905,
+      "sha256": "4db916a66354701496c4559f0a97d8ba5f4b9804b4f9c8a258ff740ec2e15f29",
+      "bytes": 1495284,
+      "version": 2,
+      "generationCost": 0.049246,
       "usage": {
-        "input_tokens": 149,
+        "input_tokens": 1034,
         "input_tokens_details": {
-          "image_tokens": 0,
-          "text_tokens": 149
+          "image_tokens": 972,
+          "text_tokens": 62
         },
         "output_tokens": 1372,
         "output_tokens_details": {
           "image_tokens": 1372,
           "text_tokens": 0
         },
-        "total_tokens": 1521
+        "total_tokens": 2406
       },
-      "jobKey": "acf161bd2b518d90",
+      "jobKey": "59838e0323334743",
       "status": "generated",
       "validation": {
         "width": 1536,
         "height": 1024,
         "mode": "RGBA",
-        "sha256": "ac41ff158e3b36db9dfde9f837eb6e71e640925ebf6cd17d22f4a2f67c2fc6ac",
-        "bytes": 2218211,
-        "alphaCoverage": 0.5118,
+        "sha256": "4db916a66354701496c4559f0a97d8ba5f4b9804b4f9c8a258ff740ec2e15f29",
+        "bytes": 1495284,
+        "alphaCoverage": 0.3338,
         "issues": [],
         "passed": true
       },
-      "filePath": "assets/ui/sprites/victory_banner_v1.png",
+      "filePath": "assets/ui/sprites/victory_banner_v2.png",
       "provenance": {
         "provider": "OpenAI Images API",
-        "generatedAt": "2026-12-02T15:14:09Z",
+        "generatedAt": "2026-12-02T19:39:38Z",
         "revisedPrompt": null,
         "attempts": 1,
         "pipeline": "tools/asset-pipeline/dctc_assets"
       },
-      "reference": null,
-      "history": []
+      "reference": "concept_victory",
+      "history": [
+        {
+          "version": 1,
+          "sha256": "ac41ff158e3b36db9dfde9f837eb6e71e640925ebf6cd17d22f4a2f67c2fc6ac",
+          "filePath": "assets/ui/sprites/victory_banner_v1.png",
+          "status": "generated"
+        }
+      ]
     },
     "sheet_items": {
       "assetId": "sheet_items",
@@ -2371,6 +2432,480 @@
       "provenance": {
         "provider": "OpenAI Images API",
         "generatedAt": "2026-12-02T17:08:51Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "trainer_girl_hd",
+      "history": []
+    },
+    "concept_tower": {
+      "assetId": "concept_tower",
+      "status": "approved",
+      "filePath": "assets-source/concept/concept_tower.png",
+      "category": "reference",
+      "provenance": {
+        "provider": "project owner concept art"
+      }
+    },
+    "concept_tower_floor": {
+      "assetId": "concept_tower_floor",
+      "status": "approved",
+      "filePath": "assets-source/concept/concept_tower_floor.png",
+      "category": "reference",
+      "provenance": {
+        "provider": "project owner concept art"
+      }
+    },
+    "concept_tower_rewards": {
+      "assetId": "concept_tower_rewards",
+      "status": "approved",
+      "filePath": "assets-source/concept/concept_tower_rewards.png",
+      "category": "reference",
+      "provenance": {
+        "provider": "project owner concept art"
+      }
+    },
+    "concept_victory": {
+      "assetId": "concept_victory",
+      "status": "approved",
+      "filePath": "assets-source/concept/concept_victory.png",
+      "category": "reference",
+      "provenance": {
+        "provider": "project owner concept art"
+      }
+    },
+    "concept_home": {
+      "assetId": "concept_home",
+      "status": "approved",
+      "filePath": "assets-source/concept/concept_home.png",
+      "category": "reference",
+      "provenance": {
+        "provider": "project owner concept art"
+      }
+    },
+    "concept_pet": {
+      "assetId": "concept_pet",
+      "status": "approved",
+      "filePath": "assets-source/concept/concept_pet.png",
+      "category": "reference",
+      "provenance": {
+        "provider": "project owner concept art"
+      }
+    },
+    "concept_shop": {
+      "assetId": "concept_shop",
+      "status": "approved",
+      "filePath": "assets-source/concept/concept_shop.png",
+      "category": "reference",
+      "provenance": {
+        "provider": "project owner concept art"
+      }
+    },
+    "concept_adventure": {
+      "assetId": "concept_adventure",
+      "status": "approved",
+      "filePath": "assets-source/concept/concept_adventure.png",
+      "category": "reference",
+      "provenance": {
+        "provider": "project owner concept art"
+      }
+    },
+    "bg_pet": {
+      "assetId": "bg_pet",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Use the reference image as the exact target. Reproduce the SAME scene with identical composition, perspective, objects, colors, lighting and art style, at higher resolution and slightly taller portrait framing (extend the scene naturally at top and bottom). Remove ALL user-interface elements and all pet cards: header, tabs, counters, element filter icons and the card grid. Keep only the soft lavender-violet background with its subtle pattern and light vignette, so it can sit behind a card grid. Do not add anything new. No text, no letters, no numbers, no UI.",
+      "model": "gpt-image-2.6-flare",
+      "size": "1024x1536",
+      "quality": "high",
+      "background": "opaque",
+      "dimensions": "1024x1536",
+      "sha256": "3487383a64bd037e6412214dd8dd4085e1bf63f06acb1a10440abb095b9e22cb",
+      "bytes": 1453545,
+      "version": 1,
+      "generationCost": 0.049021,
+      "usage": {
+        "input_tokens": 1103,
+        "input_tokens_details": {
+          "image_tokens": 972,
+          "text_tokens": 131
+        },
+        "output_tokens": 1353,
+        "output_tokens_details": {
+          "image_tokens": 1353,
+          "text_tokens": 0
+        },
+        "total_tokens": 2456
+      },
+      "jobKey": "f7f857c0f1a96b73",
+      "status": "generated",
+      "validation": {
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGB",
+        "sha256": "3487383a64bd037e6412214dd8dd4085e1bf63f06acb1a10440abb095b9e22cb",
+        "bytes": 1453545,
+        "alphaCoverage": null,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/bg/bg_pet_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T19:38:04Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "concept_pet",
+      "history": []
+    },
+    "sheet_concept_eggs": {
+      "assetId": "sheet_concept_eggs",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Isolate ONLY the three eggs from the reference exactly as drawn — (1) the blue egg with the white paw print, (2) the golden egg with the star, (3) the rainbow crystal egg with the golden winged crest and glow — placed side by side in one row with wide empty space between them, without pedestals. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "d4355d00d38ca143efe3ac047f58b42d48276900538fdf045fcb1a57d13dc739",
+      "bytes": 1611988,
+      "version": 1,
+      "generationCost": 0.049401,
+      "usage": {
+        "input_tokens": 1065,
+        "input_tokens_details": {
+          "image_tokens": 972,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2437
+      },
+      "jobKey": "d11a2f15ce17e1ce",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "d4355d00d38ca143efe3ac047f58b42d48276900538fdf045fcb1a57d13dc739",
+        "bytes": 1611988,
+        "alphaCoverage": 0.2198,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/sheet_concept_eggs_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T19:38:52Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "concept_shop",
+      "history": []
+    },
+    "sheet_ui_kit": {
+      "assetId": "sheet_ui_kit",
+      "petId": null,
+      "category": "ui",
+      "prompt": "From the reference screen, extract its UI component styles exactly (same colors, borders, gloss) into a clean sprite sheet with wide empty space between items, ALL WITHOUT TEXT OR ICONS: row 1: (1) the long purple header bar with lighter rim, (2) the active gold tab button, (3) the inactive lilac tab button; row 2: (4) one wide reward row panel (translucent purple with lilac border), (5) the dark purple rounded floor-label pill with light border, (6) the square purple item slot with golden border; row 3: (7) the big glossy gold action button with darker gold rim, (8) the round light-blue help button without the question mark, (9) the large dark purple panel frame. Fully transparent background.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "eea799430a6483179369d06f0ae44360a79173fa2369c8f0a21f5a63ac07d40a",
+      "bytes": 1529600,
+      "version": 1,
+      "generationCost": 0.049851,
+      "usage": {
+        "input_tokens": 1155,
+        "input_tokens_details": {
+          "image_tokens": 972,
+          "text_tokens": 183
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2527
+      },
+      "jobKey": "7447814b01b349d0",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "eea799430a6483179369d06f0ae44360a79173fa2369c8f0a21f5a63ac07d40a",
+        "bytes": 1529600,
+        "alphaCoverage": 0.5468,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/sheet_ui_kit_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T19:40:00Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "concept_tower_rewards",
+      "history": []
+    },
+    "sheet_nodes": {
+      "assetId": "sheet_nodes",
+      "petId": null,
+      "category": "ui",
+      "prompt": "From the reference, extract exactly the map UI pieces without any numbers or text, in one row with wide space: (1) the silver-blue round stage disc, (2) the golden winged BOSS crest badge with the word removed, (3) a row of three gold stars, (4) the big round golden fight button without text, (5) the purple chapter selector bar without text. Fully transparent background.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "af9050cb30b735519feec3217a194d3b0989ab80ea044ab3c95f9398c03a63f6",
+      "bytes": 1115221,
+      "version": 1,
+      "generationCost": 0.049446,
+      "usage": {
+        "input_tokens": 1074,
+        "input_tokens_details": {
+          "image_tokens": 972,
+          "text_tokens": 102
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2446
+      },
+      "jobKey": "6f3f03a442822b97",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "af9050cb30b735519feec3217a194d3b0989ab80ea044ab3c95f9398c03a63f6",
+        "bytes": 1115221,
+        "alphaCoverage": 0.1139,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/sheet_nodes_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T19:40:24Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "concept_adventure",
+      "history": []
+    },
+    "anim_boy_walk": {
+      "assetId": "anim_boy_walk",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this character (identical face, hair, outfit, colors, proportions and art style): a smooth 6-frame walking cycle in ONE horizontal row, 3/4 view facing bottom-left, frames evenly spaced with clear empty space between them, every frame the same size and the feet on the same baseline: contact, down, passing, up, contact (other leg), passing — arms swinging naturally opposite to legs. Full body in every frame. Fully transparent background. No text, no grid lines.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "f7f4116b012fff12f3c7972e838c1d8b4579b8c8c924ee6851cc6a7c44fda4e9",
+      "bytes": 2043783,
+      "version": 1,
+      "generationCost": 0.054073,
+      "usage": {
+        "input_tokens": 1661,
+        "input_tokens_details": {
+          "image_tokens": 1536,
+          "text_tokens": 125
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 3033
+      },
+      "jobKey": "aad908f0ee4558fe",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "f7f4116b012fff12f3c7972e838c1d8b4579b8c8c924ee6851cc6a7c44fda4e9",
+        "bytes": 2043783,
+        "alphaCoverage": 0.2797,
+        "issues": [
+          "subject touches canvas edge (bbox (0, 277, 1536, 781)) - possible crop"
+        ],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_boy_walk_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T19:47:09Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "trainer_boy_hd",
+      "history": []
+    },
+    "anim_boy_poses": {
+      "assetId": "anim_boy_poses",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this character (identical face, hair, outfit, colors, proportions and art style) showing 4 separate poses in ONE row with wide empty space between them, same scale, full body: (1) sitting cross-legged on the floor smiling, (2) lying down asleep curled up with closed eyes, (3) jumping happily with both arms raised, (4) kneeling and gently petting an invisible small pet with one hand. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "0283a4070f872289c7bfb465a6a26f0c074540ef5f38a5e21fc226914a7ad543",
+      "bytes": 1889440,
+      "version": 1,
+      "generationCost": 0.054048,
+      "usage": {
+        "input_tokens": 1656,
+        "input_tokens_details": {
+          "image_tokens": 1536,
+          "text_tokens": 120
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 3028
+      },
+      "jobKey": "1239e2369768a53b",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "0283a4070f872289c7bfb465a6a26f0c074540ef5f38a5e21fc226914a7ad543",
+        "bytes": 1889440,
+        "alphaCoverage": 0.2403,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_boy_poses_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T19:47:45Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "trainer_boy_hd",
+      "history": []
+    },
+    "anim_girl_walk": {
+      "assetId": "anim_girl_walk",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this character (identical face, hair, outfit, colors, proportions and art style): a smooth 6-frame walking cycle in ONE horizontal row, 3/4 view facing bottom-left, frames evenly spaced with clear empty space between them, every frame the same size and the feet on the same baseline: contact, down, passing, up, contact (other leg), passing — arms swinging naturally opposite to legs. Full body in every frame. Fully transparent background. No text, no grid lines.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "cacd3ce489f3cc4cc846e04b37dfa61451f7a6a180be76a5ed8cf5c71db38cb0",
+      "bytes": 1873256,
+      "version": 1,
+      "generationCost": 0.054073,
+      "usage": {
+        "input_tokens": 1661,
+        "input_tokens_details": {
+          "image_tokens": 1536,
+          "text_tokens": 125
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 3033
+      },
+      "jobKey": "6ec4e451d78e0527",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "cacd3ce489f3cc4cc846e04b37dfa61451f7a6a180be76a5ed8cf5c71db38cb0",
+        "bytes": 1873256,
+        "alphaCoverage": 0.2649,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_girl_walk_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T19:48:12Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "trainer_girl_hd",
+      "history": []
+    },
+    "anim_girl_poses": {
+      "assetId": "anim_girl_poses",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this character (identical face, hair, outfit, colors, proportions and art style) showing 4 separate poses in ONE row with wide empty space between them, same scale, full body: (1) sitting cross-legged on the floor smiling, (2) lying down asleep curled up with closed eyes, (3) jumping happily with both arms raised, (4) kneeling and gently petting an invisible small pet with one hand. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "01d4e6be2c358f85625ed31bc5fde863b638dc59e5f6fa6564ef0a36760f61e4",
+      "bytes": 1829551,
+      "version": 1,
+      "generationCost": 0.054048,
+      "usage": {
+        "input_tokens": 1656,
+        "input_tokens_details": {
+          "image_tokens": 1536,
+          "text_tokens": 120
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 3028
+      },
+      "jobKey": "3ae276294a3ba3c6",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "01d4e6be2c358f85625ed31bc5fde863b638dc59e5f6fa6564ef0a36760f61e4",
+        "bytes": 1829551,
+        "alphaCoverage": 0.2676,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_girl_poses_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T19:48:40Z",
         "revisedPrompt": null,
         "attempts": 1,
         "pipeline": "tools/asset-pipeline/dctc_assets"

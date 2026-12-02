@@ -2,9 +2,9 @@ extends "res://screens/base.gd"
 ## Tiệm Kì Thú: odds come from the server config; the server rolls the Pets; this screen only animates results.
 const EGG_COLORS := {"trung_thuong": [Color("#bfe6ff"), Color("#5aa8e6")], "trung_cao_cap": [Color("#ffe58a"), Color("#c98a1c")], "trung_than_bi": [Color("#ffc7f3"), Color("#7c5cff")]}
 
-const EGG_ART := {"trung_thuong": "egg_thuong", "trung_cao_cap": "egg_cao_cap", "trung_than_bi": "egg_than_bi"}
-const PEDESTAL_X := [184.0, 512.0, 850.0]   # pedestal centres in the painted 1024×1536 shop background
-const PEDESTAL_TOP := 724.0
+const EGG_ART := {"trung_thuong": "egg_c_thuong", "trung_cao_cap": "egg_c_cao_cap", "trung_than_bi": "egg_c_than_bi"}   # extracted from the concept
+const PEDESTAL_X := [206.0, 514.0, 820.0]   # pedestal centres in the painted 1024×1536 shop background
+const PEDESTAL_TOP := 772.0
 
 func build() -> void:
 	var root := fixed_page("Tiệm Kì Thú", "bg_egg_shop", "res://assets/ui/bg_pack_opening.webp")
@@ -86,12 +86,29 @@ func _open(e: Dictionary, n: int) -> void:
 func _reveal(e: Dictionary, results: Array) -> void:
 	var dim := ColorRect.new(); dim.color = Color(0.05, 0.03, 0.15, 0.9); Ui.fill(dim); add_child(dim)
 	var egg := _egg(e.id, 260); egg.position = Vector2(230, 420); dim.add_child(egg)
+	var skip := [false]
+	var sk := Ui.button(dim, "Bỏ qua", func(): skip[0] = true, "gray", 20, 56); sk.position = Vector2(560, 120); sk.size = Vector2(130, 56)
+	var best := 0; var divine := false
+	for r in results:
+		best = maxi(best, int(Game.quality(r.quality).order)); divine = divine or str(r.formId).begins_with("pet_dv_")
+	var glow_col: Color = Game.quality_color(results[0].quality) if results.size() == 1 else Color("#ffe27a")
+	egg.pivot_offset = Vector2(130, 280)
+	# 1) shake, faster and stronger; 2) crack light; 3) burst
 	var tw := egg.create_tween()
 	Sound.play("egg_crack")
-	for i in 6:
-		tw.tween_property(egg, "rotation", 0.25 if i % 2 == 0 else -0.25, 0.08)
-	tw.tween_property(egg, "scale", Vector2(1.4, 1.4), 0.15); tw.parallel().tween_property(egg, "modulate:a", 0.0, 0.15)
-	await tw.finished
+	for i in 8:
+		tw.tween_property(egg, "rotation", (0.12 + i * 0.025) * (1 if i % 2 == 0 else -1), 0.07 - i * 0.004)
+	tw.tween_property(egg, "rotation", 0.0, 0.05)
+	tw.tween_property(egg, "modulate", Color(2.2, 2.0, 1.6), 0.12)
+	tw.tween_property(egg, "scale", Vector2(1.5, 1.5), 0.12); tw.parallel().tween_property(egg, "modulate:a", 0.0, 0.12)
+	if not skip[0]: await tw.finished
+	if (best >= 5 or divine) and not skip[0]:   # Đỏ / Ngũ Sắc / Pet Thần: special entrance
+		var sp := TextureRect.new(); sp.texture = Game.art("fx_evolve"); sp.expand_mode = TextureRect.EXPAND_IGNORE_SIZE; sp.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+		sp.size = Vector2(720, 720); sp.position = Vector2(0, 200); sp.pivot_offset = Vector2(360, 360); sp.mouse_filter = Control.MOUSE_FILTER_IGNORE; dim.add_child(sp)
+		var st := sp.create_tween(); st.tween_property(sp, "rotation", 3.14, 1.0); st.parallel().tween_property(sp, "modulate:a", 0.0, 1.0)
+		var title := Ui.outlined(dim, "PET THẦN!" if divine else ("NGŨ SẮC!" if best >= 6 else "PHẨM CHẤT ĐỎ!"), 54, glow_col); title.position = Vector2(150, 300)
+		Sound.play("refine_ok")
+		await get_tree().create_timer(0.9).timeout
 	Sound.play("egg_reveal")
 	var burst := TextureRect.new(); burst.texture = Game.art("fx_hatch"); burst.expand_mode = TextureRect.EXPAND_IGNORE_SIZE; burst.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 	burst.size = Vector2(700, 700); burst.position = Vector2(10, 200); burst.pivot_offset = Vector2(350, 350); burst.mouse_filter = Control.MOUSE_FILTER_IGNORE; dim.add_child(burst)

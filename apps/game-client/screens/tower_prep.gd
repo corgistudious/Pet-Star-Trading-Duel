@@ -9,7 +9,7 @@ func build() -> void:
 	var top := Control.new(); top.custom_minimum_size = Vector2(692, 380); body.add_child(top)
 	# info panel
 	var info := PanelContainer.new(); info.position = Vector2(0, 0); info.custom_minimum_size = Vector2(250, 0)
-	info.add_theme_stylebox_override("panel", Ui.box(Color(0.2, 0.14, 0.42, 0.92), 18, Color("#b9a6ff"), 3, 6)); top.add_child(info)
+	info.add_theme_stylebox_override("panel", Ui.dark_panel()); top.add_child(info)
 	var iv := Ui.vbox(info, 4)
 	Ui.label(iv, "Thông Tin Ải", 20, Color("#ffe9a8"), true, HORIZONTAL_ALIGNMENT_CENTER)
 	Ui.label(iv, "Lực Chiến Đề Cử", 17, Color.WHITE)
@@ -33,7 +33,7 @@ func build() -> void:
 	var name_p := Ui.pill(top, "%s Lv.%d" % [boss.name.vi, int(boss.level)], "res://assets/ui/icons/el_%s.png" % boss.element, Color("#3b2d7a"), 380); name_p.position = Vector2(270, 300)
 	var det := Ui.side_button(top, "Chi Tiết", "res://assets/ui/icons/ic_help.png", func(): _details(t.next), 64); det.position = Vector2(600, 270)
 	# team panel
-	var tp := PanelContainer.new(); tp.add_theme_stylebox_override("panel", Ui.box(Color(0.2, 0.14, 0.42, 0.9), 22, Color("#b9a6ff"), 3, 6)); body.add_child(tp)
+	var tp := PanelContainer.new(); tp.add_theme_stylebox_override("panel", Ui.dark_panel()); body.add_child(tp)
 	var tv := Ui.vbox(tp, 8)
 	var team := await Api.call_api("GET", "/v1/teams/tower"); var pets := await Api.call_api("GET", "/v1/pets")
 	var by := {}

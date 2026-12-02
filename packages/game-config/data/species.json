@@ -38,7 +38,8 @@
     "en": "Emberkit naps in warm hearth ashes. When it sneezes, its tail flame flickers into tiny sparks.",
     "vi": "Emberkit thích ngủ trong tro bếp ấm. Mỗi lần hắt hơi, ngọn lửa ở đuôi lại bắn ra những tia lửa nhỏ."
    },
-   "sprite": "assets/pets/pet_emberkit.webp"
+   "sprite": "assets/pets/pet_emberkit.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_cinderlynx",
@@ -76,7 +77,8 @@
     "en": "Cinderlynx dashes across rooftops at dusk, leaving a trail of warm cinders that never burn the ground.",
     "vi": "Cinderlynx lướt qua những mái nhà lúc chạng vạng, để lại vệt tro ấm không bao giờ làm cháy mặt đất."
    },
-   "sprite": "assets/pets/pet_cinderlynx.webp"
+   "sprite": "assets/pets/pet_cinderlynx.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_pyrelynx",
@@ -114,7 +116,8 @@
     "en": "Legends say a Pyrelynx guards the first sunrise of every year, roaring until the sky turns gold.",
     "vi": "Truyền thuyết kể rằng Pyrelynx canh giữ bình minh đầu tiên của mỗi năm, gầm vang cho tới khi bầu trời nhuộm vàng."
    },
-   "sprite": "assets/pets/pet_pyrelynx.webp"
+   "sprite": "assets/pets/pet_pyrelynx.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_puddlotl",
@@ -153,7 +156,8 @@
     "en": "Puddlotl blows sturdy bubbles to shelter tadpoles from the rain.",
     "vi": "Puddlotl thổi những bong bóng chắc chắn để che mưa cho lũ nòng nọc."
    },
-   "sprite": "assets/pets/pet_puddlotl.webp"
+   "sprite": "assets/pets/pet_puddlotl.webp",
+   "bodyType": "floating"
   },
   {
    "id": "pet_ripplotl",
@@ -192,7 +196,8 @@
     "en": "When the tide rises, Ripplotl plants its tail and holds back the waves for its friends.",
     "vi": "Khi thủy triều dâng, Ripplotl cắm chặt đuôi xuống và chặn sóng để bảo vệ bạn bè."
    },
-   "sprite": "assets/pets/pet_ripplotl.webp"
+   "sprite": "assets/pets/pet_ripplotl.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_tidecrown",
@@ -231,7 +236,8 @@
     "en": "Tidecrown rules a quiet reef where no storm has ever broken a single shell.",
     "vi": "Tidecrown cai quản một rạn san hô yên bình, nơi chưa cơn bão nào làm vỡ dù chỉ một vỏ sò."
    },
-   "sprite": "assets/pets/pet_tidecrown.webp"
+   "sprite": "assets/pets/pet_tidecrown.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_zipmunk",
@@ -269,7 +275,8 @@
     "en": "Zipmunk stores electric acorns in its cheeks and zaps anyone who tries to steal them.",
     "vi": "Zipmunk giữ những hạt dẻ điện trong má và giật tê bất cứ ai định lấy trộm."
    },
-   "sprite": "assets/pets/pet_zipmunk.webp"
+   "sprite": "assets/pets/pet_zipmunk.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_fulgurmunk",
@@ -307,7 +314,8 @@
     "en": "Fulgurmunk hurls storm acorns that burst into harmless but dazzling thunder.",
     "vi": "Fulgurmunk ném những hạt dẻ bão nổ thành tiếng sấm chói lóa nhưng vô hại."
    },
-   "sprite": "assets/pets/pet_fulgurmunk.webp"
+   "sprite": "assets/pets/pet_fulgurmunk.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_halowl",
@@ -345,7 +353,8 @@
     "en": "Halowl sings at dawn; travelers who hear it wake up feeling brand new.",
     "vi": "Halowl cất tiếng hát lúc bình minh; lữ khách nào nghe thấy đều tỉnh dậy với cảm giác hoàn toàn khỏe khoắn."
    },
-   "sprite": "assets/pets/pet_halowl.webp"
+   "sprite": "assets/pets/pet_halowl.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_gloomoth",
@@ -383,7 +392,8 @@
     "en": "Gloomoth's wing dust carries dreams; too much of it brings long, heavy sleep.",
     "vi": "Phấn cánh của Gloomoth mang theo giấc mơ; hít quá nhiều sẽ chìm vào giấc ngủ dài nặng trĩu."
    },
-   "sprite": "assets/pets/pet_gloomoth.webp"
+   "sprite": "assets/pets/pet_gloomoth.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_teapip",
@@ -422,7 +432,8 @@
     "en": "It brews its own warmth and shares a cup of cozy steam with anyone who feels cold.",
     "vi": "Nó tự pha hơi ấm và chia sẻ làn hơi dễ chịu cho bất kỳ ai đang thấy lạnh."
    },
-   "sprite": "assets/pets/pet_teapip.webp"
+   "sprite": "assets/pets/pet_teapip.webp",
+   "bodyType": "serpent"
   },
   {
    "id": "pet_kettlewyrm",
@@ -461,7 +472,8 @@
     "en": "It brews its own warmth and shares a cup of cozy steam with anyone who feels cold. As Kettlewyrm, it has grown bolder and stronger.",
     "vi": "Nó tự pha hơi ấm và chia sẻ làn hơi dễ chịu cho bất kỳ ai đang thấy lạnh. Khi trở thành Kettlewyrm, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_kettlewyrm.webp"
+   "sprite": "assets/pets/pet_kettlewyrm.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_samovaragon",
@@ -500,7 +512,8 @@
     "en": "It brews its own warmth and shares a cup of cozy steam with anyone who feels cold. In its final form, Samovaragon protects everything it loves.",
     "vi": "Nó tự pha hơi ấm và chia sẻ làn hơi dễ chịu cho bất kỳ ai đang thấy lạnh. Ở hình thái cuối, Samovaragon bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_samovaragon.webp"
+   "sprite": "assets/pets/pet_samovaragon.webp",
+   "bodyType": "serpent"
   },
   {
    "id": "pet_wickling",
@@ -539,7 +552,8 @@
     "en": "Wherever it naps, the room fills with the sweet smell of vanilla wax.",
     "vi": "Nơi nào nó ngủ, căn phòng sẽ thơm mùi sáp vani ngọt ngào."
    },
-   "sprite": "assets/pets/pet_wickling.webp"
+   "sprite": "assets/pets/pet_wickling.webp",
+   "bodyType": "floating"
   },
   {
    "id": "pet_waxsala",
@@ -578,7 +592,8 @@
     "en": "Wherever it naps, the room fills with the sweet smell of vanilla wax. As Waxsala, it has grown bolder and stronger.",
     "vi": "Nơi nào nó ngủ, căn phòng sẽ thơm mùi sáp vani ngọt ngào. Khi trở thành Waxsala, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_waxsala.webp"
+   "sprite": "assets/pets/pet_waxsala.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_chandelord",
@@ -617,7 +632,8 @@
     "en": "Wherever it naps, the room fills with the sweet smell of vanilla wax. In its final form, Chandelord protects everything it loves.",
     "vi": "Nơi nào nó ngủ, căn phòng sẽ thơm mùi sáp vani ngọt ngào. Ở hình thái cuối, Chandelord bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_chandelord.webp"
+   "sprite": "assets/pets/pet_chandelord.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_chilipop",
@@ -655,7 +671,8 @@
     "en": "One sneeze from it can toast a slice of bread from across the room.",
     "vi": "Chỉ một cái hắt hơi của nó cũng đủ nướng giòn lát bánh mì ở góc phòng."
    },
-   "sprite": "assets/pets/pet_chilipop.webp"
+   "sprite": "assets/pets/pet_chilipop.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_pepperquill",
@@ -693,7 +710,8 @@
     "en": "One sneeze from it can toast a slice of bread from across the room. As Pepperquill, it has grown bolder and stronger.",
     "vi": "Chỉ một cái hắt hơi của nó cũng đủ nướng giòn lát bánh mì ở góc phòng. Khi trở thành Pepperquill, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_pepperquill.webp"
+   "sprite": "assets/pets/pet_pepperquill.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_habanerox",
@@ -731,7 +749,8 @@
     "en": "One sneeze from it can toast a slice of bread from across the room. In its final form, Habanerox protects everything it loves.",
     "vi": "Chỉ một cái hắt hơi của nó cũng đủ nướng giòn lát bánh mì ở góc phòng. Ở hình thái cuối, Habanerox bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_habanerox.webp"
+   "sprite": "assets/pets/pet_habanerox.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_magmite",
@@ -770,7 +789,8 @@
     "en": "Ancient villages were built around its warm shell during long winters.",
     "vi": "Ngày xưa, cả ngôi làng được dựng quanh chiếc mai ấm áp của nó suốt mùa đông dài."
    },
-   "sprite": "assets/pets/pet_magmite.webp"
+   "sprite": "assets/pets/pet_magmite.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_cratortle",
@@ -809,7 +829,8 @@
     "en": "Ancient villages were built around its warm shell during long winters. As Cratortle, it has grown bolder and stronger.",
     "vi": "Ngày xưa, cả ngôi làng được dựng quanh chiếc mai ấm áp của nó suốt mùa đông dài. Khi trở thành Cratortle, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_cratortle.webp"
+   "sprite": "assets/pets/pet_cratortle.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_calderon",
@@ -848,7 +869,8 @@
     "en": "Ancient villages were built around its warm shell during long winters. In its final form, Calderon protects everything it loves.",
     "vi": "Ngày xưa, cả ngôi làng được dựng quanh chiếc mai ấm áp của nó suốt mùa đông dài. Ở hình thái cuối, Calderon bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_calderon.webp"
+   "sprite": "assets/pets/pet_calderon.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_flickfinch",
@@ -886,7 +908,8 @@
     "en": "Its morning song is said to make sunflowers turn toward it instead of the sun.",
     "vi": "Người ta nói tiếng hót buổi sáng của nó khiến hoa hướng dương quay về phía nó thay vì mặt trời."
    },
-   "sprite": "assets/pets/pet_flickfinch.webp"
+   "sprite": "assets/pets/pet_flickfinch.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_pyrewing",
@@ -924,7 +947,8 @@
     "en": "Its morning song is said to make sunflowers turn toward it instead of the sun. As Pyrewing, it has grown bolder and stronger.",
     "vi": "Người ta nói tiếng hót buổi sáng của nó khiến hoa hướng dương quay về phía nó thay vì mặt trời. Khi trở thành Pyrewing, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_pyrewing.webp"
+   "sprite": "assets/pets/pet_pyrewing.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_solarquill",
@@ -962,7 +986,8 @@
     "en": "Its morning song is said to make sunflowers turn toward it instead of the sun. In its final form, Solarquill protects everything it loves.",
     "vi": "Người ta nói tiếng hót buổi sáng của nó khiến hoa hướng dương quay về phía nó thay vì mặt trời. Ở hình thái cuối, Solarquill bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_solarquill.webp"
+   "sprite": "assets/pets/pet_solarquill.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_coalcub",
@@ -1001,7 +1026,8 @@
     "en": "It keeps its friends warm by hugging them tight on frosty nights.",
     "vi": "Nó giữ ấm cho bạn bè bằng những cái ôm thật chặt vào những đêm sương giá."
    },
-   "sprite": "assets/pets/pet_coalcub.webp"
+   "sprite": "assets/pets/pet_coalcub.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_hearthursa",
@@ -1040,7 +1066,8 @@
     "en": "It keeps its friends warm by hugging them tight on frosty nights. As Hearthursa, it has grown bolder and stronger.",
     "vi": "Nó giữ ấm cho bạn bè bằng những cái ôm thật chặt vào những đêm sương giá. Khi trở thành Hearthursa, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_hearthursa.webp"
+   "sprite": "assets/pets/pet_hearthursa.webp",
+   "bodyType": "biped"
   },
   {
    "id": "pet_kilnbear",
@@ -1079,7 +1106,8 @@
     "en": "It keeps its friends warm by hugging them tight on frosty nights. In its final form, Kilnbear protects everything it loves.",
     "vi": "Nó giữ ấm cho bạn bè bằng những cái ôm thật chặt vào những đêm sương giá. Ở hình thái cuối, Kilnbear bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_kilnbear.webp"
+   "sprite": "assets/pets/pet_kilnbear.webp",
+   "bodyType": "biped"
   },
   {
    "id": "pet_blazelamb",
@@ -1118,7 +1146,8 @@
     "en": "Blacksmiths once borrowed a single curl of its wool to light their forges.",
     "vi": "Thợ rèn xưa từng xin một sợi lông của nó để nhóm lò rèn."
    },
-   "sprite": "assets/pets/pet_blazelamb.webp"
+   "sprite": "assets/pets/pet_blazelamb.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_forgeram",
@@ -1157,7 +1186,8 @@
     "en": "Blacksmiths once borrowed a single curl of its wool to light their forges. As Forgeram, it has grown bolder and stronger.",
     "vi": "Thợ rèn xưa từng xin một sợi lông của nó để nhóm lò rèn. Khi trở thành Forgeram, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_forgeram.webp"
+   "sprite": "assets/pets/pet_forgeram.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_toastbun",
@@ -1195,7 +1225,8 @@
     "en": "It smells like fresh bread, and nobody can stay grumpy near it.",
     "vi": "Nó thơm mùi bánh mới nướng, và chẳng ai còn cáu kỉnh khi ở gần nó."
    },
-   "sprite": "assets/pets/pet_toastbun.webp"
+   "sprite": "assets/pets/pet_toastbun.webp",
+   "bodyType": "biped"
   },
   {
    "id": "pet_bakeburrow",
@@ -1233,7 +1264,8 @@
     "en": "It smells like fresh bread, and nobody can stay grumpy near it. As Bakeburrow, it has grown bolder and stronger.",
     "vi": "Nó thơm mùi bánh mới nướng, và chẳng ai còn cáu kỉnh khi ở gần nó. Khi trở thành Bakeburrow, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_bakeburrow.webp"
+   "sprite": "assets/pets/pet_bakeburrow.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_furnacrab",
@@ -1272,7 +1304,8 @@
     "en": "Its furnace shell never cools, so tired travelers gather around it to cook dinner.",
     "vi": "Chiếc mai lò rèn của nó không bao giờ nguội, nên lữ khách thường tụ quanh nấu bữa tối."
    },
-   "sprite": "assets/pets/pet_furnacrab.webp"
+   "sprite": "assets/pets/pet_furnacrab.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_jellume",
@@ -1310,7 +1343,8 @@
     "en": "Lost sailors follow its gentle glow back to calm harbors.",
     "vi": "Thủy thủ lạc đường thường đi theo ánh sáng dịu dàng của nó để về bến bình yên."
    },
-   "sprite": "assets/pets/pet_jellume.webp"
+   "sprite": "assets/pets/pet_jellume.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_medulamp",
@@ -1348,7 +1382,8 @@
     "en": "Lost sailors follow its gentle glow back to calm harbors. As Medulamp, it has grown bolder and stronger.",
     "vi": "Thủy thủ lạc đường thường đi theo ánh sáng dịu dàng của nó để về bến bình yên. Khi trở thành Medulamp, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_medulamp.webp"
+   "sprite": "assets/pets/pet_medulamp.webp",
+   "bodyType": "floating"
   },
   {
    "id": "pet_abyssalume",
@@ -1386,7 +1421,8 @@
     "en": "Lost sailors follow its gentle glow back to calm harbors. In its final form, Abyssalume protects everything it loves.",
     "vi": "Thủy thủ lạc đường thường đi theo ánh sáng dịu dàng của nó để về bến bình yên. Ở hình thái cuối, Abyssalume bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_abyssalume.webp"
+   "sprite": "assets/pets/pet_abyssalume.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_pupsplash",
@@ -1424,7 +1460,8 @@
     "en": "It slides across frozen lakes so fast that it leaves rainbows in the frost.",
     "vi": "Nó trượt trên hồ băng nhanh đến mức để lại cầu vồng trên lớp sương giá."
    },
-   "sprite": "assets/pets/pet_pupsplash.webp"
+   "sprite": "assets/pets/pet_pupsplash.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_floeseal",
@@ -1462,7 +1499,8 @@
     "en": "It slides across frozen lakes so fast that it leaves rainbows in the frost. As Floeseal, it has grown bolder and stronger.",
     "vi": "Nó trượt trên hồ băng nhanh đến mức để lại cầu vồng trên lớp sương giá. Khi trở thành Floeseal, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_floeseal.webp"
+   "sprite": "assets/pets/pet_floeseal.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_glaciarch",
@@ -1500,7 +1538,8 @@
     "en": "It slides across frozen lakes so fast that it leaves rainbows in the frost. In its final form, Glaciarch protects everything it loves.",
     "vi": "Nó trượt trên hồ băng nhanh đến mức để lại cầu vồng trên lớp sương giá. Ở hình thái cuối, Glaciarch bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_glaciarch.webp"
+   "sprite": "assets/pets/pet_glaciarch.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_seacolt",
@@ -1538,7 +1577,8 @@
     "en": "On stormy nights, people say they hear its hooves galloping across the waves.",
     "vi": "Vào những đêm bão, người ta bảo nghe thấy tiếng vó của nó phi trên sóng."
    },
-   "sprite": "assets/pets/pet_seacolt.webp"
+   "sprite": "assets/pets/pet_seacolt.webp",
+   "bodyType": "serpent"
   },
   {
    "id": "pet_wavestallion",
@@ -1576,7 +1616,8 @@
     "en": "On stormy nights, people say they hear its hooves galloping across the waves. As Wavestallion, it has grown bolder and stronger.",
     "vi": "Vào những đêm bão, người ta bảo nghe thấy tiếng vó của nó phi trên sóng. Khi trở thành Wavestallion, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_wavestallion.webp"
+   "sprite": "assets/pets/pet_wavestallion.webp",
+   "bodyType": "biped"
   },
   {
    "id": "pet_tsunamare",
@@ -1614,7 +1655,8 @@
     "en": "On stormy nights, people say they hear its hooves galloping across the waves. In its final form, Tsunamare protects everything it loves.",
     "vi": "Vào những đêm bão, người ta bảo nghe thấy tiếng vó của nó phi trên sóng. Ở hình thái cuối, Tsunamare bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_tsunamare.webp"
+   "sprite": "assets/pets/pet_tsunamare.webp",
+   "bodyType": "serpent"
   },
   {
    "id": "pet_shellotter",
@@ -1652,7 +1694,8 @@
     "en": "It never loses its favorite shell, and it trades stories with every river it visits.",
     "vi": "Nó chưa bao giờ đánh mất chiếc vỏ ốc yêu thích, và kể chuyện với mọi dòng sông nó ghé qua."
    },
-   "sprite": "assets/pets/pet_shellotter.webp"
+   "sprite": "assets/pets/pet_shellotter.webp",
+   "bodyType": "biped"
   },
   {
    "id": "pet_riverine",
@@ -1690,7 +1733,8 @@
     "en": "It never loses its favorite shell, and it trades stories with every river it visits. As Riverine, it has grown bolder and stronger.",
     "vi": "Nó chưa bao giờ đánh mất chiếc vỏ ốc yêu thích, và kể chuyện với mọi dòng sông nó ghé qua. Khi trở thành Riverine, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_riverine.webp"
+   "sprite": "assets/pets/pet_riverine.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_torrentter",
@@ -1728,7 +1772,8 @@
     "en": "It never loses its favorite shell, and it trades stories with every river it visits. In its final form, Torrentter protects everything it loves.",
     "vi": "Nó chưa bao giờ đánh mất chiếc vỏ ốc yêu thích, và kể chuyện với mọi dòng sông nó ghé qua. Ở hình thái cuối, Torrentter bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_torrentter.webp"
+   "sprite": "assets/pets/pet_torrentter.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_puddleap",
@@ -1766,7 +1811,8 @@
     "en": "When it sings, a soft rain begins even on cloudless days.",
     "vi": "Khi nó cất tiếng hát, mưa nhẹ bắt đầu rơi dù trời không một gợn mây."
    },
-   "sprite": "assets/pets/pet_puddleap.webp"
+   "sprite": "assets/pets/pet_puddleap.webp",
+   "bodyType": "floating"
   },
   {
    "id": "pet_raincroak",
@@ -1804,7 +1850,8 @@
     "en": "When it sings, a soft rain begins even on cloudless days. As Raincroak, it has grown bolder and stronger.",
     "vi": "Khi nó cất tiếng hát, mưa nhẹ bắt đầu rơi dù trời không một gợn mây. Khi trở thành Raincroak, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_raincroak.webp"
+   "sprite": "assets/pets/pet_raincroak.webp",
+   "bodyType": "floating"
   },
   {
    "id": "pet_stormtoad",
@@ -1842,7 +1889,8 @@
     "en": "When it sings, a soft rain begins even on cloudless days. In its final form, Stormtoad protects everything it loves.",
     "vi": "Khi nó cất tiếng hát, mưa nhẹ bắt đầu rơi dù trời không một gợn mây. Ở hình thái cuối, Stormtoad bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_stormtoad.webp"
+   "sprite": "assets/pets/pet_stormtoad.webp",
+   "bodyType": "floating"
   },
   {
    "id": "pet_inklet",
@@ -1880,7 +1928,8 @@
     "en": "It writes poems in ink clouds that drift for days before fading.",
     "vi": "Nó viết thơ bằng những đám mây mực trôi lơ lửng nhiều ngày mới tan."
    },
-   "sprite": "assets/pets/pet_inklet.webp"
+   "sprite": "assets/pets/pet_inklet.webp",
+   "bodyType": "floating"
   },
   {
    "id": "pet_scribopus",
@@ -1918,7 +1967,8 @@
     "en": "It writes poems in ink clouds that drift for days before fading. As Scribopus, it has grown bolder and stronger.",
     "vi": "Nó viết thơ bằng những đám mây mực trôi lơ lửng nhiều ngày mới tan. Khi trở thành Scribopus, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_scribopus.webp"
+   "sprite": "assets/pets/pet_scribopus.webp",
+   "bodyType": "floating"
   },
   {
    "id": "pet_calligrapus",
@@ -1956,7 +2006,8 @@
     "en": "It writes poems in ink clouds that drift for days before fading. In its final form, Calligrapus protects everything it loves.",
     "vi": "Nó viết thơ bằng những đám mây mực trôi lơ lửng nhiều ngày mới tan. Ở hình thái cuối, Calligrapus bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_calligrapus.webp"
+   "sprite": "assets/pets/pet_calligrapus.webp",
+   "bodyType": "floating"
   },
   {
    "id": "pet_raylet",
@@ -1995,7 +2046,8 @@
     "en": "It glides beneath ships at night, painting the sea with tiny stars.",
     "vi": "Nó lướt dưới thân tàu vào ban đêm, vẽ lên mặt biển những vì sao nhỏ xíu."
    },
-   "sprite": "assets/pets/pet_raylet.webp"
+   "sprite": "assets/pets/pet_raylet.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_mantaroyal",
@@ -2034,7 +2086,8 @@
     "en": "It glides beneath ships at night, painting the sea with tiny stars. As Mantaroyal, it has grown bolder and stronger.",
     "vi": "Nó lướt dưới thân tàu vào ban đêm, vẽ lên mặt biển những vì sao nhỏ xíu. Khi trở thành Mantaroyal, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_mantaroyal.webp"
+   "sprite": "assets/pets/pet_mantaroyal.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_clamby",
@@ -2073,7 +2126,8 @@
     "en": "It only opens its shell for friends it truly trusts.",
     "vi": "Nó chỉ mở vỏ cho những người bạn nó thật sự tin tưởng."
    },
-   "sprite": "assets/pets/pet_clamby.webp"
+   "sprite": "assets/pets/pet_clamby.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_pearlord",
@@ -2112,7 +2166,8 @@
     "en": "It only opens its shell for friends it truly trusts. As Pearlord, it has grown bolder and stronger.",
     "vi": "Nó chỉ mở vỏ cho những người bạn nó thật sự tin tưởng. Khi trở thành Pearlord, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_pearlord.webp"
+   "sprite": "assets/pets/pet_pearlord.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_moonwhale",
@@ -2150,7 +2205,8 @@
     "en": "It swims through the night sky and sings the tides to sleep.",
     "vi": "Nó bơi giữa trời đêm và hát ru thủy triều vào giấc ngủ."
    },
-   "sprite": "assets/pets/pet_moonwhale.webp"
+   "sprite": "assets/pets/pet_moonwhale.webp",
+   "bodyType": "serpent"
   },
   {
    "id": "pet_sporelet",
@@ -2188,7 +2244,8 @@
     "en": "Where it sleeps, rings of tiny mushrooms appear by morning.",
     "vi": "Nơi nó ngủ, sáng hôm sau sẽ mọc lên một vòng nấm nhỏ xinh."
    },
-   "sprite": "assets/pets/pet_sporelet.webp"
+   "sprite": "assets/pets/pet_sporelet.webp",
+   "bodyType": "floating"
   },
   {
    "id": "pet_mossbuck",
@@ -2226,7 +2283,8 @@
     "en": "Where it sleeps, rings of tiny mushrooms appear by morning. As Mossbuck, it has grown bolder and stronger.",
     "vi": "Nơi nó ngủ, sáng hôm sau sẽ mọc lên một vòng nấm nhỏ xinh. Khi trở thành Mossbuck, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_mossbuck.webp"
+   "sprite": "assets/pets/pet_mossbuck.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_myceliord",
@@ -2264,7 +2322,8 @@
     "en": "Where it sleeps, rings of tiny mushrooms appear by morning. In its final form, Myceliord protects everything it loves.",
     "vi": "Nơi nó ngủ, sáng hôm sau sẽ mọc lên một vòng nấm nhỏ xinh. Ở hình thái cuối, Myceliord bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_myceliord.webp"
+   "sprite": "assets/pets/pet_myceliord.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_budbun",
@@ -2303,7 +2362,8 @@
     "en": "It hops so happily that flowers bloom in each of its footprints.",
     "vi": "Nó nhảy vui đến mức mỗi dấu chân đều nở thành một bông hoa."
    },
-   "sprite": "assets/pets/pet_budbun.webp"
+   "sprite": "assets/pets/pet_budbun.webp",
+   "bodyType": "biped"
   },
   {
    "id": "pet_bloomhare",
@@ -2342,7 +2402,8 @@
     "en": "It hops so happily that flowers bloom in each of its footprints. As Bloomhare, it has grown bolder and stronger.",
     "vi": "Nó nhảy vui đến mức mỗi dấu chân đều nở thành một bông hoa. Khi trở thành Bloomhare, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_bloomhare.webp"
+   "sprite": "assets/pets/pet_bloomhare.webp",
+   "bodyType": "biped"
   },
   {
    "id": "pet_verdantlop",
@@ -2381,7 +2442,8 @@
     "en": "It hops so happily that flowers bloom in each of its footprints. In its final form, Verdantlop protects everything it loves.",
     "vi": "Nó nhảy vui đến mức mỗi dấu chân đều nở thành một bông hoa. Ở hình thái cuối, Verdantlop bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_verdantlop.webp"
+   "sprite": "assets/pets/pet_verdantlop.webp",
+   "bodyType": "biped"
   },
   {
    "id": "pet_pricklet",
@@ -2419,7 +2481,8 @@
     "en": "It can go a whole month without water, but never a day without a nap.",
     "vi": "Nó có thể nhịn nước cả tháng, nhưng chưa bao giờ nhịn ngủ trưa nổi một ngày."
    },
-   "sprite": "assets/pets/pet_pricklet.webp"
+   "sprite": "assets/pets/pet_pricklet.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_cactabby",
@@ -2457,7 +2520,8 @@
     "en": "It can go a whole month without water, but never a day without a nap. As Cactabby, it has grown bolder and stronger.",
     "vi": "Nó có thể nhịn nước cả tháng, nhưng chưa bao giờ nhịn ngủ trưa nổi một ngày. Khi trở thành Cactabby, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_cactabby.webp"
+   "sprite": "assets/pets/pet_cactabby.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_saguaroar",
@@ -2495,7 +2559,8 @@
     "en": "It can go a whole month without water, but never a day without a nap. In its final form, Saguaroar protects everything it loves.",
     "vi": "Nó có thể nhịn nước cả tháng, nhưng chưa bao giờ nhịn ngủ trưa nổi một ngày. Ở hình thái cuối, Saguaroar bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_saguaroar.webp"
+   "sprite": "assets/pets/pet_saguaroar.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_ladyling",
@@ -2533,7 +2598,8 @@
     "en": "Gardeners consider it a lucky omen for a good harvest.",
     "vi": "Người làm vườn coi nó là điềm lành cho một mùa bội thu."
    },
-   "sprite": "assets/pets/pet_ladyling.webp"
+   "sprite": "assets/pets/pet_ladyling.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_elytrix",
@@ -2571,7 +2637,8 @@
     "en": "Gardeners consider it a lucky omen for a good harvest. As Elytrix, it has grown bolder and stronger.",
     "vi": "Người làm vườn coi nó là điềm lành cho một mùa bội thu. Khi trở thành Elytrix, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_elytrix.webp"
+   "sprite": "assets/pets/pet_elytrix.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_scarabelle",
@@ -2609,7 +2676,8 @@
     "en": "Gardeners consider it a lucky omen for a good harvest. In its final form, Scarabelle protects everything it loves.",
     "vi": "Người làm vườn coi nó là điềm lành cho một mùa bội thu. Ở hình thái cuối, Scarabelle bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_scarabelle.webp"
+   "sprite": "assets/pets/pet_scarabelle.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_matchub",
@@ -2648,7 +2716,8 @@
     "en": "A single sip of its tea can calm even the angriest storm.",
     "vi": "Chỉ một ngụm trà của nó cũng đủ làm dịu cơn giông dữ dội nhất."
    },
-   "sprite": "assets/pets/pet_matchub.webp"
+   "sprite": "assets/pets/pet_matchub.webp",
+   "bodyType": "biped"
   },
   {
    "id": "pet_bambrew",
@@ -2687,7 +2756,8 @@
     "en": "A single sip of its tea can calm even the angriest storm. As Bambrew, it has grown bolder and stronger.",
     "vi": "Chỉ một ngụm trà của nó cũng đủ làm dịu cơn giông dữ dội nhất. Khi trở thành Bambrew, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_bambrew.webp"
+   "sprite": "assets/pets/pet_bambrew.webp",
+   "bodyType": "biped"
   },
   {
    "id": "pet_pandaroma",
@@ -2726,7 +2796,8 @@
     "en": "A single sip of its tea can calm even the angriest storm. In its final form, Pandaroma protects everything it loves.",
     "vi": "Chỉ một ngụm trà của nó cũng đủ làm dịu cơn giông dữ dội nhất. Ở hình thái cuối, Pandaroma bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_pandaroma.webp"
+   "sprite": "assets/pets/pet_pandaroma.webp",
+   "bodyType": "biped"
   },
   {
    "id": "pet_snailbloom",
@@ -2765,7 +2836,8 @@
     "en": "It travels slowly so that the gardens on its back can enjoy the view.",
     "vi": "Nó đi thật chậm để khu vườn trên lưng được ngắm cảnh."
    },
-   "sprite": "assets/pets/pet_snailbloom.webp"
+   "sprite": "assets/pets/pet_snailbloom.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_gardenshell",
@@ -2804,7 +2876,8 @@
     "en": "It travels slowly so that the gardens on its back can enjoy the view. As Gardenshell, it has grown bolder and stronger.",
     "vi": "Nó đi thật chậm để khu vườn trên lưng được ngắm cảnh. Khi trở thành Gardenshell, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_gardenshell.webp"
+   "sprite": "assets/pets/pet_gardenshell.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_topiaroth",
@@ -2843,7 +2916,8 @@
     "en": "It travels slowly so that the gardens on its back can enjoy the view. In its final form, Topiaroth protects everything it loves.",
     "vi": "Nó đi thật chậm để khu vườn trên lưng được ngắm cảnh. Ở hình thái cuối, Topiaroth bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_topiaroth.webp"
+   "sprite": "assets/pets/pet_topiaroth.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_pollibee",
@@ -2881,7 +2955,8 @@
     "en": "Its honey is so sweet that flowers compete to be visited first.",
     "vi": "Mật của nó ngọt đến mức các bông hoa tranh nhau được ghé thăm trước."
    },
-   "sprite": "assets/pets/pet_pollibee.webp"
+   "sprite": "assets/pets/pet_pollibee.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_honeyquill",
@@ -2919,7 +2994,8 @@
     "en": "Its honey is so sweet that flowers compete to be visited first. As Honeyquill, it has grown bolder and stronger.",
     "vi": "Mật của nó ngọt đến mức các bông hoa tranh nhau được ghé thăm trước. Khi trở thành Honeyquill, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_honeyquill.webp"
+   "sprite": "assets/pets/pet_honeyquill.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_hivemonarch",
@@ -2957,7 +3033,8 @@
     "en": "Its honey is so sweet that flowers compete to be visited first. In its final form, Hivemonarch protects everything it loves.",
     "vi": "Mật của nó ngọt đến mức các bông hoa tranh nhau được ghé thăm trước. Ở hình thái cuối, Hivemonarch bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_hivemonarch.webp"
+   "sprite": "assets/pets/pet_hivemonarch.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_lotusling",
@@ -2996,7 +3073,8 @@
     "en": "It swims through the air above ponds, leaving lotus blossoms in its wake.",
     "vi": "Nó bơi trên không trung phía trên ao, để lại những bông sen nở rộ phía sau."
    },
-   "sprite": "assets/pets/pet_lotusling.webp"
+   "sprite": "assets/pets/pet_lotusling.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_lilykoi",
@@ -3035,7 +3113,8 @@
     "en": "It swims through the air above ponds, leaving lotus blossoms in its wake. As Lilykoi, it has grown bolder and stronger.",
     "vi": "Nó bơi trên không trung phía trên ao, để lại những bông sen nở rộ phía sau. Khi trở thành Lilykoi, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_lilykoi.webp"
+   "sprite": "assets/pets/pet_lilykoi.webp",
+   "bodyType": "serpent"
   },
   {
    "id": "pet_tendrilly",
@@ -3074,7 +3153,8 @@
     "en": "It wraps around old walls and keeps them standing for centuries.",
     "vi": "Nó quấn quanh những bức tường cổ và giữ chúng đứng vững hàng trăm năm."
    },
-   "sprite": "assets/pets/pet_tendrilly.webp"
+   "sprite": "assets/pets/pet_tendrilly.webp",
+   "bodyType": "serpent"
   },
   {
    "id": "pet_ivyserpent",
@@ -3113,7 +3193,8 @@
     "en": "It wraps around old walls and keeps them standing for centuries. As Ivyserpent, it has grown bolder and stronger.",
     "vi": "Nó quấn quanh những bức tường cổ và giữ chúng đứng vững hàng trăm năm. Khi trở thành Ivyserpent, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_ivyserpent.webp"
+   "sprite": "assets/pets/pet_ivyserpent.webp",
+   "bodyType": "serpent"
   },
   {
    "id": "pet_elderbark",
@@ -3151,7 +3232,8 @@
     "en": "It remembers every seed it has ever planted, and every name of every forest friend.",
     "vi": "Nó nhớ từng hạt giống đã gieo và tên của từng người bạn trong rừng."
    },
-   "sprite": "assets/pets/pet_elderbark.webp"
+   "sprite": "assets/pets/pet_elderbark.webp",
+   "bodyType": "biped"
   },
   {
    "id": "pet_gemhog",
@@ -3189,7 +3271,8 @@
     "en": "Miners follow it to find the prettiest crystals in the mountain.",
     "vi": "Thợ mỏ đi theo nó để tìm những viên pha lê đẹp nhất trong núi."
    },
-   "sprite": "assets/pets/pet_gemhog.webp"
+   "sprite": "assets/pets/pet_gemhog.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_quartzpine",
@@ -3227,7 +3310,8 @@
     "en": "Miners follow it to find the prettiest crystals in the mountain. As Quartzpine, it has grown bolder and stronger.",
     "vi": "Thợ mỏ đi theo nó để tìm những viên pha lê đẹp nhất trong núi. Khi trở thành Quartzpine, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_quartzpine.webp"
+   "sprite": "assets/pets/pet_quartzpine.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_geodehog",
@@ -3265,7 +3349,8 @@
     "en": "Miners follow it to find the prettiest crystals in the mountain. In its final form, Geodehog protects everything it loves.",
     "vi": "Thợ mỏ đi theo nó để tìm những viên pha lê đẹp nhất trong núi. Ở hình thái cuối, Geodehog bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_geodehog.webp"
+   "sprite": "assets/pets/pet_geodehog.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_molepip",
@@ -3303,7 +3388,8 @@
     "en": "It digs secret tunnels that connect every village in the valley.",
     "vi": "Nó đào những đường hầm bí mật nối liền mọi ngôi làng trong thung lũng."
    },
-   "sprite": "assets/pets/pet_molepip.webp"
+   "sprite": "assets/pets/pet_molepip.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_lanternmole",
@@ -3341,7 +3427,8 @@
     "en": "It digs secret tunnels that connect every village in the valley. As Lanternmole, it has grown bolder and stronger.",
     "vi": "Nó đào những đường hầm bí mật nối liền mọi ngôi làng trong thung lũng. Khi trở thành Lanternmole, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_lanternmole.webp"
+   "sprite": "assets/pets/pet_lanternmole.webp",
+   "bodyType": "floating"
   },
   {
    "id": "pet_drillmajor",
@@ -3379,7 +3466,8 @@
     "en": "It digs secret tunnels that connect every village in the valley. In its final form, Drillmajor protects everything it loves.",
     "vi": "Nó đào những đường hầm bí mật nối liền mọi ngôi làng trong thung lũng. Ở hình thái cuối, Drillmajor bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_drillmajor.webp"
+   "sprite": "assets/pets/pet_drillmajor.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_pebblet",
@@ -3417,7 +3505,8 @@
     "en": "It fetches boulders instead of sticks and never gets tired.",
     "vi": "Nó nhặt tảng đá thay vì que gỗ và chẳng bao giờ thấy mệt."
    },
-   "sprite": "assets/pets/pet_pebblet.webp"
+   "sprite": "assets/pets/pet_pebblet.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_rockhound",
@@ -3455,7 +3544,8 @@
     "en": "It fetches boulders instead of sticks and never gets tired. As Rockhound, it has grown bolder and stronger.",
     "vi": "Nó nhặt tảng đá thay vì que gỗ và chẳng bao giờ thấy mệt. Khi trở thành Rockhound, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_rockhound.webp"
+   "sprite": "assets/pets/pet_rockhound.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_cragmastiff",
@@ -3493,7 +3583,8 @@
     "en": "It fetches boulders instead of sticks and never gets tired. In its final form, Cragmastiff protects everything it loves.",
     "vi": "Nó nhặt tảng đá thay vì que gỗ và chẳng bao giờ thấy mệt. Ở hình thái cuối, Cragmastiff bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_cragmastiff.webp"
+   "sprite": "assets/pets/pet_cragmastiff.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_rollpip",
@@ -3531,7 +3622,8 @@
     "en": "When it curls up, even a stampede can't move it an inch.",
     "vi": "Khi nó cuộn tròn, ngay cả đàn thú giẫm đạp cũng không thể xê dịch nó."
    },
-   "sprite": "assets/pets/pet_rollpip.webp"
+   "sprite": "assets/pets/pet_rollpip.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_armadune",
@@ -3569,7 +3661,8 @@
     "en": "When it curls up, even a stampede can't move it an inch. As Armadune, it has grown bolder and stronger.",
     "vi": "Khi nó cuộn tròn, ngay cả đàn thú giẫm đạp cũng không thể xê dịch nó. Khi trở thành Armadune, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_armadune.webp"
+   "sprite": "assets/pets/pet_armadune.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_fortadillo",
@@ -3607,7 +3700,8 @@
     "en": "When it curls up, even a stampede can't move it an inch. In its final form, Fortadillo protects everything it loves.",
     "vi": "Khi nó cuộn tròn, ngay cả đàn thú giẫm đạp cũng không thể xê dịch nó. Ở hình thái cuối, Fortadillo bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_fortadillo.webp"
+   "sprite": "assets/pets/pet_fortadillo.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_sandmeer",
@@ -3645,7 +3739,8 @@
     "en": "It warns its friends of danger long before anyone else notices.",
     "vi": "Nó cảnh báo bạn bè về nguy hiểm từ rất lâu trước khi ai khác nhận ra."
    },
-   "sprite": "assets/pets/pet_sandmeer.webp"
+   "sprite": "assets/pets/pet_sandmeer.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_dunewatch",
@@ -3683,7 +3778,8 @@
     "en": "It warns its friends of danger long before anyone else notices. As Dunewatch, it has grown bolder and stronger.",
     "vi": "Nó cảnh báo bạn bè về nguy hiểm từ rất lâu trước khi ai khác nhận ra. Khi trở thành Dunewatch, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_dunewatch.webp"
+   "sprite": "assets/pets/pet_dunewatch.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_mirasentry",
@@ -3721,7 +3817,8 @@
     "en": "It warns its friends of danger long before anyone else notices. In its final form, Mirasentry protects everything it loves.",
     "vi": "Nó cảnh báo bạn bè về nguy hiểm từ rất lâu trước khi ai khác nhận ra. Ở hình thái cuối, Mirasentry bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_mirasentry.webp"
+   "sprite": "assets/pets/pet_mirasentry.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_pebblehorn",
@@ -3759,7 +3856,8 @@
     "en": "Its horn can split a boulder, yet it carries ladybugs gently on its back.",
     "vi": "Chiếc sừng của nó có thể chẻ đôi tảng đá, vậy mà nó vẫn cõng bọ rùa thật nhẹ nhàng."
    },
-   "sprite": "assets/pets/pet_pebblehorn.webp"
+   "sprite": "assets/pets/pet_pebblehorn.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_rhinostone",
@@ -3797,7 +3895,8 @@
     "en": "Its horn can split a boulder, yet it carries ladybugs gently on its back. As Rhinostone, it has grown bolder and stronger.",
     "vi": "Chiếc sừng của nó có thể chẻ đôi tảng đá, vậy mà nó vẫn cõng bọ rùa thật nhẹ nhàng. Khi trở thành Rhinostone, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_rhinostone.webp"
+   "sprite": "assets/pets/pet_rhinostone.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_basaltusk",
@@ -3835,7 +3934,8 @@
     "en": "Its horn can split a boulder, yet it carries ladybugs gently on its back. In its final form, Basaltusk protects everything it loves.",
     "vi": "Chiếc sừng của nó có thể chẻ đôi tảng đá, vậy mà nó vẫn cõng bọ rùa thật nhẹ nhàng. Ở hình thái cuối, Basaltusk bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_basaltusk.webp"
+   "sprite": "assets/pets/pet_basaltusk.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_orelet",
@@ -3873,7 +3973,8 @@
     "en": "It sniffs out rare metals and proudly guards them like treasure.",
     "vi": "Nó đánh hơi tìm kim loại quý và kiêu hãnh canh giữ chúng như báu vật."
    },
-   "sprite": "assets/pets/pet_orelet.webp"
+   "sprite": "assets/pets/pet_orelet.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_ironboar",
@@ -3911,7 +4012,8 @@
     "en": "It sniffs out rare metals and proudly guards them like treasure. As Ironboar, it has grown bolder and stronger.",
     "vi": "Nó đánh hơi tìm kim loại quý và kiêu hãnh canh giữ chúng như báu vật. Khi trở thành Ironboar, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_ironboar.webp"
+   "sprite": "assets/pets/pet_ironboar.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_mythrilboar",
@@ -3949,7 +4051,8 @@
     "en": "It sniffs out rare metals and proudly guards them like treasure. In its final form, Mythrilboar protects everything it loves.",
     "vi": "Nó đánh hơi tìm kim loại quý và kiêu hãnh canh giữ chúng như báu vật. Ở hình thái cuối, Mythrilboar bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_mythrilboar.webp"
+   "sprite": "assets/pets/pet_mythrilboar.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_fossilet",
@@ -3987,7 +4090,8 @@
     "en": "It remembers the songs of creatures from long, long ago.",
     "vi": "Nó nhớ những bài ca của muôn loài từ thuở xa xưa."
    },
-   "sprite": "assets/pets/pet_fossilet.webp"
+   "sprite": "assets/pets/pet_fossilet.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_ambersaur",
@@ -4025,7 +4129,8 @@
     "en": "It remembers the songs of creatures from long, long ago. As Ambersaur, it has grown bolder and stronger.",
     "vi": "Nó nhớ những bài ca của muôn loài từ thuở xa xưa. Khi trở thành Ambersaur, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_ambersaur.webp"
+   "sprite": "assets/pets/pet_ambersaur.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_terrapot",
@@ -4064,7 +4169,8 @@
     "en": "Potters say each of its painted patterns tells a story of the earth.",
     "vi": "Thợ gốm bảo mỗi họa tiết trên mình nó kể một câu chuyện về đất mẹ."
    },
-   "sprite": "assets/pets/pet_terrapot.webp"
+   "sprite": "assets/pets/pet_terrapot.webp",
+   "bodyType": "floating"
   },
   {
    "id": "pet_pithos",
@@ -4103,7 +4209,8 @@
     "en": "Potters say each of its painted patterns tells a story of the earth. As Pithos, it has grown bolder and stronger.",
     "vi": "Thợ gốm bảo mỗi họa tiết trên mình nó kể một câu chuyện về đất mẹ. Khi trở thành Pithos, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_pithos.webp"
+   "sprite": "assets/pets/pet_pithos.webp",
+   "bodyType": "floating"
   },
   {
    "id": "pet_peakwarden",
@@ -4141,7 +4248,8 @@
     "en": "It is said that whole mountain ranges are its ancestors, resting.",
     "vi": "Người ta nói cả dãy núi kia chính là tổ tiên của nó đang an giấc."
    },
-   "sprite": "assets/pets/pet_peakwarden.webp"
+   "sprite": "assets/pets/pet_peakwarden.webp",
+   "bodyType": "biped"
   },
   {
    "id": "pet_plugsnap",
@@ -4179,7 +4287,8 @@
     "en": "It recharges by napping in the sun and then sprints faster than a lightning bolt.",
     "vi": "Nó sạc năng lượng bằng cách ngủ dưới nắng rồi chạy nhanh hơn cả tia chớp."
    },
-   "sprite": "assets/pets/pet_plugsnap.webp"
+   "sprite": "assets/pets/pet_plugsnap.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_socketail",
@@ -4217,7 +4326,8 @@
     "en": "It recharges by napping in the sun and then sprints faster than a lightning bolt. As Socketail, it has grown bolder and stronger.",
     "vi": "Nó sạc năng lượng bằng cách ngủ dưới nắng rồi chạy nhanh hơn cả tia chớp. Khi trở thành Socketail, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_socketail.webp"
+   "sprite": "assets/pets/pet_socketail.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_gridraptor",
@@ -4255,7 +4365,8 @@
     "en": "It recharges by napping in the sun and then sprints faster than a lightning bolt. In its final form, Gridraptor protects everything it loves.",
     "vi": "Nó sạc năng lượng bằng cách ngủ dưới nắng rồi chạy nhanh hơn cả tia chớp. Ở hình thái cuối, Gridraptor bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_gridraptor.webp"
+   "sprite": "assets/pets/pet_gridraptor.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_staticlamb",
@@ -4293,7 +4404,8 @@
     "en": "Touch its wool and your hair will stand up for an hour.",
     "vi": "Chạm vào bộ lông của nó là tóc bạn sẽ dựng đứng cả giờ đồng hồ."
    },
-   "sprite": "assets/pets/pet_staticlamb.webp"
+   "sprite": "assets/pets/pet_staticlamb.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_voltewe",
@@ -4331,7 +4443,8 @@
     "en": "Touch its wool and your hair will stand up for an hour. As Voltewe, it has grown bolder and stronger.",
     "vi": "Chạm vào bộ lông của nó là tóc bạn sẽ dựng đứng cả giờ đồng hồ. Khi trở thành Voltewe, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_voltewe.webp"
+   "sprite": "assets/pets/pet_voltewe.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_tempestram",
@@ -4369,7 +4482,8 @@
     "en": "Touch its wool and your hair will stand up for an hour. In its final form, Tempestram protects everything it loves.",
     "vi": "Chạm vào bộ lông của nó là tóc bạn sẽ dựng đứng cả giờ đồng hồ. Ở hình thái cuối, Tempestram bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_tempestram.webp"
+   "sprite": "assets/pets/pet_tempestram.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_coilbug",
@@ -4407,7 +4521,8 @@
     "en": "On dark nights it lights up whole villages for festivals.",
     "vi": "Vào những đêm tối, nó thắp sáng cả ngôi làng cho lễ hội."
    },
-   "sprite": "assets/pets/pet_coilbug.webp"
+   "sprite": "assets/pets/pet_coilbug.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_teslaphid",
@@ -4445,7 +4560,8 @@
     "en": "On dark nights it lights up whole villages for festivals. As Teslaphid, it has grown bolder and stronger.",
     "vi": "Vào những đêm tối, nó thắp sáng cả ngôi làng cho lễ hội. Khi trở thành Teslaphid, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_teslaphid.webp"
+   "sprite": "assets/pets/pet_teslaphid.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_arcbeetle",
@@ -4483,7 +4599,8 @@
     "en": "On dark nights it lights up whole villages for festivals. In its final form, Arcbeetle protects everything it loves.",
     "vi": "Vào những đêm tối, nó thắp sáng cả ngôi làng cho lễ hội. Ở hình thái cuối, Arcbeetle bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_arcbeetle.webp"
+   "sprite": "assets/pets/pet_arcbeetle.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_kitezap",
@@ -4521,7 +4638,8 @@
     "en": "Children fly kites on windy days hoping to catch a glimpse of it.",
     "vi": "Trẻ con thả diều những ngày lộng gió mong được thấy nó một lần."
    },
-   "sprite": "assets/pets/pet_kitezap.webp"
+   "sprite": "assets/pets/pet_kitezap.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_joltkite",
@@ -4559,7 +4677,8 @@
     "en": "Children fly kites on windy days hoping to catch a glimpse of it. As Joltkite, it has grown bolder and stronger.",
     "vi": "Trẻ con thả diều những ngày lộng gió mong được thấy nó một lần. Khi trở thành Joltkite, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_joltkite.webp"
+   "sprite": "assets/pets/pet_joltkite.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_stormkestrel",
@@ -4597,7 +4716,8 @@
     "en": "Children fly kites on windy days hoping to catch a glimpse of it. In its final form, Stormkestrel protects everything it loves.",
     "vi": "Trẻ con thả diều những ngày lộng gió mong được thấy nó một lần. Ở hình thái cuối, Stormkestrel bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_stormkestrel.webp"
+   "sprite": "assets/pets/pet_stormkestrel.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_boltcub",
@@ -4636,7 +4756,8 @@
     "en": "Its roar sounds exactly like rolling thunder.",
     "vi": "Tiếng gầm của nó y hệt tiếng sấm rền."
    },
-   "sprite": "assets/pets/pet_boltcub.webp"
+   "sprite": "assets/pets/pet_boltcub.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_voltabby",
@@ -4675,7 +4796,8 @@
     "en": "Its roar sounds exactly like rolling thunder. As Voltabby, it has grown bolder and stronger.",
     "vi": "Tiếng gầm của nó y hệt tiếng sấm rền. Khi trở thành Voltabby, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_voltabby.webp"
+   "sprite": "assets/pets/pet_voltabby.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_thundertora",
@@ -4714,7 +4836,8 @@
     "en": "Its roar sounds exactly like rolling thunder. In its final form, Thundertora protects everything it loves.",
     "vi": "Tiếng gầm của nó y hệt tiếng sấm rền. Ở hình thái cuối, Thundertora bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_thundertora.webp"
+   "sprite": "assets/pets/pet_thundertora.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_glowgecko",
@@ -4752,7 +4875,8 @@
     "en": "Its spots blink in patterns that only friends can understand.",
     "vi": "Những đốm sáng của nó nhấp nháy theo nhịp điệu chỉ bạn bè mới hiểu."
    },
-   "sprite": "assets/pets/pet_glowgecko.webp"
+   "sprite": "assets/pets/pet_glowgecko.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_neonmonitor",
@@ -4790,7 +4914,8 @@
     "en": "Its spots blink in patterns that only friends can understand. As Neonmonitor, it has grown bolder and stronger.",
     "vi": "Những đốm sáng của nó nhấp nháy theo nhịp điệu chỉ bạn bè mới hiểu. Khi trở thành Neonmonitor, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_neonmonitor.webp"
+   "sprite": "assets/pets/pet_neonmonitor.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_plasmadrake",
@@ -4828,7 +4953,8 @@
     "en": "Its spots blink in patterns that only friends can understand. In its final form, Plasmadrake protects everything it loves.",
     "vi": "Những đốm sáng của nó nhấp nháy theo nhịp điệu chỉ bạn bè mới hiểu. Ở hình thái cuối, Plasmadrake bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_plasmadrake.webp"
+   "sprite": "assets/pets/pet_plasmadrake.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_zeelet",
@@ -4866,7 +4992,8 @@
     "en": "It glows brighter when it is happy, which is almost always.",
     "vi": "Nó phát sáng rực hơn khi vui, mà gần như lúc nào nó cũng vui."
    },
-   "sprite": "assets/pets/pet_zeelet.webp"
+   "sprite": "assets/pets/pet_zeelet.webp",
+   "bodyType": "serpent"
   },
   {
    "id": "pet_lampreel",
@@ -4904,7 +5031,8 @@
     "en": "It glows brighter when it is happy, which is almost always. As Lampreel, it has grown bolder and stronger.",
     "vi": "Nó phát sáng rực hơn khi vui, mà gần như lúc nào nó cũng vui. Khi trở thành Lampreel, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_lampreel.webp"
+   "sprite": "assets/pets/pet_lampreel.webp",
+   "bodyType": "serpent"
   },
   {
    "id": "pet_antennut",
@@ -4943,7 +5071,8 @@
     "en": "It hums happy tunes it picks up from faraway storms.",
     "vi": "Nó ngân nga những giai điệu vui vẻ bắt được từ những cơn bão xa xôi."
    },
-   "sprite": "assets/pets/pet_antennut.webp"
+   "sprite": "assets/pets/pet_antennut.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_signalcrab",
@@ -4982,7 +5111,8 @@
     "en": "It hums happy tunes it picks up from faraway storms. As Signalcrab, it has grown bolder and stronger.",
     "vi": "Nó ngân nga những giai điệu vui vẻ bắt được từ những cơn bão xa xôi. Khi trở thành Signalcrab, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_signalcrab.webp"
+   "sprite": "assets/pets/pet_signalcrab.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_stormherald",
@@ -5020,7 +5150,8 @@
     "en": "Its arrival always comes just before the first summer storm.",
     "vi": "Nó luôn xuất hiện ngay trước cơn giông đầu mùa hạ."
    },
-   "sprite": "assets/pets/pet_stormherald.webp"
+   "sprite": "assets/pets/pet_stormherald.webp",
+   "bodyType": "biped"
   },
   {
    "id": "pet_puffwool",
@@ -5058,7 +5189,8 @@
     "en": "On hot days, it floats above tired travelers to give them shade.",
     "vi": "Những ngày nắng gắt, nó lơ lửng trên đầu lữ khách mệt mỏi để che bóng mát."
    },
-   "sprite": "assets/pets/pet_puffwool.webp"
+   "sprite": "assets/pets/pet_puffwool.webp",
+   "bodyType": "floating"
   },
   {
    "id": "pet_cumulamb",
@@ -5096,7 +5228,8 @@
     "en": "On hot days, it floats above tired travelers to give them shade. As Cumulamb, it has grown bolder and stronger.",
     "vi": "Những ngày nắng gắt, nó lơ lửng trên đầu lữ khách mệt mỏi để che bóng mát. Khi trở thành Cumulamb, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_cumulamb.webp"
+   "sprite": "assets/pets/pet_cumulamb.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_nimbaram",
@@ -5134,7 +5267,8 @@
     "en": "On hot days, it floats above tired travelers to give them shade. In its final form, Nimbaram protects everything it loves.",
     "vi": "Những ngày nắng gắt, nó lơ lửng trên đầu lữ khách mệt mỏi để che bóng mát. Ở hình thái cuối, Nimbaram bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_nimbaram.webp"
+   "sprite": "assets/pets/pet_nimbaram.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_foldlet",
@@ -5172,7 +5306,8 @@
     "en": "Each of its feathers is a wish someone once folded.",
     "vi": "Mỗi chiếc lông của nó là một điều ước ai đó từng gấp nên."
    },
-   "sprite": "assets/pets/pet_foldlet.webp"
+   "sprite": "assets/pets/pet_foldlet.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_papercrane",
@@ -5210,7 +5345,8 @@
     "en": "Each of its feathers is a wish someone once folded. As Papercrane, it has grown bolder and stronger.",
     "vi": "Mỗi chiếc lông của nó là một điều ước ai đó từng gấp nên. Khi trở thành Papercrane, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_papercrane.webp"
+   "sprite": "assets/pets/pet_papercrane.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_origamonarch",
@@ -5248,7 +5384,8 @@
     "en": "Each of its feathers is a wish someone once folded. In its final form, Origamonarch protects everything it loves.",
     "vi": "Mỗi chiếc lông của nó là một điều ước ai đó từng gấp nên. Ở hình thái cuối, Origamonarch bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_origamonarch.webp"
+   "sprite": "assets/pets/pet_origamonarch.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_dandefluff",
@@ -5287,7 +5424,8 @@
     "en": "Blow on it gently and it will carry your wish across the sky.",
     "vi": "Thổi nhẹ vào nó, nó sẽ mang điều ước của bạn bay khắp bầu trời."
    },
-   "sprite": "assets/pets/pet_dandefluff.webp"
+   "sprite": "assets/pets/pet_dandefluff.webp",
+   "bodyType": "floating"
   },
   {
    "id": "pet_seedsoar",
@@ -5326,7 +5464,8 @@
     "en": "Blow on it gently and it will carry your wish across the sky. As Seedsoar, it has grown bolder and stronger.",
     "vi": "Thổi nhẹ vào nó, nó sẽ mang điều ước của bạn bay khắp bầu trời. Khi trở thành Seedsoar, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_seedsoar.webp"
+   "sprite": "assets/pets/pet_seedsoar.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_zephyrion",
@@ -5365,7 +5504,8 @@
     "en": "Blow on it gently and it will carry your wish across the sky. In its final form, Zephyrion protects everything it loves.",
     "vi": "Thổi nhẹ vào nó, nó sẽ mang điều ước của bạn bay khắp bầu trời. Ở hình thái cuối, Zephyrion bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_zephyrion.webp"
+   "sprite": "assets/pets/pet_zephyrion.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_hummbit",
@@ -5403,7 +5543,8 @@
     "en": "Its wings beat so fast that it can stir a breeze strong enough to spin windmills.",
     "vi": "Đôi cánh của nó đập nhanh đến mức tạo ra làn gió đủ quay cối xay."
    },
-   "sprite": "assets/pets/pet_hummbit.webp"
+   "sprite": "assets/pets/pet_hummbit.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_whirlibird",
@@ -5441,7 +5582,8 @@
     "en": "Its wings beat so fast that it can stir a breeze strong enough to spin windmills. As Whirlibird, it has grown bolder and stronger.",
     "vi": "Đôi cánh của nó đập nhanh đến mức tạo ra làn gió đủ quay cối xay. Khi trở thành Whirlibird, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_whirlibird.webp"
+   "sprite": "assets/pets/pet_whirlibird.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_cyclonectar",
@@ -5479,7 +5621,8 @@
     "en": "Its wings beat so fast that it can stir a breeze strong enough to spin windmills. In its final form, Cyclonectar protects everything it loves.",
     "vi": "Đôi cánh của nó đập nhanh đến mức tạo ra làn gió đủ quay cối xay. Ở hình thái cuối, Cyclonectar bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_cyclonectar.webp"
+   "sprite": "assets/pets/pet_cyclonectar.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_glidelet",
@@ -5517,7 +5660,8 @@
     "en": "It glides from treetop to treetop delivering letters for the forest.",
     "vi": "Nó lượn từ ngọn cây này sang ngọn cây khác để đưa thư cho cả khu rừng."
    },
-   "sprite": "assets/pets/pet_glidelet.webp"
+   "sprite": "assets/pets/pet_glidelet.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_skyglider",
@@ -5555,7 +5699,8 @@
     "en": "It glides from treetop to treetop delivering letters for the forest. As Skyglider, it has grown bolder and stronger.",
     "vi": "Nó lượn từ ngọn cây này sang ngọn cây khác để đưa thư cho cả khu rừng. Khi trở thành Skyglider, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_skyglider.webp"
+   "sprite": "assets/pets/pet_skyglider.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_aerogale",
@@ -5593,7 +5738,8 @@
     "en": "It glides from treetop to treetop delivering letters for the forest. In its final form, Aerogale protects everything it loves.",
     "vi": "Nó lượn từ ngọn cây này sang ngọn cây khác để đưa thư cho cả khu rừng. Ở hình thái cuối, Aerogale bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_aerogale.webp"
+   "sprite": "assets/pets/pet_aerogale.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_swiftlet",
@@ -5631,7 +5777,8 @@
     "en": "It races the wind every morning and has never lost.",
     "vi": "Nó chạy đua với gió mỗi sáng và chưa từng thua lần nào."
    },
-   "sprite": "assets/pets/pet_swiftlet.webp"
+   "sprite": "assets/pets/pet_swiftlet.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_galeswallow",
@@ -5669,7 +5816,8 @@
     "en": "It races the wind every morning and has never lost. As Galeswallow, it has grown bolder and stronger.",
     "vi": "Nó chạy đua với gió mỗi sáng và chưa từng thua lần nào. Khi trở thành Galeswallow, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_galeswallow.webp"
+   "sprite": "assets/pets/pet_galeswallow.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_tempestwing",
@@ -5707,7 +5855,8 @@
     "en": "It races the wind every morning and has never lost. In its final form, Tempestwing protects everything it loves.",
     "vi": "Nó chạy đua với gió mỗi sáng và chưa từng thua lần nào. Ở hình thái cuối, Tempestwing bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_tempestwing.webp"
+   "sprite": "assets/pets/pet_tempestwing.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_tumblepuff",
@@ -5745,7 +5894,8 @@
     "en": "It rolls wherever the wind takes it, collecting stories along the way.",
     "vi": "Nó lăn đi khắp nơi theo làn gió, góp nhặt chuyện kể dọc đường."
    },
-   "sprite": "assets/pets/pet_tumblepuff.webp"
+   "sprite": "assets/pets/pet_tumblepuff.webp",
+   "bodyType": "floating"
   },
   {
    "id": "pet_dustwhirl",
@@ -5783,7 +5933,8 @@
     "en": "It rolls wherever the wind takes it, collecting stories along the way. As Dustwhirl, it has grown bolder and stronger.",
     "vi": "Nó lăn đi khắp nơi theo làn gió, góp nhặt chuyện kể dọc đường. Khi trở thành Dustwhirl, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_dustwhirl.webp"
+   "sprite": "assets/pets/pet_dustwhirl.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_chimelet",
@@ -5821,7 +5972,8 @@
     "en": "Its chimes ring softly to warn of coming storms.",
     "vi": "Tiếng chuông gió của nó khẽ ngân để báo hiệu cơn bão sắp tới."
    },
-   "sprite": "assets/pets/pet_chimelet.webp"
+   "sprite": "assets/pets/pet_chimelet.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_windchimera",
@@ -5859,7 +6011,8 @@
     "en": "Its chimes ring softly to warn of coming storms. As Windchimera, it has grown bolder and stronger.",
     "vi": "Tiếng chuông gió của nó khẽ ngân để báo hiệu cơn bão sắp tới. Khi trở thành Windchimera, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_windchimera.webp"
+   "sprite": "assets/pets/pet_windchimera.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_floatlet",
@@ -5898,7 +6051,8 @@
     "en": "It drifts high above the clouds where only birds can see it.",
     "vi": "Nó trôi tận trên mây, nơi chỉ có chim muông nhìn thấy."
    },
-   "sprite": "assets/pets/pet_floatlet.webp"
+   "sprite": "assets/pets/pet_floatlet.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_skymedusa",
@@ -5937,7 +6091,8 @@
     "en": "It drifts high above the clouds where only birds can see it. As Skymedusa, it has grown bolder and stronger.",
     "vi": "Nó trôi tận trên mây, nơi chỉ có chim muông nhìn thấy. Khi trở thành Skymedusa, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_skymedusa.webp"
+   "sprite": "assets/pets/pet_skymedusa.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_aeolion",
@@ -5975,7 +6130,8 @@
     "en": "It is the guardian of the high winds, and it loves to play tag with clouds.",
     "vi": "Nó là thần hộ vệ của những ngọn gió cao, và rất thích chơi đuổi bắt với mây."
    },
-   "sprite": "assets/pets/pet_aeolion.webp"
+   "sprite": "assets/pets/pet_aeolion.webp",
+   "bodyType": "floating"
   },
   {
    "id": "pet_twinkbun",
@@ -6014,7 +6170,8 @@
     "en": "On clear nights it traces new constellations across the sky.",
     "vi": "Vào những đêm quang đãng, nó vẽ nên những chòm sao mới trên bầu trời."
    },
-   "sprite": "assets/pets/pet_twinkbun.webp"
+   "sprite": "assets/pets/pet_twinkbun.webp",
+   "bodyType": "biped"
   },
   {
    "id": "pet_starhare",
@@ -6053,7 +6210,8 @@
     "en": "On clear nights it traces new constellations across the sky. As Starhare, it has grown bolder and stronger.",
     "vi": "Vào những đêm quang đãng, nó vẽ nên những chòm sao mới trên bầu trời. Khi trở thành Starhare, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_starhare.webp"
+   "sprite": "assets/pets/pet_starhare.webp",
+   "bodyType": "floating"
   },
   {
    "id": "pet_constellapin",
@@ -6092,7 +6250,8 @@
     "en": "On clear nights it traces new constellations across the sky. In its final form, Constellapin protects everything it loves.",
     "vi": "Vào những đêm quang đãng, nó vẽ nên những chòm sao mới trên bầu trời. Ở hình thái cuối, Constellapin bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_constellapin.webp"
+   "sprite": "assets/pets/pet_constellapin.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_glintpupa",
@@ -6130,7 +6289,8 @@
     "en": "Rainbows appear wherever its wings catch the morning light.",
     "vi": "Cầu vồng xuất hiện ở bất cứ nơi đâu đôi cánh nó đón nắng sớm."
    },
-   "sprite": "assets/pets/pet_glintpupa.webp"
+   "sprite": "assets/pets/pet_glintpupa.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_prismwing",
@@ -6168,7 +6328,8 @@
     "en": "Rainbows appear wherever its wings catch the morning light. As Prismwing, it has grown bolder and stronger.",
     "vi": "Cầu vồng xuất hiện ở bất cứ nơi đâu đôi cánh nó đón nắng sớm. Khi trở thành Prismwing, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_prismwing.webp"
+   "sprite": "assets/pets/pet_prismwing.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_aurorafly",
@@ -6206,7 +6367,8 @@
     "en": "Rainbows appear wherever its wings catch the morning light. In its final form, Aurorafly protects everything it loves.",
     "vi": "Cầu vồng xuất hiện ở bất cứ nơi đâu đôi cánh nó đón nắng sớm. Ở hình thái cuối, Aurorafly bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_aurorafly.webp"
+   "sprite": "assets/pets/pet_aurorafly.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_dawnpup",
@@ -6244,7 +6406,8 @@
     "en": "It howls at sunrise to wake the world gently.",
     "vi": "Nó tru lên lúc bình minh để đánh thức thế giới thật dịu dàng."
    },
-   "sprite": "assets/pets/pet_dawnpup.webp"
+   "sprite": "assets/pets/pet_dawnpup.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_sunhound",
@@ -6282,7 +6445,8 @@
     "en": "It howls at sunrise to wake the world gently. As Sunhound, it has grown bolder and stronger.",
     "vi": "Nó tru lên lúc bình minh để đánh thức thế giới thật dịu dàng. Khi trở thành Sunhound, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_sunhound.webp"
+   "sprite": "assets/pets/pet_sunhound.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_solarius",
@@ -6320,7 +6484,8 @@
     "en": "It howls at sunrise to wake the world gently. In its final form, Solarius protects everything it loves.",
     "vi": "Nó tru lên lúc bình minh để đánh thức thế giới thật dịu dàng. Ở hình thái cuối, Solarius bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_solarius.webp"
+   "sprite": "assets/pets/pet_solarius.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_gleamfoal",
@@ -6359,7 +6524,8 @@
     "en": "It is said that its horn can heal any broken heart.",
     "vi": "Người ta nói chiếc sừng của nó có thể chữa lành mọi trái tim tan vỡ."
    },
-   "sprite": "assets/pets/pet_gleamfoal.webp"
+   "sprite": "assets/pets/pet_gleamfoal.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_lumicorn",
@@ -6398,7 +6564,8 @@
     "en": "It is said that its horn can heal any broken heart. As Lumicorn, it has grown bolder and stronger.",
     "vi": "Người ta nói chiếc sừng của nó có thể chữa lành mọi trái tim tan vỡ. Khi trở thành Lumicorn, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_lumicorn.webp"
+   "sprite": "assets/pets/pet_lumicorn.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_celestallion",
@@ -6437,7 +6604,8 @@
     "en": "It is said that its horn can heal any broken heart. In its final form, Celestallion protects everything it loves.",
     "vi": "Người ta nói chiếc sừng của nó có thể chữa lành mọi trái tim tan vỡ. Ở hình thái cuối, Celestallion bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_celestallion.webp"
+   "sprite": "assets/pets/pet_celestallion.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_wisplet",
@@ -6475,7 +6643,8 @@
     "en": "It guides lost children home with its tiny lantern.",
     "vi": "Nó dẫn những em bé lạc đường về nhà bằng chiếc đèn lồng nhỏ."
    },
-   "sprite": "assets/pets/pet_wisplet.webp"
+   "sprite": "assets/pets/pet_wisplet.webp",
+   "bodyType": "floating"
   },
   {
    "id": "pet_lanternwisp",
@@ -6513,7 +6682,8 @@
     "en": "It guides lost children home with its tiny lantern. As Lanternwisp, it has grown bolder and stronger.",
     "vi": "Nó dẫn những em bé lạc đường về nhà bằng chiếc đèn lồng nhỏ. Khi trở thành Lanternwisp, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_lanternwisp.webp"
+   "sprite": "assets/pets/pet_lanternwisp.webp",
+   "bodyType": "floating"
   },
   {
    "id": "pet_sanctorch",
@@ -6551,7 +6721,8 @@
     "en": "It guides lost children home with its tiny lantern. In its final form, Sanctorch protects everything it loves.",
     "vi": "Nó dẫn những em bé lạc đường về nhà bằng chiếc đèn lồng nhỏ. Ở hình thái cuối, Sanctorch bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_sanctorch.webp"
+   "sprite": "assets/pets/pet_sanctorch.webp",
+   "bodyType": "floating"
   },
   {
    "id": "pet_glowala",
@@ -6589,7 +6760,8 @@
     "en": "It sleeps all day and glows gently all night.",
     "vi": "Nó ngủ cả ngày và tỏa sáng dịu dàng suốt đêm."
    },
-   "sprite": "assets/pets/pet_glowala.webp"
+   "sprite": "assets/pets/pet_glowala.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_lunarkoala",
@@ -6627,7 +6799,8 @@
     "en": "It sleeps all day and glows gently all night. As Lunarkoala, it has grown bolder and stronger.",
     "vi": "Nó ngủ cả ngày và tỏa sáng dịu dàng suốt đêm. Khi trở thành Lunarkoala, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_lunarkoala.webp"
+   "sprite": "assets/pets/pet_lunarkoala.webp",
+   "bodyType": "biped"
   },
   {
    "id": "pet_mirrorshell",
@@ -6665,7 +6838,8 @@
     "en": "Its mirror shell sends back any harm with a bright flash.",
     "vi": "Chiếc mai gương của nó phản lại mọi đòn tấn công bằng một tia sáng chói."
    },
-   "sprite": "assets/pets/pet_mirrorshell.webp"
+   "sprite": "assets/pets/pet_mirrorshell.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_reflectortoise",
@@ -6703,7 +6877,8 @@
     "en": "Its mirror shell sends back any harm with a bright flash. As Reflectortoise, it has grown bolder and stronger.",
     "vi": "Chiếc mai gương của nó phản lại mọi đòn tấn công bằng một tia sáng chói. Khi trở thành Reflectortoise, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_reflectortoise.webp"
+   "sprite": "assets/pets/pet_reflectortoise.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_sunbee",
@@ -6741,7 +6916,8 @@
     "en": "Its honey glows and tastes like a sunny afternoon.",
     "vi": "Mật của nó phát sáng và có vị như một buổi chiều nắng đẹp."
    },
-   "sprite": "assets/pets/pet_sunbee.webp"
+   "sprite": "assets/pets/pet_sunbee.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_radiantqueen",
@@ -6779,7 +6955,8 @@
     "en": "Its honey glows and tastes like a sunny afternoon. As Radiantqueen, it has grown bolder and stronger.",
     "vi": "Mật của nó phát sáng và có vị như một buổi chiều nắng đẹp. Khi trở thành Radiantqueen, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_radiantqueen.webp"
+   "sprite": "assets/pets/pet_radiantqueen.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_lumidrake",
@@ -6817,7 +6994,8 @@
     "en": "Legends say it was born from the first ray of light in the world.",
     "vi": "Truyền thuyết kể rằng nó sinh ra từ tia sáng đầu tiên của thế giới."
    },
-   "sprite": "assets/pets/pet_lumidrake.webp"
+   "sprite": "assets/pets/pet_lumidrake.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_duskit",
@@ -6855,7 +7033,8 @@
     "en": "It only appears at dusk, and disappears the moment you blink.",
     "vi": "Nó chỉ xuất hiện lúc hoàng hôn, và biến mất ngay khi bạn chớp mắt."
    },
-   "sprite": "assets/pets/pet_duskit.webp"
+   "sprite": "assets/pets/pet_duskit.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_umbracat",
@@ -6893,7 +7072,8 @@
     "en": "It only appears at dusk, and disappears the moment you blink. As Umbracat, it has grown bolder and stronger.",
     "vi": "Nó chỉ xuất hiện lúc hoàng hôn, và biến mất ngay khi bạn chớp mắt. Khi trở thành Umbracat, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_umbracat.webp"
+   "sprite": "assets/pets/pet_umbracat.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_noctyrant",
@@ -6931,7 +7111,8 @@
     "en": "It only appears at dusk, and disappears the moment you blink. In its final form, Noctyrant protects everything it loves.",
     "vi": "Nó chỉ xuất hiện lúc hoàng hôn, và biến mất ngay khi bạn chớp mắt. Ở hình thái cuối, Noctyrant bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_noctyrant.webp"
+   "sprite": "assets/pets/pet_noctyrant.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_flitbat",
@@ -6969,7 +7150,8 @@
     "en": "It sings lullabies that only the moon can hear.",
     "vi": "Nó hát những khúc ru mà chỉ vầng trăng mới nghe thấy."
    },
-   "sprite": "assets/pets/pet_flitbat.webp"
+   "sprite": "assets/pets/pet_flitbat.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_echowing",
@@ -7007,7 +7189,8 @@
     "en": "It sings lullabies that only the moon can hear. As Echowing, it has grown bolder and stronger.",
     "vi": "Nó hát những khúc ru mà chỉ vầng trăng mới nghe thấy. Khi trở thành Echowing, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_echowing.webp"
+   "sprite": "assets/pets/pet_echowing.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_vespergrave",
@@ -7045,7 +7228,8 @@
     "en": "It sings lullabies that only the moon can hear. In its final form, Vespergrave protects everything it loves.",
     "vi": "Nó hát những khúc ru mà chỉ vầng trăng mới nghe thấy. Ở hình thái cuối, Vespergrave bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_vespergrave.webp"
+   "sprite": "assets/pets/pet_vespergrave.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_corvlet",
@@ -7083,7 +7267,8 @@
     "en": "It collects shiny secrets and never forgets a face.",
     "vi": "Nó sưu tầm những bí mật lấp lánh và không bao giờ quên một gương mặt."
    },
-   "sprite": "assets/pets/pet_corvlet.webp"
+   "sprite": "assets/pets/pet_corvlet.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_ravenoir",
@@ -7121,7 +7306,8 @@
     "en": "It collects shiny secrets and never forgets a face. As Ravenoir, it has grown bolder and stronger.",
     "vi": "Nó sưu tầm những bí mật lấp lánh và không bao giờ quên một gương mặt. Khi trở thành Ravenoir, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_ravenoir.webp"
+   "sprite": "assets/pets/pet_ravenoir.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_corvonarch",
@@ -7159,7 +7345,8 @@
     "en": "It collects shiny secrets and never forgets a face. In its final form, Corvonarch protects everything it loves.",
     "vi": "Nó sưu tầm những bí mật lấp lánh và không bao giờ quên một gương mặt. Ở hình thái cuối, Corvonarch bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_corvonarch.webp"
+   "sprite": "assets/pets/pet_corvonarch.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_wispooky",
@@ -7197,7 +7384,8 @@
     "en": "It loves to play hide-and-seek in old libraries.",
     "vi": "Nó rất thích chơi trốn tìm trong những thư viện cũ."
    },
-   "sprite": "assets/pets/pet_wispooky.webp"
+   "sprite": "assets/pets/pet_wispooky.webp",
+   "bodyType": "floating"
   },
   {
    "id": "pet_phantomist",
@@ -7235,7 +7423,8 @@
     "en": "It loves to play hide-and-seek in old libraries. As Phantomist, it has grown bolder and stronger.",
     "vi": "Nó rất thích chơi trốn tìm trong những thư viện cũ. Khi trở thành Phantomist, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_phantomist.webp"
+   "sprite": "assets/pets/pet_phantomist.webp",
+   "bodyType": "floating"
   },
   {
    "id": "pet_spectreign",
@@ -7273,7 +7462,8 @@
     "en": "It loves to play hide-and-seek in old libraries. In its final form, Spectreign protects everything it loves.",
     "vi": "Nó rất thích chơi trốn tìm trong những thư viện cũ. Ở hình thái cuối, Spectreign bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_spectreign.webp"
+   "sprite": "assets/pets/pet_spectreign.webp",
+   "bodyType": "floating"
   },
   {
    "id": "pet_dreamlop",
@@ -7311,7 +7501,8 @@
     "en": "If you dream of it, you will wake up feeling brave.",
     "vi": "Nếu bạn mơ thấy nó, bạn sẽ thức dậy với lòng dũng cảm."
    },
-   "sprite": "assets/pets/pet_dreamlop.webp"
+   "sprite": "assets/pets/pet_dreamlop.webp",
+   "bodyType": "serpent"
   },
   {
    "id": "pet_somnihare",
@@ -7349,7 +7540,8 @@
     "en": "If you dream of it, you will wake up feeling brave. As Somnihare, it has grown bolder and stronger.",
     "vi": "Nếu bạn mơ thấy nó, bạn sẽ thức dậy với lòng dũng cảm. Khi trở thành Somnihare, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_somnihare.webp"
+   "sprite": "assets/pets/pet_somnihare.webp",
+   "bodyType": "serpent"
   },
   {
    "id": "pet_lunadream",
@@ -7387,7 +7579,8 @@
     "en": "If you dream of it, you will wake up feeling brave. In its final form, Lunadream protects everything it loves.",
     "vi": "Nếu bạn mơ thấy nó, bạn sẽ thức dậy với lòng dũng cảm. Ở hình thái cuối, Lunadream bảo vệ mọi điều nó yêu quý."
    },
-   "sprite": "assets/pets/pet_lunadream.webp"
+   "sprite": "assets/pets/pet_lunadream.webp",
+   "bodyType": "serpent"
   },
   {
    "id": "pet_shadeleon",
@@ -7426,7 +7619,8 @@
     "en": "It can vanish into any shadow, even the one under your bed.",
     "vi": "Nó có thể biến mất vào bất kỳ bóng tối nào, kể cả bóng dưới gầm giường bạn."
    },
-   "sprite": "assets/pets/pet_shadeleon.webp"
+   "sprite": "assets/pets/pet_shadeleon.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_voidchameleon",
@@ -7465,7 +7659,8 @@
     "en": "It can vanish into any shadow, even the one under your bed. As Voidchameleon, it has grown bolder and stronger.",
     "vi": "Nó có thể biến mất vào bất kỳ bóng tối nào, kể cả bóng dưới gầm giường bạn. Khi trở thành Voidchameleon, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_voidchameleon.webp"
+   "sprite": "assets/pets/pet_voidchameleon.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_snuffwick",
@@ -7503,7 +7698,8 @@
     "en": "Its blue flame burns cold and casts dancing shadows.",
     "vi": "Ngọn lửa xanh của nó cháy lạnh và vẽ nên những chiếc bóng nhảy múa."
    },
-   "sprite": "assets/pets/pet_snuffwick.webp"
+   "sprite": "assets/pets/pet_snuffwick.webp",
+   "bodyType": "floating"
   },
   {
    "id": "pet_gloomcandle",
@@ -7541,7 +7737,8 @@
     "en": "Its blue flame burns cold and casts dancing shadows. As Gloomcandle, it has grown bolder and stronger.",
     "vi": "Ngọn lửa xanh của nó cháy lạnh và vẽ nên những chiếc bóng nhảy múa. Khi trở thành Gloomcandle, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_gloomcandle.webp"
+   "sprite": "assets/pets/pet_gloomcandle.webp",
+   "bodyType": "floating"
   },
   {
    "id": "pet_webbit",
@@ -7579,7 +7776,8 @@
     "en": "Its webs catch morning dew that sparkles like diamonds.",
     "vi": "Mạng nhện của nó hứng sương mai lấp lánh như kim cương."
    },
-   "sprite": "assets/pets/pet_webbit.webp"
+   "sprite": "assets/pets/pet_webbit.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_nightweaver",
@@ -7617,7 +7815,8 @@
     "en": "Its webs catch morning dew that sparkles like diamonds. As Nightweaver, it has grown bolder and stronger.",
     "vi": "Mạng nhện của nó hứng sương mai lấp lánh như kim cương. Khi trở thành Nightweaver, nó dạn dĩ và mạnh mẽ hơn."
    },
-   "sprite": "assets/pets/pet_nightweaver.webp"
+   "sprite": "assets/pets/pet_nightweaver.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_eclipsar",
@@ -7655,7 +7854,8 @@
     "en": "It only howls during an eclipse, and the stars answer back.",
     "vi": "Nó chỉ tru lên khi có nhật thực, và những vì sao đáp lời."
    },
-   "sprite": "assets/pets/pet_eclipsar.webp"
+   "sprite": "assets/pets/pet_eclipsar.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_dv_aurelion",
@@ -7694,7 +7894,8 @@
     "en": "Aurelion's diamond mane refracts sunlight into shields for its friends.",
     "vi": "Bờm kim cương của Aurelion khúc xạ ánh nắng thành tấm khiên che chở đồng đội."
    },
-   "sprite": "assets/pets/pet_dv_aurelion.webp"
+   "sprite": "assets/pets/pet_dv_aurelion.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_dv_diamaris",
@@ -7732,7 +7933,8 @@
     "en": "Every tail of Diamaris holds a drop of the deepest ocean, cut like a jewel.",
     "vi": "Mỗi chiếc đuôi của Diamaris chứa một giọt đại dương sâu thẳm, được mài như ngọc quý."
    },
-   "sprite": "assets/pets/pet_dv_diamaris.webp"
+   "sprite": "assets/pets/pet_dv_diamaris.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_dv_regalwing",
@@ -7770,7 +7972,8 @@
     "en": "Regalwing's feathers are said to be minted from the first sunrise.",
     "vi": "Người ta nói lông vũ của Regalwing được đúc từ bình minh đầu tiên."
    },
-   "sprite": "assets/pets/pet_dv_regalwing.webp"
+   "sprite": "assets/pets/pet_dv_regalwing.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_dv_opulynx",
@@ -7809,7 +8012,8 @@
     "en": "Opulynx moves so fast that only a gold afterimage remains.",
     "vi": "Opulynx di chuyển nhanh đến mức chỉ còn lại một vệt sáng vàng."
    },
-   "sprite": "assets/pets/pet_dv_opulynx.webp"
+   "sprite": "assets/pets/pet_dv_opulynx.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_dv_jadeheart",
@@ -7848,7 +8052,8 @@
     "en": "Jadeheart's shell glows warmly whenever a friend is hurt.",
     "vi": "Mai rùa của Jadeheart tỏa sáng ấm áp mỗi khi đồng đội bị thương."
    },
-   "sprite": "assets/pets/pet_dv_jadeheart.webp"
+   "sprite": "assets/pets/pet_dv_jadeheart.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_dv_lanternix",
@@ -7887,7 +8092,8 @@
     "en": "Lanternix appears on festival nights, guiding lost travellers home.",
     "vi": "Lanternix xuất hiện trong những đêm hội, dẫn lối người lạc trở về nhà."
    },
-   "sprite": "assets/pets/pet_dv_lanternix.webp"
+   "sprite": "assets/pets/pet_dv_lanternix.webp",
+   "bodyType": "floating"
   },
   {
    "id": "pet_dv_frostbloom",
@@ -7926,7 +8132,8 @@
     "en": "Wherever Frostbloom steps, snow-white blossoms bloom for a single night.",
     "vi": "Nơi Frostbloom bước qua, những đóa hoa tuyết trắng nở rộ trong một đêm."
    },
-   "sprite": "assets/pets/pet_dv_frostbloom.webp"
+   "sprite": "assets/pets/pet_dv_frostbloom.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_dv_sakuranne",
@@ -7965,7 +8172,8 @@
     "en": "Sakuranne's sneeze scatters a storm of spring petals.",
     "vi": "Một cái hắt hơi của Sakuranne làm bung ra cơn bão cánh hoa mùa xuân."
    },
-   "sprite": "assets/pets/pet_dv_sakuranne.webp"
+   "sprite": "assets/pets/pet_dv_sakuranne.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_dv_galekite",
@@ -8004,7 +8212,8 @@
     "en": "Galekite rides the summer breeze higher than any kite.",
     "vi": "Galekite cưỡi gió hè bay cao hơn mọi cánh diều."
    },
-   "sprite": "assets/pets/pet_dv_galekite.webp"
+   "sprite": "assets/pets/pet_dv_galekite.webp",
+   "bodyType": "winged"
   },
   {
    "id": "pet_dv_harvestmoon",
@@ -8043,7 +8252,8 @@
     "en": "Harvestmoon keeps watch over the fields on the longest autumn night.",
     "vi": "Harvestmoon canh giữ cánh đồng trong đêm thu dài nhất."
    },
-   "sprite": "assets/pets/pet_dv_harvestmoon.webp"
+   "sprite": "assets/pets/pet_dv_harvestmoon.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_dv_nebulon",
@@ -8081,7 +8291,8 @@
     "en": "Nebulon was hatched from a falling star and still hums with its light.",
     "vi": "Nebulon nở ra từ một ngôi sao băng và vẫn ngân vang ánh sáng của nó."
    },
-   "sprite": "assets/pets/pet_dv_nebulon.webp"
+   "sprite": "assets/pets/pet_dv_nebulon.webp",
+   "bodyType": "floating"
   },
   {
    "id": "pet_dv_astravel",
@@ -8120,7 +8331,8 @@
     "en": "Make a wish when Astravel gallops across the night sky.",
     "vi": "Hãy ước khi Astravel phi nước đại qua bầu trời đêm."
    },
-   "sprite": "assets/pets/pet_dv_astravel.webp"
+   "sprite": "assets/pets/pet_dv_astravel.webp",
+   "bodyType": "biped"
   },
   {
    "id": "pet_dv_quasark",
@@ -8158,7 +8370,8 @@
     "en": "Quasark swims between the stars, carrying lost comets home.",
     "vi": "Quasark bơi giữa các vì sao, mang những sao chổi lạc lối trở về."
    },
-   "sprite": "assets/pets/pet_dv_quasark.webp"
+   "sprite": "assets/pets/pet_dv_quasark.webp",
+   "bodyType": "floating"
   },
   {
    "id": "pet_dv_solflare",
@@ -8196,7 +8409,8 @@
     "en": "Solflare is a fragment of a distant sun that decided to be a pet.",
     "vi": "Solflare là mảnh vỡ của một mặt trời xa xôi quyết định trở thành thú cưng."
    },
-   "sprite": "assets/pets/pet_dv_solflare.webp"
+   "sprite": "assets/pets/pet_dv_solflare.webp",
+   "bodyType": "quadruped"
   },
   {
    "id": "pet_dv_orbiwisp",
@@ -8235,7 +8449,8 @@
     "en": "Orbiwisp's rings hum faster the closer a storm comes.",
     "vi": "Vòng quỹ đạo của Orbiwisp ngân càng nhanh khi giông bão đến gần."
    },
-   "sprite": "assets/pets/pet_dv_orbiwisp.webp"
+   "sprite": "assets/pets/pet_dv_orbiwisp.webp",
+   "bodyType": "floating"
   }
  ]
 }

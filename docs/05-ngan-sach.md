@@ -2,7 +2,7 @@
 
 | Hạng mục | Trần | Đã chi (theo usage thực tế của API) |
 |---|---|---|
-| Tổng | 60 USD | **2.0855 USD** (50 lần gọi) |
+| Tổng | 60 USD | **2.9536 USD** (67 lần gọi) |
 | Tài nguyên còn thiếu | 50 USD | 2.0855 |
 | Dự phòng | 10 USD | 0 |
 
@@ -17,3 +17,9 @@
 - `gpt-image-2.5-flare` không hỗ trợ tham số `input_fidelity` (HTTP 400 `invalid_input_fidelity_model`, không tính phí) → pipeline bỏ tham số này.
 - 10 nền mới: đăng nhập, lò rèn trang bị, học viện, vườn, thám hiểm, đấu trường, boss, bảo điển, sảnh nhiệm vụ, phòng trang trí (3 nền được tạo lại không có nhân vật để giao diện gọn hơn).
 - Sprite sheet: 8 hiệu ứng chiến đấu theo hệ, 6 hiệu ứng (hồi máu, khiên, lên cấp, nở trứng, tiến hóa, bạo kích), 8 cây trồng (mầm/chín), 8 huy hiệu hạng, 6 icon học viện, 4 điểm đến thám hiểm.
+
+## Đợt 3 (bám concept từng chi tiết + animation)
+- Ảnh concept của chủ dự án lưu ở `design/references/`, cắt từng màn ở `assets-source/concept/` và dùng làm ảnh tham chiếu cho `/images/edits`.
+- Tạo lại nền Nhà, Tiệm, Mạo Hiểm, Tháp, Sảnh tầng, Chiến thắng, Pet bằng cách xóa UI khỏi ảnh concept (giữ nguyên bố cục, vật thể, màu); NPC, 3 trứng, bệ, băng-rôn, bộ UI (thanh tiêu đề, tab, nút vàng, pill, ô vật phẩm, panel, nút ?), nút màn/BOSS/sao/nút Chiến Đấu được tách từ concept.
+- Animation nhân vật: chu kỳ đi bộ 6 khung + 4 tư thế (ngồi, ngủ, vui, vuốt ve Pet) cho nam và nữ, tạo bằng chỉnh sửa ảnh gốc.
+- Tổng: 2.9536 USD / 60 USD.

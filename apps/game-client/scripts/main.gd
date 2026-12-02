@@ -32,6 +32,8 @@ func _ready() -> void:
 		if a.begins_with("--autotest="): shot_dir = a.substr(11)
 	if shot_dir != "":
 		await _autotest(shot_dir); return
+	if "--autotest-movie" in OS.get_cmdline_user_args():
+		await _movie(); return
 	if Api.has_session() and await Game.refresh_me():
 		goto("home")
 	elif Api.has_session():
@@ -134,3 +136,24 @@ static func _older(a: String, b: String) -> bool:
 		var p := int(x[i]) if i < x.size() else 0; var q := int(y[i]) if i < y.size() else 0
 		if p != q: return p < q
 	return false
+
+## Dev-only: a short scripted session for Movie Maker (`--write-movie x.avi --fixed-fps 30 -- --autotest-movie`).
+func _movie() -> void:
+	var user := "mv%d" % (Time.get_unix_time_from_system() as int)
+	var r := await Api.call_api("POST", "/v1/auth/register", {"email": user + "@qa.local", "password": "QaPass!2345"})
+	Api.save_tokens(r.data.accessToken, r.data.refreshToken)
+	await Api.call_api("POST", "/v1/character", {"name": "Huấn Luyện %d" % (randi() % 900 + 100), "gender": "nam"})
+	await Api.call_api("POST", "/v1/eggs/open", {"eggId": "trung_thuong", "count": 3}, true)
+	var pets := await Api.call_api("GET", "/v1/pets")
+	var ids := []
+	for p in pets.data.pets: ids.append(int(p.id))
+	ids.resize(6)
+	for i in 6:
+		if ids[i] == null: ids[i] = 0
+	await Api.call_api("PUT", "/v1/teams/adventure", {"slots": ids})
+	await Game.refresh_me()
+	goto("home", {}); await get_tree().create_timer(12.0).timeout
+	goto("shop", {}); await get_tree().create_timer(2.0).timeout
+	current.call("_open", Game.config.eggs[1], 1); await get_tree().create_timer(5.0).timeout
+	goto("battle", {"kind": "adventure", "n": 1}); await get_tree().create_timer(14.0).timeout
+	get_tree().quit(0)

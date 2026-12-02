@@ -46,8 +46,8 @@ func _layout(us: Array) -> void:
 		var y := 820 + row * 190 if side == 0 else 420 - row * 190
 		var pos := Vector2(80 + col * 210, y)
 		var holder := Control.new(); holder.position = pos; holder.size = Vector2(170, 170); add_child(holder)
-		var sp := TextureRect.new(); sp.texture = Game.pet_tex(u.formId); sp.expand_mode = TextureRect.EXPAND_IGNORE_SIZE; sp.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
-		sp.size = Vector2(170, 150); sp.flip_h = side == 1; sp.pivot_offset = Vector2(85, 150); holder.add_child(sp)
+		var sp := PetAnim.make(str(u.formId), Vector2(170, 150)); sp.flip_h = side == 1; holder.add_child(sp)
+		if sp.body_type == "winged": sp.position.y = -14   # flyers hover above the ground line
 		var hpbg := ColorRect.new(); hpbg.color = Color(0, 0, 0, 0.5); hpbg.position = Vector2(15, 150); hpbg.size = Vector2(140, 12); holder.add_child(hpbg)
 		var hp := ColorRect.new(); hp.color = Color("#5fe07a") if side == 0 else Color("#ff6b6b"); hp.position = Vector2(15, 150); hp.size = Vector2(140, 12); holder.add_child(hp)
 		var en := ColorRect.new(); en.color = Color("#5ab4ff"); en.position = Vector2(15, 164); en.size = Vector2(0, 6); holder.add_child(en)
@@ -66,9 +66,10 @@ func _play(log: Array) -> void:
 			"basic", "skill":
 				last_actor = a
 				if nodes.has(a) and not skipping:
-					var sp: TextureRect = nodes[a].sprite
-					var tw := sp.create_tween(); var dir := -30.0 if units[a].side == 0 else 30.0
-					tw.tween_property(sp, "position:y", dir, 0.08 / speed); tw.tween_property(sp, "position:y", 0.0, 0.1 / speed)
+					var sp: PetAnim = nodes[a].sprite
+					var dir := Vector2(0, -1) if int(units[a].side) == 0 else Vector2(0, 1)
+					if kind_e == "skill": sp.skill(speed)
+					else: sp.attack(dir, speed)
 					if kind_e == "skill":
 						_float(a, Game.display.skills.get(units[a].get("skill", ""), "Kỹ năng"), Color("#ffe27a")); Sound.play("skill")
 				await _wait(0.18 if kind_e == "basic" else 0.35)
@@ -78,18 +79,25 @@ func _play(log: Array) -> void:
 			"heal", "regen":
 				units[b].hp = mini(int(units[b].maxHp), int(units[b].hp) + v); _bars(b); _float(b, "+%d" % v, Color("#7dff9a")); _fx("fx_heal", b)
 				await _wait(0.1)
-			"miss": _float(b, "Trượt", Color.WHITE); await _wait(0.1)
+			"miss":
+				_float(b, "Né!", Color.WHITE)
+				if nodes.has(b) and not skipping: nodes[b].sprite.dodge(speed)
+				await _wait(0.1)
 			"down":
-				if nodes.has(a) and not skipping:
-					var tw2: Tween = (nodes[a].holder as Control).create_tween(); tw2.tween_property(nodes[a].holder, "modulate:a", 0.25, 0.3 / speed)
+				if nodes.has(a) and not skipping: nodes[a].sprite.defeat(speed)
 				elif nodes.has(a): nodes[a].holder.modulate.a = 0.25
 			"skip": _float(a, "Choáng", Color("#c9b6ff")); await _wait(0.1)
 			_:
 				if kind_e.begins_with("status:"):
 					_float(b, kind_e.substr(7), Color("#c9b6ff"))
-					if kind_e == "status:shield": _fx("fx_shield", b)
-	# final state (also when skipped)
+					if kind_e == "status:shield":
+						_fx("fx_shield", b)
+						if nodes.has(b) and not skipping: nodes[b].sprite.defend(speed)
+	# final state (also when skipped); winners celebrate
 	for uid in nodes: _bars(uid)
+	var win_side := 0 if bool(result.get("won", false)) else 1
+	for uid in nodes:
+		if int(units[uid].side) == win_side and int(units[uid].hp) > 0: nodes[uid].sprite.victory()
 
 func _hit(b: int, v: int, flag: int) -> void:
 	if not units.has(b): return
@@ -101,6 +109,9 @@ func _hit(b: int, v: int, flag: int) -> void:
 	if skipping: return
 	Sound.play("hit")
 	var atk_el := str(units.get(last_actor, {}).get("element", ""))
+	if nodes.has(b) and not skipping:
+		var from := Vector2(0, 1) if int(units[b].side) == 0 else Vector2(0, -1)
+		nodes[b].sprite.hit(from, bool(flag & 1), speed)
 	_fx("fx_crit" if flag & 1 else ("fx_" + atk_el if atk_el != "" else "fx_slash"), b)
 	_float(b, ("BẠO KÍCH -%d" if flag & 1 else "-%d") % v, Color("#ffcf4a") if flag & 1 else Color("#ff6060"))
 	var sp: TextureRect = nodes[b].sprite
@@ -108,7 +119,9 @@ func _hit(b: int, v: int, flag: int) -> void:
 
 func _bars(uid: int) -> void:
 	if not nodes.has(uid): return
-	nodes[uid].hp.size.x = 140.0 * float(units[uid].hp) / maxf(1.0, float(units[uid].maxHp))
+	var w := 140.0 * float(units[uid].hp) / maxf(1.0, float(units[uid].maxHp))
+	if skipping: nodes[uid].hp.size.x = w
+	else: nodes[uid].hp.create_tween().tween_property(nodes[uid].hp, "size:x", w, 0.25 / speed)
 	nodes[uid].en.size.x = 140.0 * float(units[uid].get("energy", 0)) / 100.0
 
 func _float(uid: int, text: String, color: Color) -> void:

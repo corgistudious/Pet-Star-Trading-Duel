@@ -50,7 +50,7 @@ func bg_point(ix: float, iy: float) -> Vector2:
 ## Feature page like the concepts: header bar (icon · title · ?) on top, scrollable body, bottom navigation. No status bar.
 const SCREEN_BG := {"gear": "bg_gear", "academy": "bg_academy", "garden": "bg_garden", "expedition": "bg_expedition", "arena": "bg_arena", "boss": "bg_boss", "codex": "bg_codex",
 	"missions": "bg_missions", "checkin": "bg_missions", "mail": "bg_missions", "inventory": "bg_missions", "decor": "bg_decor_room", "activities": "bg_login", "more": "bg_missions",
-	"pets": "bg_codex", "pet_detail": "bg_codex", "team": "bg_tower_floor", "login": "bg_login", "create": "bg_login", "visit": "bg_home_loft"}
+	"pets": "bg_pet", "pet_detail": "bg_pet", "team": "bg_tower_floor", "login": "bg_login", "create": "bg_login", "visit": "bg_home_loft"}
 
 func page(title: String, bg := "res://assets/ui/bg_duel_portrait.webp", dim := 0.35) -> VBoxContainer:
 	var here0: String = get_script().resource_path.get_file().get_basename()
@@ -73,7 +73,7 @@ func top_bar() -> void:
 	var row := Ui.hbox(bar, 10)
 	var av := PanelContainer.new(); av.add_theme_stylebox_override("panel", Ui.box(Color("#fff3d6"), 50, Ui.GOLD, 5, 4)); row.add_child(av)
 	Ui.icon(av, Game.trainer_path(), 84)
-	var info := PanelContainer.new(); info.add_theme_stylebox_override("panel", Ui.box(Color(0.15, 0.1, 0.35, 0.82), 20)); row.add_child(info)
+	var info := PanelContainer.new(); info.add_theme_stylebox_override("panel", Ui.dark_panel()); row.add_child(info)
 	info.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	var iv := Ui.vbox(info, 2)
 	var nm := Ui.label(iv, str(m.get("name", "")), 24, Color.WHITE, true); nm.autowrap_mode = TextServer.AUTOWRAP_OFF; nm.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
@@ -82,7 +82,7 @@ func top_bar() -> void:
 	Ui.icon_text(pr, "ic_power", Game.fmt(m.get("best_team_power", 0)), 18, Color("#ffd2e8"))
 	Ui.icon_text(pr, "ic_charm", Game.fmt(m.get("charm", 0)), 18, Color("#ffd2e8"))
 	for cur in [["BEAN", "ui_currency_mini_green_bean"], ["STAR", "ui_currency_rainbow_star"]]:
-		var c := PanelContainer.new(); c.add_theme_stylebox_override("panel", Ui.box(Color(0.15, 0.1, 0.35, 0.82), 30)); row.add_child(c)
+		var c := PanelContainer.new(); c.add_theme_stylebox_override("panel", Ui.dark_panel()); row.add_child(c)
 		var h := Ui.hbox(c, 4); Ui.icon(h, "res://assets/ui/%s.webp" % cur[1], 40)
 		var v := Ui.label(h, Game.fmt(Game.wallet.get(cur[0], 0)), 22, Color.WHITE, true); v.autowrap_mode = TextServer.AUTOWRAP_OFF
 

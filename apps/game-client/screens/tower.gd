@@ -27,7 +27,7 @@ func build() -> void:
 		if f >= 1: Ui.pill(floors, "Tầng %d" % f, "res://assets/ui/icons/ic_check.png")
 	# progress panel
 	var pp := PanelContainer.new(); pp.position = Vector2(468, 0); pp.custom_minimum_size = Vector2(224, 0)
-	pp.add_theme_stylebox_override("panel", Ui.box(Color(0.22, 0.16, 0.45, 0.92), 22, Color("#b9a6ff"), 3, 6)); stage.add_child(pp)
+	pp.add_theme_stylebox_override("panel", Ui.dark_panel()); stage.add_child(pp)
 	var pv := Ui.vbox(pp, 4)
 	Ui.label(pv, "Tiến Độ", 22, Color("#ffe9a8"), true, HORIZONTAL_ALIGNMENT_CENTER)
 	Ui.label(pv, "Tầng cao nhất", 18, Color.WHITE, false, HORIZONTAL_ALIGNMENT_CENTER)

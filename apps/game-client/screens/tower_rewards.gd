@@ -7,7 +7,7 @@ func build() -> void:
 	var row := Ui.hbox(body, 6)
 	for t in [["progress", "Thưởng Tiến Độ"], ["daily", "Thưởng Ngày"], ["rank", "Thưởng XH"]]:
 		Ui.button(row, t[1], func(): Game.main.goto("tower_rewards", {"tab": t[0]}), "gold" if tab == t[0] else "gray", 19, 60).size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	var list := PanelContainer.new(); list.add_theme_stylebox_override("panel", Ui.box(Color(0.2, 0.14, 0.42, 0.85), 22, Color("#b9a6ff"), 3, 6)); body.add_child(list)
+	var list := PanelContainer.new(); list.add_theme_stylebox_override("panel", Ui.dark_panel()); body.add_child(list)
 	var lv := Ui.vbox(list, 10)
 	if tab == "progress":
 		var r := await Api.call_api("GET", "/v1/tower")

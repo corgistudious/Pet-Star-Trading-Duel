@@ -12,7 +12,7 @@ sp = json.load(open(f'{root}/packages/game-config/data/species.json'))
 b = json.load(open(f'{root}/packages/game-config/data/balance.json'))
 sk = json.load(open(f'{root}/packages/game-config/data/skills.json'))
 # display data only: names, elements, sprites, skill names. Odds and rules come from the server (/v1/config).
-out = {'forms': {f['id']: {'name': f['name']['vi'], 'element': f['element'], 'specialty': f['specialty'], 'stage': f['stage'], 'evolvesTo': f['evolvesTo'], 'skill': f['active']} for f in sp['forms']},
+out = {'forms': {f['id']: {'name': f['name']['vi'], 'element': f['element'], 'specialty': f['specialty'], 'stage': f['stage'], 'evolvesTo': f['evolvesTo'], 'skill': f['active'], 'bodyType': f.get('bodyType', 'quadruped')} for f in sp['forms']},
        'skills': {k: v['name']['vi'] for k, v in sk['skills'].items()},
        'elements': b['elementNames'], 'specialties': b['specialties'], 'qualities': {q['id']: {'name': q['name'], 'color': q['color'], 'order': q['order']} for q in b['qualities']}}
 json.dump(out, open(f'{c}/data/display.json', 'w'), ensure_ascii=False)

@@ -23,6 +23,20 @@ func _ready() -> void:
 	theme.set_color("font_placeholder_color", "LineEdit", Color("#a59fc2"))
 	theme.set_color("font_color", "Label", INK)
 
+## 9-slice skin from the concept UI kit (assets/ui/gen/ui_*.webp); null when the texture is missing.
+func skin(name: String, margin_k := 0.42, pad := Vector4(18, 10, 18, 10)) -> StyleBox:
+	var t: Texture2D = Game.tex("res://assets/ui/gen/%s.webp" % name)
+	if t == null: return null
+	var s := StyleBoxTexture.new(); s.texture = t
+	var m := minf(t.get_width(), t.get_height()) * margin_k
+	s.texture_margin_left = m; s.texture_margin_right = m; s.texture_margin_top = m; s.texture_margin_bottom = m
+	s.content_margin_left = pad.x; s.content_margin_top = pad.y; s.content_margin_right = pad.z; s.content_margin_bottom = pad.w
+	return s
+
+func dark_panel() -> StyleBox:
+	var s := skin("ui_panel", 0.18, Vector4(16, 14, 16, 14))
+	return s if s else box(Color(0.2, 0.14, 0.42, 0.92), 18, Color("#b9a6ff"), 3, 6)
+
 func box(color: Color, radius := 24, border := Color(0, 0, 0, 0), bw := 0, shadow := 8) -> StyleBoxFlat:
 	var s := StyleBoxFlat.new()
 	s.bg_color = color; s.set_corner_radius_all(radius); s.border_color = border; s.set_border_width_all(bw)
@@ -76,6 +90,14 @@ func button(parent: Node, text: String, cb: Callable, variant := "gold", size :=
 	var d := n.duplicate(); d.bg_color = Color("#d8d4e6"); d.border_color = Color("#aaa3c4")
 	b.add_theme_stylebox_override("normal", n); b.add_theme_stylebox_override("hover", h); b.add_theme_stylebox_override("pressed", p)
 	b.add_theme_stylebox_override("disabled", d); b.add_theme_stylebox_override("focus", StyleBoxEmpty.new())
+	var sk_name: String = {"gold": "ui_btn_gold", "gray": "ui_tab_off"}.get(variant, "")
+	var sk: StyleBox = skin(sk_name, 0.45, Vector4(22, 6, 22, 10)) if sk_name != "" else null
+	if sk:
+		var skp: StyleBox = sk.duplicate(); (skp as StyleBoxTexture).modulate_color = Color(0.9, 0.85, 0.8)
+		b.add_theme_stylebox_override("normal", sk); b.add_theme_stylebox_override("hover", sk); b.add_theme_stylebox_override("pressed", skp)
+		var skd: StyleBox = sk.duplicate(); (skd as StyleBoxTexture).modulate_color = Color(0.6, 0.6, 0.65, 0.9); b.add_theme_stylebox_override("disabled", skd)
+		var fc := Color("#6b3a00") if variant == "gold" else Color("#4a3f7a")
+		for st2 in ["font_color", "font_hover_color", "font_pressed_color", "font_focus_color"]: b.add_theme_color_override(st2, fc)
 	b.pressed.connect(func():
 		var tw := b.create_tween()
 		b.pivot_offset = b.size / 2
@@ -132,14 +154,15 @@ func icon_text(parent: Node, icon_name: String, text: String, size := 22, color 
 
 ## Pet card like the concept: quality background, grade badge (SSS…E), element circle, level + stars strip, name ribbon.
 func pet_card(parent: Node, p: Dictionary, cb: Callable, w := 200) -> Control:
-	var q: Color = Game.quality_color(p.quality)
+	var EL := {"hoa": Color("#ff8a4c"), "thuy": Color("#5fa8ff"), "moc": Color("#7fd36a"), "tho": Color("#d8b070"), "loi": Color("#ffd24a"), "quang": Color("#ff9fd0"), "am": Color("#a28cff")}
+	var q: Color = EL.get(str(p.element), Game.quality_color(p.quality))
 	var card := PanelContainer.new()
 	card.custom_minimum_size = Vector2(w, w * 1.18)
-	var st := box(q.lerp(Color.WHITE, 0.35), 20, q.lightened(0.45), 4, 6)
+	var st := box(q, 18, Color("#ffe28a"), 4, 6)
 	st.set_content_margin_all(0)
 	card.add_theme_stylebox_override("panel", st)
 	var stack := Control.new(); stack.custom_minimum_size = card.custom_minimum_size; card.add_child(stack)
-	var glow := ColorRect.new(); glow.color = Color(1, 1, 1, 0.18); glow.position = Vector2(6, 6); glow.size = Vector2(w - 12, w * 0.55); glow.mouse_filter = Control.MOUSE_FILTER_IGNORE; stack.add_child(glow)
+	var glow := ColorRect.new(); glow.color = Color(1, 1, 1, 0.22); glow.position = Vector2(6, 6); glow.size = Vector2(w - 12, w * 0.55); glow.mouse_filter = Control.MOUSE_FILTER_IGNORE; stack.add_child(glow)
 	var img := TextureRect.new(); img.texture = Game.pet_tex(p.formId); img.expand_mode = TextureRect.EXPAND_IGNORE_SIZE; img.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 	img.position = Vector2(8, 10); img.size = Vector2(w - 16, w * 0.78); img.mouse_filter = Control.MOUSE_FILTER_IGNORE; stack.add_child(img)
 	var g := str(p.get("grade", ""))
@@ -149,9 +172,13 @@ func pet_card(parent: Node, p: Dictionary, cb: Callable, w := 200) -> Control:
 	var el := icon(stack, ico("el_" + str(p.element)), int(w * 0.2)); el.position = Vector2(6, w * 0.76)
 	var lv := outlined(stack, "Lv.%d" % p.level, int(w * 0.1)); lv.position = Vector2(w * 0.52, w * 0.76)
 	var srow := stars(stack, int(p.stars), int(w * 0.09)); srow.position = Vector2(w * 0.3, w * 0.86)
+	var ribbon := ColorRect.new(); ribbon.color = Color(1, 0.98, 0.94, 0.95); ribbon.position = Vector2(4, w * 0.96); ribbon.size = Vector2(w - 8, w * 0.2); ribbon.mouse_filter = Control.MOUSE_FILTER_IGNORE; stack.add_child(ribbon)
 	var nm := label(stack, Game.pet_name(p.formId), int(w * 0.095), Color("#3a2470"), true, HORIZONTAL_ALIGNMENT_CENTER)
 	nm.position = Vector2(4, w * 0.96); nm.size = Vector2(w - 8, w * 0.2); nm.autowrap_mode = TextServer.AUTOWRAP_OFF; nm.clip_text = true
 	nm.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
+	if int(p.get("level", 1)) < int(p.get("limits", {}).get("levelCap", 0)) and Game.wallet.get("BEAN", 0) > 50000:   # upgrade available
+		var dot := Panel.new(); var ds := StyleBoxFlat.new(); ds.bg_color = Color("#ff3b4f"); ds.set_corner_radius_all(11); ds.border_color = Color.WHITE; ds.set_border_width_all(2)
+		dot.add_theme_stylebox_override("panel", ds); dot.position = Vector2(w - 30, 6); dot.size = Vector2(22, 22); dot.mouse_filter = Control.MOUSE_FILTER_IGNORE; stack.add_child(dot)
 	if p.get("locked", false):
 		var lk := icon(stack, "res://assets/ui/icons/ic_lock.png", 30); lk.position = Vector2(w - 38, 8)
 	var btn := Button.new(); btn.flat = true; fill(btn); btn.focus_mode = Control.FOCUS_NONE; stack.add_child(btn)
@@ -178,7 +205,10 @@ func ico(name: String) -> String:
 
 func reward_tile(parent: Node, key: String, count, size := 92, frame := Color("#5b4aa8")) -> Control:
 	var p := PanelContainer.new(); p.custom_minimum_size = Vector2(size, size)
-	var st := box(frame.lerp(Color("#8f7be0"), 0.4), 16, Color("#c9bbff"), 3, 4); st.set_content_margin_all(4); p.add_theme_stylebox_override("panel", st)
+	var st: StyleBox = skin("ui_slot", 0.3, Vector4(4, 4, 4, 4))
+	if st == null:
+		var f := box(frame.lerp(Color("#8f7be0"), 0.4), 16, Color("#c9bbff"), 3, 4); f.set_content_margin_all(4); st = f
+	p.add_theme_stylebox_override("panel", st)
 	var c := Control.new(); c.custom_minimum_size = Vector2(size - 8, size - 8); p.add_child(c)
 	var ic := icon(c, ITEM_ICON.get(key, "res://assets/ui/icons/ic_star.png"), size - 22); ic.position = Vector2(7, 2)
 	if ic.texture == null: ic.texture = Game.tex("res://assets/ui/icons/ic_star.png")
@@ -189,13 +219,21 @@ func reward_tile(parent: Node, key: String, count, size := 92, frame := Color("#
 ## Screen header like the concepts: slim glossy bar, round icon, outlined title, round "?" help.
 func header(parent: Node, title: String, icon_path: String, help := "") -> HBoxContainer:
 	var bar := PanelContainer.new()
-	var st := box(Color("#6b55c9"), 26, Color("#b9a6ff"), 2, 4); st.content_margin_left = 8; st.content_margin_right = 8; st.content_margin_top = 2; st.content_margin_bottom = 2
+	var st: StyleBox = skin("ui_header", 0.45, Vector4(10, 4, 10, 4))
+	if st == null:
+		var f := box(Color("#6b55c9"), 26, Color("#b9a6ff"), 2, 4); f.content_margin_left = 8; f.content_margin_right = 8; f.content_margin_top = 2; f.content_margin_bottom = 2; st = f
 	bar.add_theme_stylebox_override("panel", st); parent.add_child(bar)
 	var h := hbox(bar, 8)
 	icon(h, icon_path, 46)
 	var t := outlined(h, title, 28, Color("#fff4c2")); t.size_flags_horizontal = Control.SIZE_EXPAND_FILL; t.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
 	t.add_theme_constant_override("outline_size", 6)
-	var hb := Button.new(); hb.flat = true; hb.custom_minimum_size = Vector2(44, 44); hb.focus_mode = Control.FOCUS_NONE; hb.icon = Game.tex("res://assets/ui/icons/ic_help.png"); hb.expand_icon = true
+	var hb := Button.new(); hb.flat = true; hb.custom_minimum_size = Vector2(46, 46); hb.focus_mode = Control.FOCUS_NONE
+	var hbt: Texture2D = Game.tex("res://assets/ui/gen/ui_help.webp")
+	if hbt:
+		hb.icon = hbt; hb.expand_icon = true
+		var q := outlined(hb, "?", 26, Color.WHITE); q.position = Vector2(14, 2); q.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	else:
+		hb.icon = Game.tex("res://assets/ui/icons/ic_help.png"); hb.expand_icon = true
 	hb.pressed.connect(func(): toast(help if help != "" else "Mọi kết quả do máy chủ quyết định. Tỷ lệ được công khai trong trò chơi."))
 	h.add_child(hb)
 	return h
@@ -205,12 +243,9 @@ func side_button(parent: Node, caption: String, icon_path: String, cb: Callable,
 	var b := Button.new(); b.flat = true; b.custom_minimum_size = Vector2(size + 22, size + 24); b.focus_mode = Control.FOCUS_NONE
 	var ic := TextureRect.new(); ic.texture = Game.tex(icon_path); ic.expand_mode = TextureRect.EXPAND_IGNORE_SIZE; ic.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 	ic.position = Vector2(11, 0); ic.size = Vector2(size, size); ic.mouse_filter = Control.MOUSE_FILTER_IGNORE; b.add_child(ic)
-	var cap := PanelContainer.new(); var cs := StyleBoxFlat.new(); cs.bg_color = Color(0.16, 0.1, 0.34, 0.78); cs.set_corner_radius_all(9)
-	cs.content_margin_left = 5; cs.content_margin_right = 5; cs.content_margin_top = 0; cs.content_margin_bottom = 1
-	cap.add_theme_stylebox_override("panel", cs); cap.mouse_filter = Control.MOUSE_FILTER_IGNORE; b.add_child(cap)
-	var l := Label.new(); l.text = caption.replace("\n", " "); l.add_theme_font_override("font", font_bold); l.add_theme_font_size_override("font_size", 14); l.add_theme_color_override("font_color", Color.WHITE)
-	l.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; cap.add_child(l)
-	cap.position = Vector2(0, size - 4); cap.custom_minimum_size = Vector2(size + 22, 0)
+	var l := Label.new(); l.text = caption; l.add_theme_font_override("font", font_bold); l.add_theme_font_size_override("font_size", 15); l.add_theme_color_override("font_color", Color.WHITE)
+	l.add_theme_color_override("font_outline_color", Color("#3a2470")); l.add_theme_constant_override("outline_size", 6); l.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	l.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; l.position = Vector2(-10, size - 8); l.size = Vector2(size + 42, 40); b.add_child(l)
 	b.pressed.connect(func(): Sound.play("click"); cb.call())
 	parent.add_child(b)
 	return b
@@ -218,7 +253,10 @@ func side_button(parent: Node, caption: String, icon_path: String, cb: Callable,
 ## Pill label (e.g. "Tầng 25" with a state icon).
 func pill(parent: Node, text: String, state_icon := "", color := Color("#3b2d7a"), w := 230) -> PanelContainer:
 	var p := PanelContainer.new(); p.custom_minimum_size = Vector2(w, 56)
-	var st := box(color, 28, Color("#d8c9ff") if color != GOLD else Color("#fff3b0"), 3, 4); st.content_margin_left = 18; st.content_margin_right = 10; p.add_theme_stylebox_override("panel", st)
+	var st: StyleBox = skin("ui_pill", 0.45, Vector4(20, 4, 12, 4)) if color == Color("#3b2d7a") else (skin("ui_btn_gold", 0.45, Vector4(20, 4, 12, 4)) if color == GOLD else null)
+	if st == null:
+		var f := box(color, 28, Color("#d8c9ff") if color != GOLD else Color("#fff3b0"), 3, 4); f.content_margin_left = 18; f.content_margin_right = 10; st = f
+	p.add_theme_stylebox_override("panel", st)
 	var h := hbox(p, 6); parent.add_child(p)
 	var l := outlined(h, text, 26, Color.WHITE if color != GOLD else Color("#7a3f00")); l.size_flags_horizontal = Control.SIZE_EXPAND_FILL; l.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
 	if color == GOLD: l.add_theme_color_override("font_outline_color", Color("#fff3b0"))
