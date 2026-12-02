@@ -24,7 +24,7 @@ services:
     networks: [dctc]
   redis:
     image: redis:7.4-alpine
-    # cache + rate limits + leaderboards only (derived data, rebuilt from PostgreSQL); noeviction protects queues
+    # cache + rate limits + leaderboards only (derived data, rebuilt from PostgreSQL). volatile-lru only evicts keys with a TTL (caches), never the leaderboards
     command: ["redis-server", "--maxmemory", "768mb", "--maxmemory-policy", "volatile-lru", "--appendonly", "yes", "--save", ""]
     volumes: [dctc_redis:/data]
     restart: unless-stopped
