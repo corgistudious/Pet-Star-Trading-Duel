@@ -5,7 +5,7 @@ var content: VBoxContainer
 func build() -> void:
 	page("Khác")
 	var tabs := Ui.hbox(body, 8)
-	for t in [["board", "Bảng xếp hạng"], ["social", "Theo dõi"], ["account", "Tài khoản"]]:
+	for t in [["board", "Xếp hạng"], ["social", "Theo dõi"], ["gear", "Trang bị"], ["account", "Tài khoản"]]:
 		Ui.button(tabs, t[1], func(): _tab(t[0]), "gold" if str(args.get("tab", "board")) == t[0] else "gray", 22, 66).size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	content = Ui.vbox(body, 10)
 	_tab(str(args.get("tab", "board")))
@@ -18,6 +18,7 @@ func _tab(t: String) -> void:
 	match t:
 		"board": _board("tower")
 		"social": _social()
+		"gear": Game.main.goto("gear")
 		_: _account()
 
 func _board(b: String) -> void:
@@ -79,6 +80,9 @@ func _profile(uid: int) -> void:
 			else: Ui.toast("Đã thả tim!"); v.get_meta("close").call(); _profile(uid), "red", 22, 70).size_flags_horizontal = Control.SIZE_EXPAND_FILL
 
 func _account() -> void:
+	var a := Ui.hbox(content, 10)
+	Ui.button(a, "Nhạc nền: %s" % ("Bật" if Sound.music_on else "Tắt"), func(): Sound.set_options(not Sound.music_on, Sound.sfx_on); _tab("account"), "blue", 22, 66).size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	Ui.button(a, "Âm thanh: %s" % ("Bật" if Sound.sfx_on else "Tắt"), func(): Sound.set_options(Sound.music_on, not Sound.sfx_on); _tab("account"), "blue", 22, 66).size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	Ui.label(content, "Phiên bản cấu hình: %s · Máy chủ: %s" % [str(Game.config.get("version", "")), Api.base_url], 20, Color.WHITE)
 	Ui.button(content, "Đăng xuất", func():
 		await Api.call_api("POST", "/v1/auth/logout")

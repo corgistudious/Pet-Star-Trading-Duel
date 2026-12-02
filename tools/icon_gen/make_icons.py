@@ -86,8 +86,33 @@ def check():
     im = canvas(); d = ImageDraw.Draw(im); ell(d, (12, 12, 116, 116), (110, 214, 120, 255))
     d.line([(p(38), p(66)), (p(56), p(84)), (p(92), p(44))], fill=(255, 255, 255, 255), width=p(14), joint='curve'); finish(im, 'ic_check')
 
+def gear_icons():
+    im = canvas(); d = ImageDraw.Draw(im)   # sword
+    poly(d, [(60, 10), (68, 10), (72, 78), (56, 78)], (214, 232, 255, 255)); rr(d, (34, 76, 94, 88), 5, (255, 200, 70, 255)); rr(d, (56, 88, 72, 112), 5, (140, 96, 230, 255)); ell(d, (54, 108, 74, 124), (255, 200, 70, 255), 5)
+    finish(im, 'eq_vu_khi')
+    im = canvas(); d = ImageDraw.Draw(im)   # helmet
+    d.chord([p(18), p(22), p(110), p(110)], 180, 360, fill=(196, 182, 255, 255), outline=INK, width=p(6)); rr(d, (12, 62, 116, 80), 8, (255, 200, 70, 255)); poly(d, [(58, 8), (70, 8), (66, 26), (62, 26)], (255, 120, 120, 255), 5)
+    finish(im, 'eq_mu')
+    im = canvas(); d = ImageDraw.Draw(im)   # armor
+    poly(d, [(30, 20), (50, 14), (64, 24), (78, 14), (98, 20), (112, 46), (96, 54), (94, 112), (34, 112), (32, 54), (16, 46)], (150, 200, 255, 255)); poly(d, [(54, 40), (74, 40), (70, 80), (58, 80)], (255, 200, 70, 255), 5)
+    finish(im, 'eq_giap')
+    im = canvas(); d = ImageDraw.Draw(im)   # boot
+    poly(d, [(40, 14), (78, 14), (78, 74), (112, 88), (112, 112), (30, 112), (30, 96), (40, 88)], (190, 130, 90, 255)); rr(d, (36, 14, 82, 30), 6, (255, 200, 70, 255))
+    finish(im, 'eq_giay')
+    im = canvas(); d = ImageDraw.Draw(im)   # necklace
+    d.arc([p(20), p(6), p(108), p(90)], 20, 160, fill=INK, width=p(8)); d.arc([p(22), p(8), p(106), p(88)], 20, 160, fill=(255, 214, 72, 255), width=p(4))
+    poly(d, [(64, 70), (90, 92), (64, 122), (38, 92)], (120, 220, 200, 255))
+    finish(im, 'eq_day_chuyen')
+    im = canvas(); d = ImageDraw.Draw(im)   # ring
+    ell(d, (24, 40, 104, 120), (0, 0, 0, 0), 14); d.ellipse([p(30), p(46), p(98), p(114)], outline=(255, 214, 72, 255), width=p(6)); poly(d, [(64, 10), (88, 30), (64, 54), (40, 30)], (255, 120, 200, 255))
+    finish(im, 'eq_nhan')
+    im = canvas(); d = ImageDraw.Draw(im)   # refine: anvil + spark
+    poly(d, [(14, 52), (100, 52), (114, 40), (114, 66), (88, 74), (80, 92), (98, 112), (30, 112), (48, 92), (40, 74), (14, 66)], (150, 150, 180, 255))
+    poly(d, star_pts(70, 26, 22, 9), (255, 214, 72, 255), 5)
+    finish(im, 'ic_refine')
+
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
-    for f in (home, paw, egg, swords, tower, more, star, heart, flame, lock, check): f()
+    for f in (home, paw, egg, swords, tower, more, star, heart, flame, lock, check, gear_icons): f()
     egg('egg_thuong', (255, 250, 238, 255), (150, 210, 120, 255)); egg('egg_cao_cap', (214, 236, 255, 255), (110, 150, 255, 255)); egg('egg_than_bi', (236, 220, 255, 255), (255, 120, 200, 255))
     print('icons:', sorted(os.listdir(OUT)))

@@ -12,6 +12,7 @@ boot_splash/bg_color=Color(0.11, 0.09, 0.24, 1)
 Api="*res://scripts/api.gd"
 Game="*res://scripts/game.gd"
 Ui="*res://scripts/ui.gd"
+Sound="*res://scripts/sound.gd"
 
 [display]
 window/size/viewport_width=720

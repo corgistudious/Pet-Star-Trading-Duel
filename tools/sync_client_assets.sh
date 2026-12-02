@@ -4,7 +4,7 @@ set -euo pipefail
 ROOT=$(cd "$(dirname "$0")/.." && pwd)
 C="$ROOT/apps/game-client"
 mkdir -p "$C/assets" "$C/data"
-rm -rf "$C/assets"/{pets,ui,fonts}; cp -r "$ROOT/assets/pets" "$ROOT/assets/ui" "$ROOT/assets/fonts" "$C/assets/"
+rm -rf "$C/assets"/{pets,ui,fonts,audio}; cp -r "$ROOT/assets/pets" "$ROOT/assets/ui" "$ROOT/assets/fonts" "$ROOT/assets/audio" "$C/assets/"
 python3 - "$ROOT" "$C" <<'P'
 import json, sys
 root, c = sys.argv[1], sys.argv[2]

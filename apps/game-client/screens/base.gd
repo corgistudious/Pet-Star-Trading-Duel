@@ -5,8 +5,14 @@ const NAV := [["home", "Nhà", "nav_home"], ["pets", "Pet", "nav_pet"], ["shop",
 var args := {}
 var body: VBoxContainer
 
+const MUSIC := {"home": "home", "shop": "shop", "adventure": "adventure", "tower": "tower", "battle": "", "gear": "home", "pets": "home", "pet_detail": "home", "team": "home", "more": "home"}
+
 func _ready() -> void:
 	args = get_meta("args", {})
+	var here: String = get_script().resource_path.get_file().get_basename()
+	var m: String = MUSIC.get(here, "home")
+	if here == "battle": m = "tower" if str(args.get("kind", "")) == "tower" else "adventure"
+	Sound.music(m)
 	build()
 
 func build() -> void:

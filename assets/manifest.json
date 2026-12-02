@@ -3172,6 +3172,84 @@
    "status": "interim"
   },
   {
+   "path": "assets/ui/icons/eq_day_chuyen.png",
+   "kind": "ui_icon",
+   "source": "tools/icon_gen/make_icons.py (procedural, original)",
+   "sha256": "b788a12637ac2380c881d7927e24a82c2f02275e5fa47ef656d32450d3975036",
+   "size": [
+    128,
+    128
+   ],
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "interim"
+  },
+  {
+   "path": "assets/ui/icons/eq_giap.png",
+   "kind": "ui_icon",
+   "source": "tools/icon_gen/make_icons.py (procedural, original)",
+   "sha256": "b2a1e75d824a275ad98300f6a10d8752b5dbb5147060dc78018c1ff72c4092e6",
+   "size": [
+    128,
+    128
+   ],
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "interim"
+  },
+  {
+   "path": "assets/ui/icons/eq_giay.png",
+   "kind": "ui_icon",
+   "source": "tools/icon_gen/make_icons.py (procedural, original)",
+   "sha256": "43fa060fda7ed789a62f433a3884290ae10e7a6962201574fddda0015fe7275e",
+   "size": [
+    128,
+    128
+   ],
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "interim"
+  },
+  {
+   "path": "assets/ui/icons/eq_mu.png",
+   "kind": "ui_icon",
+   "source": "tools/icon_gen/make_icons.py (procedural, original)",
+   "sha256": "5e709a61512f43237471709f9a2da69e72802f18d964f074eac6e035d7378431",
+   "size": [
+    128,
+    128
+   ],
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "interim"
+  },
+  {
+   "path": "assets/ui/icons/eq_nhan.png",
+   "kind": "ui_icon",
+   "source": "tools/icon_gen/make_icons.py (procedural, original)",
+   "sha256": "bbd42dfe03c982f3f5c69ad4aefef85c8afb45d3aec3675379da8d147230d611",
+   "size": [
+    128,
+    128
+   ],
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "interim"
+  },
+  {
+   "path": "assets/ui/icons/eq_vu_khi.png",
+   "kind": "ui_icon",
+   "source": "tools/icon_gen/make_icons.py (procedural, original)",
+   "sha256": "96419da00bee8f9597d69612592d8c611039f82750f6b35a74699e4418aa2e7b",
+   "size": [
+    128,
+    128
+   ],
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "interim"
+  },
+  {
    "path": "assets/ui/icons/ic_charm.png",
    "kind": "ui_icon",
    "source": "tools/icon_gen/make_icons.py (procedural, original)",
@@ -3215,6 +3293,19 @@
    "kind": "ui_icon",
    "source": "tools/icon_gen/make_icons.py (procedural, original)",
    "sha256": "e933464a9e4db2551ee28023048da5c4588a13d5177c3a6b19fd3b56a03ce4e1",
+   "size": [
+    128,
+    128
+   ],
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "interim"
+  },
+  {
+   "path": "assets/ui/icons/ic_refine.png",
+   "kind": "ui_icon",
+   "source": "tools/icon_gen/make_icons.py (procedural, original)",
+   "sha256": "2bed23bce73314cdf4d46de9b4f70aa5fa00ae9a9696f8f06c8f029ace2aed97",
    "size": [
     128,
     128
@@ -3313,6 +3404,150 @@
    "licence": "original (this project)",
    "costUsd": 0,
    "status": "interim"
+  },
+  {
+   "path": "assets/audio/music/adventure.ogg",
+   "kind": "music",
+   "source": "tools/audio_gen/make_audio.py (procedural synthesis, original)",
+   "sha256": "de38a642903afa859f214b51755d4250f21fc5acb5b952f9840047d701968a06",
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/audio/music/home.ogg",
+   "kind": "music",
+   "source": "tools/audio_gen/make_audio.py (procedural synthesis, original)",
+   "sha256": "13a321f5b881d60c6fdc32fb28eaa3245d61c7949c613ef75605db0e5e74d767",
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/audio/music/shop.ogg",
+   "kind": "music",
+   "source": "tools/audio_gen/make_audio.py (procedural synthesis, original)",
+   "sha256": "39f9f050909ee0a0ee7c270717c6471abb8e5ca259fedabf7a74c1bc0d1a37e8",
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/audio/music/tower.ogg",
+   "kind": "music",
+   "source": "tools/audio_gen/make_audio.py (procedural synthesis, original)",
+   "sha256": "e64e746ea231a27981f7b0ab30c0b3f8028b8e04f9628ffea1579edf8597ef10",
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/audio/sfx/click.ogg",
+   "kind": "sfx",
+   "source": "tools/audio_gen/make_audio.py (procedural synthesis, original)",
+   "sha256": "b191d00f26414d58725688831486e61a1ade7abbecadb18c121f7643ae6ca42d",
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/audio/sfx/defeat.ogg",
+   "kind": "sfx",
+   "source": "tools/audio_gen/make_audio.py (procedural synthesis, original)",
+   "sha256": "2a227b2e810cbb880165f8ffb660493bd7229a8ade2b92427e9e5b241504bc29",
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/audio/sfx/egg_crack.ogg",
+   "kind": "sfx",
+   "source": "tools/audio_gen/make_audio.py (procedural synthesis, original)",
+   "sha256": "7e96fa01b24101e75d4d5221fefc1f0f758cd0acf59fda5f23c4b5e7464824a4",
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/audio/sfx/egg_reveal.ogg",
+   "kind": "sfx",
+   "source": "tools/audio_gen/make_audio.py (procedural synthesis, original)",
+   "sha256": "7d24e76c01ceb503b078c02d59c2221684209c837eddf1b1e1357c06a4c2b7c2",
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/audio/sfx/equip.ogg",
+   "kind": "sfx",
+   "source": "tools/audio_gen/make_audio.py (procedural synthesis, original)",
+   "sha256": "da73cd7b69bcccf8a9eb2548140ca66fd011449e2290104ec9eb9564841a94ba",
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/audio/sfx/hit.ogg",
+   "kind": "sfx",
+   "source": "tools/audio_gen/make_audio.py (procedural synthesis, original)",
+   "sha256": "e90c92b2e8a39e675e3566bedfc96853a60fcd0f7bbd452ed81a01d4be412515",
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/audio/sfx/refine_fail.ogg",
+   "kind": "sfx",
+   "source": "tools/audio_gen/make_audio.py (procedural synthesis, original)",
+   "sha256": "abf401b7265c15c9bef84b0ff9fb0332d57dae56e6ff76dcc10eed76c729eacc",
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/audio/sfx/refine_ok.ogg",
+   "kind": "sfx",
+   "source": "tools/audio_gen/make_audio.py (procedural synthesis, original)",
+   "sha256": "9272626641703513b19e08be0236590ccf14a1157a3e303a43c17cc2e59a9a25",
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/audio/sfx/reward.ogg",
+   "kind": "sfx",
+   "source": "tools/audio_gen/make_audio.py (procedural synthesis, original)",
+   "sha256": "1fa2fd7e23682259c1d19ce7cb1505798b26c453cb34002492cd30c238438139",
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/audio/sfx/skill.ogg",
+   "kind": "sfx",
+   "source": "tools/audio_gen/make_audio.py (procedural synthesis, original)",
+   "sha256": "355a5da80e9a6a2063d4b018f5c9e40a7cb824805e8712bf4d3c19b77a8f237b",
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/audio/sfx/upgrade.ogg",
+   "kind": "sfx",
+   "source": "tools/audio_gen/make_audio.py (procedural synthesis, original)",
+   "sha256": "dc1a2229d7b18f7d96f9a5570cc65451123aa26ad370772ed2b1d04664de08a0",
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/audio/sfx/victory.ogg",
+   "kind": "sfx",
+   "source": "tools/audio_gen/make_audio.py (procedural synthesis, original)",
+   "sha256": "ab12f166c10970d5b6bd8831be39250a8f851fc8450125382de50a1d31cfb1ac",
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "ok"
   }
  ]
 }

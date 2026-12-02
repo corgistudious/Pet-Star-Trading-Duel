@@ -32,6 +32,26 @@ func _load() -> void:
 	for t in pet.talents:
 		Ui.label(tv, "• %s +%d%%" % [str(t.stat).replace("_pct", "").replace("_", " "), int(t.value)], 22)
 	Ui.label(tv, "Kỹ năng: %s" % str(Game.display.skills.get(pet.skill, pet.skill)), 22, Ui.INK, true)
+	if pet.get("passive") != null:
+		Ui.label(tv, "Nội tại: %s — %s" % [pet.passive.name.vi, pet.passive.desc.vi], 21, Color("#7a4fd6"), true)
+	if pet.get("lore") != null:
+		Ui.label(tv, str(pet.lore.vi), 19, Color("#6a6290"))
+	# 6 equipment slots
+	var eqp := Ui.panel(body); var ev := Ui.vbox(eqp, 8)
+	Ui.label(ev, "Trang bị", 24, Ui.PURPLE, true)
+	var eg := GridContainer.new(); eg.columns = 3; eg.add_theme_constant_override("h_separation", 10); eg.add_theme_constant_override("v_separation", 10); ev.add_child(eg)
+	var worn := {}
+	for e in pet.get("equipment", []): worn[e.slot] = e
+	for sl in Game.EQ_SLOTS:
+		var e = worn.get(sl)
+		var col: Color = Game.eq_color(e.quality) if e != null else Color("#d8d2ee")
+		var b := Button.new(); b.custom_minimum_size = Vector2(196, 128); b.focus_mode = Control.FOCUS_NONE
+		b.add_theme_stylebox_override("normal", Ui.box(col.lerp(Color.WHITE, 0.6), 20, col, 4, 3)); b.add_theme_stylebox_override("hover", Ui.box(col.lerp(Color.WHITE, 0.45), 20, col, 4, 3))
+		var bv := VBoxContainer.new(); bv.mouse_filter = Control.MOUSE_FILTER_IGNORE; Ui.fill(bv); bv.alignment = BoxContainer.ALIGNMENT_CENTER; b.add_child(bv)
+		var ic := Ui.icon(bv, "res://assets/ui/icons/eq_%s.png" % sl, 56); ic.modulate = Color.WHITE if e != null else Color(1, 1, 1, 0.45)
+		var lb := Ui.label(bv, (Game.eq_quality_name(e.quality) + " · " + Game.stat_line(e.main)) if e != null else Game.EQ_SLOT_NAME[sl], 16, Ui.INK, true, HORIZONTAL_ALIGNMENT_CENTER); lb.autowrap_mode = TextServer.AUTOWRAP_OFF
+		b.pressed.connect(func(): _pick(sl))
+		eg.add_child(b)
 	var acts := GridContainer.new(); acts.columns = 2; acts.add_theme_constant_override("h_separation", 12); acts.add_theme_constant_override("v_separation", 12); body.add_child(acts)
 	for a in [["Tăng 1 cấp", "level-up", {"levels": 1}, "gold"], ["Tăng 10 cấp", "level-up", {"levels": 10}, "gold"], ["Nâng sao", "star-up", {}, "purple"], ["Cường hóa", "enhance", {}, "blue"], ["Tiến hóa", "evolve", {}, "green"]]:
 		var b := Ui.button(acts, a[0], func(): _act(a[1], a[2]), a[3], 24, 80); b.custom_minimum_size.x = 320
@@ -39,11 +59,32 @@ func _load() -> void:
 		var r2 := await Api.call_api("POST", "/v1/pets/%d/lock" % int(pet.id), {"locked": not pet.locked})
 		if r2.ok: _load(), "gray", 24, 80); lock.custom_minimum_size.x = 320
 
+func _pick(sl: String) -> void:
+	var v := modal("Chọn %s" % Game.EQ_SLOT_NAME[sl])
+	var r := await Api.call_api("GET", "/v1/equipment?slot=%s" % sl)
+	if not r.ok:
+		show_err(r); return
+	var sc := ScrollContainer.new(); sc.custom_minimum_size = Vector2(600, 640); sc.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED; v.add_child(sc)
+	var lv := Ui.vbox(sc, 8); lv.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	if r.data.items.is_empty():
+		Ui.label(lv, "Chưa có trang bị loại này.", 22)
+	for it in r.data.items:
+		if it.get("petId") != null and int(it.petId) == int(pet.id):
+			preload("res://screens/gear.gd").item_row(lv, it, func():
+				await Api.call_api("POST", "/v1/equipment/%d/unequip" % int(it.id)); v.get_meta("close").call(); _load())
+		else:
+			preload("res://screens/gear.gd").item_row(lv, it, func():
+				var r2 := await Api.call_api("POST", "/v1/equipment/%d/equip" % int(it.id), {"petId": int(pet.id)})
+				if not r2.ok: show_err(r2); return
+				Sound.play("equip"); v.get_meta("close").call(); _load())
+	Ui.button(v, "Mở túi trang bị", func(): Game.main.goto("gear"), "purple", 22, 64)
+
 func _act(route: String, b: Dictionary) -> void:
 	var r := await Api.call_api("POST", "/v1/pets/%d/%s" % [int(pet.id), route], b, true)
 	if not r.ok:
 		show_err(r); return
 	Game.wallet = r.data.wallet
+	Sound.play("upgrade")
 	var fx := Ui.outlined(self, "Thành công!", 44, Color("#ffe27a")); fx.position = Vector2(220, 520)
 	var tw := fx.create_tween(); tw.tween_property(fx, "position:y", 440.0, 0.8); tw.parallel().tween_property(fx, "modulate:a", 0.0, 0.8); tw.tween_callback(fx.queue_free)
 	_load()

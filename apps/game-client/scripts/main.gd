@@ -80,6 +80,10 @@ func _autotest(dir: String) -> void:
 	current.set("skipping", true)   # same as pressing "Bỏ qua"
 	await _shot(dir, "31_battle_end", 3.0)
 	goto("pets", {}); await _shot(dir, "32_pets_after")
+	goto("gear", {}); await _shot(dir, "33_gear")
+	goto("pet_detail", {"id": int(pets.data.pets[0].id)}); await _shot(dir, "34_pet_gear")
+	current.get_node(".").call("_pick", "vu_khi"); await _shot(dir, "35_pick_weapon")
+	goto("more", {"tab": "account"}); await _shot(dir, "36_account")
 	get_tree().quit(0)
 
 func _shot(dir: String, name: String, wait := 2.0) -> void:

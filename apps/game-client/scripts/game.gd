@@ -18,8 +18,30 @@ const ERR_VI := {
 	"slot_locked": "Ô xuất chiến chưa mở", "duplicate_pet": "Mỗi Pet chỉ xuất hiện một lần", "stage_locked": "Màn chưa mở", "floor_locked": "Phải vượt tầng hiện tại trước",
 	"rate_limited": "Thao tác quá nhanh, thử lại sau", "server_busy": "Máy chủ đang bận, thử lại sau", "network": "Không kết nối được máy chủ",
 	"nothing_to_claim": "Chưa có thu nhập treo máy", "already_liked_today": "Hôm nay bạn đã thả tim người này", "daily_like_limit": "Đã hết lượt thả tim hôm nay",
+	"equipment_not_found": "Không tìm thấy trang bị", "not_refinable": "Chỉ trang bị Đỏ hoặc Vàng mới tinh luyện được", "refine_chance_changed": "Tỷ lệ đã thay đổi, hãy xem lại",
+	"insufficient_refine_stone": "Không đủ Đá Tinh Luyện", "insufficient_equip_shard_cam": "Không đủ mảnh trang bị Cam", "insufficient_equip_shard_do": "Không đủ mảnh trang bị Đỏ",
+	"equipment_locked": "Trang bị đang khóa", "equipment_equipped": "Hãy tháo trang bị trước khi phân giải", "equipment_bag_full": "Túi trang bị đã đầy",
+	"request_in_progress": "Yêu cầu đang được xử lý", "pet_not_found": "Không tìm thấy Pet",
 	"pet_locked": "Pet đang khóa", "pet_in_team": "Pet đang xuất chiến", "confirm_rare_required": "Cần xác nhận khi phân giải Pet quý hiếm",
 }
+
+const EQ_SLOTS := ["vu_khi", "mu", "giap", "giay", "day_chuyen", "nhan"]
+const EQ_SLOT_NAME := {"vu_khi": "Vũ khí", "mu": "Mũ", "giap": "Giáp", "giay": "Giày", "day_chuyen": "Dây chuyền", "nhan": "Nhẫn"}
+const EQ_QUALITY := {"trang": ["Trắng", "#d9d9e3"], "luc": ["Lục", "#5fcf6b"], "lam": ["Lam", "#4aa3ff"], "tim": ["Tím", "#a46bff"], "cam": ["Cam", "#ff9a3c"],
+	"do": ["Đỏ", "#ff5a5a"], "vang": ["Vàng", "#ffd23f"], "ngu_sac": ["Ngũ Sắc", "#ff7ad9"]}
+const STAT_NAME := {"atk": "Tấn công", "hp": "Sinh lực", "def": "Phòng thủ", "spd": "Tốc độ", "critBp": "Bạo kích", "skillDmgPct": "ST kỹ năng", "res": "Kháng hiệu ứng", "acc": "Chính xác", "eva": "Né tránh"}
+
+func eq_color(q: String) -> Color:
+	return Color.html(str(EQ_QUALITY.get(q, ["", "#ffffff"])[1]))
+
+func eq_quality_name(q: String) -> String:
+	return str(EQ_QUALITY.get(q, [q])[0])
+
+func stat_line(s: Dictionary) -> String:
+	var k := str(s.stat); var v := int(s.value)
+	if k == "critBp": return "%s +%.1f%%" % [STAT_NAME[k], v / 100.0]
+	if k == "skillDmgPct": return "%s +%d%%" % [STAT_NAME[k], v]
+	return "%s +%d" % [STAT_NAME.get(k, k), v]
 
 func _ready() -> void:
 	var f := FileAccess.open("res://data/display.json", FileAccess.READ)

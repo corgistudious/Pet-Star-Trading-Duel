@@ -59,10 +59,12 @@ func _reveal(e: Dictionary, results: Array) -> void:
 	var dim := ColorRect.new(); dim.color = Color(0.05, 0.03, 0.15, 0.9); Ui.fill(dim); add_child(dim)
 	var egg := _egg(e.id, 260); egg.position = Vector2(230, 420); dim.add_child(egg)
 	var tw := egg.create_tween()
+	Sound.play("egg_crack")
 	for i in 6:
 		tw.tween_property(egg, "rotation", 0.25 if i % 2 == 0 else -0.25, 0.08)
 	tw.tween_property(egg, "scale", Vector2(1.4, 1.4), 0.15); tw.parallel().tween_property(egg, "modulate:a", 0.0, 0.15)
 	await tw.finished
+	Sound.play("egg_reveal")
 	var g := GridContainer.new(); g.columns = 5 if results.size() > 1 else 1; g.add_theme_constant_override("h_separation", 8); g.add_theme_constant_override("v_separation", 8)
 	g.position = Vector2(20 if results.size() > 1 else 240, 300); dim.add_child(g)
 	for i in results.size():

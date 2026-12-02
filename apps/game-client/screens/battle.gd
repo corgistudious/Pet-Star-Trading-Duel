@@ -56,7 +56,8 @@ func _play(log: Array) -> void:
 					var sp: TextureRect = nodes[a].sprite
 					var tw := sp.create_tween(); var dir := -30.0 if units[a].side == 0 else 30.0
 					tw.tween_property(sp, "position:y", dir, 0.08 / speed); tw.tween_property(sp, "position:y", 0.0, 0.1 / speed)
-					if kind_e == "skill": _float(a, Game.display.skills.get(units[a].get("skill", ""), "Kỹ năng"), Color("#ffe27a"))
+					if kind_e == "skill":
+						_float(a, Game.display.skills.get(units[a].get("skill", ""), "Kỹ năng"), Color("#ffe27a")); Sound.play("skill")
 				await _wait(0.18 if kind_e == "basic" else 0.35)
 			"dmg", "counter", "burn", "poison", "thorns":
 				_hit(b, v, flag)
@@ -83,6 +84,7 @@ func _hit(b: int, v: int, flag: int) -> void:
 	units[b].energy = mini(100, int(units[b].get("energy", 0)) + 10)
 	_bars(b)
 	if skipping: return
+	Sound.play("hit")
 	_float(b, ("BẠO KÍCH -%d" if flag & 1 else "-%d") % v, Color("#ffcf4a") if flag & 1 else Color("#ff6060"))
 	var sp: TextureRect = nodes[b].sprite
 	var tw := sp.create_tween(); tw.tween_property(sp, "modulate", Color(1, 0.4, 0.4), 0.05); tw.tween_property(sp, "modulate", Color.WHITE, 0.15)
@@ -101,6 +103,7 @@ func _float(uid: int, text: String, color: Color) -> void:
 func _end() -> void:
 	await Game.refresh_me()
 	var won := bool(result.won)
+	Sound.play("victory" if won else "defeat")
 	var dim := ColorRect.new(); dim.color = Color(0.05, 0.03, 0.15, 0.82); Ui.fill(dim); add_child(dim)
 	var c := CenterContainer.new(); Ui.fill(c); dim.add_child(c)
 	var p := Ui.panel(c, Color("#fff8ec")); p.custom_minimum_size = Vector2(620, 0)

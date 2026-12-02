@@ -80,6 +80,7 @@ func button(parent: Node, text: String, cb: Callable, variant := "gold", size :=
 		b.pivot_offset = b.size / 2
 		tw.tween_property(b, "scale", Vector2(0.95, 0.95), 0.06)
 		tw.tween_property(b, "scale", Vector2.ONE, 0.1)
+		Sound.play("click")
 		cb.call())
 	parent.add_child(b)
 	return b
