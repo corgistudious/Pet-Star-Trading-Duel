@@ -20,7 +20,10 @@ SPEC = {'striker': 'tan_cong', 'guardian': 'phong_thu', 'support': 'ho_tro', 'co
 UI_KEEP = ['trainer_boy', 'trainer_boy_blink', 'trainer_boy_happy', 'trainer_girl', 'trainer_girl_blink', 'trainer_girl_happy',
            'ui_currency_mini_green_bean', 'ui_currency_mini_green_bean_bag', 'ui_currency_mini_green_bean_chest', 'ui_currency_rainbow_star',
            'ui_currency_rainbow_star_bag', 'ui_currency_rainbow_star_chest', 'ui_mat_awakening_crystal', 'ui_mat_breakthrough_core',
-           'ui_mat_enhance_stone', 'ui_mat_pet_shard', 'ui_mat_training_scroll', 'ui_mat_engraving_dust']
+           'ui_mat_enhance_stone', 'ui_mat_pet_shard', 'ui_mat_training_scroll', 'ui_mat_engraving_dust',
+           # interim backgrounds until the new scene art is approved/generated (status: interim)
+           'bg_lobby_portrait', 'bg_pack_opening', 'bg_duel_board_portrait', 'bg_duel_portrait', 'ui_podium']
+INTERIM = {'bg_lobby_portrait', 'bg_pack_opening', 'bg_duel_board_portrait', 'bg_duel_portrait', 'ui_podium'}
 
 pets = json.loads((SRC / 'database/seed/pets.json').read_text())
 team = json.loads((SRC / 'database/seed/team_battle.json').read_text())
@@ -62,6 +65,11 @@ cfg = DST / 'packages/game-config/data'; cfg.mkdir(parents=True, exist_ok=True)
 (cfg / 'skills.json').write_text(json.dumps({'version': 'skills-1', 'skills': skills}, ensure_ascii=False, indent=1))
 for n in UI_KEEP:
     p = SRC / f'web-client/public/art/ui/{n}.webp'
-    if p.exists(): copy(p, f'assets/ui/{n}.webp', 'ui')
+    if p.exists(): copy(p, f'assets/ui/{n}.webp', 'ui', 'interim' if n in INTERIM else 'ok')
+for w in ['Regular', 'SemiBold', 'Bold', 'ExtraBold']:
+    f = SRC / f'client-unity/Assets/Fonts/BeVietnamPro-{w}.ttf'
+    dst = DST / f'assets/fonts/BeVietnamPro-{w}.ttf'; dst.parent.mkdir(parents=True, exist_ok=True); shutil.copy2(f, dst)
+    manifest['assets'].append({'path': f'assets/fonts/BeVietnamPro-{w}.ttf', 'kind': 'font', 'source': 'Be Vietnam Pro', 'sha256': sha(dst), 'licence': 'SIL Open Font License 1.1 (assets/fonts/OFL.txt)', 'costUsd': 0, 'status': 'ok'})
+shutil.copy2(SRC / 'client-unity/Assets/Fonts/OFL.txt', DST / 'assets/fonts/OFL.txt')
 (DST / 'assets/manifest.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=1))
 print(f'forms {len(forms_out)}  skills {len(skills)}  assets {len(manifest["assets"])}')

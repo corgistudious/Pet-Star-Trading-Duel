@@ -3030,6 +3030,289 @@
    "licence": "owner (Pet Star project, same owner)",
    "costUsd": 0,
    "status": "ok"
+  },
+  {
+   "path": "assets/ui/bg_lobby_portrait.webp",
+   "kind": "ui",
+   "source": "pet-star:web-client/public/art/ui/bg_lobby_portrait.webp",
+   "sha256": "a5ebebc5f4f5f2be4e6a34e4fd7ccb02ff9f3ca3c8dc9d55b7aa51a7703cbec4",
+   "size": [
+    853,
+    1280
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "interim"
+  },
+  {
+   "path": "assets/ui/bg_pack_opening.webp",
+   "kind": "ui",
+   "source": "pet-star:web-client/public/art/ui/bg_pack_opening.webp",
+   "sha256": "f129a11e6f125cf1d7dbb182f11624f613085fea67697c5c05146bce8e62e043",
+   "size": [
+    853,
+    1280
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "interim"
+  },
+  {
+   "path": "assets/ui/bg_duel_board_portrait.webp",
+   "kind": "ui",
+   "source": "pet-star:web-client/public/art/ui/bg_duel_board_portrait.webp",
+   "sha256": "7f5e378fd980c6e1d522f9c361e9f131d6947d48f77a0ea5e6cf53bfc1b553e4",
+   "size": [
+    853,
+    1280
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "interim"
+  },
+  {
+   "path": "assets/ui/bg_duel_portrait.webp",
+   "kind": "ui",
+   "source": "pet-star:web-client/public/art/ui/bg_duel_portrait.webp",
+   "sha256": "686e8fe0003d754a7fa3b37f7f3b03065216786222bbacb29ccc7c1223416996",
+   "size": [
+    853,
+    1280
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "interim"
+  },
+  {
+   "path": "assets/ui/ui_podium.webp",
+   "kind": "ui",
+   "source": "pet-star:web-client/public/art/ui/ui_podium.webp",
+   "sha256": "58998081bcc43bfad33763432fe90923394b0cea81d303c326c9bc1084913c42",
+   "size": [
+    900,
+    472
+   ],
+   "licence": "owner (Pet Star project, same owner)",
+   "costUsd": 0,
+   "status": "interim"
+  },
+  {
+   "path": "assets/fonts/BeVietnamPro-Regular.ttf",
+   "kind": "font",
+   "source": "Be Vietnam Pro",
+   "sha256": "cd1ef6e9d7db28ad5cdb88a65ccbe693870e60d340b791f349d248342b4fe4c3",
+   "licence": "SIL Open Font License 1.1 (assets/fonts/OFL.txt)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/fonts/BeVietnamPro-SemiBold.ttf",
+   "kind": "font",
+   "source": "Be Vietnam Pro",
+   "sha256": "bd8e27eb02720b9d91e59e4f10a90878643219f25ce6a8d9a4f06a8a88d3bb71",
+   "licence": "SIL Open Font License 1.1 (assets/fonts/OFL.txt)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/fonts/BeVietnamPro-Bold.ttf",
+   "kind": "font",
+   "source": "Be Vietnam Pro",
+   "sha256": "7f738fe5c43c8872807b20e2d30d42163618de8a4daf7f48a939adac32c16847",
+   "licence": "SIL Open Font License 1.1 (assets/fonts/OFL.txt)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/fonts/BeVietnamPro-ExtraBold.ttf",
+   "kind": "font",
+   "source": "Be Vietnam Pro",
+   "sha256": "44dbfa01553d227bec76ba6446c5618870a76a4a3297f41630dde859d0650d02",
+   "licence": "SIL Open Font License 1.1 (assets/fonts/OFL.txt)",
+   "costUsd": 0,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ui/icons/egg_cao_cap.png",
+   "kind": "ui_icon",
+   "source": "tools/icon_gen/make_icons.py (procedural, original)",
+   "sha256": "de7c6cf3eef6af45a4974fa5f35bd5b1a8dce8c81c73e6f405409cba79e254c9",
+   "size": [
+    128,
+    128
+   ],
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "interim"
+  },
+  {
+   "path": "assets/ui/icons/egg_than_bi.png",
+   "kind": "ui_icon",
+   "source": "tools/icon_gen/make_icons.py (procedural, original)",
+   "sha256": "241b4a427ab793c6a1c86788f91bdbe8da966183dad621829b966a27f5d5f2a2",
+   "size": [
+    128,
+    128
+   ],
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "interim"
+  },
+  {
+   "path": "assets/ui/icons/egg_thuong.png",
+   "kind": "ui_icon",
+   "source": "tools/icon_gen/make_icons.py (procedural, original)",
+   "sha256": "d73aea6ad1949f0e21c6a8892764f5c47363d16e4a4ac20d1ce6c56427271c9b",
+   "size": [
+    128,
+    128
+   ],
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "interim"
+  },
+  {
+   "path": "assets/ui/icons/ic_charm.png",
+   "kind": "ui_icon",
+   "source": "tools/icon_gen/make_icons.py (procedural, original)",
+   "sha256": "28f02efe1832406234ed58169cd928f5118a44546c6ad8bf4dea52a0fc58f413",
+   "size": [
+    128,
+    128
+   ],
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "interim"
+  },
+  {
+   "path": "assets/ui/icons/ic_check.png",
+   "kind": "ui_icon",
+   "source": "tools/icon_gen/make_icons.py (procedural, original)",
+   "sha256": "1cfbae2b5e3d572273a3e4619051b882f432dd0fdfbdd0fab807a6d92c64aaa9",
+   "size": [
+    128,
+    128
+   ],
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "interim"
+  },
+  {
+   "path": "assets/ui/icons/ic_lock.png",
+   "kind": "ui_icon",
+   "source": "tools/icon_gen/make_icons.py (procedural, original)",
+   "sha256": "8228a190a6d9575778c594c203208da999cbfadc9b89331531f51d8cd80823b4",
+   "size": [
+    128,
+    128
+   ],
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "interim"
+  },
+  {
+   "path": "assets/ui/icons/ic_power.png",
+   "kind": "ui_icon",
+   "source": "tools/icon_gen/make_icons.py (procedural, original)",
+   "sha256": "e933464a9e4db2551ee28023048da5c4588a13d5177c3a6b19fd3b56a03ce4e1",
+   "size": [
+    128,
+    128
+   ],
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "interim"
+  },
+  {
+   "path": "assets/ui/icons/ic_star.png",
+   "kind": "ui_icon",
+   "source": "tools/icon_gen/make_icons.py (procedural, original)",
+   "sha256": "750a8a40e2dda211e2267b96d21dacfdc2c15fbf53eca563e031387e387eff3b",
+   "size": [
+    128,
+    128
+   ],
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "interim"
+  },
+  {
+   "path": "assets/ui/icons/nav_adventure.png",
+   "kind": "ui_icon",
+   "source": "tools/icon_gen/make_icons.py (procedural, original)",
+   "sha256": "dd66ad4c0e0caa053d01df4c557410715d33515dad2f3e3ba5e8d46cdd287b2b",
+   "size": [
+    128,
+    128
+   ],
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "interim"
+  },
+  {
+   "path": "assets/ui/icons/nav_home.png",
+   "kind": "ui_icon",
+   "source": "tools/icon_gen/make_icons.py (procedural, original)",
+   "sha256": "93e034519221ce4cc33053d546e51e79e2a9d70a08a6d0467129160a6414225e",
+   "size": [
+    128,
+    128
+   ],
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "interim"
+  },
+  {
+   "path": "assets/ui/icons/nav_more.png",
+   "kind": "ui_icon",
+   "source": "tools/icon_gen/make_icons.py (procedural, original)",
+   "sha256": "280262bfa904992e64a982c93e65248c98a65c8d1e4300492036084864c71f72",
+   "size": [
+    128,
+    128
+   ],
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "interim"
+  },
+  {
+   "path": "assets/ui/icons/nav_pet.png",
+   "kind": "ui_icon",
+   "source": "tools/icon_gen/make_icons.py (procedural, original)",
+   "sha256": "a55697ac62e52f28d80f4727d11a67e66ec1af2ee2fb6d3e8e0a92ac0a85b6bf",
+   "size": [
+    128,
+    128
+   ],
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "interim"
+  },
+  {
+   "path": "assets/ui/icons/nav_shop.png",
+   "kind": "ui_icon",
+   "source": "tools/icon_gen/make_icons.py (procedural, original)",
+   "sha256": "ccfa164421d9eb61ac2ca54deceaf35585b3512d6e67206dbccb21416f99f9cd",
+   "size": [
+    128,
+    128
+   ],
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "interim"
+  },
+  {
+   "path": "assets/ui/icons/nav_tower.png",
+   "kind": "ui_icon",
+   "source": "tools/icon_gen/make_icons.py (procedural, original)",
+   "sha256": "84548c5bdb213b466953791897a93179e99c90e351883e17b42ef9a5c4339311",
+   "size": [
+    128,
+    128
+   ],
+   "licence": "original (this project)",
+   "costUsd": 0,
+   "status": "interim"
   }
  ]
 }

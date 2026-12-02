@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
-import { buildCatalog, generateEnemies, Rng } from '@dctc/game-rules';
+import { buildCatalog, generateEnemies, rollEgg, Rng } from '@dctc/game-rules';
 import { simulate, teamPower, type TeamMember } from './index.js';
 
 const load = (f: string) => JSON.parse(readFileSync(new URL(`../../game-config/data/${f}`, import.meta.url), 'utf8'));
@@ -40,9 +40,14 @@ describe('battle engine', () => {
   });
   it('generated stage 1 is beatable by a starter team; performance budget per battle', () => {
     const st = generateEnemies(cat, 'adventure', 1, 'balance-1');
-    const starters = team(3, 0, 1, 'luc');
-    let wins = 0; for (let s = 0; s < 50; s++) if (simulate(cat, starters, st.enemies.map((e) => ({ slot: e.slot, pet: e.pet })), s).winner === 0) wins++;
-    expect(wins).toBeGreaterThan(35);
+    // Real starters: three Lv 1 Pets rolled from the starter tickets (Trứng Thường, mostly Trắng quality, any aptitude).
+    const rng = new Rng(11);
+    let wins = 0;
+    for (let s = 0; s < 200; s++) {
+      const starters = [1, 2, 3].map((slot) => ({ slot, pet: { ...rollEgg(cat, 'trung_thuong', rng), level: 1, stars: 1, enhance: 0, awakened: false, skillLevel: 1 } }));
+      if (simulate(cat, starters, st.enemies.map((e) => ({ slot: e.slot, pet: e.pet })), s).winner === 0) wins++;
+    }
+    expect(wins).toBeGreaterThanOrEqual(190);   // ≥ 95 %: a new player must be able to clear stage 1
     const t0 = performance.now(); for (let s = 0; s < 500; s++) simulate(cat, team(6, s), team(6, s + 5), s);
     const per = (performance.now() - t0) / 500;
     expect(per).toBeLessThan(5);   // ms per 6v6 battle on one core

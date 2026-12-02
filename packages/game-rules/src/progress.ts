@@ -1,5 +1,5 @@
 import type { Catalog } from './config.js';
-import type { PetInstance } from './pets.js';
+import { petStats, power, type PetInstance } from './pets.js';
 import { Rng } from './rng.js';
 
 /** Refine (tinh luyện): Đỏ → Vàng → Ngũ Sắc. Failure never destroys the item; luck accumulates; pity guarantees success. */
@@ -36,13 +36,23 @@ export function generateEnemies(cat: Catalog, kind: 'adventure' | 'tower', n: nu
   const qIdx = Math.min(qualities.length - 1, Math.floor(n / (kind === 'tower' ? 40 : 60)));
   const level = Math.max(1, Math.min(200, Math.floor(1 + n * (kind === 'tower' ? 0.8 : cat.balance.adventure.levelPerStage))));
   const stars = Math.min(cat.quality.get(qualities[qIdx])!.maxStars, 1 + Math.floor(n / 80));
-  const enemies: EnemySpec[] = [];
-  for (let i = 0; i < count; i++) {
-    const f = pool[rng.int(pool.length)];
-    enemies.push({ formId: f.id, slot: i + 1, pet: { formId: f.id, quality: qualities[qIdx], aptitude: Math.min(130, 70 + Math.floor(n / 10)), talents: [], level, stars, enhance: Math.min(cat.quality.get(qualities[qIdx])!.maxEnhance, Math.floor(n / 25)), awakened: false, skillLevel: 1 } });
-  }
-  if (boss || elite) enemies[0].pet = { ...enemies[0].pet, level: enemies[0].pet.level + (boss ? 5 : 2), aptitude: Math.min(130, enemies[0].pet.aptitude + (boss ? 15 : 8)) };
-  return { enemies, boss, elite, targetPower: stagePower(cat, n, cfg.powerBase, cfg.powerGrowthPct) };
+  const targetPower = stagePower(cat, n, cfg.powerBase, cfg.powerGrowthPct);
+  let aptitude = Math.min(130, 50 + Math.floor(n / (kind === 'tower' ? 4 : 5)));
+  // The first adventure stages teach the basics: no healers / controllers, which drag fights out for a fresh team.
+  const early = kind === 'adventure' && n <= 10 ? pool.filter((f) => f.specialty !== 'ho_tro' && f.specialty !== 'khong_che') : pool;
+  const forms = Array.from({ length: count }, () => early[rng.int(early.length)]);
+  const build = (lv: number): EnemySpec[] => {
+    const list = forms.map((f, i): EnemySpec => ({ formId: f.id, slot: i + 1, pet: { formId: f.id, quality: qualities[qIdx], aptitude, talents: [], level: lv, stars, enhance: Math.min(cat.quality.get(qualities[qIdx])!.maxEnhance, Math.floor(n / 25)), awakened: false, skillLevel: 1 } }));
+    if (boss || elite) list[0].pet = { ...list[0].pet, level: lv + (boss ? 5 : 2), aptitude: Math.min(130, aptitude + (boss ? 15 : 8)) };
+    return list;
+  };
+  const actual = (l: EnemySpec[]) => l.reduce((t, e) => t + power(petStats(cat, e.pet)), 0);
+  // Fit the real enemy strength to the stage's target power: highest level (≤ the stage's nominal level) that stays within target.
+  let lo = 1, hi = level;
+  while (lo < hi) { const mid = Math.ceil((lo + hi) / 2); if (actual(build(mid)) <= targetPower) lo = mid; else hi = mid - 1; }
+  while (lo === 1 && aptitude > 30 && actual(build(1)) > targetPower) aptitude -= 2;   // very first stages: soften aptitude instead
+  const enemies = build(lo);
+  return { enemies, boss, elite, targetPower: Math.max(targetPower, actual(enemies)) };
 }
 
 /** Idle income from server timestamps (never the device clock). */

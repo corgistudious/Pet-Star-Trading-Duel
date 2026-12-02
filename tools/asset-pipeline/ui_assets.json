@@ -1,0 +1,136 @@
+{
+ "style": "Premium HD 2D chibi mobile game item icon, original design, crisp clean outlines, glossy soft cel shading, gentle rim light, polished and sharp, centered with generous empty transparent margin around the object (at least 12% on every side), isolated on a transparent background, no ground, no text, no numbers, no letters, no UI, no frame, no watermark, not copied from any existing game.",
+ "styles": {
+  "scene": "Premium HD 2D painted mobile game background for a vertical 9:16 phone screen, original design for the game 'Đại Chiến Thú Cưng', bright cheerful saturated colors with depth, soft warm volumetric light, crisp clean details, consistent isometric-friendly perspective, no characters, no people, no animals, no text, no letters, no UI, no logo, no watermark, not based on or copied from any existing game.",
+  "character": "Premium HD 2D chibi mobile game character art, original character design, about 2.5 heads tall, big expressive eyes, crisp clean outlines, glossy soft cel shading, gentle rim light, full body, centered with at least 8% empty transparent margin on every side, isolated on a transparent background, no ground, no shadow, no text, no logo, no frame, no watermark, not based on or copied from any existing game, anime or brand."
+ },
+ "assets": [
+  {
+   "id": "bg_home_loft",
+   "style": "scene",
+   "quality": "medium",
+   "size": "1024x1536",
+   "background": "opaque",
+   "prompt": "Isometric 2D view of a modern bright two-level pet trainer loft apartment: large living room on the ground floor with a soft sofa, round rug with a paw-print motif in the centre left empty as walking space, coffee table, potted monstera plants, a glass pet-play aquarium corner, wooden staircase on the left leading to a mezzanine with trophy shelves and a glowing winged paw emblem on the wall, tall windows showing a city at golden hour, warm cosy lights, open floor area in the lower middle for characters to walk."
+  },
+  {
+   "id": "bg_egg_shop",
+   "style": "scene",
+   "quality": "medium",
+   "size": "1024x1536",
+   "background": "opaque",
+   "prompt": "Cosy magical pet egg shop interior seen from the front for a vertical phone screen: a long polished wooden counter across the lower third with three empty round golden display pedestals on it, shelves with glowing jars and small potted plants, striped pink-and-cream awning at the top, soft candle lights and sparkles, an empty space in the upper left for a shopkeeper character."
+  },
+  {
+   "id": "bg_tower",
+   "style": "scene",
+   "quality": "medium",
+   "size": "1024x1536",
+   "background": "opaque",
+   "prompt": "A tall enchanted spiral crystal tower rising into a twilight sky above floating islands with waterfalls and pink blossom trees, glowing runes and magical light spiralling up the tower, clouds around the middle, majestic and mysterious, vertical composition with the tower in the centre-left."
+  },
+  {
+   "id": "bg_adventure",
+   "style": "scene",
+   "quality": "medium",
+   "size": "1024x1536",
+   "background": "opaque",
+   "prompt": "Top-down slightly isometric fantasy adventure map for a vertical phone screen: a winding stone path climbing from the bottom to the top across floating grassy cliffs with waterfalls, pink blossom trees and a distant fairy castle at the top, empty round clearings along the path for level nodes, bright daylight."
+  },
+  {
+   "id": "bg_arena",
+   "style": "scene",
+   "quality": "medium",
+   "size": "1024x1536",
+   "background": "opaque",
+   "prompt": "Grand magical battle hall interior for a vertical phone screen: marble floor with a glowing circular rune arena in the middle, tall arched pillars, red and gold banners, blue magic torches, soft purple light, empty floor space for two teams facing each other."
+  },
+  {
+   "id": "npc_shopkeeper",
+   "style": "character",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "A cheerful young shopkeeper girl for a magical pet egg shop: pink wavy hair in a low ponytail with a small black beret and a red bow, violet eyes, white blouse with a black apron decorated with a tiny gold egg emblem, white gloves, one hand raised in a friendly welcome gesture, warm smile."
+  },
+  {
+   "id": "egg_thuong",
+   "quality": "medium",
+   "prompt": "A smooth pale blue pet egg with a soft white paw-print pattern, glossy, sitting upright."
+  },
+  {
+   "id": "egg_cao_cap",
+   "quality": "medium",
+   "prompt": "A shining golden pet egg with a purple star emblem and sparkling gold flecks, glossy, sitting upright."
+  },
+  {
+   "id": "egg_than_bi",
+   "quality": "medium",
+   "prompt": "A radiant rainbow crystal pet egg wrapped in golden ornamental wings and a crown band, glowing with magical light and sparkles, sitting upright."
+  },
+  {
+   "id": "nav_home",
+   "quality": "low",
+   "prompt": "a tiny cosy house with a red roof and a heart window"
+  },
+  {
+   "id": "nav_pet",
+   "quality": "low",
+   "prompt": "a cute round white cat face with blue eyes"
+  },
+  {
+   "id": "nav_shop",
+   "quality": "low",
+   "prompt": "a glossy lavender pet egg on a small golden stand"
+  },
+  {
+   "id": "nav_adventure",
+   "quality": "low",
+   "prompt": "two crossed silver swords with a golden hilt"
+  },
+  {
+   "id": "nav_tower",
+   "quality": "low",
+   "prompt": "a small magical purple tower with a glowing top"
+  },
+  {
+   "id": "nav_more",
+   "quality": "low",
+   "prompt": "four rounded colorful tiles arranged in a grid"
+  },
+  {
+   "id": "el_hoa",
+   "quality": "low",
+   "prompt": "a bright orange flame"
+  },
+  {
+   "id": "el_thuy",
+   "quality": "low",
+   "prompt": "a blue water droplet with a swirl"
+  },
+  {
+   "id": "el_moc",
+   "quality": "low",
+   "prompt": "a fresh green leaf sprout"
+  },
+  {
+   "id": "el_tho",
+   "quality": "low",
+   "prompt": "a brown mountain rock crystal"
+  },
+  {
+   "id": "el_loi",
+   "quality": "low",
+   "prompt": "a yellow lightning bolt"
+  },
+  {
+   "id": "el_quang",
+   "quality": "low",
+   "prompt": "a white-gold radiant star"
+  },
+  {
+   "id": "el_am",
+   "quality": "low",
+   "prompt": "a purple crescent moon with dark mist"
+  }
+ ]
+}
