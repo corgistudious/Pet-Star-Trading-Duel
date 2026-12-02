@@ -53,4 +53,11 @@ describe('battle engine', () => {
     expect(per).toBeLessThan(5);   // ms per 6v6 battle on one core
     expect(teamPower(cat, team(6, 1))).toBeGreaterThan(0);
   });
+  it('damage over time cannot scale with a huge-HP target (world boss)', () => {
+    const boss: TeamMember[] = [{ slot: 2, pet: { formId: forms[0], quality: 'trang', aptitude: 50, talents: [], level: 1, stars: 1, enhance: 0, awakened: false, skillLevel: 1, equipmentStats: { hp: 1_000_000_000 } } }];
+    for (let s = 0; s < 20; s++) {
+      const r = simulate(cat, team(6, s, 60, 'do'), boss, s);
+      expect(r.damageDealt[0]).toBeLessThan(5_000_000);   // bounded by attackers' stats, not by the boss's max HP
+    }
+  });
 });

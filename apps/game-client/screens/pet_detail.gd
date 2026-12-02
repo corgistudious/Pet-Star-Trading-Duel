@@ -55,6 +55,10 @@ func _load() -> void:
 	var acts := GridContainer.new(); acts.columns = 2; acts.add_theme_constant_override("h_separation", 12); acts.add_theme_constant_override("v_separation", 12); body.add_child(acts)
 	for a in [["Tăng 1 cấp", "level-up", {"levels": 1}, "gold"], ["Tăng 10 cấp", "level-up", {"levels": 10}, "gold"], ["Nâng sao", "star-up", {}, "purple"], ["Cường hóa", "enhance", {}, "blue"], ["Tiến hóa", "evolve", {}, "green"]]:
 		var b := Ui.button(acts, a[0], func(): _act(a[1], a[2]), a[3], 24, 80); b.custom_minimum_size.x = 320
+	var feed := Ui.button(acts, "Cho ăn (Thân mật %d)" % int(pet.get("intimacy", 0)), func():
+		var r2 := await Api.call_api("POST", "/v1/pets/%d/feed" % int(pet.id), {"food": 20}, true)
+		if not r2.ok: show_err(r2); return
+		Game.wallet = r2.data.wallet; Sound.play("reward"); _load(), "green", 22, 80); feed.custom_minimum_size.x = 320
 	var lock := Ui.button(acts, "Mở khóa" if pet.locked else "Khóa Pet", func():
 		var r2 := await Api.call_api("POST", "/v1/pets/%d/lock" % int(pet.id), {"locked": not pet.locked})
 		if r2.ok: _load(), "gray", 24, 80); lock.custom_minimum_size.x = 320

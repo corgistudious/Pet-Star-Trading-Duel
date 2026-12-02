@@ -778,21 +778,14 @@
  },
  "worldBoss": {
   "formId": "pet_dv_nebulon",
-  "level": 120,
-  "quality": "ngu_sac",
+  "level": 1,
+  "quality": "trang",
   "hp": 2000000000,
-  "atkScalePct": 260,
   "attemptsPerDay": 5,
   "utcOffsetHours": 7,
   "participation": {
    "BEAN": 3000,
    "refine_stone": 1
-  },
-  "perMillionDamage": {
-   "BEAN": 400
-  },
-  "perMillionCap": {
-   "BEAN": 40000
   },
   "kill": {
    "STAR": 300,
@@ -828,7 +821,17 @@
      "refine_stone": 2
     }
    }
-  ]
+  ],
+  "aptitude": 50,
+  "bossAtk": 160,
+  "bossDef": 10,
+  "damageUnit": 10000,
+  "perDamageUnit": {
+   "BEAN": 40
+  },
+  "perDamageUnitCap": {
+   "BEAN": 40000
+  }
  },
  "arena": {
   "startRating": 1000,
@@ -874,7 +877,8 @@
      "arena_coin": 40
     }
    }
-  ]
+  ],
+  "seasonStart": "2026-12-01T00:00:00Z"
  },
  "garden": {
   "plots": 6,

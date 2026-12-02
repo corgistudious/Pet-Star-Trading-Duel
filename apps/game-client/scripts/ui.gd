@@ -68,6 +68,7 @@ func button(parent: Node, text: String, cb: Callable, variant := "gold", size :=
 	b.add_theme_font_size_override("font_size", size)
 	for st in ["font_color", "font_hover_color", "font_pressed_color", "font_focus_color"]:
 		b.add_theme_color_override(st, c[2])
+	b.add_theme_color_override("font_disabled_color", Color("#8a83a8"))
 	var n := box(c[0], 26, c[1], 0, 6)
 	n.border_width_bottom = 8
 	var h := n.duplicate(); h.bg_color = c[0].lightened(0.08)

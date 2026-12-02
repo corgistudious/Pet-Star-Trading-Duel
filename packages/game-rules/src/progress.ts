@@ -96,7 +96,7 @@ export function arenaDelta(cat: Catalog, attacker: number, defender: number, won
   const exp = 1 / (1 + Math.pow(10, (defender - attacker) / 400));
   return Math.round(cat.balance.arena.kFactor * ((won ? 1 : 0) - exp));
 }
-export function arenaSeason(cat: Catalog, nowMs: number): number { return Math.floor(nowMs / 86_400_000 / cat.balance.arena.seasonDays); }
+export function arenaSeason(cat: Catalog, nowMs: number): number { return 1 + Math.max(0, Math.floor((nowMs - Date.parse(cat.balance.arena.seasonStart)) / 86_400_000 / cat.balance.arena.seasonDays)); }
 
 /** Expedition reward is fixed at start (server RNG), paid after the server clock passes ends_at. */
 export function expeditionReward(cat: Catalog, hours: number, pets: number, rng: Rng): Record<string, number> {

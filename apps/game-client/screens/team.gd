@@ -13,8 +13,9 @@ func build() -> void:
 	mode = str(args.get("mode", "adventure"))
 	page("Đội Hình Xuất Chiến")
 	var modes := Ui.hbox(body, 8)
-	for m in [["adventure", "Mạo Hiểm"], ["tower", "Tháp Kì Ảo"]]:
-		Ui.button(modes, m[1], func(): Game.main.goto("team", {"mode": m[0], "back": args.get("back", "")}), "gold" if mode == m[0] else "gray", 22, 64).size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	var mode_list := [["adventure", "Mạo Hiểm"], ["tower", "Tháp Kì Ảo"], ["boss", "Boss"], ["arena_attack", "ĐT Công"], ["arena_defense", "ĐT Thủ"]]
+	for m in mode_list:
+		Ui.button(modes, m[1], func(): Game.main.goto("team", {"mode": m[0], "back": args.get("back", "")}), "gold" if mode == m[0] else "gray", 17, 60).size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	Ui.outlined(body, "Hàng trước (1–3) · Hàng sau (4–6). Chạm ô rồi chạm Pet để xếp.", 20)
 	slot_box = GridContainer.new(); slot_box.columns = 3; slot_box.add_theme_constant_override("h_separation", 12); slot_box.add_theme_constant_override("v_separation", 12); body.add_child(slot_box)
 	var row := Ui.hbox(body, 10)

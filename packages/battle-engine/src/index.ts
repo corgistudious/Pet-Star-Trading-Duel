@@ -2,18 +2,18 @@
 // stores seed + inputs, and the client only plays back the returned log. No frames, no timers, bounded work.
 import { Rng, elementMultiplier, petStats, type Catalog, type PetInstance, type SkillDef, type Stats } from '@dctc/game-rules';
 
-export const ENGINE_VERSION = 'battle-2';   // battle-2: passive skills act in battle
+export const ENGINE_VERSION = 'battle-3';   // battle-2: passives act in battle; battle-3: damage over time capped by the applier's attack
 export interface TeamMember { slot: number; pet: PetInstance; id?: string }          // slot 1-3 front row, 4-6 back row
 export interface Unit {
   uid: number; side: 0 | 1; slot: number; formId: string; element: string; specialty: string; quality: string; level: number; stars: number;
   maxHp: number; hp: number; atk: number; def: number; spd: number; critBp: number; critDmgPct: number; acc: number; eva: number; res: number;
-  dmgRedPct: number; skillDmgPct: number; healPct: number; energy: number; shield: number; statuses: { type: string; turns: number }[]; skill: string | null; petId?: string; pk: string | null; pv: number;
+  dmgRedPct: number; skillDmgPct: number; healPct: number; energy: number; shield: number; statuses: { type: string; turns: number; pow?: number }[]; skill: string | null; petId?: string; pk: string | null; pv: number;
 }
 /** Compact event: [round, type, actor, target, value, flag]. flag: 1 crit, 2 miss, 4 strong, 8 weak */
 export type Ev = [number, string, number, number, number, number];
 export interface BattleResult { version: string; seed: number; winner: 0 | 1 | null; rounds: number; reason: 'wipe' | 'round_limit' | 'action_limit'; units: Unit[]; log: Ev[]; hpShare: [number, number]; damageDealt: [number, number] }
 
-const DOT_PCT = 6, REGEN_PCT = 6, WEAKEN = 20, HASTE = 20, COUNTER = 20, SHIELD_CAP = 60;
+const DOT_ATK_CAP_PCT = 80, DOT_PCT = 6, REGEN_PCT = 6, WEAKEN = 20, HASTE = 20, COUNTER = 20, SHIELD_CAP = 60;
 const NEG = new Set(['burn', 'poison', 'stun', 'freeze', 'silence', 'weaken']);
 const CONTROL = new Set(['stun', 'freeze']);
 
@@ -109,7 +109,7 @@ export function simulate(cat: Catalog, a: TeamMember[], b: TeamMember[], seed: n
       if (CONTROL.has(type)) { if (has(t, 'cc_immune')) { log.push([round, 'immune', src.uid, t.uid, 0, 0]); return; } turns = 1; }
     }
     const ex = t.statuses.find((s) => s.type === type);
-    if (ex) ex.turns = Math.max(ex.turns, turns); else t.statuses.push({ type, turns });
+    if (ex) { ex.turns = Math.max(ex.turns, turns); ex.pow = Math.max(ex.pow ?? 0, src.atk); } else t.statuses.push({ type, turns, pow: src.atk });
     log.push([round, 'status:' + type, src.uid, t.uid, turns, 0]);
   };
   const act = (u: Unit) => {
@@ -153,7 +153,7 @@ export function simulate(cat: Catalog, a: TeamMember[], b: TeamMember[], seed: n
       if (!alive(u)) continue;
       for (const s of u.statuses) {
         if (s.turns <= 0) continue;
-        if (s.type === 'burn' || s.type === 'poison') { const v = Math.max(1, Math.floor(u.maxHp * DOT_PCT / 100)); const real = Math.min(u.hp, v); u.hp -= real; dealt[u.side === 0 ? 1 : 0] += real; log.push([round, s.type, u.uid, u.uid, real, 0]); if (u.hp <= 0) { log.push([round, 'down', u.uid, u.uid, 0, 0]); break; } }
+        if (s.type === 'burn' || s.type === 'poison') { const v = Math.max(1, Math.min(Math.floor(u.maxHp * DOT_PCT / 100), Math.floor((s.pow ?? u.atk) * DOT_ATK_CAP_PCT / 100))); const real = Math.min(u.hp, v); u.hp -= real; dealt[u.side === 0 ? 1 : 0] += real; log.push([round, s.type, u.uid, u.uid, real, 0]); if (u.hp <= 0) { log.push([round, 'down', u.uid, u.uid, 0, 0]); break; } }
         if (s.type === 'regen') { const v = Math.floor(u.maxHp * REGEN_PCT / 100); const real = Math.min(u.maxHp - u.hp, v); u.hp += real; log.push([round, 'regen', u.uid, u.uid, real, 0]); }
       }
       if (u.pk === 'regen' && alive(u) && u.hp < u.maxHp) { const real = Math.min(u.maxHp - u.hp, Math.floor(u.maxHp * u.pv / 100)); u.hp += real; log.push([round, 'regen', u.uid, u.uid, real, 0]); }

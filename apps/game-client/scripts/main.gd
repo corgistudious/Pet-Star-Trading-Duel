@@ -84,6 +84,12 @@ func _autotest(dir: String) -> void:
 	goto("pet_detail", {"id": int(pets.data.pets[0].id)}); await _shot(dir, "34_pet_gear")
 	current.get_node(".").call("_pick", "vu_khi"); await _shot(dir, "35_pick_weapon")
 	goto("more", {"tab": "account"}); await _shot(dir, "36_account")
+	await Api.call_api("PUT", "/v1/teams/boss", {"slots": ids})
+	await Api.call_api("PUT", "/v1/teams/arena_defense", {"slots": ids})
+	for sc in ["activities", "boss", "arena", "expedition", "garden", "academy", "codex"]:
+		goto(sc, {}); await _shot(dir, "4%d_%s" % [["activities", "boss", "arena", "expedition", "garden", "academy", "codex"].find(sc), sc])
+	goto("battle", {"kind": "boss", "endpoint": "/v1/boss/attack", "body": {}, "back": "boss"}); await _shot(dir, "50_boss_fight", 3.0)
+	current.set("skipping", true); await _shot(dir, "51_boss_result", 3.0)
 	get_tree().quit(0)
 
 func _shot(dir: String, name: String, wait := 2.0) -> void:

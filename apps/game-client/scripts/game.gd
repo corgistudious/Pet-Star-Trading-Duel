@@ -21,7 +21,11 @@ const ERR_VI := {
 	"equipment_not_found": "Không tìm thấy trang bị", "not_refinable": "Chỉ trang bị Đỏ hoặc Vàng mới tinh luyện được", "refine_chance_changed": "Tỷ lệ đã thay đổi, hãy xem lại",
 	"insufficient_refine_stone": "Không đủ Đá Tinh Luyện", "insufficient_equip_shard_cam": "Không đủ mảnh trang bị Cam", "insufficient_equip_shard_do": "Không đủ mảnh trang bị Đỏ",
 	"equipment_locked": "Trang bị đang khóa", "equipment_equipped": "Hãy tháo trang bị trước khi phân giải", "equipment_bag_full": "Túi trang bị đã đầy",
-	"request_in_progress": "Yêu cầu đang được xử lý", "pet_not_found": "Không tìm thấy Pet",
+	"request_in_progress": "Yêu cầu đang được xử lý", "boss_no_attempts": "Đã hết lượt đánh Boss hôm nay", "boss_defeated": "Boss đã bị hạ gục",
+	"arena_no_attacks": "Đã hết lượt khiêu chiến hôm nay", "arena_opponent_not_offered": "Đối thủ đã thay đổi, hãy làm mới", "expedition_full": "Đã đủ đội thám hiểm",
+	"pet_on_expedition": "Pet đang đi thám hiểm", "expedition_not_ready": "Chưa đến lúc nhận", "plot_locked": "Ô đất chưa mở", "plot_busy": "Ô đất đang có cây",
+	"not_ready": "Cây chưa chín", "cannot_water": "Không thể tưới thêm", "intimacy_max": "Thân mật đã tối đa", "insufficient_pet_food": "Không đủ thức ăn Pet",
+	"insufficient_academy_book": "Không đủ Sách Học Viện", "academy_max": "Đã đạt cấp tối đa", "milestone_not_reached": "Chưa đạt mốc", "already_claimed": "Đã nhận rồi", "pet_not_found": "Không tìm thấy Pet",
 	"pet_locked": "Pet đang khóa", "pet_in_team": "Pet đang xuất chiến", "confirm_rare_required": "Cần xác nhận khi phân giải Pet quý hiếm",
 }
 
@@ -30,6 +34,22 @@ const EQ_SLOT_NAME := {"vu_khi": "Vũ khí", "mu": "Mũ", "giap": "Giáp", "giay
 const EQ_QUALITY := {"trang": ["Trắng", "#d9d9e3"], "luc": ["Lục", "#5fcf6b"], "lam": ["Lam", "#4aa3ff"], "tim": ["Tím", "#a46bff"], "cam": ["Cam", "#ff9a3c"],
 	"do": ["Đỏ", "#ff5a5a"], "vang": ["Vàng", "#ffd23f"], "ngu_sac": ["Ngũ Sắc", "#ff7ad9"]}
 const STAT_NAME := {"atk": "Tấn công", "hp": "Sinh lực", "def": "Phòng thủ", "spd": "Tốc độ", "critBp": "Bạo kích", "skillDmgPct": "ST kỹ năng", "res": "Kháng hiệu ứng", "acc": "Chính xác", "eva": "Né tránh"}
+
+var server_offset := 0.0   # server clock minus device clock (display only; the server decides every timer)
+
+func sync_clock(iso_now: String) -> void:
+	server_offset = parse_iso(iso_now) - Time.get_unix_time_from_system()
+
+func parse_iso(iso: String) -> float:
+	return float(Time.get_unix_time_from_datetime_string(iso.substr(0, 19)))
+
+func secs_until(iso: String) -> int:
+	return int(parse_iso(iso) - (Time.get_unix_time_from_system() + server_offset))
+
+func dur_text(sec: int) -> String:
+	if sec <= 0: return "Xong"
+	var h := sec / 3600; var m := (sec % 3600) / 60; var s := sec % 60
+	return ("%dg %02dp" % [h, m]) if h > 0 else ("%dp %02ds" % [m, s])
 
 func eq_color(q: String) -> Color:
 	return Color.html(str(EQ_QUALITY.get(q, ["", "#ffffff"])[1]))

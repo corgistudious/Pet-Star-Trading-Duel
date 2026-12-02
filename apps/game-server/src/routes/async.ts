@@ -18,9 +18,10 @@ export async function asyncRoutes(app: FastifyInstance, d: Deps) {
   // ======================= Boss thế giới =======================
   const bossUnit = (): TeamMember[] => {
     const w = B.worldBoss;
-    const pet: PetInstance = { formId: w.formId, quality: w.quality, aptitude: 130, talents: [], level: w.level, stars: 10, enhance: 30, awakened: true, skillLevel: 5 };
+    // low defence so every team contributes; huge HP so one fight never ends it; fixed attack so weak teams still survive a few rounds
+    const pet: PetInstance = { formId: w.formId, quality: w.quality, aptitude: w.aptitude, talents: [], level: w.level, stars: 1, enhance: 0, awakened: false, skillLevel: 1 };
     const s = petStats(cat, pet);
-    return [{ slot: 2, pet: { ...pet, equipmentStats: { hp: 1_000_000_000, atk: Math.floor(s.atk * (w.atkScalePct - 100) / 100) } } }];   // never dies inside one fight: damage is what counts
+    return [{ slot: 2, pet: { ...pet, equipmentStats: { hp: 1_000_000_000, atk: w.bossAtk - s.atk, def: w.bossDef - s.def } } }];
   };
   const ensureBoss = async (id: string) => {
     await d.pool.query('INSERT INTO world_boss (id, form_id, max_hp, hp) VALUES ($1,$2,$3,$3) ON CONFLICT DO NOTHING', [id, B.worldBoss.formId, B.worldBoss.hp]);
@@ -58,9 +59,9 @@ export async function asyncRoutes(app: FastifyInstance, d: Deps) {
       let killed = false;
       if (u.rowCount && Number(u.rows[0].hp) === 0) killed = (await c.query('UPDATE world_boss SET killed_by=$2, killed_at=now() WHERE id=$1 AND killed_by IS NULL', [id, req.accountId])).rowCount === 1;
       await c.query('UPDATE boss_damage SET damage = damage + $3, last_at=now() WHERE boss_id=$1 AND account_id=$2', [id, req.accountId, counted]);
-      const per = Math.floor(counted / 1_000_000);
+      const per = Math.floor(counted / B.worldBoss.damageUnit);
       const reward: Record<string, number> = { ...B.worldBoss.participation };
-      for (const [k, v] of Object.entries(B.worldBoss.perMillionDamage)) reward[k] = (reward[k] ?? 0) + Math.min(B.worldBoss.perMillionCap[k] ?? Infinity, v * per);
+      for (const [k, v] of Object.entries(B.worldBoss.perDamageUnit)) reward[k] = (reward[k] ?? 0) + Math.min(B.worldBoss.perDamageUnitCap[k] ?? Infinity, v * per);
       if (killed) for (const [k, v] of Object.entries(B.worldBoss.kill)) reward[k] = (reward[k] ?? 0) + v;
       const ref = `boss:${id}:${req.accountId}:${slot.rows[0].attempts}`;
       const made = await grantRewards(c, cat, req.accountId, reward, 'world_boss', ref);

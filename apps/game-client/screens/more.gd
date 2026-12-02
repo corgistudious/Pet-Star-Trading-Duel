@@ -5,7 +5,7 @@ var content: VBoxContainer
 func build() -> void:
 	page("Khác")
 	var tabs := Ui.hbox(body, 8)
-	for t in [["board", "Xếp hạng"], ["social", "Theo dõi"], ["gear", "Trang bị"], ["account", "Tài khoản"]]:
+	for t in [["board", "Xếp hạng"], ["social", "Theo dõi"], ["gear", "Trang bị"], ["act", "Hoạt động"], ["account", "Tài khoản"]]:
 		Ui.button(tabs, t[1], func(): _tab(t[0]), "gold" if str(args.get("tab", "board")) == t[0] else "gray", 22, 66).size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	content = Ui.vbox(body, 10)
 	_tab(str(args.get("tab", "board")))
@@ -19,6 +19,7 @@ func _tab(t: String) -> void:
 		"board": _board("tower")
 		"social": _social()
 		"gear": Game.main.goto("gear")
+		"act": Game.main.goto("activities")
 		_: _account()
 
 func _board(b: String) -> void:

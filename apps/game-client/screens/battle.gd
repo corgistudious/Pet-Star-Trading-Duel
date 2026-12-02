@@ -10,16 +10,17 @@ var n := 1
 var round_label: Label
 
 func build() -> void:
-	kind = str(args.kind); n = int(args.n)
+	kind = str(args.kind); n = int(args.get("n", 0))
 	background("res://assets/ui/bg_duel_board_portrait.webp", 0.15)
 	round_label = Ui.outlined(self, "Đang vào trận…", 32); round_label.position = Vector2(40, 40)
 	var bar := Ui.hbox(self, 8); bar.position = Vector2(300, 30)
 	for s in [1.0, 2.0, 3.0]:
 		Ui.button(bar, "x%d" % int(s), func(): speed = s, "gray", 22, 60)
 	Ui.button(bar, "Bỏ qua", func(): skipping = true, "purple", 22, 60)
-	var r := await Api.call_api("POST", "/v1/%s/battle" % kind, {"n": n}, true)
+	var endpoint: String = str(args.get("endpoint", "/v1/%s/battle" % kind))
+	var r := await Api.call_api("POST", endpoint, args.get("body", {"n": n}), true)
 	if not r.ok:
-		show_err(r); Game.main.goto(kind); return
+		show_err(r); Game.main.goto(str(args.get("back", kind))); return
 	result = r.data
 	_layout(result.units)
 	await _play(result.log)
@@ -102,15 +103,24 @@ func _float(uid: int, text: String, color: Color) -> void:
 
 func _end() -> void:
 	await Game.refresh_me()
-	var won := bool(result.won)
+	var won := bool(result.get("won", true))
 	Sound.play("victory" if won else "defeat")
 	var dim := ColorRect.new(); dim.color = Color(0.05, 0.03, 0.15, 0.82); Ui.fill(dim); add_child(dim)
 	var c := CenterContainer.new(); Ui.fill(c); dim.add_child(c)
 	var p := Ui.panel(c, Color("#fff8ec")); p.custom_minimum_size = Vector2(620, 0)
 	var v := Ui.vbox(p, 14)
 	var title := ("Vượt Tầng Thành Công" if kind == "tower" else "Chiến Thắng!") if won else "Thất Bại"
+	if kind == "boss": title = "Hạ Gục Boss!" if result.get("killed", false) else "Kết Thúc Lượt Đánh"
 	Ui.label(v, title, 48, Color("#d98a00") if won else Color("#8a80b8"), true, HORIZONTAL_ALIGNMENT_CENTER)
-	Ui.label(v, "%s %d" % ["Tháp Kì Ảo - Tầng" if kind == "tower" else "Màn", n], 26, Ui.INK, true, HORIZONTAL_ALIGNMENT_CENTER)
+	var sub_t := "%s %d" % ["Tháp Kì Ảo - Tầng" if kind == "tower" else "Màn", n]
+	if kind == "boss": sub_t = "Sát thương gây ra: %s" % Game.fmt(result.get("damage", 0))
+	elif kind == "arena": sub_t = "Điểm xếp hạng: %d (%s%d)" % [int(result.rating), "+" if int(result.delta) >= 0 else "", int(result.delta)]
+	Ui.label(v, sub_t, 26, Ui.INK, true, HORIZONTAL_ALIGNMENT_CENTER)
+	if kind == "boss" or kind == "arena":
+		Ui.label(v, "Phần thưởng:", 24, Ui.PURPLE, true)
+		Ui.label(v, preload("res://screens/tower.gd")._items(result.get("rewards", {})), 22)
+		Ui.button(v, "Quay lại", func(): Game.main.goto(kind), "gold", 26, 84)
+		return
 	if won:
 		Ui.label(v, "Nhận thưởng%s:" % (" (lần đầu)" if result.firstClear else ""), 24, Ui.PURPLE, true)
 		Ui.label(v, preload("res://screens/tower.gd")._items(result.rewards) if not result.rewards.is_empty() else "—", 22)

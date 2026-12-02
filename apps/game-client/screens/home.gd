@@ -22,7 +22,7 @@ func side_menus() -> void:
 	var idle: Dictionary = Game.me.get("idlePending", {})
 	for it in [[left, "Nhiệm Vụ", "ui_icon_center", func(): Ui.toast("Nhiệm vụ: đang phát triển (chưa có ở bản này)")], [left, "Điểm Danh", "ui_icon_gifts", func(): Ui.toast("Điểm danh: đang phát triển")],
 			[left, "Treo Máy", "ui_currency_mini_green_bean_chest", func(): _claim_idle()], [right, "Hộp Thư", "ui_icon_mail", func(): Ui.toast("Hộp thư: đang phát triển")],
-			[right, "BXH", "ui_icon_season", func(): Game.main.goto("more", {"tab": "board"})], [right, "Tham Quan", "ui_icon_friends", func(): Game.main.goto("more", {"tab": "social"})]]:
+			[right, "BXH", "ui_icon_season", func(): Game.main.goto("more", {"tab": "board"})], [left, "Hoạt Động", "ui_icon_center", func(): Game.main.goto("activities")], [right, "Tham Quan", "ui_icon_friends", func(): Game.main.goto("more", {"tab": "social"})]]:
 		var b := Button.new(); b.flat = true; b.custom_minimum_size = Vector2(114, 116); b.focus_mode = Control.FOCUS_NONE
 		var v := VBoxContainer.new(); v.mouse_filter = Control.MOUSE_FILTER_IGNORE; Ui.fill(v); b.add_child(v)
 		var ic := Ui.icon(v, "res://assets/ui/%s.webp" % it[2], 72)

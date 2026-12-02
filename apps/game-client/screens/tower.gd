@@ -45,7 +45,7 @@ func build() -> void:
 		Ui.label(mv, "%s Tầng %d: %s" % ["Đã đạt ·" if m.reached else "•", int(m.floor), _items(m.reward)], 20)
 
 static func _items(d: Dictionary) -> String:
-	var names := {"BEAN": "Đậu Xanh", "STAR": "Sao Ngũ Sắc", "enhance_stone": "Đá cường hóa", "equip_shard_cam": "Mảnh TB Cam", "equip_cam": "Trang bị Cam", "equip_shard_do": "Mảnh TB Đỏ", "equip_do_chance": "Cơ hội TB Đỏ", "chest_tower": "Rương Tháp", "pet_shard": "Mảnh Pet", "egg_cao_cap": "Trứng Cao Cấp", "exp": "EXP"}
+	var names := {"BEAN": "Đậu Xanh", "STAR": "Sao Ngũ Sắc", "enhance_stone": "Đá cường hóa", "equip_shard_cam": "Mảnh TB Cam", "equip_cam": "Trang bị Cam", "equip_shard_do": "Mảnh TB Đỏ", "equip_do_chance": "Cơ hội TB Đỏ", "chest_tower": "Rương Tháp", "pet_shard": "Mảnh Pet", "egg_cao_cap": "Trứng Cao Cấp", "exp": "EXP", "refine_stone": "Đá Tinh Luyện", "arena_coin": "Xu Đấu Trường", "academy_book": "Sách Học Viện", "pet_food": "Thức ăn Pet", "ticket_trung_cao_cap": "Vé Trứng Cao Cấp", "ticket_trung_than_bi": "Vé Trứng Thần Bí", "ticket_trung_thuong": "Vé Trứng Thường", "equip_box_adv": "Hộp trang bị"}
 	var out := []
 	for k in d: out.append("%s ×%s" % [names.get(k, k), Game.fmt(d[k])])
 	return ", ".join(out)
