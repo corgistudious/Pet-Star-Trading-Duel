@@ -1,0 +1,16 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+coverage/
+apps/game-client/.godot/
+apps/game-client/build/
+*.keystore
+*.jks
+*.p12
+*.mobileprovision
+backups/
+tools/asset-pipeline/cache/
+.DS_Store
