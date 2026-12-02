@@ -11,7 +11,7 @@ var round_label: Label
 
 func build() -> void:
 	kind = str(args.kind); n = int(args.get("n", 0))
-	background("res://assets/ui/bg_duel_board_portrait.webp", 0.15)
+	background("res://assets/ui/final/bg_battle.webp", 0.05)
 	round_label = Ui.outlined(self, "Đang vào trận…", 32); round_label.position = Vector2(40, 40)
 	var bar := Ui.hbox(self, 8); bar.position = Vector2(300, 30)
 	for s in [1.0, 2.0, 3.0]:
@@ -101,34 +101,44 @@ func _float(uid: int, text: String, color: Color) -> void:
 	l.position = nodes[uid].holder.position + Vector2(20, -10)
 	var tw := l.create_tween(); tw.tween_property(l, "position:y", l.position.y - 60, 0.6 / speed); tw.parallel().tween_property(l, "modulate:a", 0.0, 0.6 / speed); tw.tween_callback(l.queue_free)
 
+## Result screen (concept): victory hall, winged banner with the title on its plaque, subtitle pill, "Nhận Thưởng" tiles, Rời / Khiêu Chiến tiếp.
 func _end() -> void:
 	await Game.refresh_me()
 	var won := bool(result.get("won", true))
 	Sound.play("victory" if won else "defeat")
-	var dim := ColorRect.new(); dim.color = Color(0.05, 0.03, 0.15, 0.82); Ui.fill(dim); add_child(dim)
-	var c := CenterContainer.new(); Ui.fill(c); dim.add_child(c)
-	var p := Ui.panel(c, Color("#fff8ec")); p.custom_minimum_size = Vector2(620, 0)
-	var v := Ui.vbox(p, 14)
-	var title := ("Vượt Tầng Thành Công" if kind == "tower" else "Chiến Thắng!") if won else "Thất Bại"
-	if kind == "boss": title = "Hạ Gục Boss!" if result.get("killed", false) else "Kết Thúc Lượt Đánh"
-	Ui.label(v, title, 48, Color("#d98a00") if won else Color("#8a80b8"), true, HORIZONTAL_ALIGNMENT_CENTER)
-	var sub_t := "%s %d" % ["Tháp Kì Ảo - Tầng" if kind == "tower" else "Màn", n]
-	if kind == "boss": sub_t = "Sát thương gây ra: %s" % Game.fmt(result.get("damage", 0))
+	var screen := Control.new(); Ui.fill(screen); add_child(screen)
+	var bg := TextureRect.new(); bg.texture = Game.art("bg_victory", "res://assets/ui/bg_duel_portrait.webp"); bg.expand_mode = TextureRect.EXPAND_IGNORE_SIZE; bg.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED; Ui.fill(bg); screen.add_child(bg)
+	if not won:
+		var d := ColorRect.new(); d.color = Color(0.1, 0.08, 0.2, 0.55); Ui.fill(d); screen.add_child(d)
+	var title := ("Vượt Tầng\nThành Công" if kind == "tower" else "Chiến\nThắng") if won else "Thất\nBại"
+	if kind == "boss": title = "Hạ Gục\nBoss" if result.get("killed", false) else "Kết Thúc\nLượt Đánh"
+	if kind == "arena": title = ("Chiến\nThắng" if won else "Thất\nBại")
+	var banner := TextureRect.new(); banner.texture = Game.art("victory_banner"); banner.expand_mode = TextureRect.EXPAND_IGNORE_SIZE; banner.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+	banner.position = Vector2(10, 70); banner.size = Vector2(700, 466); banner.pivot_offset = Vector2(350, 233); screen.add_child(banner)
+	if not won: banner.modulate = Color(0.6, 0.6, 0.7)
+	banner.scale = Vector2(0.6, 0.6); var tw := banner.create_tween(); tw.tween_property(banner, "scale", Vector2.ONE, 0.35).set_trans(Tween.TRANS_BACK)
+	var tl := Ui.outlined(screen, title, 56, Color("#fff1b8") if won else Color("#e6e1f5")); tl.add_theme_color_override("font_outline_color", Color("#7a1f1f") if won else Color("#3a2a5a"))
+	tl.add_theme_constant_override("outline_size", 12); tl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; tl.position = Vector2(160, 228); tl.size = Vector2(400, 160)
+	var sub_t := "%s %d" % ["Tháp Kì Ảo - Tầng" if kind == "tower" else "Mạo Hiểm - Màn", n]
+	if kind == "boss": sub_t = "Sát thương: %s" % Game.fmt(result.get("damage", 0))
 	elif kind == "arena": sub_t = "Điểm xếp hạng: %d (%s%d)" % [int(result.rating), "+" if int(result.delta) >= 0 else "", int(result.delta)]
-	Ui.label(v, sub_t, 26, Ui.INK, true, HORIZONTAL_ALIGNMENT_CENTER)
-	if kind == "boss" or kind == "arena":
-		Ui.label(v, "Phần thưởng:", 24, Ui.PURPLE, true)
-		Ui.label(v, preload("res://screens/tower.gd")._items(result.get("rewards", {})), 22)
-		Ui.button(v, "Quay lại", func(): Game.main.goto(kind), "gold", 26, 84)
-		return
-	if won:
-		Ui.label(v, "Nhận thưởng%s:" % (" (lần đầu)" if result.firstClear else ""), 24, Ui.PURPLE, true)
-		Ui.label(v, preload("res://screens/tower.gd")._items(result.rewards) if not result.rewards.is_empty() else "—", 22)
+	var sp := Ui.pill(screen, sub_t, "", Color("#3b2d7a"), 440); sp.position = Vector2(140, 560)
+	var panel := PanelContainer.new(); panel.position = Vector2(60, 650); panel.custom_minimum_size = Vector2(600, 260)
+	panel.add_theme_stylebox_override("panel", Ui.box(Color(0.98, 0.94, 0.88, 0.95), 26, Color("#f3c873"), 4, 8)); screen.add_child(panel)
+	var pv := Ui.vbox(panel, 10)
+	var rewards: Dictionary = result.get("rewards", {}) if won or kind == "boss" or kind == "arena" else {}
+	Ui.label(pv, ("Nhận Thưởng" + (" (lần đầu)" if result.get("firstClear", false) else "")) if not rewards.is_empty() else "Tiến độ không bị mất", 28, Color("#b5651d"), true, HORIZONTAL_ALIGNMENT_CENTER)
+	if rewards.is_empty():
+		Ui.label(pv, "Hãy nâng cấp Pet, trang bị hoặc đổi đội hình rồi thử lại.", 21, Ui.INK, false, HORIZONTAL_ALIGNMENT_CENTER)
 	else:
-		Ui.label(v, "Tiến độ không bị mất. Hãy thay đổi đội hình hoặc nâng cấp Pet rồi thử lại.", 22)
-	var row := Ui.hbox(v, 12)
-	Ui.button(row, "Rời", func(): Game.main.goto(kind), "gray", 26, 84).size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	if won:
-		Ui.button(row, "Khiêu Chiến %s %d" % ["Tầng" if kind == "tower" else "Màn", n + 1], func(): Game.main.goto("battle", {"kind": kind, "n": n + 1}), "gold", 24, 84).size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	else:
-		Ui.button(row, "Đội Hình", func(): Game.main.goto("team", {"mode": kind, "back": kind}), "purple", 26, 84).size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		var row := Ui.hbox(pv, 10); row.alignment = BoxContainer.ALIGNMENT_CENTER
+		for k in rewards:
+			if row.get_child_count() < 5: Ui.reward_tile(row, k, rewards[k], 110)
+	var btns := Ui.hbox(screen, 16); btns.position = Vector2(40, 960); btns.size = Vector2(640, 100)
+	var back: String = "tower" if kind == "tower" else kind
+	Ui.button(btns, "Rời", func(): Game.main.goto(back), "gray", 28, 92).size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	if (kind == "tower" or kind == "adventure") and won:
+		var go := Ui.button(btns, " Khiêu Chiến %s %d" % ["Tầng" if kind == "tower" else "Màn", n + 1], func(): Game.main.goto("tower_prep" if kind == "tower" else "battle", {} if kind == "tower" else {"kind": kind, "n": n + 1}), "gold", 24, 92)
+		go.size_flags_horizontal = Control.SIZE_EXPAND_FILL; go.size_flags_stretch_ratio = 1.8
+	elif (kind == "tower" or kind == "adventure"):
+		Ui.button(btns, "Đội Hình", func(): Game.main.goto("team", {"mode": kind, "back": kind}), "purple", 26, 92).size_flags_horizontal = Control.SIZE_EXPAND_FILL

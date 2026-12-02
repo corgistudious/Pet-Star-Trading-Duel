@@ -27,16 +27,37 @@ func background(path: String, dim := 0.0) -> void:
 		var d := ColorRect.new(); d.color = Color(0.08, 0.05, 0.2, dim); Ui.fill(d); d.mouse_filter = Control.MOUSE_FILTER_IGNORE; add_child(d)
 
 ## Page with a header (title + help) and a scrollable body between the top bar and the nav.
+const HEADER_ICON := {"tower": "nav_tower", "pets": "nav_pet", "pet_detail": "nav_pet", "team": "nav_pet", "shop": "nav_shop", "adventure": "nav_adventure", "more": "nav_more",
+	"gear": "eq_vu_khi", "boss": "nav_adventure", "arena": "eq_vu_khi", "missions": "ic_check", "mail": "nav_more", "tower_rewards": "chest_gold", "tower_prep": "nav_adventure"}
+
+## Fixed concept layout: painted background (cover), header, bottom nav; children are placed in 720×1280 design coordinates.
+func fixed_page(title: String, bg_id: String, fallback := "res://assets/ui/bg_duel_portrait.webp") -> Control:
+	var t := TextureRect.new(); t.texture = Game.art(bg_id, fallback); t.expand_mode = TextureRect.EXPAND_IGNORE_SIZE; t.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
+	Ui.fill(t); t.mouse_filter = Control.MOUSE_FILTER_IGNORE; add_child(t)
+	var root := Control.new(); Ui.fill(root); root.mouse_filter = Control.MOUSE_FILTER_IGNORE; add_child(root)
+	var hm := Ui.margin(root, 14, 14, 14, 0); hm.set_anchors_and_offsets_preset(Control.PRESET_TOP_WIDE)
+	var here: String = get_script().resource_path.get_file().get_basename()
+	Ui.header(hm, title, Ui.ico(HEADER_ICON.get(here, "ic_star")))
+	nav()
+	return root
+
+## Map a point of a 1024×1536 painted background to screen coordinates (background drawn with "cover").
+func bg_point(ix: float, iy: float) -> Vector2:
+	var vs := get_viewport_rect().size
+	var k := maxf(vs.x / 1024.0, vs.y / 1536.0)
+	return Vector2((vs.x - 1024.0 * k) / 2.0 + ix * k, (vs.y - 1536.0 * k) / 2.0 + iy * k)
+
+## Feature page like the concepts: header bar (icon · title · ?) on top, scrollable body, bottom navigation. No status bar.
 func page(title: String, bg := "res://assets/ui/bg_duel_portrait.webp", dim := 0.35) -> VBoxContainer:
 	background(bg, dim)
-	var root := Ui.margin(self, 18, 136, 18, 150); Ui.fill(root)
-	var col := Ui.vbox(root, 14)
-	var head := Ui.hbox(col, 12)
-	var t := Ui.outlined(head, title, 40); t.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	var root := Ui.margin(self, 14, 14, 14, 150); Ui.fill(root)
+	var col := Ui.vbox(root, 12)
+	var here: String = get_script().resource_path.get_file().get_basename()
+	Ui.header(col, title, Ui.ico(HEADER_ICON.get(here, "ic_star")))
 	var sc := ScrollContainer.new(); sc.size_flags_vertical = Control.SIZE_EXPAND_FILL; sc.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
 	col.add_child(sc)
 	body = Ui.vbox(sc, 14); body.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	top_bar(); nav()
+	nav()
 	return body
 
 func top_bar() -> void:
@@ -67,7 +88,7 @@ func nav() -> void:
 	for n in NAV:
 		var b := Button.new(); b.flat = true; b.custom_minimum_size = Vector2(112, 112); b.focus_mode = Control.FOCUS_NONE
 		var v := VBoxContainer.new(); v.mouse_filter = Control.MOUSE_FILTER_IGNORE; Ui.fill(v); v.alignment = BoxContainer.ALIGNMENT_CENTER; b.add_child(v)
-		Ui.icon(v, "res://assets/ui/icons/%s.png" % n[2], 58)
+		Ui.icon(v, Ui.ico(n[2]), 62)
 		var l := Ui.label(v, n[1], 18, Ui.PURPLE if n[0] == here else Ui.INK, true, HORIZONTAL_ALIGNMENT_CENTER); l.autowrap_mode = TextServer.AUTOWRAP_OFF
 		if n[0] == here:
 			b.add_theme_stylebox_override("normal", Ui.box(Color("#ffe3a3"), 24, Ui.GOLD, 3, 0))

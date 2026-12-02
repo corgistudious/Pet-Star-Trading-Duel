@@ -10,8 +10,8 @@ export async function gameRoutes(app: FastifyInstance, d: Deps) {
   const B = d.cat.balance;
   // public config: published odds and limits (the client renders these; it never decides outcomes)
   app.get('/config', async (_req, reply) => {
-    reply.header('Cache-Control', 'public, max-age=300');
-    return { version: B.version, effectiveFrom: B.effectiveFrom, qualities: B.qualities, aptitudes: B.aptitudes, aptitudeOdds: B.aptitudeOdds,
+    reply.header('Cache-Control', 'public, max-age=60');
+    return { minClientVersion: (await d.redis.get('client:min_version')) ?? '1.0.0', version: B.version, effectiveFrom: B.effectiveFrom, qualities: B.qualities, aptitudes: B.aptitudes, aptitudeOdds: B.aptitudeOdds,
       talentCountOdds: B.talents.countOdds, eggs: B.eggs, eggPity: B.eggPity, teamSlots: B.teamSlots, elements: B.elementNames, strongAgainst: B.strongAgainst,
       specialties: B.specialties, refine: B.equipment.refine, idle: B.idle };
   });

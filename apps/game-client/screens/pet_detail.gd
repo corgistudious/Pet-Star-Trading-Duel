@@ -53,7 +53,7 @@ func _load() -> void:
 		b.pressed.connect(func(): _pick(sl))
 		eg.add_child(b)
 	var acts := GridContainer.new(); acts.columns = 2; acts.add_theme_constant_override("h_separation", 12); acts.add_theme_constant_override("v_separation", 12); body.add_child(acts)
-	for a in [["Tăng 1 cấp", "level-up", {"levels": 1}, "gold"], ["Tăng 10 cấp", "level-up", {"levels": 10}, "gold"], ["Nâng sao", "star-up", {}, "purple"], ["Cường hóa", "enhance", {}, "blue"], ["Tiến hóa", "evolve", {}, "green"]]:
+	for a in [["Tăng 1 cấp", "level-up", {"levels": 1}, "gold"], ["Tăng 10 cấp", "level-up", {"levels": 10}, "gold"], ["Nâng sao", "star-up", {}, "purple"], ["Cường hóa", "enhance", {}, "blue"], ["Tiến hóa", "evolve", {}, "green"], ["Thức tỉnh", "awaken", {}, "purple"]]:
 		var b := Ui.button(acts, a[0], func(): _act(a[1], a[2]), a[3], 24, 80); b.custom_minimum_size.x = 320
 	var feed := Ui.button(acts, "Cho ăn (Thân mật %d)" % int(pet.get("intimacy", 0)), func():
 		var r2 := await Api.call_api("POST", "/v1/pets/%d/feed" % int(pet.id), {"food": 20}, true)

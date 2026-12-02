@@ -2,40 +2,71 @@ extends "res://screens/base.gd"
 ## Tiệm Kì Thú: odds come from the server config; the server rolls the Pets; this screen only animates results.
 const EGG_COLORS := {"trung_thuong": [Color("#bfe6ff"), Color("#5aa8e6")], "trung_cao_cap": [Color("#ffe58a"), Color("#c98a1c")], "trung_than_bi": [Color("#ffc7f3"), Color("#7c5cff")]}
 
+const EGG_ART := {"trung_thuong": "egg_thuong", "trung_cao_cap": "egg_cao_cap", "trung_than_bi": "egg_than_bi"}
+const PEDESTAL_X := [184.0, 512.0, 850.0]   # pedestal centres in the painted 1024×1536 shop background
+const PEDESTAL_TOP := 724.0
+
 func build() -> void:
-	page("Tiệm Kì Thú", "res://assets/ui/bg_pack_opening.webp", 0.15)
-	var bubble := Ui.panel(body, Color("#fffdf7"))
-	Ui.label(bubble, "Chào mừng đến với Tiệm Kì Thú! Chọn loại trứng bạn muốn khám phá nhé. Tỷ lệ được công khai đầy đủ.", 24, Ui.INK)
-	var row := Ui.hbox(body, 12)
-	for e in Game.config.get("eggs", []):
-		var p := Ui.panel(row, Color("#fff7ec")); p.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-		var v := Ui.vbox(p, 8)
-		var egg := _egg(e.id, 150); v.add_child(egg)
-		Ui.label(v, e.name, 24, Ui.PURPLE, true, HORIZONTAL_ALIGNMENT_CENTER)
+	var root := fixed_page("Tiệm Kì Thú", "bg_egg_shop", "res://assets/ui/bg_pack_opening.webp")
+	# shopkeeper + speech bubble
+	var npc := TextureRect.new(); npc.texture = Game.art("npc_shopkeeper", "res://assets/ui/trainer_girl.webp"); npc.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+	npc.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED; npc.position = Vector2(0, 96); npc.size = Vector2(250, 340); npc.mouse_filter = Control.MOUSE_FILTER_IGNORE; root.add_child(npc)
+	var bob := npc.create_tween().set_loops(); bob.tween_property(npc, "position:y", 92.0, 1.4).set_trans(Tween.TRANS_SINE); bob.tween_property(npc, "position:y", 96.0, 1.4).set_trans(Tween.TRANS_SINE)
+	var bubble := PanelContainer.new(); bubble.position = Vector2(236, 108); bubble.custom_minimum_size = Vector2(340, 0)
+	bubble.add_theme_stylebox_override("panel", Ui.box(Color("#fffdf7"), 26, Color("#e6d9ff"), 3, 6)); root.add_child(bubble)
+	Ui.label(bubble, "Chào mừng đến với Tiệm Kì Thú! Chọn loại trứng bạn muốn khám phá nhé!", 21, Ui.INK, true)
+	# right side buttons
+	var side := Ui.vbox(root, 0); side.position = Vector2(604, 100)
+	Ui.side_button(side, "Tỷ Lệ", "res://assets/ui/gen/m_odds.webp", func(): _odds(Game.config.eggs[0]), 72)
+	Ui.side_button(side, "Danh Sách", "res://assets/ui/gen/m_list.webp", func(): Game.main.goto("codex"), 72)
+	Ui.side_button(side, "Đổi Mảnh", "res://assets/ui/gen/m_exchange.webp", func(): Game.main.goto("gear"), 72)
+	for b in side.get_children():
+		var ic: TextureRect = b.get_child(0).get_child(0)
+		if ic.texture == null: ic.texture = Game.tex("res://assets/ui/icons/ic_star.png")
+	# eggs on the painted pedestals
+	var eggs: Array = Game.config.get("eggs", [])
+	var ranges := {"trung_thuong": ["Trắng", "Lam"], "trung_cao_cap": ["Lục", "Đỏ"], "trung_than_bi": ["Lam", "Ngũ Sắc"]}
+	for i in mini(3, eggs.size()):
+		var e: Dictionary = eggs[i]
+		var top := bg_point(PEDESTAL_X[i], PEDESTAL_TOP)
+		var egg := TextureRect.new(); egg.texture = Game.art(EGG_ART.get(e.id, ""), "res://assets/ui/icons/egg_thuong.png"); egg.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+		egg.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED; egg.size = Vector2(190, 210); egg.position = top - Vector2(95, 200); egg.pivot_offset = Vector2(95, 205); root.add_child(egg)
+		var tw := egg.create_tween().set_loops(); tw.tween_interval(0.4 * i)
+		tw.tween_property(egg, "position:y", egg.position.y - 10, 1.1).set_trans(Tween.TRANS_SINE); tw.tween_property(egg, "position:y", egg.position.y, 1.1).set_trans(Tween.TRANS_SINE)
+		# info card under the counter
+		var card := PanelContainer.new(); card.position = Vector2(12 + i * 236, 676); card.custom_minimum_size = Vector2(224, 0)
+		card.add_theme_stylebox_override("panel", Ui.box(Color("#fff6e8"), 22, Color("#f3c873"), 4, 8)); root.add_child(card)
+		var cv := Ui.vbox(card, 6)
+		var title := PanelContainer.new(); title.add_theme_stylebox_override("panel", Ui.box([Color("#f7b84a"), Color("#e58d3a"), Color("#c45ad8")][i], 14, Color.WHITE, 2, 0)); cv.add_child(title)
+		Ui.label(title, e.name, 22, Color.WHITE, true, HORIZONTAL_ALIGNMENT_CENTER)
+		var rg: Array = ranges.get(e.id, ["", ""])
+		Ui.label(cv, "Có thể nhận Pet\nTừ %s ~ %s" % rg, 18, Ui.INK, false, HORIZONTAL_ALIGNMENT_CENTER)
 		var tickets := int(Game.wallet.get("ticket_" + e.id, 0))
-		if tickets > 0:
-			Ui.label(v, "Vé: %d" % tickets, 20, Color("#2f9e44"), true, HORIZONTAL_ALIGNMENT_CENTER)
-		Ui.label(v, "%s %s" % [Game.fmt(e.price), "Đậu" if e.currency == "BEAN" else "Sao"], 20, Ui.INK, true, HORIZONTAL_ALIGNMENT_CENTER)
-		Ui.button(v, "Mở x1", func(): _open(e, 1), "green", 22, 64)
-		Ui.button(v, "Mở x10", func(): _open(e, 10), "purple", 22, 64)
-		Ui.button(v, "Tỷ lệ", func(): _odds(e), "gray", 20, 56)
+		var price := Ui.button(cv, ("Vé ×%d" % tickets) if tickets > 0 else Game.fmt(e.price), func(): _open(e, 1), "green", 24, 70)
+		price.icon = Game.tex("res://assets/ui/ui_currency_mini_green_bean.webp" if e.currency == "BEAN" else "res://assets/ui/ui_currency_rainbow_star.webp"); price.expand_icon = false
+		price.add_theme_constant_override("icon_max_width", 40)
+		Ui.button(cv, "Mở ×10", func(): _open(e, 10), "purple", 18, 50)
+	# accumulation banner (real pity progress of the Mystic Egg)
+	var pity := await Api.call_api("GET", "/v1/eggs/pity")
+	var banner := PanelContainer.new(); banner.position = Vector2(12, 994); banner.custom_minimum_size = Vector2(696, 132)
+	banner.add_theme_stylebox_override("panel", Ui.box(Color(0.36, 0.22, 0.62, 0.95), 26, Color("#ffd98a"), 4, 8)); root.add_child(banner)
+	var bh := Ui.hbox(banner, 10)
+	Ui.icon(bh, "res://assets/pets/pet_emberkit.webp", 110)
+	var bv := Ui.vbox(bh, 4); bv.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	Ui.outlined(bv, "Tích lũy mở Trứng Thần Bí", 22, Color("#fff4c2"))
+	Ui.outlined(bv, "Bảo đảm Pet Đỏ trở lên!", 20, Color.WHITE)
+	var since := 0; var every := 50
+	if pity.ok and pity.data.has("trung_than_bi"): since = int(pity.data.trung_than_bi.since); every = int(pity.data.trung_than_bi.every)
+	var bar := ProgressBar.new(); bar.max_value = every; bar.value = since; bar.show_percentage = false; bar.custom_minimum_size = Vector2(0, 22)
+	var fg := StyleBoxFlat.new(); fg.bg_color = Color("#ffcf4a"); fg.set_corner_radius_all(11); var bgs := StyleBoxFlat.new(); bgs.bg_color = Color(0, 0, 0, 0.4); bgs.set_corner_radius_all(11)
+	bar.add_theme_stylebox_override("fill", fg); bar.add_theme_stylebox_override("background", bgs); bv.add_child(bar)
+	Ui.outlined(bv, "%d/%d" % [since, every], 18)
+	Ui.icon(bh, "res://assets/ui/gen/chest_gold.webp" if Game.tex("res://assets/ui/gen/chest_gold.webp") else "res://assets/ui/icons/chest_gold.png", 96)
 
 func _egg(id: String, size: float) -> Control:
-	var c := Control.new(); c.custom_minimum_size = Vector2(size, size * 1.1)
-	c.draw.connect(func():
-		var col: Array = EGG_COLORS.get(id, EGG_COLORS.trung_thuong)
-		var pts := PackedVector2Array(); var cols := PackedColorArray()
-		var cx := c.size.x / 2; var cy := c.size.y * 0.55
-		for i in 48:
-			var a := TAU * i / 48.0
-			var ry := size * (0.5 if sin(a) > 0 else 0.62)
-			pts.append(Vector2(cx + cos(a) * size * 0.4, cy + sin(a) * ry * 0.85))
-			cols.append(col[0].lerp(col[1], 0.5 + 0.5 * sin(a)))
-		c.draw_polygon(pts, cols)
-		c.draw_circle(Vector2(cx - size * 0.14, cy - size * 0.2), size * 0.08, Color(1, 1, 1, 0.75)))
-	var tw := c.create_tween().set_loops(); c.pivot_offset = Vector2(size / 2, size)
-	tw.tween_property(c, "rotation", 0.05, 0.6).set_trans(Tween.TRANS_SINE); tw.tween_property(c, "rotation", -0.05, 0.6).set_trans(Tween.TRANS_SINE)
-	return c
+	var t := TextureRect.new(); t.texture = Game.art(EGG_ART.get(id, ""), "res://assets/ui/icons/egg_thuong.png")
+	t.expand_mode = TextureRect.EXPAND_IGNORE_SIZE; t.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED; t.custom_minimum_size = Vector2(size, size * 1.1); t.size = t.custom_minimum_size
+	return t
 
 func _odds(e: Dictionary) -> void:
 	var v := modal("Tỷ lệ " + str(e.name))

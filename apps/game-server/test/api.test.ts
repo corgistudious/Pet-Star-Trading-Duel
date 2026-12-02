@@ -543,3 +543,28 @@ describe('operations, home and admin', () => {
     expect((await call('POST', '/v1/auth/login', undefined, { email: p.email, password: 'matkhau123' })).statusCode).toBe(200);
   });
 });
+
+describe('robustness', () => {
+  it('malformed JSON or an empty JSON body is a 400, not a 500', async () => {
+    const p = await player();
+    const r = await app.inject({ method: 'POST', url: '/v1/idle/claim', headers: { authorization: `Bearer ${p.t}`, 'content-type': 'application/json', 'idempotency-key': key() }, payload: '' });
+    expect(r.statusCode).toBe(400);
+    const r2 = await app.inject({ method: 'POST', url: '/v1/giftcode', headers: { authorization: `Bearer ${p.t}`, 'content-type': 'application/json' }, payload: '{"code":' });
+    expect(r2.statusCode).toBe(400);
+  });
+});
+
+describe('awakening', () => {
+  it('needs max stars, costs resources once, raises power', async () => {
+    const p = await player();
+    const id = (await call('POST', '/v1/eggs/open', p.t, { eggId: 'trung_thuong', count: 1 }, key())).json().results[0].id;
+    expect((await call('POST', `/v1/pets/${id}/awaken`, p.t, {}, key())).json().error).toBe('awaken_needs_max_stars');
+    await pool.query("UPDATE pets SET quality='trang', stars=3 WHERE id=$1", [id]);
+    const acc = Number((await pool.query('SELECT account_id FROM pets WHERE id=$1', [id])).rows[0].account_id);
+    const { grant, tx } = await import('../src/db.js'); await tx(pool, (c) => grant(c, acc, { pet_shard: 500, BEAN: 500000 }, 'test', 'test:' + randomUUID()));
+    const before = (await call('GET', `/v1/pets/${id}`, p.t)).json().power;
+    expect((await call('POST', `/v1/pets/${id}/awaken`, p.t, {}, key())).statusCode).toBe(200);
+    expect((await call('GET', `/v1/pets/${id}`, p.t)).json().power).toBeGreaterThan(before);
+    expect((await call('POST', `/v1/pets/${id}/awaken`, p.t, {}, key())).json().error).toBe('already_awakened');
+  });
+});

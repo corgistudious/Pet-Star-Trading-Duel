@@ -3,6 +3,7 @@ WORKDIR /src
 COPY package.json package-lock.json tsconfig.base.json ./
 COPY packages ./packages
 COPY apps/game-server ./apps/game-server
+COPY apps/admin-portal ./apps/admin-portal
 RUN npm ci && npx tsc -b packages/game-rules packages/battle-engine apps/game-server && npm prune --omit=dev
 FROM node:22.12-alpine
 WORKDIR /app

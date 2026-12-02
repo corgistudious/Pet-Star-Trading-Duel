@@ -4,7 +4,7 @@ set -euo pipefail
 ROOT=$(cd "$(dirname "$0")/.." && pwd)
 C="$ROOT/apps/game-client"
 mkdir -p "$C/assets" "$C/data"
-rm -rf "$C/assets"/{pets,ui,fonts,audio}; cp -r "$ROOT/assets/pets" "$ROOT/assets/ui" "$ROOT/assets/fonts" "$ROOT/assets/audio" "$C/assets/"
+cp -r "$ROOT/assets/pets" "$ROOT/assets/ui" "$ROOT/assets/fonts" "$ROOT/assets/audio" "$ROOT/assets/brand" "$C/assets/"   # overwrite in place: keeps Godot .import metadata
 python3 - "$ROOT" "$C" <<'P'
 import json, sys
 root, c = sys.argv[1], sys.argv[2]
@@ -17,4 +17,5 @@ out = {'forms': {f['id']: {'name': f['name']['vi'], 'element': f['element'], 'sp
        'elements': b['elementNames'], 'specialties': b['specialties'], 'qualities': {q['id']: {'name': q['name'], 'color': q['color'], 'order': q['order']} for q in b['qualities']}}
 json.dump(out, open(f'{c}/data/display.json', 'w'), ensure_ascii=False)
 P
+rm -rf "$C/assets/ui"/{bg,sprites,sheets}   # raw generated sources stay in the repo; the game ships the WebP finals
 echo "client assets synced"

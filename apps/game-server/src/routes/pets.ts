@@ -54,6 +54,11 @@ export async function petRoutes(app: FastifyInstance, d: Deps) {
       await refreshCharm(c, cat, d.redis, req.accountId);
       return { openId, results, wallet: await balances(c, req.accountId), pitySince: pity ? since : null };
     })));
+  // pity progress for the shop banner ("Tích lũy mở trứng")
+  app.get('/eggs/pity', { preHandler: app.auth }, async (req) => {
+    const r = await d.pool.query('SELECT egg_id, since_high FROM egg_pity WHERE account_id=$1', [req.accountId]);
+    return Object.fromEntries(Object.entries(cat.balance.eggPity).map(([egg, p]) => [egg, { since: Number(r.rows.find((x) => x.egg_id === egg)?.since_high ?? 0), every: p.every, minQuality: p.minQuality }]));
+  });
   app.get('/eggs/history', { preHandler: app.auth }, async (req) => ({ opens: (await d.pool.query('SELECT id, egg_id, count, config_version, results, created_at FROM egg_opens WHERE account_id=$1 ORDER BY created_at DESC LIMIT 50', [req.accountId])).rows }));
 
   // ---------------- Pets
@@ -117,6 +122,14 @@ export async function petRoutes(app: FastifyInstance, d: Deps) {
     await change(c, req.accountId, 'enhance_stone', -cost.stones, 'pet_enhance', ref + ':s');
     await change(c, req.accountId, 'BEAN', -cost.beans, 'pet_enhance', ref + ':b');
     await c.query('UPDATE pets SET enhance=enhance+1 WHERE id=$1', [p.id]);
+  });
+  // Thức Tỉnh: only at the quality's max stars; +awakenPct to the core stats (balance.growth.awakenPct)
+  upgrade('awaken', async (c, req, p, ref) => {
+    if (p.awakened) throw conflict('already_awakened');
+    if (p.stars < maxStars(cat, p.quality)) throw conflict('awaken_needs_max_stars', { stars: maxStars(cat, p.quality) });
+    await change(c, req.accountId, 'pet_shard', -200, 'pet_awaken', ref + ':s');
+    await change(c, req.accountId, 'BEAN', -200000, 'pet_awaken', ref + ':b');
+    await c.query('UPDATE pets SET awakened=true WHERE id=$1', [p.id]);
   });
   upgrade('evolve', async (c, req, p, ref) => {
     const f = cat.forms.get(p.form_id)!;

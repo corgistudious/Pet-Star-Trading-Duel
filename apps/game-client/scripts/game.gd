@@ -28,7 +28,7 @@ const ERR_VI := {
 	"insufficient_academy_book": "Không đủ Sách Học Viện", "academy_max": "Đã đạt cấp tối đa", "milestone_not_reached": "Chưa đạt mốc", "already_claimed": "Đã nhận rồi", "mission_not_claimable": "Chưa thể nhận", "already_checked_in": "Hôm nay đã điểm danh", "mail_not_claimable": "Thư không còn quà",
 	"giftcode_invalid": "Giftcode không hợp lệ hoặc đã hết hạn", "giftcode_used": "Bạn đã dùng giftcode này", "furniture_not_owned": "Chưa sở hữu đủ nội thất", "furniture_overlap": "Nội thất bị chồng lên nhau",
 	"outside_home": "Vượt ra ngoài nhà", "home_version_conflict": "Bố trí đã thay đổi ở thiết bị khác, hãy tải lại", "home_max_level": "Nhà đã đạt cấp tối đa", "outfit_not_owned": "Chưa sở hữu trang phục", "outfit_owned": "Đã có trang phục này",
-	"blocked": "Không thể tương tác với người chơi này", "maintenance": "Máy chủ đang bảo trì", "account_banned": "Tài khoản đang bị khóa", "pet_not_found": "Không tìm thấy Pet",
+	"already_awakened": "Pet đã thức tỉnh", "awaken_needs_max_stars": "Cần đạt số sao tối đa để thức tỉnh", "blocked": "Không thể tương tác với người chơi này", "maintenance": "Máy chủ đang bảo trì", "account_banned": "Tài khoản đang bị khóa", "pet_not_found": "Không tìm thấy Pet",
 	"pet_locked": "Pet đang khóa", "pet_in_team": "Pet đang xuất chiến", "confirm_rare_required": "Cần xác nhận khi phân giải Pet quý hiếm",
 }
 
@@ -85,6 +85,13 @@ func quality(q: String) -> Dictionary:
 
 func quality_color(q: String) -> Color:
 	return Color.html(str(quality(q).color))
+
+## Generated art with a fallback (e.g. art("bg_tower", "res://assets/ui/bg_lobby_portrait.webp")).
+func art(id: String, fallback := "") -> Texture2D:
+	for p in ["res://assets/ui/final/%s.webp" % id, "res://assets/ui/gen/%s.webp" % id, "res://assets/ui/furniture/%s.webp" % id]:
+		var t := tex(p)
+		if t: return t
+	return tex(fallback) if fallback != "" else null
 
 func tex(path: String) -> Texture2D:
 	if _tex.has(path):

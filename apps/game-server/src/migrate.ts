@@ -6,6 +6,7 @@ import pg from 'pg';
 export async function migrate(url: string, dir: string) {
   const c = new pg.Client({ connectionString: url }); await c.connect();
   try {
+    await c.query('SELECT pg_advisory_lock(720101)');   // several API containers may start together: one migrates, the others wait
     await c.query('CREATE TABLE IF NOT EXISTS schema_migrations (version text PRIMARY KEY, applied_at timestamptz NOT NULL DEFAULT now())');
     const done = new Set((await c.query('SELECT version FROM schema_migrations')).rows.map((r) => r.version));
     for (const f of readdirSync(dir).filter((x) => x.endsWith('.sql')).sort()) {

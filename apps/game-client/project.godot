@@ -3,7 +3,11 @@ config_version=5
 
 [application]
 config/name="Đại Chiến Thú Cưng"
-config/description="Pet Battle Adventure"
+config/description="Game sưu tầm và chiến thuật thú cưng"
+config/version="1.0.0"
+config/icon="res://assets/brand/icon_512.png"
+boot_splash/image="res://assets/brand/splash_1080x1920.png"
+boot_splash/fullsize=true
 run/main_scene="res://Main.tscn"
 config/features=PackedStringArray("4.4", "Mobile")
 boot_splash/bg_color=Color(0.11, 0.09, 0.24, 1)

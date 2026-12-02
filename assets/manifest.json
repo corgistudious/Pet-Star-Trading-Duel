@@ -3548,6 +3548,672 @@
    "licence": "original (this project)",
    "costUsd": 0,
    "status": "ok"
+  },
+  {
+   "path": "assets/ui/final/bg_adventure_map.webp",
+   "kind": "bg",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "26c57a000c36f1c81207c11a1fff46d7f870c9f597c68fea2045fa87568d60b1",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": false
+  },
+  {
+   "path": "assets/ui/final/bg_battle.webp",
+   "kind": "bg",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "3e550a4cea73be71d6b98e0b4652d9578eb763d51235627f235f159959a025f3",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": false
+  },
+  {
+   "path": "assets/ui/final/bg_egg_shop.webp",
+   "kind": "bg",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "466f46ef5ab5aa22d0cbac8508031680bed81ad72455d31ccd04ba2a620c0858",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": false
+  },
+  {
+   "path": "assets/ui/final/bg_home_loft.webp",
+   "kind": "bg",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "9cbb32617e66d681fb61248956bf56f2deedf4b8a9cc3a0732cd0f18487c819f",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": false
+  },
+  {
+   "path": "assets/ui/final/bg_tower.webp",
+   "kind": "bg",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "7883761717c3312966bc7d56d2bf8f3090a8b34ff7a57bb69896bf7696ad8553",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": false
+  },
+  {
+   "path": "assets/ui/final/bg_tower_floor.webp",
+   "kind": "bg",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "01f2f33e1d76a3d34d89954d6e4178b2a3a9b4900f9bb7bdba0b28a86cbffcfe",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": false
+  },
+  {
+   "path": "assets/ui/final/bg_victory.webp",
+   "kind": "bg",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "d5e0713424a14817630733dae2ce41d150f0000844e3fdd1c37b6c98eb6027a1",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": false
+  },
+  {
+   "path": "assets/ui/final/egg_cao_cap.webp",
+   "kind": "sprite",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "8c36ef28d7488124b84d7a5aef7fb8176ad80efa8958f9f11ada08ec8308ba5f",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/final/egg_pedestal.webp",
+   "kind": "sprite",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "d3fb700d9afad4e92f038462a0c68895fce829741c47727e26d1f0cc45d45d4d",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/final/egg_than_bi.webp",
+   "kind": "sprite",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "aed44edffd2cc7ac430bd8e6c61ce9ce5cabec5f99f31a37f4b79509680038d0",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/final/egg_thuong.webp",
+   "kind": "sprite",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "45e2c4b58c33a4d1fdf05953303ab996deb20dd4478bc9ef711d81e1aec5dda5",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/final/npc_shopkeeper.webp",
+   "kind": "sprite",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "a1d197f1fd754e2d6bee6dd5dca277b1243fd083477cde0b2d05483ebc123bb5",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/final/victory_banner.webp",
+   "kind": "sprite",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "078f2bebf8d810b38b8c89a0b4cf89fb07860e3e48ae43470234a9fa944a515f",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/furniture/ban_tra.webp",
+   "kind": "furniture",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "3bc14a637544d3e42d3c414ec8e5a76415a21ecd93f24995e8cba96a2fd9a9e7",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/furniture/be_vinh_danh.webp",
+   "kind": "furniture",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "7560b941fb7a576cc7e96bae7e0087152e4e2fc8aae3ccfdde64e90feb159def",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/furniture/bong_nhun.webp",
+   "kind": "furniture",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "1ae958673b2b675e3a068aa8a76c8cfe4a9e8b8a2b6012214d0d192aabf7fb6d",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/furniture/cau_truot.webp",
+   "kind": "furniture",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "01476109ff4fcf7fd9619d5b9264503f521a33529dc7bdf1c8e348d1495b2426",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/furniture/cay_dao.webp",
+   "kind": "furniture",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "b4eef4c20e0414335f3774176cdf27cedbd276e8df85d26cf4b6620d15370c72",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/furniture/chau_cay.webp",
+   "kind": "furniture",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "fb3a61a7f676c5c946e467295587cb12c6fabf2e3b8bb7a066f060e419bd234f",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/furniture/den_cay.webp",
+   "kind": "furniture",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "83d4baff8fa5cf864e53439bd6855737a3b3668f0b58dd40a0071ba22a66b8cd",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/furniture/dong_ho.webp",
+   "kind": "furniture",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "28ec05cea7614a37b1c9a34c1d02f71d8ea2d044aaf6e2ccba13c1379ae094ce",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/furniture/giuong_doi.webp",
+   "kind": "furniture",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "34aa15cff076913a754dab2b9d2e6b2c45bcf76486c157d0abe7988337f68d4d",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/furniture/giuong_meo.webp",
+   "kind": "furniture",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "dfa1f8849f67948e58648fbcd0790a8bce2a13c700ee40c598f89aecbbea550b",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/furniture/sofa_may.webp",
+   "kind": "furniture",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "6847698dedff9225e01f895d65bdbb78d4df64575567c07cfe57c20f4ecee386",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/furniture/tham_sao.webp",
+   "kind": "furniture",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "c0682fea6e57e1693e66025c87ca65c441b0d0a2e1da313b38ece2655e5d18c0",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/furniture/tranh_pet.webp",
+   "kind": "furniture",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "299d2f1b6a82b682664e5a3500cbd94e8e20f219d1f668915c1a5a18041705e1",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/furniture/tu_trung_bay.webp",
+   "kind": "furniture",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "77c831090e6b007990ee8ec582965b82521458a3f8634128ce4bce688236b782",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/chest_blue.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "5842c430c5a560f109efcfab50efd1cdaba296656567f4adc180b4f2e8177d10",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/chest_gold.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "b5f96baaa33cf144b108b8c1a218e96e307b83cd143d5a23380c8afcc20a9f89",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/chest_purple.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "01682d6bcf66e8eb2489692b0eebba045960bbd08901e9b80b0c5d496639be3b",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/el_am.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "5e991642b2345cb5d0a76765a4b3e2581c069f41ab1423c759b985b67be4fb21",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/el_hoa.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "a522f2afcdbb18f390d6090885f0548e13fb830de1578637f762b46d854db72f",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/el_loi.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "91b5f142a5f5df7b4ba97c24084c28f0d6a8b986b09ebaf3d0f47e6d95ababec",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/el_moc.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "d3ca756087c020816777839b3a3f8e67cb81877ee4b549a7d43461eac01a7d25",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/el_quang.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "73e4032867eec83caa4e439ef43c2af20c52574c5cd5254c092018d9aae6b98c",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/el_tho.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "6c9776b6dc29505a01ee82e97248266ed93c097da23b13bd8ff46dac4719fb1c",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/el_thuy.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "0f73993e87fdbe2bfbd87d551e4603a4521b34c735bf97d4d886b7b25755debd",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/eq_day_chuyen.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "5d1000d4fa1f810661e1010b89dc401976ef355ad53b57c1cafe8e6e2d4d9934",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/eq_giap.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "9fd8ec42f78fa3d95ce40646a81d27dcb478e0016778ba15273066374a6eb180",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/eq_giay.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "83248051a46fdf92e209858221bd2a66c8bb587b5e7588e8c5f6555ef71f58db",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/eq_mu.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "1acb55d3d67325a82ede704cb39d3ca35fcc8ed6c1e6c88e593251dc29386cb8",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/eq_nhan.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "07ae3ce618e36ca0ac98c0003c2f21fa76f802cfe10091c7010c8c4d16f6dbc3",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/eq_vu_khi.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "b9ea16c2938df36e8662889d6280d381485f9d80eb7e698b4a9563fbb1f2f17e",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/item_amethyst.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "5ea98762e694d3a88f0f6ed93b7865d4ec875647d41c2e39c5eefd5a8505538b",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/item_coin.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "3eaeecdfc6959e1586df59e3ac55df8d25991b2ca617aa6e6f4ccf542701e1e7",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/item_crate.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "9df517411ff49f6391638bdb95e3437a23b515b04df476873fa2ea4c3a78a9c4",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/item_fire_shard.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "b0de8b5b6ffb4c09602dc228d913cdba7bf1a54673fa83b2e829fbdd1bd13b51",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/item_gem.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "243efd89a4b53b53adf3dc720fc093b82dd2082a0ece6ffb80aa3d81fd11636c",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/item_key.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "f472b35f2a21df4384640f6ca8020d8fa8949f91f17ef07bc9c37d6200220299",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/item_potion.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "e6f1570d20822f9575bb72165a9a984290cebcbafee018aae67383145d582fc9",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/item_rune.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "17f33873ac9863a6d06920226c49718df7a4a1e0eddad8b849bc136a0e1847ef",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/item_sun_medal.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "8096e92eac8b26ffdb435059afa77feaf8b538869d5b0754e21fc8c5b033387e",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/m_checkin.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "c79c0e9b2778e1421614612631fd65839fc9d5dc2edbb41388c932f43f173c7d",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/m_decor.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "c064e70239e2c0fe3f8212017dbd54531a418bb90d77886d874641b0378b3316",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/m_event.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "a362d1334e9f56015b03c2ad62a713aafc7000db19e2ca131ed0f25b7d5e54ee",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/m_exchange.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "7a6e3f8885fb0f5b4ffeeaaf1d541a9c2b3253465db69a47a6dd5d8bbc43f081",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/m_idle.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "064d8882c6455f8f863cf456526eeb5a6d7db5af8a1b6a490f23da994fb452fd",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/m_list.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "ceb0f43b19bc6e4409a6b8978829dec9d209959cd7b920e16c0c50ec410c4c39",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/m_mail.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "9c355b7ba789163acac0d81fd918e965f5151ff69420104c73fddfdcde6eb8b7",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/m_odds.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "17102f762728bf19430e8e5ea723b63b1d7783d7fe1017f69bef680988cbc0d6",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/m_offer.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "a2d8ef288223771ad13559cbae031928a8d405b821916aa457259cf65bf8ac3d",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/m_quest.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "805d498aedd0ae497970d68ab82d28552893d6739a9962359a63f5589f6bea6e",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/m_rank.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "b1ed37c1c3f905edb305d4f9e4db86990077b27e4af93d9fd57a573667d96fff",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/m_stage_reward.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "631f6bc344567c6ef377f99cbf396c1ea6a80e15a08433afeb1ecee69cf8631d",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/m_team.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "a19d00578ec4e6d346067f271eb1920a1628e362e29163432ed150f4745d9b3e",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/m_trophy.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "a81306c36e9f5f0fc2f3fa2416566a84eb641b2976d383b709cb79639b154667",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/m_visit.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "c5b4fd37205654e0166b88c8efd2bcb9346331391c5b1da3ea237fde66b0b216",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/m_welfare.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "189d9fc42356a6fb00457281b174ced1ae23f86fef22f58ec23595145178f8c6",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/nav_adventure.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "8e76461ca695cfadc7a6a700b761152e7ee71ddbb82ebe2198491dee5458fa4c",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/nav_home.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "bc18fc0696d08bc9bdb694bc73f7d0aaf8983489d73d76794ea8b12cc93294d1",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/nav_more.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "ddd8e201c3d87d37c1e44823040a27f96a24d408d44f5d9e23941a8494f52d7b",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/nav_pet.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "95e8f55f800edef1948e6937b412493c4381a1618e56e1c93a3c8f692f1a6a50",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/nav_shop.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "11ecd1931eea1f25de1284fbf0c9a7c9e3c114620a1333eb88aab851c421d32a",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
+  },
+  {
+   "path": "assets/ui/gen/nav_tower.webp",
+   "kind": "icon",
+   "source": "OpenAI Images API (gpt-image-2.6-flare backgrounds / gpt-image-2.5-flare alpha sprites & sheets), owner-approved budget; per-call cost in assets/provenance/cost-ledger.jsonl",
+   "sha256": "9e810b3b2743f6e90d720b57f0b58a08a24669785b164a45b4390e2babd0e47b",
+   "licence": "generated for this project (OpenAI terms: output owned by the user)",
+   "status": "ok",
+   "transparent": true
   }
  ]
 }

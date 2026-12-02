@@ -1,0 +1,1059 @@
+{
+  "schema": 1,
+  "assets": {
+    "egg_thuong": {
+      "assetId": "egg_thuong",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Game item art for a premium HD 2D chibi mobile RPG (cute, glossy, soft cel shading, clean dark-violet outline, warm studio lighting). Subject: one 'Common Egg' — a smooth pastel sky-blue egg with a soft white paw-print emblem on the front, small sparkles around it, gentle highlight on the top-left. Centered, full object visible, no pedestal, no text, no frame, isolated on a fully transparent background.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "transparent",
+      "dimensions": "1024x1024",
+      "sha256": "b07b0371c02d327e001aeab9b31964b3b5d6b681c47b62a001a3b1dee5c6a376",
+      "bytes": 882468,
+      "version": 1,
+      "generationCost": 0.01367,
+      "usage": {
+        "input_tokens": 100,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 100
+        },
+        "output_tokens": 439,
+        "output_tokens_details": {
+          "image_tokens": 439,
+          "text_tokens": 0
+        },
+        "total_tokens": 539
+      },
+      "jobKey": "beef66fcef7a0802",
+      "status": "generated",
+      "validation": {
+        "width": 1024,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "b07b0371c02d327e001aeab9b31964b3b5d6b681c47b62a001a3b1dee5c6a376",
+        "bytes": 882468,
+        "alphaCoverage": 0.2817,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets-source/generated/ui/egg_thuong_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T15:08:34Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": null,
+      "history": []
+    },
+    "bg_home_loft": {
+      "assetId": "bg_home_loft",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. Scene: cozy modern two-storey isometric 2D loft living room for a pet trainer, viewed from a high 3/4 isometric angle. Huge floor-to-ceiling windows on the back wall showing an evening city skyline with blue sky, a wooden staircase with glass railing on the left leading to a mezzanine with a trophy shelf and glowing paw-print wing emblem on the wall, a grey sofa with cushions and a small coffee table on the right, a large round aquarium on the lower left, potted monstera plants, warm pendant lights. A large open wooden floor in the center with a round soft rug with a paw print pattern, left empty for characters. Bright, inviting, detailed.",
+      "model": "gpt-image-2.6-flare",
+      "size": "1024x1536",
+      "quality": "high",
+      "background": "opaque",
+      "dimensions": "1024x1536",
+      "sha256": "37496de3a7f3b7073e028fcf4c8f47e322b54396b70e7627cf4df66d41686154",
+      "bytes": 2759298,
+      "version": 1,
+      "generationCost": 0.041715,
+      "usage": {
+        "input_tokens": 225,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 225
+        },
+        "output_tokens": 1353,
+        "output_tokens_details": {
+          "image_tokens": 1353,
+          "text_tokens": 0
+        },
+        "total_tokens": 1578
+      },
+      "jobKey": "0ed28a5deead7a14",
+      "status": "generated",
+      "validation": {
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGB",
+        "sha256": "37496de3a7f3b7073e028fcf4c8f47e322b54396b70e7627cf4df66d41686154",
+        "bytes": 2759298,
+        "alphaCoverage": null,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/bg/bg_home_loft_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T15:11:43Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": null,
+      "history": []
+    },
+    "bg_egg_shop": {
+      "assetId": "bg_egg_shop",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. Scene: interior of a magical pet egg shop seen from the front. Top: pink-and-cream striped awning, wooden shelves with glass jars, small potted plants and glowing crystals, warm fairy lights; a window with plants on the left. Middle: an elegant long wooden display counter with gold trim spanning the width, with three empty round golden display pedestals standing on it (left, center, right). Bottom area: soft purple marble floor fading darker. No characters.",
+      "model": "gpt-image-2.6-flare",
+      "size": "1024x1536",
+      "quality": "high",
+      "background": "opaque",
+      "dimensions": "1024x1536",
+      "sha256": "61c67b494ecf1a23b5ce80248b0304dacb5d1808b5b1a6847c30e492b1326c4d",
+      "bytes": 2333727,
+      "version": 1,
+      "generationCost": 0.04149,
+      "usage": {
+        "input_tokens": 180,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 180
+        },
+        "output_tokens": 1353,
+        "output_tokens_details": {
+          "image_tokens": 1353,
+          "text_tokens": 0
+        },
+        "total_tokens": 1533
+      },
+      "jobKey": "429b5d27800637d5",
+      "status": "generated",
+      "validation": {
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGB",
+        "sha256": "61c67b494ecf1a23b5ce80248b0304dacb5d1808b5b1a6847c30e492b1326c4d",
+        "bytes": 2333727,
+        "alphaCoverage": null,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/bg/bg_egg_shop_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T15:11:51Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": null,
+      "history": []
+    },
+    "bg_tower": {
+      "assetId": "bg_tower",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. Scene: a tall fairy-tale crystal tower castle of white stone with lavender spires and glowing windows, with a golden spiral magic light rising around it, placed in the LEFT half of the image, reaching the top. Around: floating islands with tiny houses in a dreamy violet-pink sky, cherry blossom trees in full bloom at the bottom, a waterfall on the right, a stone path and glowing gate at the base. The right side has calmer sky for UI panels.",
+      "model": "gpt-image-2.6-flare",
+      "size": "1024x1536",
+      "quality": "high",
+      "background": "opaque",
+      "dimensions": "1024x1536",
+      "sha256": "c185fa4c3899ac0c983dea37cbd533fb8b7da8be7049d669cdb23e0f9dddfc1a",
+      "bytes": 2943015,
+      "version": 1,
+      "generationCost": 0.04148,
+      "usage": {
+        "input_tokens": 178,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 178
+        },
+        "output_tokens": 1353,
+        "output_tokens_details": {
+          "image_tokens": 1353,
+          "text_tokens": 0
+        },
+        "total_tokens": 1531
+      },
+      "jobKey": "1f5c9057e2d8cb0b",
+      "status": "generated",
+      "validation": {
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGB",
+        "sha256": "c185fa4c3899ac0c983dea37cbd533fb8b7da8be7049d669cdb23e0f9dddfc1a",
+        "bytes": 2943015,
+        "alphaCoverage": null,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/bg/bg_tower_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T15:12:01Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": null,
+      "history": []
+    },
+    "bg_tower_floor": {
+      "assetId": "bg_tower_floor",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. Scene: grand interior hall of a magical tower floor: tall stone arches with violet light, hanging red-and-gold banners on both sides, a lit golden brazier on the right, a round engraved stone battle stage in the upper-middle of the image, deep purple marble floor below. Empty, no characters.",
+      "model": "gpt-image-2.6-flare",
+      "size": "1024x1536",
+      "quality": "high",
+      "background": "opaque",
+      "dimensions": "1024x1536",
+      "sha256": "f3973a964a12550be73d525756a44acb56732d4bf549b319a0f8e84875c53ede",
+      "bytes": 2486319,
+      "version": 1,
+      "generationCost": 0.041315,
+      "usage": {
+        "input_tokens": 145,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 145
+        },
+        "output_tokens": 1353,
+        "output_tokens_details": {
+          "image_tokens": 1353,
+          "text_tokens": 0
+        },
+        "total_tokens": 1498
+      },
+      "jobKey": "d60bcc1b2217a382",
+      "status": "generated",
+      "validation": {
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGB",
+        "sha256": "f3973a964a12550be73d525756a44acb56732d4bf549b319a0f8e84875c53ede",
+        "bytes": 2486319,
+        "alphaCoverage": null,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/bg/bg_tower_floor_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T15:12:09Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": null,
+      "history": []
+    },
+    "bg_adventure_map": {
+      "assetId": "bg_adventure_map",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. Scene: vertical fantasy world map seen from above at an angle: a winding light-stone road zig-zagging from the bottom to the top across green cliffs and floating rock plateaus, waterfalls cascading into a turquoise river, pink cherry blossom trees, and a shining white-and-gold crystal castle on the cliff at the top. Clouds and sparkles. No markers, no numbers.",
+      "model": "gpt-image-2.6-flare",
+      "size": "1024x1536",
+      "quality": "high",
+      "background": "opaque",
+      "dimensions": "1024x1536",
+      "sha256": "3beebc030347a763a643fc702470ba7e971a9aa1c063948455cad5819903a6f2",
+      "bytes": 3151921,
+      "version": 1,
+      "generationCost": 0.04139,
+      "usage": {
+        "input_tokens": 160,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 160
+        },
+        "output_tokens": 1353,
+        "output_tokens_details": {
+          "image_tokens": 1353,
+          "text_tokens": 0
+        },
+        "total_tokens": 1513
+      },
+      "jobKey": "9858f9e9447b5383",
+      "status": "generated",
+      "validation": {
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGB",
+        "sha256": "3beebc030347a763a643fc702470ba7e971a9aa1c063948455cad5819903a6f2",
+        "bytes": 3151921,
+        "alphaCoverage": null,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/bg/bg_adventure_map_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T15:12:21Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": null,
+      "history": []
+    },
+    "bg_battle": {
+      "assetId": "bg_battle",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. Scene: battle arena for an auto-battle RPG seen from a high front angle: a wide flat circular magical stone arena floor with glowing rune circles occupying the middle of the image, enchanted forest edges and floating crystals around, soft violet sky at the top. The floor area must be open and uncluttered for two teams of characters (top and bottom).",
+      "model": "gpt-image-2.6-flare",
+      "size": "1024x1536",
+      "quality": "high",
+      "background": "opaque",
+      "dimensions": "1024x1536",
+      "sha256": "97090203a0503f9f5a9ec27a9a8acde0881ace581134582f6529bc8a7d9c6b40",
+      "bytes": 2858033,
+      "version": 1,
+      "generationCost": 0.04136,
+      "usage": {
+        "input_tokens": 154,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 154
+        },
+        "output_tokens": 1353,
+        "output_tokens_details": {
+          "image_tokens": 1353,
+          "text_tokens": 0
+        },
+        "total_tokens": 1507
+      },
+      "jobKey": "3aadf930f6739d74",
+      "status": "generated",
+      "validation": {
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGB",
+        "sha256": "97090203a0503f9f5a9ec27a9a8acde0881ace581134582f6529bc8a7d9c6b40",
+        "bytes": 2858033,
+        "alphaCoverage": null,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/bg/bg_battle_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T15:12:29Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": null,
+      "history": []
+    },
+    "bg_victory": {
+      "assetId": "bg_victory",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. Scene: majestic violet throne-hall interior with tall arches, beams of golden light streaming down from above onto a glowing circular rune platform, floating sparkles. Empty center for a result panel.",
+      "model": "gpt-image-2.6-flare",
+      "size": "1024x1536",
+      "quality": "medium",
+      "background": "opaque",
+      "dimensions": "1024x1536",
+      "sha256": "ba19b3f220a4af3c8bf28323983890125c6460f6210cf48a53b3f50a91978a41",
+      "bytes": 2553763,
+      "version": 1,
+      "generationCost": 0.034565,
+      "usage": {
+        "input_tokens": 121,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 121
+        },
+        "output_tokens": 1132,
+        "output_tokens_details": {
+          "image_tokens": 1132,
+          "text_tokens": 0
+        },
+        "total_tokens": 1253
+      },
+      "jobKey": "51493d163d85728b",
+      "status": "generated",
+      "validation": {
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGB",
+        "sha256": "ba19b3f220a4af3c8bf28323983890125c6460f6210cf48a53b3f50a91978a41",
+        "bytes": 2553763,
+        "alphaCoverage": null,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/bg/bg_victory_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T15:12:35Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": null,
+      "history": []
+    },
+    "npc_shopkeeper": {
+      "assetId": "npc_shopkeeper",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. Character: friendly chibi shopkeeper girl, upper body and waist visible, long wavy pink hair, big violet eyes, cute black beret with a red ribbon bow, white frilly blouse with a black corset-style vest and small gold buttons, smiling with mouth open, one hand raised in a welcoming wave and the other gesturing to the side. Full character visible, isolated on a fully transparent background.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1024x1536",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1024x1536",
+      "sha256": "a7c6625fff1a494bbcbd154148f9ee5f0b9e25c6b62f153c1ee49fe922498c71",
+      "bytes": 2373703,
+      "version": 1,
+      "generationCost": 0.04199,
+      "usage": {
+        "input_tokens": 166,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 166
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 1538
+      },
+      "jobKey": "1ff285b941061876",
+      "status": "generated",
+      "validation": {
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGBA",
+        "sha256": "a7c6625fff1a494bbcbd154148f9ee5f0b9e25c6b62f153c1ee49fe922498c71",
+        "bytes": 2373703,
+        "alphaCoverage": 0.6898,
+        "issues": [
+          "subject touches canvas edge (bbox (10, 3, 1018, 1536)) - possible crop"
+        ],
+        "passed": true
+      },
+      "filePath": "assets/ui/sprites/npc_shopkeeper_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T15:13:03Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": null,
+      "history": []
+    },
+    "egg_cao_cap": {
+      "assetId": "egg_cao_cap",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. Game item: one 'Premium Egg' — a glossy golden-yellow egg with a pearly purple sheen and a raised golden star emblem on the front, golden sparkles. Centered, full object visible, no pedestal, isolated on a fully transparent background.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "transparent",
+      "dimensions": "1024x1024",
+      "sha256": "400faad32fda6e8dffe966ca4656a71d6f3cb5b293bb14cc0c9ae27c7fae5920",
+      "bytes": 1268365,
+      "version": 1,
+      "generationCost": 0.01384,
+      "usage": {
+        "input_tokens": 134,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 134
+        },
+        "output_tokens": 439,
+        "output_tokens_details": {
+          "image_tokens": 439,
+          "text_tokens": 0
+        },
+        "total_tokens": 573
+      },
+      "jobKey": "e14a6ad0c4e80480",
+      "status": "generated",
+      "validation": {
+        "width": 1024,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "400faad32fda6e8dffe966ca4656a71d6f3cb5b293bb14cc0c9ae27c7fae5920",
+        "bytes": 1268365,
+        "alphaCoverage": 0.379,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sprites/egg_cao_cap_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T15:13:15Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": null,
+      "history": []
+    },
+    "egg_than_bi": {
+      "assetId": "egg_than_bi",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. Game item: one 'Mystic Egg' — a faceted rainbow crystal egg glowing with iridescent pink, blue and gold light, held at its base by an ornate golden crest with spread angel wings, magical sparkles and soft aura. Centered, full object visible, isolated on a fully transparent background.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "transparent",
+      "dimensions": "1024x1024",
+      "sha256": "f40b7ea1571e980084743f937b8115414b03ac5004721a5c02e976df3a2c46e9",
+      "bytes": 1583587,
+      "version": 1,
+      "generationCost": 0.0139,
+      "usage": {
+        "input_tokens": 146,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 146
+        },
+        "output_tokens": 439,
+        "output_tokens_details": {
+          "image_tokens": 439,
+          "text_tokens": 0
+        },
+        "total_tokens": 585
+      },
+      "jobKey": "f768579d48becf73",
+      "status": "generated",
+      "validation": {
+        "width": 1024,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "f40b7ea1571e980084743f937b8115414b03ac5004721a5c02e976df3a2c46e9",
+        "bytes": 1583587,
+        "alphaCoverage": 0.466,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sprites/egg_than_bi_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T15:13:30Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": null,
+      "history": []
+    },
+    "egg_pedestal": {
+      "assetId": "egg_pedestal",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. Game prop: an empty round golden display pedestal with a soft glowing cyan top plate and engraved rim, seen slightly from above, for showing an egg. Centered, isolated on a fully transparent background.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1024x1024",
+      "quality": "medium",
+      "background": "transparent",
+      "dimensions": "1024x1024",
+      "sha256": "4d7e489bd1eaf940ca90e809ef2eb5b1435541cb4a9ea62e71187b19b19340e0",
+      "bytes": 1202656,
+      "version": 1,
+      "generationCost": 0.013785,
+      "usage": {
+        "input_tokens": 123,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 123
+        },
+        "output_tokens": 439,
+        "output_tokens_details": {
+          "image_tokens": 439,
+          "text_tokens": 0
+        },
+        "total_tokens": 562
+      },
+      "jobKey": "2abf90176176b32e",
+      "status": "generated",
+      "validation": {
+        "width": 1024,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "4d7e489bd1eaf940ca90e809ef2eb5b1435541cb4a9ea62e71187b19b19340e0",
+        "bytes": 1202656,
+        "alphaCoverage": 0.4129,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sprites/egg_pedestal_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T15:13:45Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": null,
+      "history": []
+    },
+    "victory_banner": {
+      "assetId": "victory_banner",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. UI ornament: a grand victory emblem: a large ornate golden frame with a deep red glossy plaque in the middle left completely EMPTY (no text), a golden crown-like crest on top, big white feathered angel wings spreading on both sides, golden laurel leaves, sparkles. Centered, isolated on a fully transparent background.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "ac41ff158e3b36db9dfde9f837eb6e71e640925ebf6cd17d22f4a2f67c2fc6ac",
+      "bytes": 2218211,
+      "version": 1,
+      "generationCost": 0.041905,
+      "usage": {
+        "input_tokens": 149,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 149
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 1521
+      },
+      "jobKey": "acf161bd2b518d90",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "ac41ff158e3b36db9dfde9f837eb6e71e640925ebf6cd17d22f4a2f67c2fc6ac",
+        "bytes": 2218211,
+        "alphaCoverage": 0.5118,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sprites/victory_banner_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T15:14:09Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": null,
+      "history": []
+    },
+    "sheet_items": {
+      "assetId": "sheet_items",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. A sprite sheet of 9 separate game item icons arranged in a neat 3x3 grid with generous empty space between them, each icon centered in its cell, same size and lighting: (1) a faceted blue diamond gem, (2) a glowing red-orange fire crystal shard, (3) a cluster of purple amethyst crystals, (4) a shiny gold coin with a paw print, (5) a blue potion bottle with a cork, (6) an ornate golden key, (7) a golden sun medal with rays, (8) a small wooden treasure crate with gold trim, (9) a glowing violet rune stone. Isolated on a fully transparent background.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1024x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1024x1024",
+      "sha256": "551818a5883c991857a40c01046268797b36cf26f46f9e59d9a38bf1cb22b6f0",
+      "bytes": 1591817,
+      "version": 1,
+      "generationCost": 0.053795,
+      "usage": {
+        "input_tokens": 223,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 223
+        },
+        "output_tokens": 1756,
+        "output_tokens_details": {
+          "image_tokens": 1756,
+          "text_tokens": 0
+        },
+        "total_tokens": 1979
+      },
+      "jobKey": "6fc6eb4a6c11c4b7",
+      "status": "generated",
+      "validation": {
+        "width": 1024,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "551818a5883c991857a40c01046268797b36cf26f46f9e59d9a38bf1cb22b6f0",
+        "bytes": 1591817,
+        "alphaCoverage": 0.3269,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/sheet_items_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T15:14:40Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": null,
+      "history": []
+    },
+    "sheet_chests": {
+      "assetId": "sheet_chests",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. A sprite sheet of 3 separate closed treasure chests in a row with wide empty space between them, same angle and size: (1) a blue-and-silver chest, (2) a golden chest with red gems, (3) a royal purple-and-gold chest with a crown ornament. Isolated on a fully transparent background.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "e7bbe568e0f83316de6f55b91dbda6dce3dcae8ed64b9ed26a43cc4b9a2c5608",
+      "bytes": 1769903,
+      "version": 1,
+      "generationCost": 0.04192,
+      "usage": {
+        "input_tokens": 152,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 152
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 1524
+      },
+      "jobKey": "999c28a6a4180313",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "e7bbe568e0f83316de6f55b91dbda6dce3dcae8ed64b9ed26a43cc4b9a2c5608",
+        "bytes": 1769903,
+        "alphaCoverage": 0.2811,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/sheet_chests_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T15:15:02Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": null,
+      "history": []
+    },
+    "sheet_menu_icons": {
+      "assetId": "sheet_menu_icons",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. A sprite sheet of 16 separate glossy rounded game menu icons in a neat 4x4 grid with generous empty space between them, consistent size and style: (1) rolled quest scroll with red ribbon, (2) calendar with a check mark, (3) sparkling purple crystal star (event), (4) red gift box with gold ribbon, (5) small house with a potted plant (decorate), (6) envelope letter, (7) golden trophy cup, (8) colorful bar chart, (9) golden gift box with sparkles (welfare), (10) cozy house with heart (visit), (11) percentage scale/odds dice, (12) open book list, (13) shard exchange arrows with crystal, (14) treasure flag, (15) sleeping moon with coins (idle), (16) team of three paw shields. Isolated on a fully transparent background.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1024x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1024x1024",
+      "sha256": "b292b15f9c12214b6ee83a8684d28544b667bc5ab2590af2e3229dc5144ab1ef",
+      "bytes": 1829490,
+      "version": 1,
+      "generationCost": 0.054025,
+      "usage": {
+        "input_tokens": 269,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 269
+        },
+        "output_tokens": 1756,
+        "output_tokens_details": {
+          "image_tokens": 1756,
+          "text_tokens": 0
+        },
+        "total_tokens": 2025
+      },
+      "jobKey": "c7b29a6d0452ceb1",
+      "status": "generated",
+      "validation": {
+        "width": 1024,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "b292b15f9c12214b6ee83a8684d28544b667bc5ab2590af2e3229dc5144ab1ef",
+        "bytes": 1829490,
+        "alphaCoverage": 0.4473,
+        "issues": [
+          "subject touches canvas edge (bbox (0, 9, 1024, 1012)) - possible crop"
+        ],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/sheet_menu_icons_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T15:15:37Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": null,
+      "history": []
+    },
+    "sheet_nav_icons": {
+      "assetId": "sheet_nav_icons",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. A sprite sheet of 6 separate cute bottom-navigation icons in a single row with wide empty space between them, consistent size: (1) a cozy red-roof house, (2) a cute white cat head, (3) a lavender pastel egg, (4) two crossed silver swords with gold hilts, (5) a small lavender fairy tower, (6) four rounded colorful squares in a grid. Isolated on a fully transparent background.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "9ffd4992f64336cf84f8c9139099fce7f60ef18de33aa6a0d90fea47ce6bcf33",
+      "bytes": 1361817,
+      "version": 1,
+      "generationCost": 0.042035,
+      "usage": {
+        "input_tokens": 175,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 175
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 1547
+      },
+      "jobKey": "3ba6daffd085743a",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "9ffd4992f64336cf84f8c9139099fce7f60ef18de33aa6a0d90fea47ce6bcf33",
+        "bytes": 1361817,
+        "alphaCoverage": 0.1505,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/sheet_nav_icons_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T15:16:02Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": null,
+      "history": []
+    },
+    "sheet_elements": {
+      "assetId": "sheet_elements",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. A sprite sheet of 7 separate round glossy element badges in a single row with wide space between them, each a colored circle with a white symbol: (1) red circle with a flame, (2) blue circle with a water drop, (3) green circle with a leaf, (4) brown-gold circle with a mountain, (5) yellow circle with a lightning bolt, (6) pink circle with a white sparkle star, (7) indigo circle with a crescent moon. Isolated on a fully transparent background.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "99db7af3a51152a0c254bb6c80deadaae6b989ad052344ce89b6155b944730dd",
+      "bytes": 1245871,
+      "version": 1,
+      "generationCost": 0.042125,
+      "usage": {
+        "input_tokens": 193,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 193
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 1565
+      },
+      "jobKey": "15630ddf5e8a1300",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "99db7af3a51152a0c254bb6c80deadaae6b989ad052344ce89b6155b944730dd",
+        "bytes": 1245871,
+        "alphaCoverage": 0.1375,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/sheet_elements_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T15:16:22Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": null,
+      "history": []
+    },
+    "sheet_equipment": {
+      "assetId": "sheet_equipment",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. A sprite sheet of 6 separate fantasy equipment icons in a single row with wide space between them, same size: (1) an ornate sword, (2) a knight helmet with plume, (3) a chest armor breastplate, (4) a pair of winged boots, (5) a jeweled pendant necklace, (6) a magic ring with a gem. Silver and gold metal with gem accents. Isolated on a fully transparent background.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "ab26d5feaa9be19f5577ff35e1e0e3ed9d102579be87d230aff2483cff287832",
+      "bytes": 1655859,
+      "version": 1,
+      "generationCost": 0.04204,
+      "usage": {
+        "input_tokens": 176,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 176
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 1548
+      },
+      "jobKey": "aa2d9512fe53d942",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "ab26d5feaa9be19f5577ff35e1e0e3ed9d102579be87d230aff2483cff287832",
+        "bytes": 1655859,
+        "alphaCoverage": 0.1635,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/sheet_equipment_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T15:16:45Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": null,
+      "history": []
+    },
+    "sheet_furniture_1": {
+      "assetId": "sheet_furniture_1",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. A sprite sheet of 8 separate isometric furniture pieces (same isometric angle, facing bottom-left), in two rows of four with wide empty space between them: (1) a pink cloud-shaped sofa, (2) a small round oak coffee table, (3) a star-pattern round rug, (4) a moon floor lamp, (5) a fluffy cat bed, (6) a double bed with white cloud blanket, (7) a pet slide, (8) a rainbow bouncy ball. Isolated on a fully transparent background.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "31cb8a7c65291e821efd5180ef2e8dd4f2524894db895b1403c2391ea6ad09ab",
+      "bytes": 2097121,
+      "version": 1,
+      "generationCost": 0.042135,
+      "usage": {
+        "input_tokens": 195,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 195
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 1567
+      },
+      "jobKey": "23d537bebac605d8",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "31cb8a7c65291e821efd5180ef2e8dd4f2524894db895b1403c2391ea6ad09ab",
+        "bytes": 2097121,
+        "alphaCoverage": 0.3301,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/sheet_furniture_1_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T15:17:11Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": null,
+      "history": []
+    },
+    "sheet_furniture_2": {
+      "assetId": "sheet_furniture_2",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Premium commercial mobile game art, HD 2D chibi fantasy style like a polished Asian idle RPG: soft cel shading, glossy highlights, clean thin dark-violet outlines, warm magical lighting, pastel candy palette (lavender, sky blue, gold, sakura pink), crisp details, no text, no letters, no numbers, no logos, no watermark, no UI elements. A sprite sheet of 6 separate isometric decor pieces (same isometric angle) in two rows of three with wide empty space between them: (1) a crystal glass display cabinet, (2) a golden honor pedestal with a trophy, (3) a potted plant with heart-shaped leaves, (4) a mini pink cherry blossom tree in a pot, (5) a wooden pendulum grandfather clock, (6) a framed oil painting of a cute pet on an easel. Isolated on a fully transparent background.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "24792bb17f7053b8e22d4f2a8367e62e20910fecccc61226fc2e6e98b55f6522",
+      "bytes": 2211286,
+      "version": 1,
+      "generationCost": 0.042115,
+      "usage": {
+        "input_tokens": 191,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 191
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 1563
+      },
+      "jobKey": "a1c0693005c7ae89",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "24792bb17f7053b8e22d4f2a8367e62e20910fecccc61226fc2e6e98b55f6522",
+        "bytes": 2211286,
+        "alphaCoverage": 0.2899,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/sheet_furniture_2_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-02T15:17:38Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": null,
+      "history": []
+    }
+  }
+}

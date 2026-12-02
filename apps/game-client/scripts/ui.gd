@@ -130,29 +130,30 @@ func icon_text(parent: Node, icon_name: String, text: String, size := 22, color 
 	label(h, text, size, color, bold)
 	return h
 
-## Pet card in the grid: quality frame, aptitude grade, stars, level, element.
+## Pet card like the concept: quality background, grade badge (SSS…E), element circle, level + stars strip, name ribbon.
 func pet_card(parent: Node, p: Dictionary, cb: Callable, w := 200) -> Control:
 	var q: Color = Game.quality_color(p.quality)
 	var card := PanelContainer.new()
-	card.custom_minimum_size = Vector2(w, w * 1.22)
-	var st := box(q.lerp(Color.WHITE, 0.55), 22, q.darkened(0.15), 5, 6)
-	st.set_content_margin_all(6)
+	card.custom_minimum_size = Vector2(w, w * 1.18)
+	var st := box(q.lerp(Color.WHITE, 0.35), 20, q.lightened(0.45), 4, 6)
+	st.set_content_margin_all(0)
 	card.add_theme_stylebox_override("panel", st)
-	var stack := Control.new(); stack.custom_minimum_size = card.custom_minimum_size - Vector2(12, 12); card.add_child(stack)
+	var stack := Control.new(); stack.custom_minimum_size = card.custom_minimum_size; card.add_child(stack)
+	var glow := ColorRect.new(); glow.color = Color(1, 1, 1, 0.18); glow.position = Vector2(6, 6); glow.size = Vector2(w - 12, w * 0.55); glow.mouse_filter = Control.MOUSE_FILTER_IGNORE; stack.add_child(glow)
 	var img := TextureRect.new(); img.texture = Game.pet_tex(p.formId); img.expand_mode = TextureRect.EXPAND_IGNORE_SIZE; img.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
-	img.position = Vector2(4, 22); img.size = Vector2(w - 20, w - 30); img.mouse_filter = Control.MOUSE_FILTER_IGNORE; stack.add_child(img)
-	var grade := outlined(stack, str(p.get("grade", "")), 30, Color("#ffe27a")); grade.position = Vector2(6, -2)
-	var el := icon(stack, "res://assets/ui/el_%s.webp" % p.element, 34); el.position = Vector2(w - 50, 2)
-	if el.texture == null:
-		el.queue_free()
-		var et := outlined(stack, Game.element_name(p.element), 18); et.position = Vector2(w - 70, 4)
-	var lv := outlined(stack, "Lv.%d" % p.level, 20); lv.position = Vector2(w - 78, w - 34)
-	var st_row := stars(stack, int(p.stars), 20); st_row.position = Vector2(6, w - 30)
-	var nm := label(stack, Game.pet_name(p.formId), 20, INK, true, HORIZONTAL_ALIGNMENT_CENTER)
-	nm.position = Vector2(0, w - 6); nm.size = Vector2(w - 12, 30); nm.autowrap_mode = TextServer.AUTOWRAP_OFF; nm.clip_text = true
+	img.position = Vector2(8, 10); img.size = Vector2(w - 16, w * 0.78); img.mouse_filter = Control.MOUSE_FILTER_IGNORE; stack.add_child(img)
+	var g := str(p.get("grade", ""))
+	var grade := outlined(stack, g, int(w * 0.17) if g.length() < 3 else int(w * 0.14), {"SSS": Color("#ff5a5a"), "SS": Color("#ff9a3c"), "S": Color("#ffd23f"), "A": Color("#a46bff")}.get(g, Color("#9fd3ff")))
+	grade.position = Vector2(8, 2); grade.add_theme_color_override("font_outline_color", Color.WHITE); grade.add_theme_constant_override("outline_size", 10)
+	var strip := ColorRect.new(); strip.color = Color(0.12, 0.08, 0.3, 0.55); strip.position = Vector2(4, w * 0.78); strip.size = Vector2(w - 8, w * 0.17); strip.mouse_filter = Control.MOUSE_FILTER_IGNORE; stack.add_child(strip)
+	var el := icon(stack, ico("el_" + str(p.element)), int(w * 0.2)); el.position = Vector2(6, w * 0.76)
+	var lv := outlined(stack, "Lv.%d" % p.level, int(w * 0.1)); lv.position = Vector2(w * 0.52, w * 0.76)
+	var srow := stars(stack, int(p.stars), int(w * 0.09)); srow.position = Vector2(w * 0.3, w * 0.86)
+	var nm := label(stack, Game.pet_name(p.formId), int(w * 0.095), Color("#3a2470"), true, HORIZONTAL_ALIGNMENT_CENTER)
+	nm.position = Vector2(4, w * 0.96); nm.size = Vector2(w - 8, w * 0.2); nm.autowrap_mode = TextServer.AUTOWRAP_OFF; nm.clip_text = true
 	nm.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
 	if p.get("locked", false):
-		var lk := icon(stack, "res://assets/ui/icons/ic_lock.png", 32); lk.position = Vector2(w - 50, 40)
+		var lk := icon(stack, "res://assets/ui/icons/ic_lock.png", 30); lk.position = Vector2(w - 38, 8)
 	var btn := Button.new(); btn.flat = true; fill(btn); btn.focus_mode = Control.FOCUS_NONE; stack.add_child(btn)
 	btn.pressed.connect(cb)
 	parent.add_child(card)
@@ -161,3 +162,59 @@ func pet_card(parent: Node, p: Dictionary, cb: Callable, w := 200) -> Control:
 func toast(text: String) -> void:
 	if Game.main:
 		Game.main.toast(text)
+
+## Item tile like the concept reward rows: rounded square, icon, count in the corner.
+const ITEM_ICON := {"BEAN": "res://assets/ui/ui_currency_mini_green_bean.webp", "STAR": "res://assets/ui/ui_currency_rainbow_star.webp",
+	"enhance_stone": "res://assets/ui/ui_mat_enhance_stone.webp", "pet_shard": "res://assets/ui/ui_mat_pet_shard.webp", "refine_stone": "res://assets/ui/gen/item_rune.webp",
+	"academy_book": "res://assets/ui/ui_mat_training_scroll.webp", "arena_coin": "res://assets/ui/ui_mat_awakening_crystal.webp", "pet_food": "res://assets/ui/icons/nav_pet.png",
+	"equip_cam": "res://assets/ui/gen/eq_giap.webp", "equip_shard_cam": "res://assets/ui/ui_mat_breakthrough_core.webp", "equip_shard_do": "res://assets/ui/ui_mat_engraving_dust.webp",
+	"equip_do_chance": "res://assets/ui/gen/eq_vu_khi.webp", "equip_box_adv": "res://assets/ui/gen/chest_blue.webp", "chest_tower": "res://assets/ui/gen/chest_gold.webp",
+	"ticket_trung_thuong": "res://assets/ui/final/egg_thuong.webp", "ticket_trung_cao_cap": "res://assets/ui/final/egg_cao_cap.webp", "ticket_trung_than_bi": "res://assets/ui/final/egg_than_bi.webp",
+	"exp": "res://assets/ui/icons/ic_star.png"}
+## Generated icon (assets/ui/gen/<name>.webp) when available, else the interim procedural one.
+func ico(name: String) -> String:
+	var g := "res://assets/ui/gen/%s.webp" % name
+	return g if Game.tex(g) else "res://assets/ui/icons/%s.png" % name
+
+func reward_tile(parent: Node, key: String, count, size := 92, frame := Color("#5b4aa8")) -> Control:
+	var p := PanelContainer.new(); p.custom_minimum_size = Vector2(size, size)
+	var st := box(frame.lerp(Color("#8f7be0"), 0.4), 16, Color("#c9bbff"), 3, 4); st.set_content_margin_all(4); p.add_theme_stylebox_override("panel", st)
+	var c := Control.new(); c.custom_minimum_size = Vector2(size - 8, size - 8); p.add_child(c)
+	var ic := icon(c, ITEM_ICON.get(key, "res://assets/ui/icons/ic_star.png"), size - 22); ic.position = Vector2(7, 2)
+	if ic.texture == null: ic.texture = Game.tex("res://assets/ui/icons/ic_star.png")
+	var n := outlined(c, Game.fmt(count), int(size * 0.2)); n.position = Vector2(0, size - 34); n.size = Vector2(size - 12, 24); n.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
+	parent.add_child(p)
+	return p
+
+## Screen header like the concepts: glossy bar, round icon, outlined title, round "?" help.
+func header(parent: Node, title: String, icon_path: String, help := "") -> HBoxContainer:
+	var bar := PanelContainer.new()
+	var st := box(Color("#6b55c9"), 30, Color("#b9a6ff"), 3, 6); st.content_margin_left = 10; st.content_margin_right = 10; st.content_margin_top = 6; st.content_margin_bottom = 6
+	bar.add_theme_stylebox_override("panel", st); parent.add_child(bar)
+	var h := hbox(bar, 10)
+	icon(h, icon_path, 58)
+	var t := outlined(h, title, 36, Color("#fff4c2")); t.size_flags_horizontal = Control.SIZE_EXPAND_FILL; t.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	var hb := Button.new(); hb.flat = true; hb.custom_minimum_size = Vector2(58, 58); hb.focus_mode = Control.FOCUS_NONE; hb.icon = Game.tex("res://assets/ui/icons/ic_help.png"); hb.expand_icon = true
+	hb.pressed.connect(func(): toast(help if help != "" else "Mọi kết quả do máy chủ quyết định. Tỷ lệ được công khai trong trò chơi."))
+	h.add_child(hb)
+	return h
+
+## Round side-menu button (icon + outlined caption) used on the left/right of feature screens.
+func side_button(parent: Node, caption: String, icon_path: String, cb: Callable, size := 96) -> Button:
+	var b := Button.new(); b.flat = true; b.custom_minimum_size = Vector2(size + 16, size + 30); b.focus_mode = Control.FOCUS_NONE
+	var v := VBoxContainer.new(); v.mouse_filter = Control.MOUSE_FILTER_IGNORE; fill(v); v.add_theme_constant_override("separation", -6); b.add_child(v)
+	var ic := icon(v, icon_path, size - 20); ic.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
+	var l := outlined(v, caption, 18); l.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; l.autowrap_mode = TextServer.AUTOWRAP_OFF
+	b.pressed.connect(func(): Sound.play("click"); cb.call())
+	parent.add_child(b)
+	return b
+
+## Pill label (e.g. "Tầng 25" with a state icon).
+func pill(parent: Node, text: String, state_icon := "", color := Color("#3b2d7a"), w := 230) -> PanelContainer:
+	var p := PanelContainer.new(); p.custom_minimum_size = Vector2(w, 56)
+	var st := box(color, 28, Color("#d8c9ff") if color != GOLD else Color("#fff3b0"), 3, 4); st.content_margin_left = 18; st.content_margin_right = 10; p.add_theme_stylebox_override("panel", st)
+	var h := hbox(p, 6); parent.add_child(p)
+	var l := outlined(h, text, 26, Color.WHITE if color != GOLD else Color("#7a3f00")); l.size_flags_horizontal = Control.SIZE_EXPAND_FILL; l.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	if color == GOLD: l.add_theme_color_override("font_outline_color", Color("#fff3b0"))
+	if state_icon != "": icon(h, state_icon, 40)
+	return p

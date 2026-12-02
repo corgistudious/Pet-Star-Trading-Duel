@@ -10,6 +10,8 @@ func _ready() -> void:
 	theme = Ui.theme
 	var bg := ColorRect.new(); bg.color = Ui.NIGHT; Ui.fill(bg); add_child(bg)
 	layer = Control.new(); Ui.fill(layer); add_child(layer)
+	_apply_safe_area()
+	get_viewport().size_changed.connect(_apply_safe_area)
 	toast_label = Label.new()
 	toast_label.add_theme_font_override("font", Ui.font_bold); toast_label.add_theme_font_size_override("font_size", 26)
 	toast_label.add_theme_color_override("font_color", Color.WHITE)
@@ -22,6 +24,9 @@ func _ready() -> void:
 	add_child(toast_label)
 	Api.session_lost.connect(func(): goto("login"))
 	await Game.load_config()
+	var mine := str(ProjectSettings.get_setting("application/config/version", "1.0.0"))
+	if _older(mine, str(Game.config.get("minClientVersion", "0.0.0"))):
+		var l := Ui.outlined(layer, "Đã có phiên bản mới.\nVui lòng cập nhật trò chơi để tiếp tục.", 34); l.position = Vector2(80, 560); return
 	var shot_dir := ""
 	for a in OS.get_cmdline_user_args():
 		if a.begins_with("--autotest="): shot_dir = a.substr(11)
@@ -34,6 +39,15 @@ func _ready() -> void:
 		goto("create" if r.error == "character_required" else "login")
 	else:
 		goto("login")
+
+## Keeps UI clear of notches / home indicators (Android cutouts, iOS safe area).
+func _apply_safe_area() -> void:
+	var screen := DisplayServer.screen_get_size()
+	var safe := DisplayServer.get_display_safe_area()
+	if screen.y <= 0 or safe.size.y <= 0: return
+	var k := get_viewport_rect().size.y / float(screen.y)
+	layer.offset_top = safe.position.y * k
+	layer.offset_bottom = -(screen.y - safe.end.y) * k
 
 func goto(screen: String, args := {}) -> void:
 	if current:
@@ -76,6 +90,8 @@ func _autotest(dir: String) -> void:
 	await Api.call_api("PUT", "/v1/teams/tower", {"slots": ids})
 	for s in [["home", {}], ["pets", {}], ["pet_detail", {"id": int(pets.data.pets[0].id)}], ["team", {"mode": "adventure"}], ["shop", {}], ["adventure", {}], ["tower", {}], ["more", {"tab": "board"}]]:
 		goto(s[0], s[1]); await _shot(dir, "%02d_%s" % [10 + ["home","pets","pet_detail","team","shop","adventure","tower","more"].find(s[0]), s[0]])
+	goto("tower_prep", {}); await _shot(dir, "18_tower_prep")
+	goto("tower_rewards", {}); await _shot(dir, "19_tower_rewards")
 	goto("battle", {"kind": "adventure", "n": 1}); await _shot(dir, "30_battle_mid", 3.0)
 	current.set("skipping", true)   # same as pressing "Bỏ qua"
 	await _shot(dir, "31_battle_end", 3.0)
@@ -111,3 +127,10 @@ func _dump(n: Node, depth: int) -> void:
 	if depth > 6: return
 	if n is Control: print("  ".repeat(depth), n.get_class(), " ", n.position, " ", n.size, " vis=", n.visible)
 	for c in n.get_children().slice(0, 4): _dump(c, depth + 1)
+
+static func _older(a: String, b: String) -> bool:
+	var x := a.split("."); var y := b.split(".")
+	for i in 3:
+		var p := int(x[i]) if i < x.size() else 0; var q := int(y[i]) if i < y.size() else 0
+		if p != q: return p < q
+	return false

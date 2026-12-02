@@ -8,7 +8,7 @@
  "safetyMarginPerCall": 0.02,
  "models": {
   "gpt-image-1.5": {
-   "pricingSource": "OpenAI model page developers.openai.com/api/docs/models/gpt-image-1.5 (medium 1024x1024 = $0.034); token rates inferred, verify on OpenAI pricing page",
+   "pricingSource": "OpenAI model page developers.openai.com/api/docs/models/gpt-image-1.5 (medium 1024x1024 = $0.034); token rates inferred, verify on OpenAI pricing page — RETIRED: API answered \"model does not exist\" (2026-12-02)",
    "supportsTransparentBackground": true,
    "tokenRatesPerMillion": {
     "textInput": 5.0,
@@ -31,10 +31,11 @@
      "medium": 0.05,
      "high": 0.2
     }
-   }
+   },
+   "retired": true
   },
   "gpt-image-2": {
-   "pricingSource": "OpenAI published per-image estimates, as reported 2026-10-12 (verify on OpenAI pricing page)",
+   "pricingSource": "UNVERIFIED: OpenAI pricing pages are blocked from this environment; numbers are placeholders for dry-run estimates only. Set ownerConfirmedPrice=true only after the owner confirms the current price.",
    "tokenRatesPerMillion": {
     "textInput": 5.0,
     "imageInput": 8.0,
@@ -57,15 +58,128 @@
      "high": 0.165
     }
    },
-   "supportsTransparentBackground": false
+   "supportsTransparentBackground": false,
+   "ownerConfirmedPrice": false
+  },
+  "gpt-image-2.6-flare": {
+   "pricingSource": "Owner-verified OpenAI pricing (developers.openai.com/api/docs/pricing), confirmed by the project owner 2026-12-02: Standard text input $5/1M, image input $8/1M, image output $30/1M tokens",
+   "tokenRatesPerMillion": {
+    "textInput": 5.0,
+    "imageInput": 8.0,
+    "imageOutput": 30.0
+   },
+   "perImageEstimate": {
+    "1024x1024": {
+     "low": 0.02,
+     "medium": 0.07,
+     "high": 0.2
+    },
+    "1024x1536": {
+     "low": 0.03,
+     "medium": 0.1,
+     "high": 0.3
+    },
+    "1536x1024": {
+     "low": 0.03,
+     "medium": 0.1,
+     "high": 0.3
+    }
+   },
+   "estimateNote": "conservative reservation cap per call; the ledger settles the real cost from the API usage tokens",
+   "supportsTransparentBackground": false,
+   "ownerConfirmedPrice": true
+  },
+  "gpt-image-2.6-sunburst": {
+   "pricingSource": "Owner-verified OpenAI pricing (developers.openai.com/api/docs/pricing), confirmed by the project owner 2026-12-02: Standard text input $5/1M, image input $8/1M, image output $30/1M tokens",
+   "tokenRatesPerMillion": {
+    "textInput": 5.0,
+    "imageInput": 8.0,
+    "imageOutput": 30.0
+   },
+   "perImageEstimate": {
+    "1024x1024": {
+     "low": 0.02,
+     "medium": 0.07,
+     "high": 0.2
+    },
+    "1024x1536": {
+     "low": 0.03,
+     "medium": 0.1,
+     "high": 0.3
+    },
+    "1536x1024": {
+     "low": 0.03,
+     "medium": 0.1,
+     "high": 0.3
+    }
+   },
+   "estimateNote": "conservative reservation cap per call; the ledger settles the real cost from the API usage tokens",
+   "supportsTransparentBackground": false,
+   "ownerConfirmedPrice": true
+  },
+  "gpt-image-2.5-flare": {
+   "pricingSource": "Owner-verified OpenAI pricing (developers.openai.com/api/docs/pricing), confirmed by the project owner 2026-12-02: Standard text input $5/1M, image input $8/1M, image output $30/1M tokens",
+   "tokenRatesPerMillion": {
+    "textInput": 5.0,
+    "imageInput": 8.0,
+    "imageOutput": 30.0
+   },
+   "perImageEstimate": {
+    "1024x1024": {
+     "low": 0.02,
+     "medium": 0.07,
+     "high": 0.2
+    },
+    "1024x1536": {
+     "low": 0.03,
+     "medium": 0.1,
+     "high": 0.3
+    },
+    "1536x1024": {
+     "low": 0.03,
+     "medium": 0.1,
+     "high": 0.3
+    }
+   },
+   "estimateNote": "conservative reservation cap per call; the ledger settles the real cost from the API usage tokens",
+   "supportsTransparentBackground": true,
+   "ownerConfirmedPrice": true
+  },
+  "gpt-image-2.5-sunburst": {
+   "pricingSource": "Owner-verified OpenAI pricing (developers.openai.com/api/docs/pricing), confirmed by the project owner 2026-12-02: Standard text input $5/1M, image input $8/1M, image output $30/1M tokens",
+   "tokenRatesPerMillion": {
+    "textInput": 5.0,
+    "imageInput": 8.0,
+    "imageOutput": 30.0
+   },
+   "perImageEstimate": {
+    "1024x1024": {
+     "low": 0.02,
+     "medium": 0.07,
+     "high": 0.2
+    },
+    "1024x1536": {
+     "low": 0.03,
+     "medium": 0.1,
+     "high": 0.3
+    },
+    "1536x1024": {
+     "low": 0.03,
+     "medium": 0.1,
+     "high": 0.3
+    }
+   },
+   "estimateNote": "conservative reservation cap per call; the ledger settles the real cost from the API usage tokens",
+   "supportsTransparentBackground": true,
+   "ownerConfirmedPrice": true
   }
  },
  "defaults": {
-  "model": "gpt-image-1.5",
+  "model": "gpt-image-2.6-flare",
   "size": "1024x1024",
   "quality": "medium",
-  "background": "transparent",
+  "background": "auto",
   "outputFormat": "png"
  },
- "notes": "\u0110\u1ea1i Chi\u1ebfn Th\u00fa C\u01b0ng asset budget (owner-approved maximum 60 USD: 50 for missing assets, 10 reserve). The reserve category is only used with explicit owner approval."
+ "notes": "Đại Chiến Thú Cưng asset budget (owner-approved maximum 60 USD: 50 for missing assets, 10 reserve). The reserve category is only used with explicit owner approval."
 }

@@ -10,6 +10,7 @@
 from __future__ import annotations
 
 import argparse
+import os
 import fcntl
 import hashlib
 import json
@@ -56,6 +57,7 @@ def run_job(asset_id: str, category: str, prompt: str, out_rel: str, pet_id: str
     if dry_run:
         print(f"  [dry-run] {asset_id}: would spend <= ${est:.3f} ({model} {size} {quality})")
         return {}
+    budget.assert_live_allowed(model)   # never a paid call on a retired model or an unconfirmed price
     rid = budget.reserve(category, est, note=asset_id)
     try:
         if reference:
@@ -135,7 +137,7 @@ def cmd_gen_test(args) -> None:
     prompt = ("Premium HD 2D chibi fantasy illustration of a small round original star-shaped spirit creature, "
               "big glossy eyes, soft cel shading, isolated on a transparent background. No text.")
     run_job("probe_test", "ui", prompt, "assets-source/generated/probe/probe_{v}.png", None,
-            "gpt-image-1.5", "1024x1024", "low", "transparent", args.dry_run, args.force_new)
+            os.environ.get("DCTC_IMAGE_MODEL", budget.load_config()["defaults"]["model"]), "1024x1024", "low", "opaque", args.dry_run, args.force_new)
 
 
 def cmd_gen_ui(args) -> None:

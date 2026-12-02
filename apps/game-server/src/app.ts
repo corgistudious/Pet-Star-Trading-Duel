@@ -25,7 +25,7 @@ declare module 'fastify' { interface FastifyRequest { accountId: number; session
 
 export async function buildApp(d: Deps) {
   d.limits = { ...DEFAULT_LIMITS, ...d.limits };
-  const app = Fastify({ logger: process.env.NODE_ENV === 'test' ? false : { level: 'info' }, bodyLimit: 32 * 1024, trustProxy: true, requestTimeout: 15_000 });
+  const app = Fastify({ logger: process.env.NODE_ENV === 'test' ? false : { level: process.env.LOG_LEVEL ?? (process.env.NODE_ENV === 'production' ? 'warn' : 'info') }, bodyLimit: 32 * 1024, trustProxy: true, requestTimeout: 15_000 });
 
   app.setErrorHandler((err: Error & { statusCode?: number; validation?: unknown }, _req, reply) => {
     if (err instanceof ApiError) {
@@ -34,6 +34,7 @@ export async function buildApp(d: Deps) {
     }
     if (err.validation) return reply.status(400).send({ error: 'invalid_request' });
     if (err.statusCode === 413) return reply.status(413).send({ error: 'payload_too_large' });
+    if (err.statusCode && err.statusCode >= 400 && err.statusCode < 500) return reply.status(err.statusCode).send({ error: 'bad_request' });   // malformed input is the client's error, never a 500
     if ((err as { code?: string }).code === '23505') return reply.status(409).send({ error: 'conflict' });
     app.log.error(err);
     return reply.status(500).send({ error: 'internal_error' });

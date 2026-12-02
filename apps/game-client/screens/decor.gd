@@ -88,6 +88,12 @@ static func draw_room(c: Control, o: Vector2, n: int, items: Array, catalog: Arr
 		if f.is_empty(): continue
 		var w := float(f.h if p.get("flip", false) else f.w); var h := float(f.w if p.get("flip", false) else f.h)
 		var x := float(p.x); var y := float(p.y); var z := 34.0 if f.category != "cay_canh" else 46.0
+		var spr: Texture2D = Game.art(str(p.id))
+		if spr:   # generated isometric furniture sprite, feet on the footprint centre
+			var foot: Vector2 = (isof.call(x, y + h) + isof.call(x + w, y)) / 2.0 + Vector2(0, TH * 0.25 * (w + h) / 2.0)
+			var sw := TW * (w + h) * 0.62
+			c.draw_texture_rect(spr, Rect2(foot - Vector2(sw / 2.0, sw * 0.95), Vector2(sw, sw)), false)
+			continue
 		var base := cat_color(f.category)
 		var up := Vector2(0, -z)
 		var a0: Vector2 = isof.call(x, y); var a1: Vector2 = isof.call(x + w, y); var a2: Vector2 = isof.call(x + w, y + h); var a3: Vector2 = isof.call(x, y + h)

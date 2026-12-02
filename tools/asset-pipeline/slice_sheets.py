@@ -1,0 +1,60 @@
+"""Splits generated icon sheets into individual transparent PNGs (by connected alpha regions, ordered row by row)."""
+import json, sys, pathlib
+import numpy as np
+from PIL import Image
+from scipy import ndimage
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+NAMES = {
+ 'sheet_items': ['item_gem', 'item_fire_shard', 'item_amethyst', 'item_coin', 'item_potion', 'item_key', 'item_sun_medal', 'item_crate', 'item_rune'],
+ 'sheet_chests': ['chest_blue', 'chest_gold', 'chest_purple'],
+ 'sheet_menu_icons': ['m_quest', 'm_checkin', 'm_event', 'm_offer', 'm_decor', 'm_mail', 'm_trophy', 'm_rank', 'm_welfare', 'm_visit', 'm_odds', 'm_list', 'm_exchange', 'm_stage_reward', 'm_idle', 'm_team'],
+ 'sheet_nav_icons': ['nav_home', 'nav_pet', 'nav_shop', 'nav_adventure', 'nav_tower', 'nav_more'],
+ 'sheet_elements': ['el_hoa', 'el_thuy', 'el_moc', 'el_tho', 'el_loi', 'el_quang', 'el_am'],
+ 'sheet_equipment': ['eq_vu_khi', 'eq_mu', 'eq_giap', 'eq_giay', 'eq_day_chuyen', 'eq_nhan'],
+ 'sheet_furniture_1': ['sofa_may', 'ban_tra', 'tham_sao', 'den_cay', 'giuong_meo', 'giuong_doi', 'cau_truot', 'bong_nhun'],
+ 'sheet_furniture_2': ['tu_trung_bay', 'be_vinh_danh', 'chau_cay', 'cay_dao', 'dong_ho', 'tranh_pet'],
+}
+def slice_sheet(src: pathlib.Path, names, out_dir: pathlib.Path, size=256):
+    im = Image.open(src).convert('RGBA'); a = np.array(im)[:, :, 3] > 24
+    a = ndimage.binary_closing(a, iterations=6)   # keep sparkles/gaps attached to their icon
+    lab, n = ndimage.label(a)
+    boxes = [s for s in ndimage.find_objects(lab) if s and (s[0].stop - s[0].start) * (s[1].stop - s[1].start) > (im.width * im.height) / 400]
+    if len(boxes) != len(names): return f'{src.name}: found {len(boxes)} regions, expected {len(names)} — not sliced'
+    # row-major order: group by row using vertical centers
+    boxes.sort(key=lambda s: (s[0].start + s[0].stop) / 2)
+    rows, cur = [], [boxes[0]]
+    for b in boxes[1:]:
+        if abs((b[0].start + b[0].stop) / 2 - (cur[-1][0].start + cur[-1][0].stop) / 2) < im.height / 8: cur.append(b)
+        else: rows.append(cur); cur = [b]
+    rows.append(cur)
+    ordered = [b for r in rows for b in sorted(r, key=lambda s: s[1].start)]
+    out_dir.mkdir(parents=True, exist_ok=True)
+    for name, s in zip(names, ordered):
+        crop = im.crop((s[1].start, s[0].start, s[1].stop, s[0].stop)); w, h = crop.size; side = int(max(w, h) * 1.08)
+        sq = Image.new('RGBA', (side, side)); sq.alpha_composite(crop, ((side - w) // 2, (side - h) // 2))
+        sq.resize((size, size), Image.LANCZOS).save(out_dir / f'{name}.png')
+    return f'{src.name}: {len(names)} icons'
+def _main():
+    man = json.loads((ROOT / 'tools/asset-pipeline/manifest.json').read_text()) if (ROOT / 'tools/asset-pipeline/manifest.json').exists() else None
+    for sheet, names in NAMES.items():
+        files = sorted((ROOT / 'assets/ui/sheets').glob(f'{sheet}_v*.png'))
+        if not files: print(sheet, 'missing'); continue
+        out = ROOT / ('assets/ui/furniture' if 'furniture' in sheet else 'assets/ui/gen')
+        print(slice_grid(files[-1], names, 4, 4, out) if sheet == 'sheet_menu_icons' else slice_sheet(files[-1], names, out))
+
+def slice_grid(src: pathlib.Path, names, cols: int, rows: int, out_dir: pathlib.Path, size=256, haze=70):
+    """For sheets laid out on a regular grid whose background carries a faint glow: drop alpha below `haze`, crop each cell, trim."""
+    im = Image.open(src).convert('RGBA'); a = np.array(im)
+    a[:, :, 3] = np.where(a[:, :, 3] < haze, 0, a[:, :, 3]); im = Image.fromarray(a)
+    cw, ch = im.width // cols, im.height // rows
+    for i, name in enumerate(names):
+        c, r = i % cols, i // cols
+        cell = im.crop((c * cw, r * ch, (c + 1) * cw, (r + 1) * ch)); bb = cell.getbbox()
+        if bb: cell = cell.crop(bb)
+        w, h = cell.size; side = int(max(w, h) * 1.08)
+        sq = Image.new('RGBA', (side, side)); sq.alpha_composite(cell, ((side - w) // 2, (side - h) // 2))
+        sq.resize((size, size), Image.LANCZOS).save(out_dir / f'{name}.webp', 'WEBP', quality=90)
+    return f'{src.name}: {len(names)} icons (grid)'
+
+if __name__ == '__main__':
+    _main()

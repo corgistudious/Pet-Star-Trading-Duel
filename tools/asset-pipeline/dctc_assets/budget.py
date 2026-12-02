@@ -113,3 +113,12 @@ def settle(rid: str, category: str, amount: float, usage: dict | None) -> None:
 
 def release(rid: str, reason: str) -> None:
     _append({"type": "release", "id": rid, "reason": reason})
+
+
+def assert_live_allowed(model: str) -> None:
+    """Paid calls need a non-retired model whose current price the owner has confirmed (no guessing names or prices)."""
+    m = load_config()["models"].get(model)
+    if not m or m.get("retired"):
+        raise BudgetExceeded(f"Model {model!r} is retired or unknown; choose a model listed by GET /v1/models.")
+    if not m.get("ownerConfirmedPrice"):
+        raise BudgetExceeded(f"Price for {model!r} is not confirmed by the owner; only --dry-run is allowed.")

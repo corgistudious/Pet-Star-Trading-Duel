@@ -1,7 +1,8 @@
 """Interim UI icon set, drawn procedurally (original art, no third-party sources).
 Output: assets/ui/icons/*.png (128px, transparent). Will be superseded by the pipeline's final icons."""
 import math, os, sys
-from PIL import Image, ImageDraw, ImageFilter
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
+import pathlib
 S = 4; N = 128 * S
 OUT = os.path.join(os.path.dirname(__file__), '..', '..', 'assets', 'ui', 'icons')
 INK = (58, 36, 112, 255)
@@ -111,8 +112,33 @@ def gear_icons():
     poly(d, star_pts(70, 26, 22, 9), (255, 214, 72, 255), 5)
     finish(im, 'ic_refine')
 
+def element_icons():
+    spec = {'hoa': (255, 110, 60), 'thuy': (70, 160, 255), 'moc': (90, 200, 90), 'tho': (200, 150, 70), 'loi': (255, 205, 40), 'quang': (255, 170, 210), 'am': (120, 90, 220)}
+    for el, col in spec.items():
+        im = canvas(); d = ImageDraw.Draw(im)
+        ell(d, (6, 6, 122, 122), col + (255,), 7)
+        W = (255, 255, 255, 255)
+        if el == 'hoa': poly(d, [(64, 22), (86, 56), (90, 80), (64, 104), (38, 80), (44, 56), (54, 70)], W, 4)
+        elif el == 'thuy': poly(d, [(64, 20), (90, 66), (86, 90), (64, 104), (42, 90), (38, 66)], W, 4)
+        elif el == 'moc': poly(d, [(30, 96), (40, 50), (90, 28), (86, 74), (50, 98)], W, 4); d.line([(p(34), p(96)), (p(80), p(42))], fill=col + (255,), width=p(5))
+        elif el == 'tho': poly(d, [(18, 96), (50, 40), (64, 60), (80, 36), (110, 96)], W, 4)
+        elif el == 'loi': poly(d, [(70, 16), (36, 70), (60, 70), (52, 112), (92, 52), (66, 52)], W, 4)
+        elif el == 'quang': poly(d, star_pts(64, 66, 42, 18), W, 4)
+        else: ell(d, (30, 26, 96, 100), W, 4); ell(d, (50, 18, 108, 86), col + (255,), 0)
+        finish(im, f'el_{el}')
+
+def chest_icons():
+    for name, body, trim in [('chest_gold', (255, 190, 60), (180, 90, 20)), ('chest_blue', (110, 170, 255), (60, 80, 180)), ('chest_purple', (190, 120, 255), (110, 50, 170))]:
+        im = canvas(); d = ImageDraw.Draw(im)
+        rr(d, (14, 56, 114, 112), 10, body + (255,)); d.chord([p(14), p(22), p(114), p(90)], 180, 360, fill=body + (255,), outline=INK, width=p(6))
+        rr(d, (14, 52, 114, 64), 4, trim + (255,), 5); rr(d, (54, 52, 74, 80), 5, (255, 236, 140, 255), 5)
+        finish(im, name)
+    im = canvas(); d = ImageDraw.Draw(im); ell(d, (10, 10, 118, 118), (255, 255, 255, 255), 7)
+    d.text((p(64), p(66)), '?', fill=INK, anchor='mm', font=ImageFont.truetype(str(pathlib.Path(OUT).parents[2] / 'assets/fonts/BeVietnamPro-ExtraBold.ttf'), p(78)))
+    finish(im, 'ic_help')
+
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
-    for f in (home, paw, egg, swords, tower, more, star, heart, flame, lock, check, gear_icons): f()
+    for f in (home, paw, egg, swords, tower, more, star, heart, flame, lock, check, gear_icons, element_icons, chest_icons): f()
     egg('egg_thuong', (255, 250, 238, 255), (150, 210, 120, 255)); egg('egg_cao_cap', (214, 236, 255, 255), (110, 150, 255, 255)); egg('egg_than_bi', (236, 220, 255, 255), (255, 120, 200, 255))
     print('icons:', sorted(os.listdir(OUT)))
