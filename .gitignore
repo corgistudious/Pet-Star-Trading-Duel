@@ -15,3 +15,5 @@ backups/
 tools/asset-pipeline/cache/
 .DS_Store
 assets/provenance/.pipeline.lock
+__pycache__/
+*.pyc

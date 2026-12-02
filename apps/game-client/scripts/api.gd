@@ -75,7 +75,8 @@ func call_api(method: String, path: String, body = null, idempotent := false, _r
 	if data == null:
 		data = {}
 	# network failure: retry reads and idempotent writes with exponential backoff + jitter (bounded, never infinite)
-	if res[0] != HTTPRequest.RESULT_SUCCESS or status == 0 or status == 503:
+	var in_progress: bool = status == 409 and data is Dictionary and str(data.get("error", "")) == "request_in_progress"
+	if res[0] != HTTPRequest.RESULT_SUCCESS or status == 0 or status == 503 or in_progress:
 		if _retry < 2 and (method == "GET" or idempotent):
 			await get_tree().create_timer(0.4 * pow(2, _retry) + randf() * 0.3).timeout
 			var again = {"_key": key} if idempotent and body == null else body

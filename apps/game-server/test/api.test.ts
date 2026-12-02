@@ -236,3 +236,85 @@ describe('abuse limits', () => {
     expect(last!.statusCode).toBe(429);
   });
 });
+
+describe('equipment and refining', () => {
+  const give = async (email: string, items: Record<string, number>) => {
+    const { grant, tx } = await import('../src/db.js');
+    const id = (await pool.query('SELECT id FROM accounts WHERE email=$1', [email])).rows[0].id;
+    await tx(pool, (c) => grant(c, Number(id), items, 'test_grant', 'test:' + randomUUID()));
+    return Number(id);
+  };
+  const item = async (accountId: number, quality: string, slot = 'vu_khi') =>
+    Number((await pool.query(`INSERT INTO equipment (account_id, slot, quality, main, subs, source) VALUES ($1,$2,$3,'{"stat":"atk","value":256}','[]','test') RETURNING id`, [accountId, slot, quality])).rows[0].id);
+
+  it('milestone stage 10 drops a real item; equip / swap / unequip changes Pet power; ownership enforced', async () => {
+    const p = await player();
+    const pets = (await call('POST', '/v1/eggs/open', p.t, { eggId: 'trung_thuong', count: 3 }, key())).json().results.map((x: { id: number }) => x.id);
+    await pool.query("UPDATE pets SET quality='do', level=80, stars=6, aptitude=125 WHERE id = ANY($1)", [pets]);
+    await call('PUT', '/v1/teams/adventure', p.t, { slots: [...pets, 0, 0, 0] });
+    const acc = await give(p.email, {});
+    await pool.query('UPDATE characters SET highest_stage=9 WHERE account_id=$1', [acc]);
+    const b = (await call('POST', '/v1/adventure/battle', p.t, { n: 10 }, key())).json();
+    expect(b.won).toBe(true); expect(b.equipment).toHaveLength(1); expect(b.equipment[0].quality).toBe('luc');
+    const bag = (await call('GET', '/v1/equipment', p.t)).json();
+    expect(bag.total).toBe(1);
+    const before = (await call('GET', `/v1/pets/${pets[0]}`, p.t)).json().power;
+    const w1 = await item(acc, 'cam'); const w2 = await item(acc, 'do');
+    expect((await call('POST', `/v1/equipment/${w1}/equip`, p.t, { petId: pets[0] })).statusCode).toBe(200);
+    const mid = (await call('GET', `/v1/pets/${pets[0]}`, p.t)).json();
+    expect(mid.power).toBeGreaterThan(before); expect(mid.equipment).toHaveLength(1);
+    await call('POST', `/v1/equipment/${w2}/equip`, p.t, { petId: pets[0] });   // same slot: swaps w1 back to the bag
+    const after = (await call('GET', `/v1/pets/${pets[0]}`, p.t)).json();
+    expect(after.equipment.map((e: { id: number }) => e.id)).toEqual([w2]);
+    expect((await call('GET', '/v1/equipment?free=true&slot=vu_khi', p.t)).json().items.map((e: { id: number }) => e.id)).toContain(w1);
+    const other = await player();
+    expect((await call('POST', `/v1/equipment/${w1}/equip`, other.t, { petId: pets[0] })).statusCode).toBe(404);
+    expect((await call('POST', `/v1/equipment/decompose`, p.t, { ids: [w2] }, key())).json().error).toBe('equipment_equipped');
+    await call('POST', `/v1/equipment/${w2}/unequip`, p.t);
+    expect((await call('GET', `/v1/pets/${pets[0]}`, p.t)).json().equipment).toHaveLength(0);
+  });
+
+  it('refine Đỏ→Vàng: shown chance = used chance, failure keeps the item and adds luck, pity guarantees success, idempotent', async () => {
+    const p = await player();
+    const acc = await give(p.email, { refine_stone: 500, BEAN: 20_000_000 });
+    const id = await item(acc, 'do');
+    expect((await call('POST', `/v1/equipment/${await item(acc, 'cam')}/refine`, p.t, {}, key())).json().error).toBe('not_refinable');
+    let attempts = 0; let quality = 'do'; let lastChance = 0;
+    while (quality === 'do' && attempts < 20) {
+      const view = (await call('GET', '/v1/equipment?slot=vu_khi', p.t)).json().items.find((e: { id: number }) => e.id === id);
+      const k = key();
+      const [r1, r2] = await Promise.all([call('POST', `/v1/equipment/${id}/refine`, p.t, { expectedChancePpm: view.refine.chancePpm }, k), call('POST', `/v1/equipment/${id}/refine`, p.t, { expectedChancePpm: view.refine.chancePpm }, k)]);
+      const a = r1.json(); const b2 = r2.json();
+      const done = [a, b2].filter((x) => x.success !== undefined);
+      expect(done.length).toBeGreaterThanOrEqual(1);                         // the duplicate is either a replay or 'request_in_progress'
+      for (const x of [a, b2]) if (x.success === undefined) expect(x.error).toBe('request_in_progress');
+      expect(done[0].chancePpm).toBe(view.refine.chancePpm);
+      if (done.length === 2) expect(done[1].success).toBe(done[0].success);
+      lastChance = view.refine.chancePpm; attempts++;
+      quality = (await pool.query('SELECT quality FROM equipment WHERE id=$1', [id])).rows[0].quality;
+    }
+    expect(quality).toBe('vang');
+    expect(attempts).toBeLessThanOrEqual(13);   // pity at 12 fails
+    const logs = (await pool.query('SELECT count(*)::int AS n FROM refine_log WHERE equipment_id=$1', [id])).rows[0].n;
+    expect(logs).toBe(attempts);                 // concurrent duplicates did not attempt twice
+    const spent = (await pool.query("SELECT -sum(delta)::int AS s FROM ledger WHERE account_id=$1 AND asset='refine_stone' AND reason='equipment_refine'", [acc])).rows[0].s;
+    expect(spent).toBe(5 * attempts);
+    expect(lastChance).toBeGreaterThan(0);
+    expect((await call('POST', `/v1/equipment/${id}/refine`, p.t, { expectedChancePpm: 1 }, key())).json().error).toBe('refine_chance_changed');
+    expect(await ledgerConsistent()).toBe(0);
+  });
+
+  it('craft from shards needs enough shards; decompose returns materials once', async () => {
+    const p = await player();
+    const acc = await give(p.email, { equip_shard_cam: 35 });
+    const c1 = (await call('POST', '/v1/equipment/craft', p.t, { shard: 'equip_shard_cam' }, key())).json();
+    expect(c1.item.quality).toBe('cam');
+    expect((await call('POST', '/v1/equipment/craft', p.t, { shard: 'equip_shard_cam' }, key())).json().error).toBe('insufficient_equip_shard_cam');
+    const k = key();
+    const d1 = (await call('POST', '/v1/equipment/decompose', p.t, { ids: [c1.item.id] }, k)).json();
+    const d2 = (await call('POST', '/v1/equipment/decompose', p.t, { ids: [c1.item.id] }, k)).json();
+    expect(d1.gained).toEqual({ equip_shard_cam: 3 }); expect(d2.gained).toEqual(d1.gained); expect(d2.replay).toBe(true);
+    expect((await call('GET', '/v1/equipment', p.t)).json().total).toBe(0);
+    void acc; expect(await ledgerConsistent()).toBe(0);
+  });
+});

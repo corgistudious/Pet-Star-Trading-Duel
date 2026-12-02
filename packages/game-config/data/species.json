@@ -1,13 +1,13 @@
 {
- "version": "species-1",
- "source": "Pet Star pets.json + team_battle.json (imported by tools/import_petstar.py)",
+ "version": "species-2",
+ "source": "Sprites + lore imported from the owner's earlier project (see assets/manifest.json); names_vi.txt + passives by tools/content/build_species_vi.py",
  "forms": [
   {
    "id": "pet_emberkit",
    "family": "fam_emberkit",
    "stage": 1,
    "name": {
-    "vi": "Emberkit",
+    "vi": "Mèo Than Hồng",
     "en": "Emberkit"
    },
    "element": "hoa",
@@ -21,7 +21,17 @@
     "critBp": 800
    },
    "active": "ember_pounce@fire",
-   "passive": null,
+   "passive": {
+    "id": "lifesteal_t1",
+    "kind": "lifesteal",
+    "value": 8,
+    "name": {
+     "vi": "Hút Sinh Lực"
+    },
+    "desc": {
+     "vi": "Hồi lại 8% sát thương gây ra."
+    }
+   },
    "evolvesTo": "pet_cinderlynx",
    "divine": false,
    "lore": {
@@ -35,7 +45,7 @@
    "family": "fam_emberkit",
    "stage": 2,
    "name": {
-    "vi": "Cinderlynx",
+    "vi": "Linh Miêu Tro Lửa",
     "en": "Cinderlynx"
    },
    "element": "hoa",
@@ -49,7 +59,17 @@
     "critBp": 1000
    },
    "active": "lynx_flare_rush@fire",
-   "passive": null,
+   "passive": {
+    "id": "lifesteal_t2",
+    "kind": "lifesteal",
+    "value": 12,
+    "name": {
+     "vi": "Hút Sinh Lực II"
+    },
+    "desc": {
+     "vi": "Hồi lại 12% sát thương gây ra."
+    }
+   },
    "evolvesTo": "pet_pyrelynx",
    "divine": false,
    "lore": {
@@ -63,7 +83,7 @@
    "family": "fam_emberkit",
    "stage": 3,
    "name": {
-    "vi": "Pyrelynx",
+    "vi": "Linh Miêu Hỏa Ngục",
     "en": "Pyrelynx"
    },
    "element": "hoa",
@@ -77,7 +97,17 @@
     "critBp": 1200
    },
    "active": "sunfall_blaze@fire",
-   "passive": "blazing_heart",
+   "passive": {
+    "id": "lifesteal_t3",
+    "kind": "lifesteal",
+    "value": 18,
+    "name": {
+     "vi": "Hút Sinh Lực III"
+    },
+    "desc": {
+     "vi": "Hồi lại 18% sát thương gây ra."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -91,7 +121,7 @@
    "family": "fam_puddlotl",
    "stage": 1,
    "name": {
-    "vi": "Puddlotl",
+    "vi": "Kỳ Giông Vũng Nước",
     "en": "Puddlotl"
    },
    "element": "thuy",
@@ -105,7 +135,18 @@
     "critBp": 500
    },
    "active": "bubble_guard@water",
-   "passive": null,
+   "passive": {
+    "id": "stat_def_t1",
+    "kind": "stat",
+    "value": 6,
+    "name": {
+     "vi": "Phòng Thủ Bẩm Sinh"
+    },
+    "desc": {
+     "vi": "Tăng 6% Phòng Thủ."
+    },
+    "stat": "def"
+   },
    "evolvesTo": "pet_ripplotl",
    "divine": false,
    "lore": {
@@ -119,7 +160,7 @@
    "family": "fam_puddlotl",
    "stage": 2,
    "name": {
-    "vi": "Ripplotl",
+    "vi": "Kỳ Giông Gợn Sóng",
     "en": "Ripplotl"
    },
    "element": "thuy",
@@ -133,7 +174,18 @@
     "critBp": 500
    },
    "active": "tidal_taunt@water",
-   "passive": "regen_gills",
+   "passive": {
+    "id": "stat_def_t2",
+    "kind": "stat",
+    "value": 10,
+    "name": {
+     "vi": "Phòng Thủ Bẩm Sinh II"
+    },
+    "desc": {
+     "vi": "Tăng 10% Phòng Thủ."
+    },
+    "stat": "def"
+   },
    "evolvesTo": "pet_tidecrown",
    "divine": false,
    "lore": {
@@ -147,7 +199,7 @@
    "family": "fam_puddlotl",
    "stage": 3,
    "name": {
-    "vi": "Tidecrown",
+    "vi": "Vương Miện Thủy Triều",
     "en": "Tidecrown"
    },
    "element": "thuy",
@@ -161,7 +213,18 @@
     "critBp": 500
    },
    "active": "crown_of_tides@water",
-   "passive": "abyssal_guard",
+   "passive": {
+    "id": "stat_def_t3",
+    "kind": "stat",
+    "value": 15,
+    "name": {
+     "vi": "Phòng Thủ Bẩm Sinh III"
+    },
+    "desc": {
+     "vi": "Tăng 15% Phòng Thủ."
+    },
+    "stat": "def"
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -175,7 +238,7 @@
    "family": "fam_zipmunk",
    "stage": 1,
    "name": {
-    "vi": "Zipmunk",
+    "vi": "Sóc Chớp Nhoáng",
     "en": "Zipmunk"
    },
    "element": "loi",
@@ -189,7 +252,17 @@
     "critBp": 700
    },
    "active": "static_nibble@lightning",
-   "passive": null,
+   "passive": {
+    "id": "execute_t1",
+    "kind": "execute",
+    "value": 15,
+    "name": {
+     "vi": "Kết Liễu"
+    },
+    "desc": {
+     "vi": "Gây thêm 15% sát thương lên mục tiêu dưới 30% Sinh Lực."
+    }
+   },
    "evolvesTo": "pet_fulgurmunk",
    "divine": false,
    "lore": {
@@ -203,7 +276,7 @@
    "family": "fam_zipmunk",
    "stage": 2,
    "name": {
-    "vi": "Fulgurmunk",
+    "vi": "Sóc Lôi Điện",
     "en": "Fulgurmunk"
    },
    "element": "loi",
@@ -217,7 +290,17 @@
     "critBp": 900
    },
    "active": "storm_acorn@lightning",
-   "passive": "overcharge",
+   "passive": {
+    "id": "execute_t2",
+    "kind": "execute",
+    "value": 25,
+    "name": {
+     "vi": "Kết Liễu II"
+    },
+    "desc": {
+     "vi": "Gây thêm 25% sát thương lên mục tiêu dưới 30% Sinh Lực."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -231,7 +314,7 @@
    "family": "fam_halowl",
    "stage": 1,
    "name": {
-    "vi": "Halowl",
+    "vi": "Cú Hào Quang",
     "en": "Halowl"
    },
    "element": "quang",
@@ -245,7 +328,17 @@
     "critBp": 600
    },
    "active": "halo_sanctuary@light",
-   "passive": "radiance",
+   "passive": {
+    "id": "aura_t3",
+    "kind": "aura",
+    "value": 9,
+    "name": {
+     "vi": "Hào Quang Đồng Tộc III"
+    },
+    "desc": {
+     "vi": "Đồng đội cùng nguyên tố tăng 9% Tấn Công."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -259,7 +352,7 @@
    "family": "fam_gloomoth",
    "stage": 1,
    "name": {
-    "vi": "Gloomoth",
+    "vi": "Bướm Đêm U Mộng",
     "en": "Gloomoth"
    },
    "element": "am",
@@ -273,7 +366,17 @@
     "critBp": 800
    },
    "active": "eclipse_veil@dark",
-   "passive": "moonlit_drain",
+   "passive": {
+    "id": "aura_t3",
+    "kind": "aura",
+    "value": 9,
+    "name": {
+     "vi": "Hào Quang Đồng Tộc III"
+    },
+    "desc": {
+     "vi": "Đồng đội cùng nguyên tố tăng 9% Tấn Công."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -287,7 +390,7 @@
    "family": "fam_teapip",
    "stage": 1,
    "name": {
-    "vi": "Teapip",
+    "vi": "Ấm Trà Tí Hon",
     "en": "Teapip"
    },
    "element": "hoa",
@@ -301,7 +404,18 @@
     "critBp": 600
    },
    "active": "teapip_skill@fire",
-   "passive": "p_teapip",
+   "passive": {
+    "id": "stat_atk_t1",
+    "kind": "stat",
+    "value": 6,
+    "name": {
+     "vi": "Tấn Công Bẩm Sinh"
+    },
+    "desc": {
+     "vi": "Tăng 6% Tấn Công."
+    },
+    "stat": "atk"
+   },
    "evolvesTo": "pet_kettlewyrm",
    "divine": false,
    "lore": {
@@ -315,7 +429,7 @@
    "family": "fam_teapip",
    "stage": 2,
    "name": {
-    "vi": "Kettlewyrm",
+    "vi": "Rồng Ấm Sắc",
     "en": "Kettlewyrm"
    },
    "element": "hoa",
@@ -329,7 +443,18 @@
     "critBp": 600
    },
    "active": "kettlewyrm_ultimate@fire",
-   "passive": null,
+   "passive": {
+    "id": "stat_atk_t2",
+    "kind": "stat",
+    "value": 10,
+    "name": {
+     "vi": "Tấn Công Bẩm Sinh II"
+    },
+    "desc": {
+     "vi": "Tăng 10% Tấn Công."
+    },
+    "stat": "atk"
+   },
    "evolvesTo": "pet_samovaragon",
    "divine": false,
    "lore": {
@@ -343,7 +468,7 @@
    "family": "fam_teapip",
    "stage": 3,
    "name": {
-    "vi": "Samovaragon",
+    "vi": "Long Vương Ấm Đồng",
     "en": "Samovaragon"
    },
    "element": "hoa",
@@ -357,7 +482,18 @@
     "critBp": 700
    },
    "active": "samovaragon_ultimate@fire",
-   "passive": "p_samovaragon",
+   "passive": {
+    "id": "stat_atk_t3",
+    "kind": "stat",
+    "value": 15,
+    "name": {
+     "vi": "Tấn Công Bẩm Sinh III"
+    },
+    "desc": {
+     "vi": "Tăng 15% Tấn Công."
+    },
+    "stat": "atk"
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -371,7 +507,7 @@
    "family": "fam_wickling",
    "stage": 1,
    "name": {
-    "vi": "Wickling",
+    "vi": "Bấc Nến Nhỏ",
     "en": "Wickling"
    },
    "element": "hoa",
@@ -385,7 +521,18 @@
     "critBp": 400
    },
    "active": "wickling_skill@fire",
-   "passive": "p_wickling",
+   "passive": {
+    "id": "stat_hp_t1",
+    "kind": "stat",
+    "value": 6,
+    "name": {
+     "vi": "Sinh Lực Bẩm Sinh"
+    },
+    "desc": {
+     "vi": "Tăng 6% Sinh Lực."
+    },
+    "stat": "hp"
+   },
    "evolvesTo": "pet_waxsala",
    "divine": false,
    "lore": {
@@ -399,7 +546,7 @@
    "family": "fam_wickling",
    "stage": 2,
    "name": {
-    "vi": "Waxsala",
+    "vi": "Kỳ Nhông Sáp Thơm",
     "en": "Waxsala"
    },
    "element": "hoa",
@@ -413,7 +560,18 @@
     "critBp": 400
    },
    "active": "waxsala_ultimate@fire",
-   "passive": "p_waxsala",
+   "passive": {
+    "id": "stat_hp_t2",
+    "kind": "stat",
+    "value": 10,
+    "name": {
+     "vi": "Sinh Lực Bẩm Sinh II"
+    },
+    "desc": {
+     "vi": "Tăng 10% Sinh Lực."
+    },
+    "stat": "hp"
+   },
    "evolvesTo": "pet_chandelord",
    "divine": false,
    "lore": {
@@ -427,7 +585,7 @@
    "family": "fam_wickling",
    "stage": 3,
    "name": {
-    "vi": "Chandelord",
+    "vi": "Chúa Tể Đèn Chùm",
     "en": "Chandelord"
    },
    "element": "hoa",
@@ -441,7 +599,18 @@
     "critBp": 500
    },
    "active": "chandelord_ultimate@fire",
-   "passive": null,
+   "passive": {
+    "id": "stat_hp_t3",
+    "kind": "stat",
+    "value": 15,
+    "name": {
+     "vi": "Sinh Lực Bẩm Sinh III"
+    },
+    "desc": {
+     "vi": "Tăng 15% Sinh Lực."
+    },
+    "stat": "hp"
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -455,7 +624,7 @@
    "family": "fam_chilipop",
    "stage": 1,
    "name": {
-    "vi": "Chilipop",
+    "vi": "Ớt Nổ Lách Tách",
     "en": "Chilipop"
    },
    "element": "hoa",
@@ -469,7 +638,17 @@
     "critBp": 900
    },
    "active": "chilipop_skill@fire",
-   "passive": "p_chilipop",
+   "passive": {
+    "id": "execute_t1",
+    "kind": "execute",
+    "value": 15,
+    "name": {
+     "vi": "Kết Liễu"
+    },
+    "desc": {
+     "vi": "Gây thêm 15% sát thương lên mục tiêu dưới 30% Sinh Lực."
+    }
+   },
    "evolvesTo": "pet_pepperquill",
    "divine": false,
    "lore": {
@@ -483,7 +662,7 @@
    "family": "fam_chilipop",
    "stage": 2,
    "name": {
-    "vi": "Pepperquill",
+    "vi": "Nhím Ớt Cay",
     "en": "Pepperquill"
    },
    "element": "hoa",
@@ -497,7 +676,17 @@
     "critBp": 900
    },
    "active": "pepperquill_ultimate@fire",
-   "passive": null,
+   "passive": {
+    "id": "execute_t2",
+    "kind": "execute",
+    "value": 25,
+    "name": {
+     "vi": "Kết Liễu II"
+    },
+    "desc": {
+     "vi": "Gây thêm 25% sát thương lên mục tiêu dưới 30% Sinh Lực."
+    }
+   },
    "evolvesTo": "pet_habanerox",
    "divine": false,
    "lore": {
@@ -511,7 +700,7 @@
    "family": "fam_chilipop",
    "stage": 3,
    "name": {
-    "vi": "Habanerox",
+    "vi": "Hổ Ớt Hiểm",
     "en": "Habanerox"
    },
    "element": "hoa",
@@ -525,7 +714,17 @@
     "critBp": 1000
    },
    "active": "habanerox_ultimate@fire",
-   "passive": null,
+   "passive": {
+    "id": "execute_t3",
+    "kind": "execute",
+    "value": 35,
+    "name": {
+     "vi": "Kết Liễu III"
+    },
+    "desc": {
+     "vi": "Gây thêm 35% sát thương lên mục tiêu dưới 30% Sinh Lực."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -539,7 +738,7 @@
    "family": "fam_magmite",
    "stage": 1,
    "name": {
-    "vi": "Magmite",
+    "vi": "Rùa Dung Nham Nhỏ",
     "en": "Magmite"
    },
    "element": "hoa",
@@ -553,7 +752,18 @@
     "critBp": 600
    },
    "active": "magmite_skill@fire",
-   "passive": "p_magmite",
+   "passive": {
+    "id": "stat_hp_t1",
+    "kind": "stat",
+    "value": 6,
+    "name": {
+     "vi": "Sinh Lực Bẩm Sinh"
+    },
+    "desc": {
+     "vi": "Tăng 6% Sinh Lực."
+    },
+    "stat": "hp"
+   },
    "evolvesTo": "pet_cratortle",
    "divine": false,
    "lore": {
@@ -567,7 +777,7 @@
    "family": "fam_magmite",
    "stage": 2,
    "name": {
-    "vi": "Cratortle",
+    "vi": "Rùa Miệng Núi",
     "en": "Cratortle"
    },
    "element": "hoa",
@@ -581,7 +791,18 @@
     "critBp": 600
    },
    "active": "cratortle_ultimate@fire",
-   "passive": "p_cratortle",
+   "passive": {
+    "id": "stat_hp_t2",
+    "kind": "stat",
+    "value": 10,
+    "name": {
+     "vi": "Sinh Lực Bẩm Sinh II"
+    },
+    "desc": {
+     "vi": "Tăng 10% Sinh Lực."
+    },
+    "stat": "hp"
+   },
    "evolvesTo": "pet_calderon",
    "divine": false,
    "lore": {
@@ -595,7 +816,7 @@
    "family": "fam_magmite",
    "stage": 3,
    "name": {
-    "vi": "Calderon",
+    "vi": "Đại Rùa Hỏa Sơn",
     "en": "Calderon"
    },
    "element": "hoa",
@@ -609,7 +830,18 @@
     "critBp": 700
    },
    "active": "calderon_ultimate@fire",
-   "passive": null,
+   "passive": {
+    "id": "stat_hp_t3",
+    "kind": "stat",
+    "value": 15,
+    "name": {
+     "vi": "Sinh Lực Bẩm Sinh III"
+    },
+    "desc": {
+     "vi": "Tăng 15% Sinh Lực."
+    },
+    "stat": "hp"
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -623,7 +855,7 @@
    "family": "fam_flickfinch",
    "stage": 1,
    "name": {
-    "vi": "Flickfinch",
+    "vi": "Sẻ Tia Lửa",
     "en": "Flickfinch"
    },
    "element": "hoa",
@@ -637,7 +869,17 @@
     "critBp": 1000
    },
    "active": "flickfinch_skill@fire",
-   "passive": "p_flickfinch",
+   "passive": {
+    "id": "execute_t1",
+    "kind": "execute",
+    "value": 15,
+    "name": {
+     "vi": "Kết Liễu"
+    },
+    "desc": {
+     "vi": "Gây thêm 15% sát thương lên mục tiêu dưới 30% Sinh Lực."
+    }
+   },
    "evolvesTo": "pet_pyrewing",
    "divine": false,
    "lore": {
@@ -651,7 +893,7 @@
    "family": "fam_flickfinch",
    "stage": 2,
    "name": {
-    "vi": "Pyrewing",
+    "vi": "Cánh Lửa Rực",
     "en": "Pyrewing"
    },
    "element": "hoa",
@@ -665,7 +907,17 @@
     "critBp": 1000
    },
    "active": "pyrewing_ultimate@fire",
-   "passive": null,
+   "passive": {
+    "id": "execute_t2",
+    "kind": "execute",
+    "value": 25,
+    "name": {
+     "vi": "Kết Liễu II"
+    },
+    "desc": {
+     "vi": "Gây thêm 25% sát thương lên mục tiêu dưới 30% Sinh Lực."
+    }
+   },
    "evolvesTo": "pet_solarquill",
    "divine": false,
    "lore": {
@@ -679,7 +931,7 @@
    "family": "fam_flickfinch",
    "stage": 3,
    "name": {
-    "vi": "Solarquill",
+    "vi": "Phượng Lông Mặt Trời",
     "en": "Solarquill"
    },
    "element": "hoa",
@@ -693,7 +945,17 @@
     "critBp": 1100
    },
    "active": "solarquill_ultimate@fire",
-   "passive": null,
+   "passive": {
+    "id": "execute_t3",
+    "kind": "execute",
+    "value": 35,
+    "name": {
+     "vi": "Kết Liễu III"
+    },
+    "desc": {
+     "vi": "Gây thêm 35% sát thương lên mục tiêu dưới 30% Sinh Lực."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -707,7 +969,7 @@
    "family": "fam_coalcub",
    "stage": 1,
    "name": {
-    "vi": "Coalcub",
+    "vi": "Gấu Con Than Đá",
     "en": "Coalcub"
    },
    "element": "hoa",
@@ -721,7 +983,18 @@
     "critBp": 600
    },
    "active": "coalcub_skill@fire",
-   "passive": "p_coalcub",
+   "passive": {
+    "id": "stat_hp_t1",
+    "kind": "stat",
+    "value": 6,
+    "name": {
+     "vi": "Sinh Lực Bẩm Sinh"
+    },
+    "desc": {
+     "vi": "Tăng 6% Sinh Lực."
+    },
+    "stat": "hp"
+   },
    "evolvesTo": "pet_hearthursa",
    "divine": false,
    "lore": {
@@ -735,7 +1008,7 @@
    "family": "fam_coalcub",
    "stage": 2,
    "name": {
-    "vi": "Hearthursa",
+    "vi": "Gấu Bếp Lửa",
     "en": "Hearthursa"
    },
    "element": "hoa",
@@ -749,7 +1022,18 @@
     "critBp": 600
    },
    "active": "hearthursa_ultimate@fire",
-   "passive": null,
+   "passive": {
+    "id": "stat_hp_t2",
+    "kind": "stat",
+    "value": 10,
+    "name": {
+     "vi": "Sinh Lực Bẩm Sinh II"
+    },
+    "desc": {
+     "vi": "Tăng 10% Sinh Lực."
+    },
+    "stat": "hp"
+   },
    "evolvesTo": "pet_kilnbear",
    "divine": false,
    "lore": {
@@ -763,7 +1047,7 @@
    "family": "fam_coalcub",
    "stage": 3,
    "name": {
-    "vi": "Kilnbear",
+    "vi": "Gấu Lò Nung",
     "en": "Kilnbear"
    },
    "element": "hoa",
@@ -777,7 +1061,18 @@
     "critBp": 700
    },
    "active": "kilnbear_ultimate@fire",
-   "passive": null,
+   "passive": {
+    "id": "stat_hp_t3",
+    "kind": "stat",
+    "value": 15,
+    "name": {
+     "vi": "Sinh Lực Bẩm Sinh III"
+    },
+    "desc": {
+     "vi": "Tăng 15% Sinh Lực."
+    },
+    "stat": "hp"
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -791,7 +1086,7 @@
    "family": "fam_blazelamb",
    "stage": 1,
    "name": {
-    "vi": "Blazelamb",
+    "vi": "Cừu Non Lửa Rực",
     "en": "Blazelamb"
    },
    "element": "hoa",
@@ -805,7 +1100,18 @@
     "critBp": 700
    },
    "active": "blazelamb_skill@fire",
-   "passive": null,
+   "passive": {
+    "id": "stat_spd_t1",
+    "kind": "stat",
+    "value": 6,
+    "name": {
+     "vi": "Tốc Độ Bẩm Sinh"
+    },
+    "desc": {
+     "vi": "Tăng 6% Tốc Độ."
+    },
+    "stat": "spd"
+   },
    "evolvesTo": "pet_forgeram",
    "divine": false,
    "lore": {
@@ -819,7 +1125,7 @@
    "family": "fam_blazelamb",
    "stage": 2,
    "name": {
-    "vi": "Forgeram",
+    "vi": "Cừu Đực Lò Rèn",
     "en": "Forgeram"
    },
    "element": "hoa",
@@ -833,7 +1139,18 @@
     "critBp": 700
    },
    "active": "forgeram_ultimate@fire",
-   "passive": "p_forgeram",
+   "passive": {
+    "id": "stat_spd_t2",
+    "kind": "stat",
+    "value": 10,
+    "name": {
+     "vi": "Tốc Độ Bẩm Sinh II"
+    },
+    "desc": {
+     "vi": "Tăng 10% Tốc Độ."
+    },
+    "stat": "spd"
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -847,7 +1164,7 @@
    "family": "fam_toastbun",
    "stage": 1,
    "name": {
-    "vi": "Toastbun",
+    "vi": "Thỏ Bánh Mì Nướng",
     "en": "Toastbun"
    },
    "element": "hoa",
@@ -861,7 +1178,17 @@
     "critBp": 600
    },
    "active": "toastbun_skill@fire",
-   "passive": "p_toastbun",
+   "passive": {
+    "id": "aura_t1",
+    "kind": "aura",
+    "value": 4,
+    "name": {
+     "vi": "Hào Quang Đồng Tộc"
+    },
+    "desc": {
+     "vi": "Đồng đội cùng nguyên tố tăng 4% Tấn Công."
+    }
+   },
    "evolvesTo": "pet_bakeburrow",
    "divine": false,
    "lore": {
@@ -875,7 +1202,7 @@
    "family": "fam_toastbun",
    "stage": 2,
    "name": {
-    "vi": "Bakeburrow",
+    "vi": "Thỏ Lò Bánh",
     "en": "Bakeburrow"
    },
    "element": "hoa",
@@ -889,7 +1216,17 @@
     "critBp": 600
    },
    "active": "bakeburrow_ultimate@fire",
-   "passive": "p_bakeburrow",
+   "passive": {
+    "id": "aura_t2",
+    "kind": "aura",
+    "value": 6,
+    "name": {
+     "vi": "Hào Quang Đồng Tộc II"
+    },
+    "desc": {
+     "vi": "Đồng đội cùng nguyên tố tăng 6% Tấn Công."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -903,7 +1240,7 @@
    "family": "fam_furnacrab",
    "stage": 1,
    "name": {
-    "vi": "Furnacrab",
+    "vi": "Cua Lò Than",
     "en": "Furnacrab"
    },
    "element": "hoa",
@@ -917,7 +1254,18 @@
     "critBp": 500
    },
    "active": "furnacrab_ultimate@fire",
-   "passive": "p_furnacrab",
+   "passive": {
+    "id": "stat_def_t3",
+    "kind": "stat",
+    "value": 15,
+    "name": {
+     "vi": "Phòng Thủ Bẩm Sinh III"
+    },
+    "desc": {
+     "vi": "Tăng 15% Phòng Thủ."
+    },
+    "stat": "def"
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -931,7 +1279,7 @@
    "family": "fam_jellume",
    "stage": 1,
    "name": {
-    "vi": "Jellume",
+    "vi": "Sứa Đèn Nhỏ",
     "en": "Jellume"
    },
    "element": "thuy",
@@ -945,7 +1293,17 @@
     "critBp": 500
    },
    "active": "jellume_skill@water",
-   "passive": "p_jellume",
+   "passive": {
+    "id": "regen_t1",
+    "kind": "regen",
+    "value": 3,
+    "name": {
+     "vi": "Hồi Phục"
+    },
+    "desc": {
+     "vi": "Cuối mỗi hiệp hồi 3% Sinh Lực tối đa."
+    }
+   },
    "evolvesTo": "pet_medulamp",
    "divine": false,
    "lore": {
@@ -959,7 +1317,7 @@
    "family": "fam_jellume",
    "stage": 2,
    "name": {
-    "vi": "Medulamp",
+    "vi": "Sứa Đèn Lồng",
     "en": "Medulamp"
    },
    "element": "thuy",
@@ -973,7 +1331,17 @@
     "critBp": 500
    },
    "active": "medulamp_ultimate@water",
-   "passive": "p_medulamp",
+   "passive": {
+    "id": "regen_t2",
+    "kind": "regen",
+    "value": 4,
+    "name": {
+     "vi": "Hồi Phục II"
+    },
+    "desc": {
+     "vi": "Cuối mỗi hiệp hồi 4% Sinh Lực tối đa."
+    }
+   },
    "evolvesTo": "pet_abyssalume",
    "divine": false,
    "lore": {
@@ -987,7 +1355,7 @@
    "family": "fam_jellume",
    "stage": 3,
    "name": {
-    "vi": "Abyssalume",
+    "vi": "Sứa Ánh Vực Thẳm",
     "en": "Abyssalume"
    },
    "element": "thuy",
@@ -1001,7 +1369,17 @@
     "critBp": 600
    },
    "active": "abyssalume_ultimate@water",
-   "passive": "p_abyssalume",
+   "passive": {
+    "id": "regen_t3",
+    "kind": "regen",
+    "value": 6,
+    "name": {
+     "vi": "Hồi Phục III"
+    },
+    "desc": {
+     "vi": "Cuối mỗi hiệp hồi 6% Sinh Lực tối đa."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -1015,7 +1393,7 @@
    "family": "fam_pupsplash",
    "stage": 1,
    "name": {
-    "vi": "Pupsplash",
+    "vi": "Hải Cẩu Té Nước",
     "en": "Pupsplash"
    },
    "element": "thuy",
@@ -1029,7 +1407,17 @@
     "critBp": 600
    },
    "active": "pupsplash_skill@water",
-   "passive": "p_pupsplash",
+   "passive": {
+    "id": "shield_t1",
+    "kind": "shield",
+    "value": 10,
+    "name": {
+     "vi": "Lá Chắn Khởi Đầu"
+    },
+    "desc": {
+     "vi": "Bắt đầu trận với lá chắn bằng 10% Sinh Lực tối đa."
+    }
+   },
    "evolvesTo": "pet_floeseal",
    "divine": false,
    "lore": {
@@ -1043,7 +1431,7 @@
    "family": "fam_pupsplash",
    "stage": 2,
    "name": {
-    "vi": "Floeseal",
+    "vi": "Hải Cẩu Băng Trôi",
     "en": "Floeseal"
    },
    "element": "thuy",
@@ -1057,7 +1445,17 @@
     "critBp": 600
    },
    "active": "floeseal_ultimate@water",
-   "passive": "p_floeseal",
+   "passive": {
+    "id": "shield_t2",
+    "kind": "shield",
+    "value": 15,
+    "name": {
+     "vi": "Lá Chắn Khởi Đầu II"
+    },
+    "desc": {
+     "vi": "Bắt đầu trận với lá chắn bằng 15% Sinh Lực tối đa."
+    }
+   },
    "evolvesTo": "pet_glaciarch",
    "divine": false,
    "lore": {
@@ -1071,7 +1469,7 @@
    "family": "fam_pupsplash",
    "stage": 3,
    "name": {
-    "vi": "Glaciarch",
+    "vi": "Hải Cẩu Vòm Băng",
     "en": "Glaciarch"
    },
    "element": "thuy",
@@ -1085,7 +1483,17 @@
     "critBp": 700
    },
    "active": "glaciarch_ultimate@water",
-   "passive": null,
+   "passive": {
+    "id": "shield_t3",
+    "kind": "shield",
+    "value": 22,
+    "name": {
+     "vi": "Lá Chắn Khởi Đầu III"
+    },
+    "desc": {
+     "vi": "Bắt đầu trận với lá chắn bằng 22% Sinh Lực tối đa."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -1099,7 +1507,7 @@
    "family": "fam_seacolt",
    "stage": 1,
    "name": {
-    "vi": "Seacolt",
+    "vi": "Ngựa Biển Non",
     "en": "Seacolt"
    },
    "element": "thuy",
@@ -1113,7 +1521,17 @@
     "critBp": 900
    },
    "active": "seacolt_skill@water",
-   "passive": "p_seacolt",
+   "passive": {
+    "id": "berserk_t1",
+    "kind": "berserk",
+    "value": 12,
+    "name": {
+     "vi": "Cuồng Nộ"
+    },
+    "desc": {
+     "vi": "Khi Sinh Lực dưới 50%, sát thương tăng 12%."
+    }
+   },
    "evolvesTo": "pet_wavestallion",
    "divine": false,
    "lore": {
@@ -1127,7 +1545,7 @@
    "family": "fam_seacolt",
    "stage": 2,
    "name": {
-    "vi": "Wavestallion",
+    "vi": "Tuấn Mã Sóng Bạc",
     "en": "Wavestallion"
    },
    "element": "thuy",
@@ -1141,7 +1559,17 @@
     "critBp": 900
    },
    "active": "wavestallion_ultimate@water",
-   "passive": null,
+   "passive": {
+    "id": "berserk_t2",
+    "kind": "berserk",
+    "value": 20,
+    "name": {
+     "vi": "Cuồng Nộ II"
+    },
+    "desc": {
+     "vi": "Khi Sinh Lực dưới 50%, sát thương tăng 20%."
+    }
+   },
    "evolvesTo": "pet_tsunamare",
    "divine": false,
    "lore": {
@@ -1155,7 +1583,7 @@
    "family": "fam_seacolt",
    "stage": 3,
    "name": {
-    "vi": "Tsunamare",
+    "vi": "Thần Mã Sóng Thần",
     "en": "Tsunamare"
    },
    "element": "thuy",
@@ -1169,7 +1597,17 @@
     "critBp": 1000
    },
    "active": "tsunamare_ultimate@water",
-   "passive": null,
+   "passive": {
+    "id": "berserk_t3",
+    "kind": "berserk",
+    "value": 30,
+    "name": {
+     "vi": "Cuồng Nộ III"
+    },
+    "desc": {
+     "vi": "Khi Sinh Lực dưới 50%, sát thương tăng 30%."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -1183,7 +1621,7 @@
    "family": "fam_shellotter",
    "stage": 1,
    "name": {
-    "vi": "Shellotter",
+    "vi": "Rái Cá Vỏ Sò",
     "en": "Shellotter"
    },
    "element": "thuy",
@@ -1197,7 +1635,17 @@
     "critBp": 700
    },
    "active": "shellotter_skill@water",
-   "passive": null,
+   "passive": {
+    "id": "crit_t1",
+    "kind": "crit",
+    "value": 400,
+    "name": {
+     "vi": "Mắt Tinh"
+    },
+    "desc": {
+     "vi": "Tăng 4% tỷ lệ bạo kích."
+    }
+   },
    "evolvesTo": "pet_riverine",
    "divine": false,
    "lore": {
@@ -1211,7 +1659,7 @@
    "family": "fam_shellotter",
    "stage": 2,
    "name": {
-    "vi": "Riverine",
+    "vi": "Rái Cá Dòng Sông",
     "en": "Riverine"
    },
    "element": "thuy",
@@ -1225,7 +1673,17 @@
     "critBp": 700
    },
    "active": "riverine_ultimate@water",
-   "passive": null,
+   "passive": {
+    "id": "crit_t2",
+    "kind": "crit",
+    "value": 700,
+    "name": {
+     "vi": "Mắt Tinh II"
+    },
+    "desc": {
+     "vi": "Tăng 7% tỷ lệ bạo kích."
+    }
+   },
    "evolvesTo": "pet_torrentter",
    "divine": false,
    "lore": {
@@ -1239,7 +1697,7 @@
    "family": "fam_shellotter",
    "stage": 3,
    "name": {
-    "vi": "Torrentter",
+    "vi": "Rái Cá Thác Lũ",
     "en": "Torrentter"
    },
    "element": "thuy",
@@ -1253,7 +1711,17 @@
     "critBp": 800
    },
    "active": "torrentter_ultimate@water",
-   "passive": null,
+   "passive": {
+    "id": "crit_t3",
+    "kind": "crit",
+    "value": 1000,
+    "name": {
+     "vi": "Mắt Tinh III"
+    },
+    "desc": {
+     "vi": "Tăng 10% tỷ lệ bạo kích."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -1267,7 +1735,7 @@
    "family": "fam_puddleap",
    "stage": 1,
    "name": {
-    "vi": "Puddleap",
+    "vi": "Ếch Nhảy Vũng",
     "en": "Puddleap"
    },
    "element": "thuy",
@@ -1281,7 +1749,17 @@
     "critBp": 700
    },
    "active": "puddleap_skill@water",
-   "passive": "p_puddleap",
+   "passive": {
+    "id": "aura_t1",
+    "kind": "aura",
+    "value": 4,
+    "name": {
+     "vi": "Hào Quang Đồng Tộc"
+    },
+    "desc": {
+     "vi": "Đồng đội cùng nguyên tố tăng 4% Tấn Công."
+    }
+   },
    "evolvesTo": "pet_raincroak",
    "divine": false,
    "lore": {
@@ -1295,7 +1773,7 @@
    "family": "fam_puddleap",
    "stage": 2,
    "name": {
-    "vi": "Raincroak",
+    "vi": "Ếch Gọi Mưa",
     "en": "Raincroak"
    },
    "element": "thuy",
@@ -1309,7 +1787,17 @@
     "critBp": 700
    },
    "active": "raincroak_ultimate@water",
-   "passive": null,
+   "passive": {
+    "id": "aura_t2",
+    "kind": "aura",
+    "value": 6,
+    "name": {
+     "vi": "Hào Quang Đồng Tộc II"
+    },
+    "desc": {
+     "vi": "Đồng đội cùng nguyên tố tăng 6% Tấn Công."
+    }
+   },
    "evolvesTo": "pet_stormtoad",
    "divine": false,
    "lore": {
@@ -1323,7 +1811,7 @@
    "family": "fam_puddleap",
    "stage": 3,
    "name": {
-    "vi": "Stormtoad",
+    "vi": "Cóc Bão Tố",
     "en": "Stormtoad"
    },
    "element": "thuy",
@@ -1337,7 +1825,17 @@
     "critBp": 800
    },
    "active": "stormtoad_ultimate@water",
-   "passive": "p_stormtoad",
+   "passive": {
+    "id": "aura_t3",
+    "kind": "aura",
+    "value": 9,
+    "name": {
+     "vi": "Hào Quang Đồng Tộc III"
+    },
+    "desc": {
+     "vi": "Đồng đội cùng nguyên tố tăng 9% Tấn Công."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -1351,7 +1849,7 @@
    "family": "fam_inklet",
    "stage": 1,
    "name": {
-    "vi": "Inklet",
+    "vi": "Mực Con Tinh Nghịch",
     "en": "Inklet"
    },
    "element": "thuy",
@@ -1365,7 +1863,17 @@
     "critBp": 800
    },
    "active": "inklet_skill@water",
-   "passive": "p_inklet",
+   "passive": {
+    "id": "lifesteal_t1",
+    "kind": "lifesteal",
+    "value": 8,
+    "name": {
+     "vi": "Hút Sinh Lực"
+    },
+    "desc": {
+     "vi": "Hồi lại 8% sát thương gây ra."
+    }
+   },
    "evolvesTo": "pet_scribopus",
    "divine": false,
    "lore": {
@@ -1379,7 +1887,7 @@
    "family": "fam_inklet",
    "stage": 2,
    "name": {
-    "vi": "Scribopus",
+    "vi": "Bạch Tuộc Thư Sinh",
     "en": "Scribopus"
    },
    "element": "thuy",
@@ -1393,7 +1901,17 @@
     "critBp": 800
    },
    "active": "scribopus_ultimate@water",
-   "passive": null,
+   "passive": {
+    "id": "lifesteal_t2",
+    "kind": "lifesteal",
+    "value": 12,
+    "name": {
+     "vi": "Hút Sinh Lực II"
+    },
+    "desc": {
+     "vi": "Hồi lại 12% sát thương gây ra."
+    }
+   },
    "evolvesTo": "pet_calligrapus",
    "divine": false,
    "lore": {
@@ -1407,7 +1925,7 @@
    "family": "fam_inklet",
    "stage": 3,
    "name": {
-    "vi": "Calligrapus",
+    "vi": "Bạch Tuộc Thư Pháp",
     "en": "Calligrapus"
    },
    "element": "thuy",
@@ -1421,7 +1939,17 @@
     "critBp": 900
    },
    "active": "calligrapus_ultimate@water",
-   "passive": "p_calligrapus",
+   "passive": {
+    "id": "lifesteal_t3",
+    "kind": "lifesteal",
+    "value": 18,
+    "name": {
+     "vi": "Hút Sinh Lực III"
+    },
+    "desc": {
+     "vi": "Hồi lại 18% sát thương gây ra."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -1435,7 +1963,7 @@
    "family": "fam_raylet",
    "stage": 1,
    "name": {
-    "vi": "Raylet",
+    "vi": "Đuối Con Lấp Lánh",
     "en": "Raylet"
    },
    "element": "thuy",
@@ -1449,7 +1977,18 @@
     "critBp": 700
    },
    "active": "raylet_skill@water",
-   "passive": null,
+   "passive": {
+    "id": "stat_spd_t1",
+    "kind": "stat",
+    "value": 6,
+    "name": {
+     "vi": "Tốc Độ Bẩm Sinh"
+    },
+    "desc": {
+     "vi": "Tăng 6% Tốc Độ."
+    },
+    "stat": "spd"
+   },
    "evolvesTo": "pet_mantaroyal",
    "divine": false,
    "lore": {
@@ -1463,7 +2002,7 @@
    "family": "fam_raylet",
    "stage": 2,
    "name": {
-    "vi": "Mantaroyal",
+    "vi": "Đuối Hoàng Gia",
     "en": "Mantaroyal"
    },
    "element": "thuy",
@@ -1477,7 +2016,18 @@
     "critBp": 700
    },
    "active": "mantaroyal_ultimate@water",
-   "passive": null,
+   "passive": {
+    "id": "stat_spd_t2",
+    "kind": "stat",
+    "value": 10,
+    "name": {
+     "vi": "Tốc Độ Bẩm Sinh II"
+    },
+    "desc": {
+     "vi": "Tăng 10% Tốc Độ."
+    },
+    "stat": "spd"
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -1491,7 +2041,7 @@
    "family": "fam_clamby",
    "stage": 1,
    "name": {
-    "vi": "Clamby",
+    "vi": "Sò Nhút Nhát",
     "en": "Clamby"
    },
    "element": "thuy",
@@ -1505,7 +2055,18 @@
     "critBp": 500
    },
    "active": "clamby_skill@water",
-   "passive": null,
+   "passive": {
+    "id": "stat_def_t1",
+    "kind": "stat",
+    "value": 6,
+    "name": {
+     "vi": "Phòng Thủ Bẩm Sinh"
+    },
+    "desc": {
+     "vi": "Tăng 6% Phòng Thủ."
+    },
+    "stat": "def"
+   },
    "evolvesTo": "pet_pearlord",
    "divine": false,
    "lore": {
@@ -1519,7 +2080,7 @@
    "family": "fam_clamby",
    "stage": 2,
    "name": {
-    "vi": "Pearlord",
+    "vi": "Chúa Ngọc Trai",
     "en": "Pearlord"
    },
    "element": "thuy",
@@ -1533,7 +2094,18 @@
     "critBp": 500
    },
    "active": "pearlord_ultimate@water",
-   "passive": "p_pearlord",
+   "passive": {
+    "id": "stat_def_t2",
+    "kind": "stat",
+    "value": 10,
+    "name": {
+     "vi": "Phòng Thủ Bẩm Sinh II"
+    },
+    "desc": {
+     "vi": "Tăng 10% Phòng Thủ."
+    },
+    "stat": "def"
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -1547,7 +2119,7 @@
    "family": "fam_moonwhale",
    "stage": 1,
    "name": {
-    "vi": "Moonwhale",
+    "vi": "Cá Voi Trăng",
     "en": "Moonwhale"
    },
    "element": "thuy",
@@ -1561,7 +2133,17 @@
     "critBp": 600
    },
    "active": "moonwhale_ultimate@water",
-   "passive": null,
+   "passive": {
+    "id": "crit_t3",
+    "kind": "crit",
+    "value": 1000,
+    "name": {
+     "vi": "Mắt Tinh III"
+    },
+    "desc": {
+     "vi": "Tăng 10% tỷ lệ bạo kích."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -1575,7 +2157,7 @@
    "family": "fam_sporelet",
    "stage": 1,
    "name": {
-    "vi": "Sporelet",
+    "vi": "Nấm Bào Tử",
     "en": "Sporelet"
    },
    "element": "moc",
@@ -1589,7 +2171,17 @@
     "critBp": 400
    },
    "active": "sporelet_skill@nature",
-   "passive": null,
+   "passive": {
+    "id": "regen_t1",
+    "kind": "regen",
+    "value": 3,
+    "name": {
+     "vi": "Hồi Phục"
+    },
+    "desc": {
+     "vi": "Cuối mỗi hiệp hồi 3% Sinh Lực tối đa."
+    }
+   },
    "evolvesTo": "pet_mossbuck",
    "divine": false,
    "lore": {
@@ -1603,7 +2195,7 @@
    "family": "fam_sporelet",
    "stage": 2,
    "name": {
-    "vi": "Mossbuck",
+    "vi": "Hươu Rêu Xanh",
     "en": "Mossbuck"
    },
    "element": "moc",
@@ -1617,7 +2209,17 @@
     "critBp": 400
    },
    "active": "mossbuck_ultimate@nature",
-   "passive": "p_mossbuck",
+   "passive": {
+    "id": "regen_t2",
+    "kind": "regen",
+    "value": 4,
+    "name": {
+     "vi": "Hồi Phục II"
+    },
+    "desc": {
+     "vi": "Cuối mỗi hiệp hồi 4% Sinh Lực tối đa."
+    }
+   },
    "evolvesTo": "pet_myceliord",
    "divine": false,
    "lore": {
@@ -1631,7 +2233,7 @@
    "family": "fam_sporelet",
    "stage": 3,
    "name": {
-    "vi": "Myceliord",
+    "vi": "Chúa Tể Sợi Nấm",
     "en": "Myceliord"
    },
    "element": "moc",
@@ -1645,7 +2247,17 @@
     "critBp": 500
    },
    "active": "myceliord_ultimate@nature",
-   "passive": "p_myceliord",
+   "passive": {
+    "id": "regen_t3",
+    "kind": "regen",
+    "value": 6,
+    "name": {
+     "vi": "Hồi Phục III"
+    },
+    "desc": {
+     "vi": "Cuối mỗi hiệp hồi 6% Sinh Lực tối đa."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -1659,7 +2271,7 @@
    "family": "fam_budbun",
    "stage": 1,
    "name": {
-    "vi": "Budbun",
+    "vi": "Thỏ Chồi Non",
     "en": "Budbun"
    },
    "element": "moc",
@@ -1673,7 +2285,18 @@
     "critBp": 1000
    },
    "active": "budbun_skill@nature",
-   "passive": "p_budbun",
+   "passive": {
+    "id": "stat_atk_t1",
+    "kind": "stat",
+    "value": 6,
+    "name": {
+     "vi": "Tấn Công Bẩm Sinh"
+    },
+    "desc": {
+     "vi": "Tăng 6% Tấn Công."
+    },
+    "stat": "atk"
+   },
    "evolvesTo": "pet_bloomhare",
    "divine": false,
    "lore": {
@@ -1687,7 +2310,7 @@
    "family": "fam_budbun",
    "stage": 2,
    "name": {
-    "vi": "Bloomhare",
+    "vi": "Thỏ Nở Hoa",
     "en": "Bloomhare"
    },
    "element": "moc",
@@ -1701,7 +2324,18 @@
     "critBp": 1000
    },
    "active": "bloomhare_ultimate@nature",
-   "passive": null,
+   "passive": {
+    "id": "stat_atk_t2",
+    "kind": "stat",
+    "value": 10,
+    "name": {
+     "vi": "Tấn Công Bẩm Sinh II"
+    },
+    "desc": {
+     "vi": "Tăng 10% Tấn Công."
+    },
+    "stat": "atk"
+   },
    "evolvesTo": "pet_verdantlop",
    "divine": false,
    "lore": {
@@ -1715,7 +2349,7 @@
    "family": "fam_budbun",
    "stage": 3,
    "name": {
-    "vi": "Verdantlop",
+    "vi": "Thỏ Rừng Xanh Biếc",
     "en": "Verdantlop"
    },
    "element": "moc",
@@ -1729,7 +2363,18 @@
     "critBp": 1100
    },
    "active": "verdantlop_ultimate@nature",
-   "passive": null,
+   "passive": {
+    "id": "stat_atk_t3",
+    "kind": "stat",
+    "value": 15,
+    "name": {
+     "vi": "Tấn Công Bẩm Sinh III"
+    },
+    "desc": {
+     "vi": "Tăng 15% Tấn Công."
+    },
+    "stat": "atk"
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -1743,7 +2388,7 @@
    "family": "fam_pricklet",
    "stage": 1,
    "name": {
-    "vi": "Pricklet",
+    "vi": "Mèo Gai Nhỏ",
     "en": "Pricklet"
    },
    "element": "moc",
@@ -1757,7 +2402,17 @@
     "critBp": 600
    },
    "active": "pricklet_skill@nature",
-   "passive": "p_pricklet",
+   "passive": {
+    "id": "thorns_t1",
+    "kind": "thorns",
+    "value": 8,
+    "name": {
+     "vi": "Giáp Gai"
+    },
+    "desc": {
+     "vi": "Phản lại 8% sát thương nhận vào cho kẻ tấn công."
+    }
+   },
    "evolvesTo": "pet_cactabby",
    "divine": false,
    "lore": {
@@ -1771,7 +2426,7 @@
    "family": "fam_pricklet",
    "stage": 2,
    "name": {
-    "vi": "Cactabby",
+    "vi": "Mèo Xương Rồng",
     "en": "Cactabby"
    },
    "element": "moc",
@@ -1785,7 +2440,17 @@
     "critBp": 600
    },
    "active": "cactabby_ultimate@nature",
-   "passive": "p_cactabby",
+   "passive": {
+    "id": "thorns_t2",
+    "kind": "thorns",
+    "value": 12,
+    "name": {
+     "vi": "Giáp Gai II"
+    },
+    "desc": {
+     "vi": "Phản lại 12% sát thương nhận vào cho kẻ tấn công."
+    }
+   },
    "evolvesTo": "pet_saguaroar",
    "divine": false,
    "lore": {
@@ -1799,7 +2464,7 @@
    "family": "fam_pricklet",
    "stage": 3,
    "name": {
-    "vi": "Saguaroar",
+    "vi": "Sư Tử Sa Mạc Gai",
     "en": "Saguaroar"
    },
    "element": "moc",
@@ -1813,7 +2478,17 @@
     "critBp": 700
    },
    "active": "saguaroar_ultimate@nature",
-   "passive": null,
+   "passive": {
+    "id": "thorns_t3",
+    "kind": "thorns",
+    "value": 18,
+    "name": {
+     "vi": "Giáp Gai III"
+    },
+    "desc": {
+     "vi": "Phản lại 18% sát thương nhận vào cho kẻ tấn công."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -1827,7 +2502,7 @@
    "family": "fam_ladyling",
    "stage": 1,
    "name": {
-    "vi": "Ladyling",
+    "vi": "Bọ Rùa Con",
     "en": "Ladyling"
    },
    "element": "moc",
@@ -1841,7 +2516,17 @@
     "critBp": 500
    },
    "active": "ladyling_skill@nature",
-   "passive": null,
+   "passive": {
+    "id": "execute_t1",
+    "kind": "execute",
+    "value": 15,
+    "name": {
+     "vi": "Kết Liễu"
+    },
+    "desc": {
+     "vi": "Gây thêm 15% sát thương lên mục tiêu dưới 30% Sinh Lực."
+    }
+   },
    "evolvesTo": "pet_elytrix",
    "divine": false,
    "lore": {
@@ -1855,7 +2540,7 @@
    "family": "fam_ladyling",
    "stage": 2,
    "name": {
-    "vi": "Elytrix",
+    "vi": "Bọ Cánh Ngọc",
     "en": "Elytrix"
    },
    "element": "moc",
@@ -1869,7 +2554,17 @@
     "critBp": 500
    },
    "active": "elytrix_ultimate@nature",
-   "passive": null,
+   "passive": {
+    "id": "execute_t2",
+    "kind": "execute",
+    "value": 25,
+    "name": {
+     "vi": "Kết Liễu II"
+    },
+    "desc": {
+     "vi": "Gây thêm 25% sát thương lên mục tiêu dưới 30% Sinh Lực."
+    }
+   },
    "evolvesTo": "pet_scarabelle",
    "divine": false,
    "lore": {
@@ -1883,7 +2578,7 @@
    "family": "fam_ladyling",
    "stage": 3,
    "name": {
-    "vi": "Scarabelle",
+    "vi": "Nữ Hoàng Bọ Hung",
     "en": "Scarabelle"
    },
    "element": "moc",
@@ -1897,7 +2592,17 @@
     "critBp": 600
    },
    "active": "scarabelle_ultimate@nature",
-   "passive": "p_scarabelle",
+   "passive": {
+    "id": "execute_t3",
+    "kind": "execute",
+    "value": 35,
+    "name": {
+     "vi": "Kết Liễu III"
+    },
+    "desc": {
+     "vi": "Gây thêm 35% sát thương lên mục tiêu dưới 30% Sinh Lực."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -1911,7 +2616,7 @@
    "family": "fam_matchub",
    "stage": 1,
    "name": {
-    "vi": "Matchub",
+    "vi": "Gấu Trúc Trà Xanh",
     "en": "Matchub"
    },
    "element": "moc",
@@ -1925,7 +2630,18 @@
     "critBp": 500
    },
    "active": "matchub_skill@nature",
-   "passive": "p_matchub",
+   "passive": {
+    "id": "stat_hp_t1",
+    "kind": "stat",
+    "value": 6,
+    "name": {
+     "vi": "Sinh Lực Bẩm Sinh"
+    },
+    "desc": {
+     "vi": "Tăng 6% Sinh Lực."
+    },
+    "stat": "hp"
+   },
    "evolvesTo": "pet_bambrew",
    "divine": false,
    "lore": {
@@ -1939,7 +2655,7 @@
    "family": "fam_matchub",
    "stage": 2,
    "name": {
-    "vi": "Bambrew",
+    "vi": "Gấu Trúc Pha Trà",
     "en": "Bambrew"
    },
    "element": "moc",
@@ -1953,7 +2669,18 @@
     "critBp": 500
    },
    "active": "bambrew_ultimate@nature",
-   "passive": null,
+   "passive": {
+    "id": "stat_hp_t2",
+    "kind": "stat",
+    "value": 10,
+    "name": {
+     "vi": "Sinh Lực Bẩm Sinh II"
+    },
+    "desc": {
+     "vi": "Tăng 10% Sinh Lực."
+    },
+    "stat": "hp"
+   },
    "evolvesTo": "pet_pandaroma",
    "divine": false,
    "lore": {
@@ -1967,7 +2694,7 @@
    "family": "fam_matchub",
    "stage": 3,
    "name": {
-    "vi": "Pandaroma",
+    "vi": "Gấu Trúc Hương Trà",
     "en": "Pandaroma"
    },
    "element": "moc",
@@ -1981,7 +2708,18 @@
     "critBp": 600
    },
    "active": "pandaroma_ultimate@nature",
-   "passive": "p_pandaroma",
+   "passive": {
+    "id": "stat_hp_t3",
+    "kind": "stat",
+    "value": 15,
+    "name": {
+     "vi": "Sinh Lực Bẩm Sinh III"
+    },
+    "desc": {
+     "vi": "Tăng 15% Sinh Lực."
+    },
+    "stat": "hp"
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -1995,7 +2733,7 @@
    "family": "fam_snailbloom",
    "stage": 1,
    "name": {
-    "vi": "Snailbloom",
+    "vi": "Ốc Sên Nở Hoa",
     "en": "Snailbloom"
    },
    "element": "moc",
@@ -2009,7 +2747,18 @@
     "critBp": 600
    },
    "active": "snailbloom_skill@nature",
-   "passive": "p_snailbloom",
+   "passive": {
+    "id": "stat_def_t1",
+    "kind": "stat",
+    "value": 6,
+    "name": {
+     "vi": "Phòng Thủ Bẩm Sinh"
+    },
+    "desc": {
+     "vi": "Tăng 6% Phòng Thủ."
+    },
+    "stat": "def"
+   },
    "evolvesTo": "pet_gardenshell",
    "divine": false,
    "lore": {
@@ -2023,7 +2772,7 @@
    "family": "fam_snailbloom",
    "stage": 2,
    "name": {
-    "vi": "Gardenshell",
+    "vi": "Ốc Sên Vườn Treo",
     "en": "Gardenshell"
    },
    "element": "moc",
@@ -2037,7 +2786,18 @@
     "critBp": 600
    },
    "active": "gardenshell_ultimate@nature",
-   "passive": "p_gardenshell",
+   "passive": {
+    "id": "stat_def_t2",
+    "kind": "stat",
+    "value": 10,
+    "name": {
+     "vi": "Phòng Thủ Bẩm Sinh II"
+    },
+    "desc": {
+     "vi": "Tăng 10% Phòng Thủ."
+    },
+    "stat": "def"
+   },
    "evolvesTo": "pet_topiaroth",
    "divine": false,
    "lore": {
@@ -2051,7 +2811,7 @@
    "family": "fam_snailbloom",
    "stage": 3,
    "name": {
-    "vi": "Topiaroth",
+    "vi": "Ốc Thần Vườn Cảnh",
     "en": "Topiaroth"
    },
    "element": "moc",
@@ -2065,7 +2825,18 @@
     "critBp": 700
    },
    "active": "topiaroth_ultimate@nature",
-   "passive": null,
+   "passive": {
+    "id": "stat_def_t3",
+    "kind": "stat",
+    "value": 15,
+    "name": {
+     "vi": "Phòng Thủ Bẩm Sinh III"
+    },
+    "desc": {
+     "vi": "Tăng 15% Phòng Thủ."
+    },
+    "stat": "def"
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -2079,7 +2850,7 @@
    "family": "fam_pollibee",
    "stage": 1,
    "name": {
-    "vi": "Pollibee",
+    "vi": "Ong Phấn Hoa",
     "en": "Pollibee"
    },
    "element": "moc",
@@ -2093,7 +2864,17 @@
     "critBp": 800
    },
    "active": "pollibee_skill@nature",
-   "passive": null,
+   "passive": {
+    "id": "lifesteal_t1",
+    "kind": "lifesteal",
+    "value": 8,
+    "name": {
+     "vi": "Hút Sinh Lực"
+    },
+    "desc": {
+     "vi": "Hồi lại 8% sát thương gây ra."
+    }
+   },
    "evolvesTo": "pet_honeyquill",
    "divine": false,
    "lore": {
@@ -2107,7 +2888,7 @@
    "family": "fam_pollibee",
    "stage": 2,
    "name": {
-    "vi": "Honeyquill",
+    "vi": "Ong Lông Mật",
     "en": "Honeyquill"
    },
    "element": "moc",
@@ -2121,7 +2902,17 @@
     "critBp": 800
    },
    "active": "honeyquill_ultimate@nature",
-   "passive": null,
+   "passive": {
+    "id": "lifesteal_t2",
+    "kind": "lifesteal",
+    "value": 12,
+    "name": {
+     "vi": "Hút Sinh Lực II"
+    },
+    "desc": {
+     "vi": "Hồi lại 12% sát thương gây ra."
+    }
+   },
    "evolvesTo": "pet_hivemonarch",
    "divine": false,
    "lore": {
@@ -2135,7 +2926,7 @@
    "family": "fam_pollibee",
    "stage": 3,
    "name": {
-    "vi": "Hivemonarch",
+    "vi": "Ong Chúa Tổ Vàng",
     "en": "Hivemonarch"
    },
    "element": "moc",
@@ -2149,7 +2940,17 @@
     "critBp": 900
    },
    "active": "hivemonarch_ultimate@nature",
-   "passive": "p_hivemonarch",
+   "passive": {
+    "id": "lifesteal_t3",
+    "kind": "lifesteal",
+    "value": 18,
+    "name": {
+     "vi": "Hút Sinh Lực III"
+    },
+    "desc": {
+     "vi": "Hồi lại 18% sát thương gây ra."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -2163,7 +2964,7 @@
    "family": "fam_lotusling",
    "stage": 1,
    "name": {
-    "vi": "Lotusling",
+    "vi": "Sen Con Bay Lượn",
     "en": "Lotusling"
    },
    "element": "moc",
@@ -2177,7 +2978,18 @@
     "critBp": 800
    },
    "active": "lotusling_skill@nature",
-   "passive": null,
+   "passive": {
+    "id": "stat_atk_t1",
+    "kind": "stat",
+    "value": 6,
+    "name": {
+     "vi": "Tấn Công Bẩm Sinh"
+    },
+    "desc": {
+     "vi": "Tăng 6% Tấn Công."
+    },
+    "stat": "atk"
+   },
    "evolvesTo": "pet_lilykoi",
    "divine": false,
    "lore": {
@@ -2191,7 +3003,7 @@
    "family": "fam_lotusling",
    "stage": 2,
    "name": {
-    "vi": "Lilykoi",
+    "vi": "Cá Chép Hoa Súng",
     "en": "Lilykoi"
    },
    "element": "moc",
@@ -2205,7 +3017,18 @@
     "critBp": 800
    },
    "active": "lilykoi_ultimate@nature",
-   "passive": "p_lilykoi",
+   "passive": {
+    "id": "stat_atk_t2",
+    "kind": "stat",
+    "value": 10,
+    "name": {
+     "vi": "Tấn Công Bẩm Sinh II"
+    },
+    "desc": {
+     "vi": "Tăng 10% Tấn Công."
+    },
+    "stat": "atk"
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -2219,7 +3042,7 @@
    "family": "fam_tendrilly",
    "stage": 1,
    "name": {
-    "vi": "Tendrilly",
+    "vi": "Dây Leo Tí Hon",
     "en": "Tendrilly"
    },
    "element": "moc",
@@ -2233,7 +3056,18 @@
     "critBp": 500
    },
    "active": "tendrilly_skill@nature",
-   "passive": null,
+   "passive": {
+    "id": "stat_spd_t1",
+    "kind": "stat",
+    "value": 6,
+    "name": {
+     "vi": "Tốc Độ Bẩm Sinh"
+    },
+    "desc": {
+     "vi": "Tăng 6% Tốc Độ."
+    },
+    "stat": "spd"
+   },
    "evolvesTo": "pet_ivyserpent",
    "divine": false,
    "lore": {
@@ -2247,7 +3081,7 @@
    "family": "fam_tendrilly",
    "stage": 2,
    "name": {
-    "vi": "Ivyserpent",
+    "vi": "Mãng Xà Thường Xuân",
     "en": "Ivyserpent"
    },
    "element": "moc",
@@ -2261,7 +3095,18 @@
     "critBp": 500
    },
    "active": "ivyserpent_ultimate@nature",
-   "passive": null,
+   "passive": {
+    "id": "stat_spd_t2",
+    "kind": "stat",
+    "value": 10,
+    "name": {
+     "vi": "Tốc Độ Bẩm Sinh II"
+    },
+    "desc": {
+     "vi": "Tăng 10% Tốc Độ."
+    },
+    "stat": "spd"
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -2275,7 +3120,7 @@
    "family": "fam_elderbark",
    "stage": 1,
    "name": {
-    "vi": "Elderbark",
+    "vi": "Cổ Thụ Hiền Giả",
     "en": "Elderbark"
    },
    "element": "moc",
@@ -2289,7 +3134,17 @@
     "critBp": 500
    },
    "active": "elderbark_ultimate@nature",
-   "passive": "p_elderbark",
+   "passive": {
+    "id": "thorns_t3",
+    "kind": "thorns",
+    "value": 18,
+    "name": {
+     "vi": "Giáp Gai III"
+    },
+    "desc": {
+     "vi": "Phản lại 18% sát thương nhận vào cho kẻ tấn công."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -2303,7 +3158,7 @@
    "family": "fam_gemhog",
    "stage": 1,
    "name": {
-    "vi": "Gemhog",
+    "vi": "Nhím Đá Quý",
     "en": "Gemhog"
    },
    "element": "tho",
@@ -2317,7 +3172,17 @@
     "critBp": 600
    },
    "active": "gemhog_skill@earth",
-   "passive": "p_gemhog",
+   "passive": {
+    "id": "thorns_t1",
+    "kind": "thorns",
+    "value": 8,
+    "name": {
+     "vi": "Giáp Gai"
+    },
+    "desc": {
+     "vi": "Phản lại 8% sát thương nhận vào cho kẻ tấn công."
+    }
+   },
    "evolvesTo": "pet_quartzpine",
    "divine": false,
    "lore": {
@@ -2331,7 +3196,7 @@
    "family": "fam_gemhog",
    "stage": 2,
    "name": {
-    "vi": "Quartzpine",
+    "vi": "Nhím Thạch Anh",
     "en": "Quartzpine"
    },
    "element": "tho",
@@ -2345,7 +3210,17 @@
     "critBp": 600
    },
    "active": "quartzpine_ultimate@earth",
-   "passive": "p_quartzpine",
+   "passive": {
+    "id": "thorns_t2",
+    "kind": "thorns",
+    "value": 12,
+    "name": {
+     "vi": "Giáp Gai II"
+    },
+    "desc": {
+     "vi": "Phản lại 12% sát thương nhận vào cho kẻ tấn công."
+    }
+   },
    "evolvesTo": "pet_geodehog",
    "divine": false,
    "lore": {
@@ -2359,7 +3234,7 @@
    "family": "fam_gemhog",
    "stage": 3,
    "name": {
-    "vi": "Geodehog",
+    "vi": "Nhím Mắt Mèo",
     "en": "Geodehog"
    },
    "element": "tho",
@@ -2373,7 +3248,17 @@
     "critBp": 700
    },
    "active": "geodehog_ultimate@earth",
-   "passive": null,
+   "passive": {
+    "id": "thorns_t3",
+    "kind": "thorns",
+    "value": 18,
+    "name": {
+     "vi": "Giáp Gai III"
+    },
+    "desc": {
+     "vi": "Phản lại 18% sát thương nhận vào cho kẻ tấn công."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -2387,7 +3272,7 @@
    "family": "fam_molepip",
    "stage": 1,
    "name": {
-    "vi": "Molepip",
+    "vi": "Chuột Chũi Nhỏ",
     "en": "Molepip"
    },
    "element": "tho",
@@ -2401,7 +3286,17 @@
     "critBp": 700
    },
    "active": "molepip_skill@earth",
-   "passive": "p_molepip",
+   "passive": {
+    "id": "execute_t1",
+    "kind": "execute",
+    "value": 15,
+    "name": {
+     "vi": "Kết Liễu"
+    },
+    "desc": {
+     "vi": "Gây thêm 15% sát thương lên mục tiêu dưới 30% Sinh Lực."
+    }
+   },
    "evolvesTo": "pet_lanternmole",
    "divine": false,
    "lore": {
@@ -2415,7 +3310,7 @@
    "family": "fam_molepip",
    "stage": 2,
    "name": {
-    "vi": "Lanternmole",
+    "vi": "Chuột Chũi Đèn Lồng",
     "en": "Lanternmole"
    },
    "element": "tho",
@@ -2429,7 +3324,17 @@
     "critBp": 700
    },
    "active": "lanternmole_ultimate@earth",
-   "passive": null,
+   "passive": {
+    "id": "execute_t2",
+    "kind": "execute",
+    "value": 25,
+    "name": {
+     "vi": "Kết Liễu II"
+    },
+    "desc": {
+     "vi": "Gây thêm 25% sát thương lên mục tiêu dưới 30% Sinh Lực."
+    }
+   },
    "evolvesTo": "pet_drillmajor",
    "divine": false,
    "lore": {
@@ -2443,7 +3348,7 @@
    "family": "fam_molepip",
    "stage": 3,
    "name": {
-    "vi": "Drillmajor",
+    "vi": "Thiếu Tá Mũi Khoan",
     "en": "Drillmajor"
    },
    "element": "tho",
@@ -2457,7 +3362,17 @@
     "critBp": 800
    },
    "active": "drillmajor_ultimate@earth",
-   "passive": null,
+   "passive": {
+    "id": "execute_t3",
+    "kind": "execute",
+    "value": 35,
+    "name": {
+     "vi": "Kết Liễu III"
+    },
+    "desc": {
+     "vi": "Gây thêm 35% sát thương lên mục tiêu dưới 30% Sinh Lực."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -2471,7 +3386,7 @@
    "family": "fam_pebblet",
    "stage": 1,
    "name": {
-    "vi": "Pebblet",
+    "vi": "Cún Sỏi Tròn",
     "en": "Pebblet"
    },
    "element": "tho",
@@ -2485,7 +3400,17 @@
     "critBp": 900
    },
    "active": "pebblet_skill@earth",
-   "passive": null,
+   "passive": {
+    "id": "berserk_t1",
+    "kind": "berserk",
+    "value": 12,
+    "name": {
+     "vi": "Cuồng Nộ"
+    },
+    "desc": {
+     "vi": "Khi Sinh Lực dưới 50%, sát thương tăng 12%."
+    }
+   },
    "evolvesTo": "pet_rockhound",
    "divine": false,
    "lore": {
@@ -2499,7 +3424,7 @@
    "family": "fam_pebblet",
    "stage": 2,
    "name": {
-    "vi": "Rockhound",
+    "vi": "Chó Săn Đá Núi",
     "en": "Rockhound"
    },
    "element": "tho",
@@ -2513,7 +3438,17 @@
     "critBp": 900
    },
    "active": "rockhound_ultimate@earth",
-   "passive": null,
+   "passive": {
+    "id": "berserk_t2",
+    "kind": "berserk",
+    "value": 20,
+    "name": {
+     "vi": "Cuồng Nộ II"
+    },
+    "desc": {
+     "vi": "Khi Sinh Lực dưới 50%, sát thương tăng 20%."
+    }
+   },
    "evolvesTo": "pet_cragmastiff",
    "divine": false,
    "lore": {
@@ -2527,7 +3462,7 @@
    "family": "fam_pebblet",
    "stage": 3,
    "name": {
-    "vi": "Cragmastiff",
+    "vi": "Ngao Đá Vách",
     "en": "Cragmastiff"
    },
    "element": "tho",
@@ -2541,7 +3476,17 @@
     "critBp": 1000
    },
    "active": "cragmastiff_ultimate@earth",
-   "passive": "p_cragmastiff",
+   "passive": {
+    "id": "berserk_t3",
+    "kind": "berserk",
+    "value": 30,
+    "name": {
+     "vi": "Cuồng Nộ III"
+    },
+    "desc": {
+     "vi": "Khi Sinh Lực dưới 50%, sát thương tăng 30%."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -2555,7 +3500,7 @@
    "family": "fam_rollpip",
    "stage": 1,
    "name": {
-    "vi": "Rollpip",
+    "vi": "Tê Tê Lăn Tròn",
     "en": "Rollpip"
    },
    "element": "tho",
@@ -2569,7 +3514,17 @@
     "critBp": 500
    },
    "active": "rollpip_skill@earth",
-   "passive": null,
+   "passive": {
+    "id": "thorns_t1",
+    "kind": "thorns",
+    "value": 8,
+    "name": {
+     "vi": "Giáp Gai"
+    },
+    "desc": {
+     "vi": "Phản lại 8% sát thương nhận vào cho kẻ tấn công."
+    }
+   },
    "evolvesTo": "pet_armadune",
    "divine": false,
    "lore": {
@@ -2583,7 +3538,7 @@
    "family": "fam_rollpip",
    "stage": 2,
    "name": {
-    "vi": "Armadune",
+    "vi": "Tê Tê Đồi Cát",
     "en": "Armadune"
    },
    "element": "tho",
@@ -2597,7 +3552,17 @@
     "critBp": 500
    },
    "active": "armadune_ultimate@earth",
-   "passive": "p_armadune",
+   "passive": {
+    "id": "thorns_t2",
+    "kind": "thorns",
+    "value": 12,
+    "name": {
+     "vi": "Giáp Gai II"
+    },
+    "desc": {
+     "vi": "Phản lại 12% sát thương nhận vào cho kẻ tấn công."
+    }
+   },
    "evolvesTo": "pet_fortadillo",
    "divine": false,
    "lore": {
@@ -2611,7 +3576,7 @@
    "family": "fam_rollpip",
    "stage": 3,
    "name": {
-    "vi": "Fortadillo",
+    "vi": "Pháo Đài Tê Tê",
     "en": "Fortadillo"
    },
    "element": "tho",
@@ -2625,7 +3590,17 @@
     "critBp": 600
    },
    "active": "fortadillo_ultimate@earth",
-   "passive": "p_fortadillo",
+   "passive": {
+    "id": "thorns_t3",
+    "kind": "thorns",
+    "value": 18,
+    "name": {
+     "vi": "Giáp Gai III"
+    },
+    "desc": {
+     "vi": "Phản lại 18% sát thương nhận vào cho kẻ tấn công."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -2639,7 +3614,7 @@
    "family": "fam_sandmeer",
    "stage": 1,
    "name": {
-    "vi": "Sandmeer",
+    "vi": "Cầy Cát Canh Gác",
     "en": "Sandmeer"
    },
    "element": "tho",
@@ -2653,7 +3628,17 @@
     "critBp": 500
    },
    "active": "sandmeer_skill@earth",
-   "passive": "p_sandmeer",
+   "passive": {
+    "id": "aura_t1",
+    "kind": "aura",
+    "value": 4,
+    "name": {
+     "vi": "Hào Quang Đồng Tộc"
+    },
+    "desc": {
+     "vi": "Đồng đội cùng nguyên tố tăng 4% Tấn Công."
+    }
+   },
    "evolvesTo": "pet_dunewatch",
    "divine": false,
    "lore": {
@@ -2667,7 +3652,7 @@
    "family": "fam_sandmeer",
    "stage": 2,
    "name": {
-    "vi": "Dunewatch",
+    "vi": "Lính Canh Đồi Cát",
     "en": "Dunewatch"
    },
    "element": "tho",
@@ -2681,7 +3666,17 @@
     "critBp": 500
    },
    "active": "dunewatch_ultimate@earth",
-   "passive": "p_dunewatch",
+   "passive": {
+    "id": "aura_t2",
+    "kind": "aura",
+    "value": 6,
+    "name": {
+     "vi": "Hào Quang Đồng Tộc II"
+    },
+    "desc": {
+     "vi": "Đồng đội cùng nguyên tố tăng 6% Tấn Công."
+    }
+   },
    "evolvesTo": "pet_mirasentry",
    "divine": false,
    "lore": {
@@ -2695,7 +3690,7 @@
    "family": "fam_sandmeer",
    "stage": 3,
    "name": {
-    "vi": "Mirasentry",
+    "vi": "Hộ Vệ Ảo Ảnh",
     "en": "Mirasentry"
    },
    "element": "tho",
@@ -2709,7 +3704,17 @@
     "critBp": 600
    },
    "active": "mirasentry_ultimate@earth",
-   "passive": "p_mirasentry",
+   "passive": {
+    "id": "aura_t3",
+    "kind": "aura",
+    "value": 9,
+    "name": {
+     "vi": "Hào Quang Đồng Tộc III"
+    },
+    "desc": {
+     "vi": "Đồng đội cùng nguyên tố tăng 9% Tấn Công."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -2723,7 +3728,7 @@
    "family": "fam_pebblehorn",
    "stage": 1,
    "name": {
-    "vi": "Pebblehorn",
+    "vi": "Tê Giác Sừng Sỏi",
     "en": "Pebblehorn"
    },
    "element": "tho",
@@ -2737,7 +3742,17 @@
     "critBp": 800
    },
    "active": "pebblehorn_skill@earth",
-   "passive": null,
+   "passive": {
+    "id": "berserk_t1",
+    "kind": "berserk",
+    "value": 12,
+    "name": {
+     "vi": "Cuồng Nộ"
+    },
+    "desc": {
+     "vi": "Khi Sinh Lực dưới 50%, sát thương tăng 12%."
+    }
+   },
    "evolvesTo": "pet_rhinostone",
    "divine": false,
    "lore": {
@@ -2751,7 +3766,7 @@
    "family": "fam_pebblehorn",
    "stage": 2,
    "name": {
-    "vi": "Rhinostone",
+    "vi": "Tê Giác Đá Tảng",
     "en": "Rhinostone"
    },
    "element": "tho",
@@ -2765,7 +3780,17 @@
     "critBp": 800
    },
    "active": "rhinostone_ultimate@earth",
-   "passive": null,
+   "passive": {
+    "id": "berserk_t2",
+    "kind": "berserk",
+    "value": 20,
+    "name": {
+     "vi": "Cuồng Nộ II"
+    },
+    "desc": {
+     "vi": "Khi Sinh Lực dưới 50%, sát thương tăng 20%."
+    }
+   },
    "evolvesTo": "pet_basaltusk",
    "divine": false,
    "lore": {
@@ -2779,7 +3804,7 @@
    "family": "fam_pebblehorn",
    "stage": 3,
    "name": {
-    "vi": "Basaltusk",
+    "vi": "Tê Giác Ngà Bazan",
     "en": "Basaltusk"
    },
    "element": "tho",
@@ -2793,7 +3818,17 @@
     "critBp": 900
    },
    "active": "basaltusk_ultimate@earth",
-   "passive": "p_basaltusk",
+   "passive": {
+    "id": "berserk_t3",
+    "kind": "berserk",
+    "value": 30,
+    "name": {
+     "vi": "Cuồng Nộ III"
+    },
+    "desc": {
+     "vi": "Khi Sinh Lực dưới 50%, sát thương tăng 30%."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -2807,7 +3842,7 @@
    "family": "fam_orelet",
    "stage": 1,
    "name": {
-    "vi": "Orelet",
+    "vi": "Lợn Con Quặng Sắt",
     "en": "Orelet"
    },
    "element": "tho",
@@ -2821,7 +3856,17 @@
     "critBp": 600
    },
    "active": "orelet_skill@earth",
-   "passive": null,
+   "passive": {
+    "id": "thorns_t1",
+    "kind": "thorns",
+    "value": 8,
+    "name": {
+     "vi": "Giáp Gai"
+    },
+    "desc": {
+     "vi": "Phản lại 8% sát thương nhận vào cho kẻ tấn công."
+    }
+   },
    "evolvesTo": "pet_ironboar",
    "divine": false,
    "lore": {
@@ -2835,7 +3880,7 @@
    "family": "fam_orelet",
    "stage": 2,
    "name": {
-    "vi": "Ironboar",
+    "vi": "Lợn Rừng Thép",
     "en": "Ironboar"
    },
    "element": "tho",
@@ -2849,7 +3894,17 @@
     "critBp": 600
    },
    "active": "ironboar_ultimate@earth",
-   "passive": null,
+   "passive": {
+    "id": "thorns_t2",
+    "kind": "thorns",
+    "value": 12,
+    "name": {
+     "vi": "Giáp Gai II"
+    },
+    "desc": {
+     "vi": "Phản lại 12% sát thương nhận vào cho kẻ tấn công."
+    }
+   },
    "evolvesTo": "pet_mythrilboar",
    "divine": false,
    "lore": {
@@ -2863,7 +3918,7 @@
    "family": "fam_orelet",
    "stage": 3,
    "name": {
-    "vi": "Mythrilboar",
+    "vi": "Lợn Thần Bí Ngân",
     "en": "Mythrilboar"
    },
    "element": "tho",
@@ -2877,7 +3932,17 @@
     "critBp": 700
    },
    "active": "mythrilboar_ultimate@earth",
-   "passive": "p_mythrilboar",
+   "passive": {
+    "id": "thorns_t3",
+    "kind": "thorns",
+    "value": 18,
+    "name": {
+     "vi": "Giáp Gai III"
+    },
+    "desc": {
+     "vi": "Phản lại 18% sát thương nhận vào cho kẻ tấn công."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -2891,7 +3956,7 @@
    "family": "fam_fossilet",
    "stage": 1,
    "name": {
-    "vi": "Fossilet",
+    "vi": "Hóa Thạch Tí Hon",
     "en": "Fossilet"
    },
    "element": "tho",
@@ -2905,7 +3970,17 @@
     "critBp": 700
    },
    "active": "fossilet_skill@earth",
-   "passive": "p_fossilet",
+   "passive": {
+    "id": "crit_t1",
+    "kind": "crit",
+    "value": 400,
+    "name": {
+     "vi": "Mắt Tinh"
+    },
+    "desc": {
+     "vi": "Tăng 4% tỷ lệ bạo kích."
+    }
+   },
    "evolvesTo": "pet_ambersaur",
    "divine": false,
    "lore": {
@@ -2919,7 +3994,7 @@
    "family": "fam_fossilet",
    "stage": 2,
    "name": {
-    "vi": "Ambersaur",
+    "vi": "Long Hổ Phách",
     "en": "Ambersaur"
    },
    "element": "tho",
@@ -2933,7 +4008,17 @@
     "critBp": 700
    },
    "active": "ambersaur_ultimate@earth",
-   "passive": null,
+   "passive": {
+    "id": "crit_t2",
+    "kind": "crit",
+    "value": 700,
+    "name": {
+     "vi": "Mắt Tinh II"
+    },
+    "desc": {
+     "vi": "Tăng 7% tỷ lệ bạo kích."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -2947,7 +4032,7 @@
    "family": "fam_terrapot",
    "stage": 1,
    "name": {
-    "vi": "Terrapot",
+    "vi": "Bình Gốm Tinh Nghịch",
     "en": "Terrapot"
    },
    "element": "tho",
@@ -2961,7 +4046,18 @@
     "critBp": 500
    },
    "active": "terrapot_skill@earth",
-   "passive": "p_terrapot",
+   "passive": {
+    "id": "stat_hp_t1",
+    "kind": "stat",
+    "value": 6,
+    "name": {
+     "vi": "Sinh Lực Bẩm Sinh"
+    },
+    "desc": {
+     "vi": "Tăng 6% Sinh Lực."
+    },
+    "stat": "hp"
+   },
    "evolvesTo": "pet_pithos",
    "divine": false,
    "lore": {
@@ -2975,7 +4071,7 @@
    "family": "fam_terrapot",
    "stage": 2,
    "name": {
-    "vi": "Pithos",
+    "vi": "Đại Bình Cổ",
     "en": "Pithos"
    },
    "element": "tho",
@@ -2989,7 +4085,18 @@
     "critBp": 500
    },
    "active": "pithos_ultimate@earth",
-   "passive": "p_pithos",
+   "passive": {
+    "id": "stat_hp_t2",
+    "kind": "stat",
+    "value": 10,
+    "name": {
+     "vi": "Sinh Lực Bẩm Sinh II"
+    },
+    "desc": {
+     "vi": "Tăng 10% Sinh Lực."
+    },
+    "stat": "hp"
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -3003,7 +4110,7 @@
    "family": "fam_peakwarden",
    "stage": 1,
    "name": {
-    "vi": "Peakwarden",
+    "vi": "Thần Canh Đỉnh Núi",
     "en": "Peakwarden"
    },
    "element": "tho",
@@ -3017,7 +4124,17 @@
     "critBp": 400
    },
    "active": "peakwarden_ultimate@earth",
-   "passive": null,
+   "passive": {
+    "id": "thorns_t3",
+    "kind": "thorns",
+    "value": 18,
+    "name": {
+     "vi": "Giáp Gai III"
+    },
+    "desc": {
+     "vi": "Phản lại 18% sát thương nhận vào cho kẻ tấn công."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -3031,7 +4148,7 @@
    "family": "fam_plugsnap",
    "stage": 1,
    "name": {
-    "vi": "Plugsnap",
+    "vi": "Thằn Lằn Phích Cắm",
     "en": "Plugsnap"
    },
    "element": "loi",
@@ -3045,7 +4162,17 @@
     "critBp": 1000
    },
    "active": "plugsnap_skill@lightning",
-   "passive": "p_plugsnap",
+   "passive": {
+    "id": "berserk_t1",
+    "kind": "berserk",
+    "value": 12,
+    "name": {
+     "vi": "Cuồng Nộ"
+    },
+    "desc": {
+     "vi": "Khi Sinh Lực dưới 50%, sát thương tăng 12%."
+    }
+   },
    "evolvesTo": "pet_socketail",
    "divine": false,
    "lore": {
@@ -3059,7 +4186,7 @@
    "family": "fam_plugsnap",
    "stage": 2,
    "name": {
-    "vi": "Socketail",
+    "vi": "Thằn Lằn Đuôi Ổ Điện",
     "en": "Socketail"
    },
    "element": "loi",
@@ -3073,7 +4200,17 @@
     "critBp": 1000
    },
    "active": "socketail_ultimate@lightning",
-   "passive": null,
+   "passive": {
+    "id": "berserk_t2",
+    "kind": "berserk",
+    "value": 20,
+    "name": {
+     "vi": "Cuồng Nộ II"
+    },
+    "desc": {
+     "vi": "Khi Sinh Lực dưới 50%, sát thương tăng 20%."
+    }
+   },
    "evolvesTo": "pet_gridraptor",
    "divine": false,
    "lore": {
@@ -3087,7 +4224,7 @@
    "family": "fam_plugsnap",
    "stage": 3,
    "name": {
-    "vi": "Gridraptor",
+    "vi": "Điện Long Lưới Lửa",
     "en": "Gridraptor"
    },
    "element": "loi",
@@ -3101,7 +4238,17 @@
     "critBp": 1100
    },
    "active": "gridraptor_ultimate@lightning",
-   "passive": null,
+   "passive": {
+    "id": "berserk_t3",
+    "kind": "berserk",
+    "value": 30,
+    "name": {
+     "vi": "Cuồng Nộ III"
+    },
+    "desc": {
+     "vi": "Khi Sinh Lực dưới 50%, sát thương tăng 30%."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -3115,7 +4262,7 @@
    "family": "fam_staticlamb",
    "stage": 1,
    "name": {
-    "vi": "Staticlamb",
+    "vi": "Cừu Tĩnh Điện",
     "en": "Staticlamb"
    },
    "element": "loi",
@@ -3129,7 +4276,17 @@
     "critBp": 700
    },
    "active": "staticlamb_skill@lightning",
-   "passive": null,
+   "passive": {
+    "id": "execute_t1",
+    "kind": "execute",
+    "value": 15,
+    "name": {
+     "vi": "Kết Liễu"
+    },
+    "desc": {
+     "vi": "Gây thêm 15% sát thương lên mục tiêu dưới 30% Sinh Lực."
+    }
+   },
    "evolvesTo": "pet_voltewe",
    "divine": false,
    "lore": {
@@ -3143,7 +4300,7 @@
    "family": "fam_staticlamb",
    "stage": 2,
    "name": {
-    "vi": "Voltewe",
+    "vi": "Cừu Cái Điện Năng",
     "en": "Voltewe"
    },
    "element": "loi",
@@ -3157,7 +4314,17 @@
     "critBp": 700
    },
    "active": "voltewe_ultimate@lightning",
-   "passive": null,
+   "passive": {
+    "id": "execute_t2",
+    "kind": "execute",
+    "value": 25,
+    "name": {
+     "vi": "Kết Liễu II"
+    },
+    "desc": {
+     "vi": "Gây thêm 25% sát thương lên mục tiêu dưới 30% Sinh Lực."
+    }
+   },
    "evolvesTo": "pet_tempestram",
    "divine": false,
    "lore": {
@@ -3171,7 +4338,7 @@
    "family": "fam_staticlamb",
    "stage": 3,
    "name": {
-    "vi": "Tempestram",
+    "vi": "Cừu Đực Giông Tố",
     "en": "Tempestram"
    },
    "element": "loi",
@@ -3185,7 +4352,17 @@
     "critBp": 800
    },
    "active": "tempestram_ultimate@lightning",
-   "passive": null,
+   "passive": {
+    "id": "execute_t3",
+    "kind": "execute",
+    "value": 35,
+    "name": {
+     "vi": "Kết Liễu III"
+    },
+    "desc": {
+     "vi": "Gây thêm 35% sát thương lên mục tiêu dưới 30% Sinh Lực."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -3199,7 +4376,7 @@
    "family": "fam_coilbug",
    "stage": 1,
    "name": {
-    "vi": "Coilbug",
+    "vi": "Bọ Cuộn Dây",
     "en": "Coilbug"
    },
    "element": "loi",
@@ -3213,7 +4390,17 @@
     "critBp": 600
    },
    "active": "coilbug_skill@lightning",
-   "passive": null,
+   "passive": {
+    "id": "crit_t1",
+    "kind": "crit",
+    "value": 400,
+    "name": {
+     "vi": "Mắt Tinh"
+    },
+    "desc": {
+     "vi": "Tăng 4% tỷ lệ bạo kích."
+    }
+   },
    "evolvesTo": "pet_teslaphid",
    "divine": false,
    "lore": {
@@ -3227,7 +4414,7 @@
    "family": "fam_coilbug",
    "stage": 2,
    "name": {
-    "vi": "Teslaphid",
+    "vi": "Rệp Tesla",
     "en": "Teslaphid"
    },
    "element": "loi",
@@ -3241,7 +4428,17 @@
     "critBp": 600
    },
    "active": "teslaphid_ultimate@lightning",
-   "passive": "p_teslaphid",
+   "passive": {
+    "id": "crit_t2",
+    "kind": "crit",
+    "value": 700,
+    "name": {
+     "vi": "Mắt Tinh II"
+    },
+    "desc": {
+     "vi": "Tăng 7% tỷ lệ bạo kích."
+    }
+   },
    "evolvesTo": "pet_arcbeetle",
    "divine": false,
    "lore": {
@@ -3255,7 +4452,7 @@
    "family": "fam_coilbug",
    "stage": 3,
    "name": {
-    "vi": "Arcbeetle",
+    "vi": "Bọ Cánh Hồ Quang",
     "en": "Arcbeetle"
    },
    "element": "loi",
@@ -3269,7 +4466,17 @@
     "critBp": 700
    },
    "active": "arcbeetle_ultimate@lightning",
-   "passive": null,
+   "passive": {
+    "id": "crit_t3",
+    "kind": "crit",
+    "value": 1000,
+    "name": {
+     "vi": "Mắt Tinh III"
+    },
+    "desc": {
+     "vi": "Tăng 10% tỷ lệ bạo kích."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -3283,7 +4490,7 @@
    "family": "fam_kitezap",
    "stage": 1,
    "name": {
-    "vi": "Kitezap",
+    "vi": "Diều Chớp Nhỏ",
     "en": "Kitezap"
    },
    "element": "loi",
@@ -3297,7 +4504,17 @@
     "critBp": 800
    },
    "active": "kitezap_skill@lightning",
-   "passive": null,
+   "passive": {
+    "id": "lifesteal_t1",
+    "kind": "lifesteal",
+    "value": 8,
+    "name": {
+     "vi": "Hút Sinh Lực"
+    },
+    "desc": {
+     "vi": "Hồi lại 8% sát thương gây ra."
+    }
+   },
    "evolvesTo": "pet_joltkite",
    "divine": false,
    "lore": {
@@ -3311,7 +4528,7 @@
    "family": "fam_kitezap",
    "stage": 2,
    "name": {
-    "vi": "Joltkite",
+    "vi": "Diều Giật Điện",
     "en": "Joltkite"
    },
    "element": "loi",
@@ -3325,7 +4542,17 @@
     "critBp": 800
    },
    "active": "joltkite_ultimate@lightning",
-   "passive": "p_joltkite",
+   "passive": {
+    "id": "lifesteal_t2",
+    "kind": "lifesteal",
+    "value": 12,
+    "name": {
+     "vi": "Hút Sinh Lực II"
+    },
+    "desc": {
+     "vi": "Hồi lại 12% sát thương gây ra."
+    }
+   },
    "evolvesTo": "pet_stormkestrel",
    "divine": false,
    "lore": {
@@ -3339,7 +4566,7 @@
    "family": "fam_kitezap",
    "stage": 3,
    "name": {
-    "vi": "Stormkestrel",
+    "vi": "Cắt Bão Giông",
     "en": "Stormkestrel"
    },
    "element": "loi",
@@ -3353,7 +4580,17 @@
     "critBp": 900
    },
    "active": "stormkestrel_ultimate@lightning",
-   "passive": "p_stormkestrel",
+   "passive": {
+    "id": "lifesteal_t3",
+    "kind": "lifesteal",
+    "value": 18,
+    "name": {
+     "vi": "Hút Sinh Lực III"
+    },
+    "desc": {
+     "vi": "Hồi lại 18% sát thương gây ra."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -3367,7 +4604,7 @@
    "family": "fam_boltcub",
    "stage": 1,
    "name": {
-    "vi": "Boltcub",
+    "vi": "Hổ Con Tia Sét",
     "en": "Boltcub"
    },
    "element": "loi",
@@ -3381,7 +4618,18 @@
     "critBp": 900
    },
    "active": "boltcub_skill@lightning",
-   "passive": "p_boltcub",
+   "passive": {
+    "id": "stat_atk_t1",
+    "kind": "stat",
+    "value": 6,
+    "name": {
+     "vi": "Tấn Công Bẩm Sinh"
+    },
+    "desc": {
+     "vi": "Tăng 6% Tấn Công."
+    },
+    "stat": "atk"
+   },
    "evolvesTo": "pet_voltabby",
    "divine": false,
    "lore": {
@@ -3395,7 +4643,7 @@
    "family": "fam_boltcub",
    "stage": 2,
    "name": {
-    "vi": "Voltabby",
+    "vi": "Mèo Mướp Điện",
     "en": "Voltabby"
    },
    "element": "loi",
@@ -3409,7 +4657,18 @@
     "critBp": 900
    },
    "active": "voltabby_ultimate@lightning",
-   "passive": null,
+   "passive": {
+    "id": "stat_atk_t2",
+    "kind": "stat",
+    "value": 10,
+    "name": {
+     "vi": "Tấn Công Bẩm Sinh II"
+    },
+    "desc": {
+     "vi": "Tăng 10% Tấn Công."
+    },
+    "stat": "atk"
+   },
    "evolvesTo": "pet_thundertora",
    "divine": false,
    "lore": {
@@ -3423,7 +4682,7 @@
    "family": "fam_boltcub",
    "stage": 3,
    "name": {
-    "vi": "Thundertora",
+    "vi": "Mãnh Hổ Sấm Rền",
     "en": "Thundertora"
    },
    "element": "loi",
@@ -3437,7 +4696,18 @@
     "critBp": 1000
    },
    "active": "thundertora_ultimate@lightning",
-   "passive": null,
+   "passive": {
+    "id": "stat_atk_t3",
+    "kind": "stat",
+    "value": 15,
+    "name": {
+     "vi": "Tấn Công Bẩm Sinh III"
+    },
+    "desc": {
+     "vi": "Tăng 15% Tấn Công."
+    },
+    "stat": "atk"
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -3451,7 +4721,7 @@
    "family": "fam_glowgecko",
    "stage": 1,
    "name": {
-    "vi": "Glowgecko",
+    "vi": "Tắc Kè Phát Sáng",
     "en": "Glowgecko"
    },
    "element": "loi",
@@ -3465,7 +4735,17 @@
     "critBp": 700
    },
    "active": "glowgecko_skill@lightning",
-   "passive": null,
+   "passive": {
+    "id": "crit_t1",
+    "kind": "crit",
+    "value": 400,
+    "name": {
+     "vi": "Mắt Tinh"
+    },
+    "desc": {
+     "vi": "Tăng 4% tỷ lệ bạo kích."
+    }
+   },
    "evolvesTo": "pet_neonmonitor",
    "divine": false,
    "lore": {
@@ -3479,7 +4759,7 @@
    "family": "fam_glowgecko",
    "stage": 2,
    "name": {
-    "vi": "Neonmonitor",
+    "vi": "Kỳ Đà Neon",
     "en": "Neonmonitor"
    },
    "element": "loi",
@@ -3493,7 +4773,17 @@
     "critBp": 700
    },
    "active": "neonmonitor_ultimate@lightning",
-   "passive": null,
+   "passive": {
+    "id": "crit_t2",
+    "kind": "crit",
+    "value": 700,
+    "name": {
+     "vi": "Mắt Tinh II"
+    },
+    "desc": {
+     "vi": "Tăng 7% tỷ lệ bạo kích."
+    }
+   },
    "evolvesTo": "pet_plasmadrake",
    "divine": false,
    "lore": {
@@ -3507,7 +4797,7 @@
    "family": "fam_glowgecko",
    "stage": 3,
    "name": {
-    "vi": "Plasmadrake",
+    "vi": "Rồng Plasma",
     "en": "Plasmadrake"
    },
    "element": "loi",
@@ -3521,7 +4811,17 @@
     "critBp": 800
    },
    "active": "plasmadrake_ultimate@lightning",
-   "passive": null,
+   "passive": {
+    "id": "crit_t3",
+    "kind": "crit",
+    "value": 1000,
+    "name": {
+     "vi": "Mắt Tinh III"
+    },
+    "desc": {
+     "vi": "Tăng 10% tỷ lệ bạo kích."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -3535,7 +4835,7 @@
    "family": "fam_zeelet",
    "stage": 1,
    "name": {
-    "vi": "Zeelet",
+    "vi": "Lươn Điện Con",
     "en": "Zeelet"
    },
    "element": "loi",
@@ -3549,7 +4849,17 @@
     "critBp": 600
    },
    "active": "zeelet_skill@lightning",
-   "passive": null,
+   "passive": {
+    "id": "crit_t1",
+    "kind": "crit",
+    "value": 400,
+    "name": {
+     "vi": "Mắt Tinh"
+    },
+    "desc": {
+     "vi": "Tăng 4% tỷ lệ bạo kích."
+    }
+   },
    "evolvesTo": "pet_lampreel",
    "divine": false,
    "lore": {
@@ -3563,7 +4873,7 @@
    "family": "fam_zeelet",
    "stage": 2,
    "name": {
-    "vi": "Lampreel",
+    "vi": "Cá Mút Đá Đèn",
     "en": "Lampreel"
    },
    "element": "loi",
@@ -3577,7 +4887,17 @@
     "critBp": 600
    },
    "active": "lampreel_ultimate@lightning",
-   "passive": "p_lampreel",
+   "passive": {
+    "id": "crit_t2",
+    "kind": "crit",
+    "value": 700,
+    "name": {
+     "vi": "Mắt Tinh II"
+    },
+    "desc": {
+     "vi": "Tăng 7% tỷ lệ bạo kích."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -3591,7 +4911,7 @@
    "family": "fam_antennut",
    "stage": 1,
    "name": {
-    "vi": "Antennut",
+    "vi": "Cua Ăng-ten Nhỏ",
     "en": "Antennut"
    },
    "element": "loi",
@@ -3605,7 +4925,18 @@
     "critBp": 600
    },
    "active": "antennut_skill@lightning",
-   "passive": "p_antennut",
+   "passive": {
+    "id": "stat_hp_t1",
+    "kind": "stat",
+    "value": 6,
+    "name": {
+     "vi": "Sinh Lực Bẩm Sinh"
+    },
+    "desc": {
+     "vi": "Tăng 6% Sinh Lực."
+    },
+    "stat": "hp"
+   },
    "evolvesTo": "pet_signalcrab",
    "divine": false,
    "lore": {
@@ -3619,7 +4950,7 @@
    "family": "fam_antennut",
    "stage": 2,
    "name": {
-    "vi": "Signalcrab",
+    "vi": "Cua Tín Hiệu",
     "en": "Signalcrab"
    },
    "element": "loi",
@@ -3633,7 +4964,18 @@
     "critBp": 600
    },
    "active": "signalcrab_ultimate@lightning",
-   "passive": "p_signalcrab",
+   "passive": {
+    "id": "stat_hp_t2",
+    "kind": "stat",
+    "value": 10,
+    "name": {
+     "vi": "Sinh Lực Bẩm Sinh II"
+    },
+    "desc": {
+     "vi": "Tăng 10% Sinh Lực."
+    },
+    "stat": "hp"
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -3647,7 +4989,7 @@
    "family": "fam_stormherald",
    "stage": 1,
    "name": {
-    "vi": "Stormherald",
+    "vi": "Sứ Giả Bão Lôi",
     "en": "Stormherald"
    },
    "element": "loi",
@@ -3661,7 +5003,17 @@
     "critBp": 800
    },
    "active": "stormherald_ultimate@lightning",
-   "passive": "p_stormherald",
+   "passive": {
+    "id": "lifesteal_t3",
+    "kind": "lifesteal",
+    "value": 18,
+    "name": {
+     "vi": "Hút Sinh Lực III"
+    },
+    "desc": {
+     "vi": "Hồi lại 18% sát thương gây ra."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -3675,7 +5027,7 @@
    "family": "fam_puffwool",
    "stage": 1,
    "name": {
-    "vi": "Puffwool",
+    "vi": "Cừu Bông Gòn",
     "en": "Puffwool"
    },
    "element": "tho",
@@ -3689,7 +5041,17 @@
     "critBp": 500
    },
    "active": "puffwool_skill@wind",
-   "passive": "p_puffwool",
+   "passive": {
+    "id": "crit_t1",
+    "kind": "crit",
+    "value": 400,
+    "name": {
+     "vi": "Mắt Tinh"
+    },
+    "desc": {
+     "vi": "Tăng 4% tỷ lệ bạo kích."
+    }
+   },
    "evolvesTo": "pet_cumulamb",
    "divine": false,
    "lore": {
@@ -3703,7 +5065,7 @@
    "family": "fam_puffwool",
    "stage": 2,
    "name": {
-    "vi": "Cumulamb",
+    "vi": "Cừu Mây Tích",
     "en": "Cumulamb"
    },
    "element": "tho",
@@ -3717,7 +5079,17 @@
     "critBp": 500
    },
    "active": "cumulamb_ultimate@wind",
-   "passive": "p_cumulamb",
+   "passive": {
+    "id": "crit_t2",
+    "kind": "crit",
+    "value": 700,
+    "name": {
+     "vi": "Mắt Tinh II"
+    },
+    "desc": {
+     "vi": "Tăng 7% tỷ lệ bạo kích."
+    }
+   },
    "evolvesTo": "pet_nimbaram",
    "divine": false,
    "lore": {
@@ -3731,7 +5103,7 @@
    "family": "fam_puffwool",
    "stage": 3,
    "name": {
-    "vi": "Nimbaram",
+    "vi": "Cừu Đực Mây Mưa",
     "en": "Nimbaram"
    },
    "element": "tho",
@@ -3745,7 +5117,17 @@
     "critBp": 600
    },
    "active": "nimbaram_ultimate@wind",
-   "passive": null,
+   "passive": {
+    "id": "crit_t3",
+    "kind": "crit",
+    "value": 1000,
+    "name": {
+     "vi": "Mắt Tinh III"
+    },
+    "desc": {
+     "vi": "Tăng 10% tỷ lệ bạo kích."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -3759,7 +5141,7 @@
    "family": "fam_foldlet",
    "stage": 1,
    "name": {
-    "vi": "Foldlet",
+    "vi": "Giấy Gấp Tí Hon",
     "en": "Foldlet"
    },
    "element": "quang",
@@ -3773,7 +5155,17 @@
     "critBp": 600
    },
    "active": "foldlet_skill@wind",
-   "passive": null,
+   "passive": {
+    "id": "berserk_t1",
+    "kind": "berserk",
+    "value": 12,
+    "name": {
+     "vi": "Cuồng Nộ"
+    },
+    "desc": {
+     "vi": "Khi Sinh Lực dưới 50%, sát thương tăng 12%."
+    }
+   },
    "evolvesTo": "pet_papercrane",
    "divine": false,
    "lore": {
@@ -3787,7 +5179,7 @@
    "family": "fam_foldlet",
    "stage": 2,
    "name": {
-    "vi": "Papercrane",
+    "vi": "Hạc Giấy",
     "en": "Papercrane"
    },
    "element": "quang",
@@ -3801,7 +5193,17 @@
     "critBp": 600
    },
    "active": "papercrane_ultimate@wind",
-   "passive": "p_papercrane",
+   "passive": {
+    "id": "berserk_t2",
+    "kind": "berserk",
+    "value": 20,
+    "name": {
+     "vi": "Cuồng Nộ II"
+    },
+    "desc": {
+     "vi": "Khi Sinh Lực dưới 50%, sát thương tăng 20%."
+    }
+   },
    "evolvesTo": "pet_origamonarch",
    "divine": false,
    "lore": {
@@ -3815,7 +5217,7 @@
    "family": "fam_foldlet",
    "stage": 3,
    "name": {
-    "vi": "Origamonarch",
+    "vi": "Hoàng Bướm Xếp Giấy",
     "en": "Origamonarch"
    },
    "element": "quang",
@@ -3829,7 +5231,17 @@
     "critBp": 700
    },
    "active": "origamonarch_ultimate@wind",
-   "passive": null,
+   "passive": {
+    "id": "berserk_t3",
+    "kind": "berserk",
+    "value": 30,
+    "name": {
+     "vi": "Cuồng Nộ III"
+    },
+    "desc": {
+     "vi": "Khi Sinh Lực dưới 50%, sát thương tăng 30%."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -3843,7 +5255,7 @@
    "family": "fam_dandefluff",
    "stage": 1,
    "name": {
-    "vi": "Dandefluff",
+    "vi": "Bồ Công Anh Bông",
     "en": "Dandefluff"
    },
    "element": "am",
@@ -3857,7 +5269,18 @@
     "critBp": 500
    },
    "active": "dandefluff_skill@wind",
-   "passive": null,
+   "passive": {
+    "id": "stat_spd_t1",
+    "kind": "stat",
+    "value": 6,
+    "name": {
+     "vi": "Tốc Độ Bẩm Sinh"
+    },
+    "desc": {
+     "vi": "Tăng 6% Tốc Độ."
+    },
+    "stat": "spd"
+   },
    "evolvesTo": "pet_seedsoar",
    "divine": false,
    "lore": {
@@ -3871,7 +5294,7 @@
    "family": "fam_dandefluff",
    "stage": 2,
    "name": {
-    "vi": "Seedsoar",
+    "vi": "Hạt Giống Bay",
     "en": "Seedsoar"
    },
    "element": "am",
@@ -3885,7 +5308,18 @@
     "critBp": 500
    },
    "active": "seedsoar_ultimate@wind",
-   "passive": null,
+   "passive": {
+    "id": "stat_spd_t2",
+    "kind": "stat",
+    "value": 10,
+    "name": {
+     "vi": "Tốc Độ Bẩm Sinh II"
+    },
+    "desc": {
+     "vi": "Tăng 10% Tốc Độ."
+    },
+    "stat": "spd"
+   },
    "evolvesTo": "pet_zephyrion",
    "divine": false,
    "lore": {
@@ -3899,7 +5333,7 @@
    "family": "fam_dandefluff",
    "stage": 3,
    "name": {
-    "vi": "Zephyrion",
+    "vi": "Thần Gió Nhẹ",
     "en": "Zephyrion"
    },
    "element": "am",
@@ -3913,7 +5347,18 @@
     "critBp": 600
    },
    "active": "zephyrion_ultimate@wind",
-   "passive": "p_zephyrion",
+   "passive": {
+    "id": "stat_spd_t3",
+    "kind": "stat",
+    "value": 15,
+    "name": {
+     "vi": "Tốc Độ Bẩm Sinh III"
+    },
+    "desc": {
+     "vi": "Tăng 15% Tốc Độ."
+    },
+    "stat": "spd"
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -3927,7 +5372,7 @@
    "family": "fam_hummbit",
    "stage": 1,
    "name": {
-    "vi": "Hummbit",
+    "vi": "Chim Ruồi Vù Vù",
     "en": "Hummbit"
    },
    "element": "loi",
@@ -3941,7 +5386,17 @@
     "critBp": 800
    },
    "active": "hummbit_skill@wind",
-   "passive": null,
+   "passive": {
+    "id": "crit_t1",
+    "kind": "crit",
+    "value": 400,
+    "name": {
+     "vi": "Mắt Tinh"
+    },
+    "desc": {
+     "vi": "Tăng 4% tỷ lệ bạo kích."
+    }
+   },
    "evolvesTo": "pet_whirlibird",
    "divine": false,
    "lore": {
@@ -3955,7 +5410,7 @@
    "family": "fam_hummbit",
    "stage": 2,
    "name": {
-    "vi": "Whirlibird",
+    "vi": "Chim Xoáy Gió",
     "en": "Whirlibird"
    },
    "element": "loi",
@@ -3969,7 +5424,17 @@
     "critBp": 800
    },
    "active": "whirlibird_ultimate@wind",
-   "passive": "p_whirlibird",
+   "passive": {
+    "id": "crit_t2",
+    "kind": "crit",
+    "value": 700,
+    "name": {
+     "vi": "Mắt Tinh II"
+    },
+    "desc": {
+     "vi": "Tăng 7% tỷ lệ bạo kích."
+    }
+   },
    "evolvesTo": "pet_cyclonectar",
    "divine": false,
    "lore": {
@@ -3983,7 +5448,7 @@
    "family": "fam_hummbit",
    "stage": 3,
    "name": {
-    "vi": "Cyclonectar",
+    "vi": "Lốc Xoáy Mật Hoa",
     "en": "Cyclonectar"
    },
    "element": "loi",
@@ -3997,7 +5462,17 @@
     "critBp": 900
    },
    "active": "cyclonectar_ultimate@wind",
-   "passive": "p_cyclonectar",
+   "passive": {
+    "id": "crit_t3",
+    "kind": "crit",
+    "value": 1000,
+    "name": {
+     "vi": "Mắt Tinh III"
+    },
+    "desc": {
+     "vi": "Tăng 10% tỷ lệ bạo kích."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -4011,7 +5486,7 @@
    "family": "fam_glidelet",
    "stage": 1,
    "name": {
-    "vi": "Glidelet",
+    "vi": "Sóc Bay Nhỏ",
     "en": "Glidelet"
    },
    "element": "tho",
@@ -4025,7 +5500,17 @@
     "critBp": 600
    },
    "active": "glidelet_skill@wind",
-   "passive": "p_glidelet",
+   "passive": {
+    "id": "crit_t1",
+    "kind": "crit",
+    "value": 400,
+    "name": {
+     "vi": "Mắt Tinh"
+    },
+    "desc": {
+     "vi": "Tăng 4% tỷ lệ bạo kích."
+    }
+   },
    "evolvesTo": "pet_skyglider",
    "divine": false,
    "lore": {
@@ -4039,7 +5524,7 @@
    "family": "fam_glidelet",
    "stage": 2,
    "name": {
-    "vi": "Skyglider",
+    "vi": "Sóc Lượn Trời",
     "en": "Skyglider"
    },
    "element": "tho",
@@ -4053,7 +5538,17 @@
     "critBp": 600
    },
    "active": "skyglider_ultimate@wind",
-   "passive": null,
+   "passive": {
+    "id": "crit_t2",
+    "kind": "crit",
+    "value": 700,
+    "name": {
+     "vi": "Mắt Tinh II"
+    },
+    "desc": {
+     "vi": "Tăng 7% tỷ lệ bạo kích."
+    }
+   },
    "evolvesTo": "pet_aerogale",
    "divine": false,
    "lore": {
@@ -4067,7 +5562,7 @@
    "family": "fam_glidelet",
    "stage": 3,
    "name": {
-    "vi": "Aerogale",
+    "vi": "Phong Lượn Vạn Dặm",
     "en": "Aerogale"
    },
    "element": "tho",
@@ -4081,7 +5576,17 @@
     "critBp": 700
    },
    "active": "aerogale_ultimate@wind",
-   "passive": "p_aerogale",
+   "passive": {
+    "id": "crit_t3",
+    "kind": "crit",
+    "value": 1000,
+    "name": {
+     "vi": "Mắt Tinh III"
+    },
+    "desc": {
+     "vi": "Tăng 10% tỷ lệ bạo kích."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -4095,7 +5600,7 @@
    "family": "fam_swiftlet",
    "stage": 1,
    "name": {
-    "vi": "Swiftlet",
+    "vi": "Chim Yến Nhanh Nhẹn",
     "en": "Swiftlet"
    },
    "element": "quang",
@@ -4109,7 +5614,17 @@
     "critBp": 900
    },
    "active": "swiftlet_skill@wind",
-   "passive": null,
+   "passive": {
+    "id": "crit_t1",
+    "kind": "crit",
+    "value": 400,
+    "name": {
+     "vi": "Mắt Tinh"
+    },
+    "desc": {
+     "vi": "Tăng 4% tỷ lệ bạo kích."
+    }
+   },
    "evolvesTo": "pet_galeswallow",
    "divine": false,
    "lore": {
@@ -4123,7 +5638,7 @@
    "family": "fam_swiftlet",
    "stage": 2,
    "name": {
-    "vi": "Galeswallow",
+    "vi": "Én Gió Lớn",
     "en": "Galeswallow"
    },
    "element": "quang",
@@ -4137,7 +5652,17 @@
     "critBp": 900
    },
    "active": "galeswallow_ultimate@wind",
-   "passive": null,
+   "passive": {
+    "id": "crit_t2",
+    "kind": "crit",
+    "value": 700,
+    "name": {
+     "vi": "Mắt Tinh II"
+    },
+    "desc": {
+     "vi": "Tăng 7% tỷ lệ bạo kích."
+    }
+   },
    "evolvesTo": "pet_tempestwing",
    "divine": false,
    "lore": {
@@ -4151,7 +5676,7 @@
    "family": "fam_swiftlet",
    "stage": 3,
    "name": {
-    "vi": "Tempestwing",
+    "vi": "Cánh Cuồng Phong",
     "en": "Tempestwing"
    },
    "element": "quang",
@@ -4165,7 +5690,17 @@
     "critBp": 1000
    },
    "active": "tempestwing_ultimate@wind",
-   "passive": "p_tempestwing",
+   "passive": {
+    "id": "crit_t3",
+    "kind": "crit",
+    "value": 1000,
+    "name": {
+     "vi": "Mắt Tinh III"
+    },
+    "desc": {
+     "vi": "Tăng 10% tỷ lệ bạo kích."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -4179,7 +5714,7 @@
    "family": "fam_tumblepuff",
    "stage": 1,
    "name": {
-    "vi": "Tumblepuff",
+    "vi": "Bóng Gió Lăn Lóc",
     "en": "Tumblepuff"
    },
    "element": "am",
@@ -4193,7 +5728,17 @@
     "critBp": 600
    },
    "active": "tumblepuff_skill@wind",
-   "passive": null,
+   "passive": {
+    "id": "berserk_t1",
+    "kind": "berserk",
+    "value": 12,
+    "name": {
+     "vi": "Cuồng Nộ"
+    },
+    "desc": {
+     "vi": "Khi Sinh Lực dưới 50%, sát thương tăng 12%."
+    }
+   },
    "evolvesTo": "pet_dustwhirl",
    "divine": false,
    "lore": {
@@ -4207,7 +5752,7 @@
    "family": "fam_tumblepuff",
    "stage": 2,
    "name": {
-    "vi": "Dustwhirl",
+    "vi": "Lốc Bụi Xoay",
     "en": "Dustwhirl"
    },
    "element": "am",
@@ -4221,7 +5766,17 @@
     "critBp": 600
    },
    "active": "dustwhirl_ultimate@wind",
-   "passive": "p_dustwhirl",
+   "passive": {
+    "id": "berserk_t2",
+    "kind": "berserk",
+    "value": 20,
+    "name": {
+     "vi": "Cuồng Nộ II"
+    },
+    "desc": {
+     "vi": "Khi Sinh Lực dưới 50%, sát thương tăng 20%."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -4235,7 +5790,7 @@
    "family": "fam_chimelet",
    "stage": 1,
    "name": {
-    "vi": "Chimelet",
+    "vi": "Chuông Gió Nhỏ",
     "en": "Chimelet"
    },
    "element": "loi",
@@ -4249,7 +5804,17 @@
     "critBp": 500
    },
    "active": "chimelet_skill@wind",
-   "passive": "p_chimelet",
+   "passive": {
+    "id": "berserk_t1",
+    "kind": "berserk",
+    "value": 12,
+    "name": {
+     "vi": "Cuồng Nộ"
+    },
+    "desc": {
+     "vi": "Khi Sinh Lực dưới 50%, sát thương tăng 12%."
+    }
+   },
    "evolvesTo": "pet_windchimera",
    "divine": false,
    "lore": {
@@ -4263,7 +5828,7 @@
    "family": "fam_chimelet",
    "stage": 2,
    "name": {
-    "vi": "Windchimera",
+    "vi": "Kỳ Lân Chuông Gió",
     "en": "Windchimera"
    },
    "element": "loi",
@@ -4277,7 +5842,17 @@
     "critBp": 500
    },
    "active": "windchimera_ultimate@wind",
-   "passive": "p_windchimera",
+   "passive": {
+    "id": "berserk_t2",
+    "kind": "berserk",
+    "value": 20,
+    "name": {
+     "vi": "Cuồng Nộ II"
+    },
+    "desc": {
+     "vi": "Khi Sinh Lực dưới 50%, sát thương tăng 20%."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -4291,7 +5866,7 @@
    "family": "fam_floatlet",
    "stage": 1,
    "name": {
-    "vi": "Floatlet",
+    "vi": "Bong Bóng Mây",
     "en": "Floatlet"
    },
    "element": "tho",
@@ -4305,7 +5880,18 @@
     "critBp": 700
    },
    "active": "floatlet_skill@wind",
-   "passive": null,
+   "passive": {
+    "id": "stat_spd_t1",
+    "kind": "stat",
+    "value": 6,
+    "name": {
+     "vi": "Tốc Độ Bẩm Sinh"
+    },
+    "desc": {
+     "vi": "Tăng 6% Tốc Độ."
+    },
+    "stat": "spd"
+   },
    "evolvesTo": "pet_skymedusa",
    "divine": false,
    "lore": {
@@ -4319,7 +5905,7 @@
    "family": "fam_floatlet",
    "stage": 2,
    "name": {
-    "vi": "Skymedusa",
+    "vi": "Sứa Trời",
     "en": "Skymedusa"
    },
    "element": "tho",
@@ -4333,7 +5919,18 @@
     "critBp": 700
    },
    "active": "skymedusa_ultimate@wind",
-   "passive": "p_skymedusa",
+   "passive": {
+    "id": "stat_spd_t2",
+    "kind": "stat",
+    "value": 10,
+    "name": {
+     "vi": "Tốc Độ Bẩm Sinh II"
+    },
+    "desc": {
+     "vi": "Tăng 10% Tốc Độ."
+    },
+    "stat": "spd"
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -4347,7 +5944,7 @@
    "family": "fam_aeolion",
    "stage": 1,
    "name": {
-    "vi": "Aeolion",
+    "vi": "Sư Tử Thần Gió",
     "en": "Aeolion"
    },
    "element": "quang",
@@ -4361,7 +5958,17 @@
     "critBp": 900
    },
    "active": "aeolion_ultimate@wind",
-   "passive": "p_aeolion",
+   "passive": {
+    "id": "berserk_t3",
+    "kind": "berserk",
+    "value": 30,
+    "name": {
+     "vi": "Cuồng Nộ III"
+    },
+    "desc": {
+     "vi": "Khi Sinh Lực dưới 50%, sát thương tăng 30%."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -4375,7 +5982,7 @@
    "family": "fam_twinkbun",
    "stage": 1,
    "name": {
-    "vi": "Twinkbun",
+    "vi": "Thỏ Lấp Lánh",
     "en": "Twinkbun"
    },
    "element": "quang",
@@ -4389,7 +5996,18 @@
     "critBp": 500
    },
    "active": "twinkbun_skill@light",
-   "passive": "p_twinkbun",
+   "passive": {
+    "id": "stat_hp_t1",
+    "kind": "stat",
+    "value": 6,
+    "name": {
+     "vi": "Sinh Lực Bẩm Sinh"
+    },
+    "desc": {
+     "vi": "Tăng 6% Sinh Lực."
+    },
+    "stat": "hp"
+   },
    "evolvesTo": "pet_starhare",
    "divine": false,
    "lore": {
@@ -4403,7 +6021,7 @@
    "family": "fam_twinkbun",
    "stage": 2,
    "name": {
-    "vi": "Starhare",
+    "vi": "Thỏ Ngôi Sao",
     "en": "Starhare"
    },
    "element": "quang",
@@ -4417,7 +6035,18 @@
     "critBp": 500
    },
    "active": "starhare_ultimate@light",
-   "passive": "p_starhare",
+   "passive": {
+    "id": "stat_hp_t2",
+    "kind": "stat",
+    "value": 10,
+    "name": {
+     "vi": "Sinh Lực Bẩm Sinh II"
+    },
+    "desc": {
+     "vi": "Tăng 10% Sinh Lực."
+    },
+    "stat": "hp"
+   },
    "evolvesTo": "pet_constellapin",
    "divine": false,
    "lore": {
@@ -4431,7 +6060,7 @@
    "family": "fam_twinkbun",
    "stage": 3,
    "name": {
-    "vi": "Constellapin",
+    "vi": "Thỏ Chòm Sao",
     "en": "Constellapin"
    },
    "element": "quang",
@@ -4445,7 +6074,18 @@
     "critBp": 600
    },
    "active": "constellapin_ultimate@light",
-   "passive": "p_constellapin",
+   "passive": {
+    "id": "stat_hp_t3",
+    "kind": "stat",
+    "value": 15,
+    "name": {
+     "vi": "Sinh Lực Bẩm Sinh III"
+    },
+    "desc": {
+     "vi": "Tăng 15% Sinh Lực."
+    },
+    "stat": "hp"
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -4459,7 +6099,7 @@
    "family": "fam_glintpupa",
    "stage": 1,
    "name": {
-    "vi": "Glintpupa",
+    "vi": "Nhộng Lấp Lánh",
     "en": "Glintpupa"
    },
    "element": "quang",
@@ -4473,7 +6113,17 @@
     "critBp": 600
    },
    "active": "glintpupa_skill@light",
-   "passive": "p_glintpupa",
+   "passive": {
+    "id": "lifesteal_t1",
+    "kind": "lifesteal",
+    "value": 8,
+    "name": {
+     "vi": "Hút Sinh Lực"
+    },
+    "desc": {
+     "vi": "Hồi lại 8% sát thương gây ra."
+    }
+   },
    "evolvesTo": "pet_prismwing",
    "divine": false,
    "lore": {
@@ -4487,7 +6137,7 @@
    "family": "fam_glintpupa",
    "stage": 2,
    "name": {
-    "vi": "Prismwing",
+    "vi": "Bướm Lăng Kính",
     "en": "Prismwing"
    },
    "element": "quang",
@@ -4501,7 +6151,17 @@
     "critBp": 600
    },
    "active": "prismwing_ultimate@light",
-   "passive": null,
+   "passive": {
+    "id": "lifesteal_t2",
+    "kind": "lifesteal",
+    "value": 12,
+    "name": {
+     "vi": "Hút Sinh Lực II"
+    },
+    "desc": {
+     "vi": "Hồi lại 12% sát thương gây ra."
+    }
+   },
    "evolvesTo": "pet_aurorafly",
    "divine": false,
    "lore": {
@@ -4515,7 +6175,7 @@
    "family": "fam_glintpupa",
    "stage": 3,
    "name": {
-    "vi": "Aurorafly",
+    "vi": "Bướm Cực Quang",
     "en": "Aurorafly"
    },
    "element": "quang",
@@ -4529,7 +6189,17 @@
     "critBp": 700
    },
    "active": "aurorafly_ultimate@light",
-   "passive": "p_aurorafly",
+   "passive": {
+    "id": "lifesteal_t3",
+    "kind": "lifesteal",
+    "value": 18,
+    "name": {
+     "vi": "Hút Sinh Lực III"
+    },
+    "desc": {
+     "vi": "Hồi lại 18% sát thương gây ra."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -4543,7 +6213,7 @@
    "family": "fam_dawnpup",
    "stage": 1,
    "name": {
-    "vi": "Dawnpup",
+    "vi": "Cún Bình Minh",
     "en": "Dawnpup"
    },
    "element": "quang",
@@ -4557,7 +6227,17 @@
     "critBp": 900
    },
    "active": "dawnpup_skill@light",
-   "passive": "p_dawnpup",
+   "passive": {
+    "id": "execute_t1",
+    "kind": "execute",
+    "value": 15,
+    "name": {
+     "vi": "Kết Liễu"
+    },
+    "desc": {
+     "vi": "Gây thêm 15% sát thương lên mục tiêu dưới 30% Sinh Lực."
+    }
+   },
    "evolvesTo": "pet_sunhound",
    "divine": false,
    "lore": {
@@ -4571,7 +6251,7 @@
    "family": "fam_dawnpup",
    "stage": 2,
    "name": {
-    "vi": "Sunhound",
+    "vi": "Chó Mặt Trời",
     "en": "Sunhound"
    },
    "element": "quang",
@@ -4585,7 +6265,17 @@
     "critBp": 900
    },
    "active": "sunhound_ultimate@light",
-   "passive": "p_sunhound",
+   "passive": {
+    "id": "execute_t2",
+    "kind": "execute",
+    "value": 25,
+    "name": {
+     "vi": "Kết Liễu II"
+    },
+    "desc": {
+     "vi": "Gây thêm 25% sát thương lên mục tiêu dưới 30% Sinh Lực."
+    }
+   },
    "evolvesTo": "pet_solarius",
    "divine": false,
    "lore": {
@@ -4599,7 +6289,7 @@
    "family": "fam_dawnpup",
    "stage": 3,
    "name": {
-    "vi": "Solarius",
+    "vi": "Thần Khuyển Thái Dương",
     "en": "Solarius"
    },
    "element": "quang",
@@ -4613,7 +6303,17 @@
     "critBp": 1000
    },
    "active": "solarius_ultimate@light",
-   "passive": null,
+   "passive": {
+    "id": "execute_t3",
+    "kind": "execute",
+    "value": 35,
+    "name": {
+     "vi": "Kết Liễu III"
+    },
+    "desc": {
+     "vi": "Gây thêm 35% sát thương lên mục tiêu dưới 30% Sinh Lực."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -4627,7 +6327,7 @@
    "family": "fam_gleamfoal",
    "stage": 1,
    "name": {
-    "vi": "Gleamfoal",
+    "vi": "Ngựa Con Ánh Sáng",
     "en": "Gleamfoal"
    },
    "element": "quang",
@@ -4641,7 +6341,18 @@
     "critBp": 500
    },
    "active": "gleamfoal_skill@light",
-   "passive": null,
+   "passive": {
+    "id": "stat_hp_t1",
+    "kind": "stat",
+    "value": 6,
+    "name": {
+     "vi": "Sinh Lực Bẩm Sinh"
+    },
+    "desc": {
+     "vi": "Tăng 6% Sinh Lực."
+    },
+    "stat": "hp"
+   },
    "evolvesTo": "pet_lumicorn",
    "divine": false,
    "lore": {
@@ -4655,7 +6366,7 @@
    "family": "fam_gleamfoal",
    "stage": 2,
    "name": {
-    "vi": "Lumicorn",
+    "vi": "Kỳ Lân Quang Minh",
     "en": "Lumicorn"
    },
    "element": "quang",
@@ -4669,7 +6380,18 @@
     "critBp": 500
    },
    "active": "lumicorn_ultimate@light",
-   "passive": null,
+   "passive": {
+    "id": "stat_hp_t2",
+    "kind": "stat",
+    "value": 10,
+    "name": {
+     "vi": "Sinh Lực Bẩm Sinh II"
+    },
+    "desc": {
+     "vi": "Tăng 10% Sinh Lực."
+    },
+    "stat": "hp"
+   },
    "evolvesTo": "pet_celestallion",
    "divine": false,
    "lore": {
@@ -4683,7 +6405,7 @@
    "family": "fam_gleamfoal",
    "stage": 3,
    "name": {
-    "vi": "Celestallion",
+    "vi": "Thiên Mã Tinh Tú",
     "en": "Celestallion"
    },
    "element": "quang",
@@ -4697,7 +6419,18 @@
     "critBp": 600
    },
    "active": "celestallion_ultimate@light",
-   "passive": "p_celestallion",
+   "passive": {
+    "id": "stat_hp_t3",
+    "kind": "stat",
+    "value": 15,
+    "name": {
+     "vi": "Sinh Lực Bẩm Sinh III"
+    },
+    "desc": {
+     "vi": "Tăng 15% Sinh Lực."
+    },
+    "stat": "hp"
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -4711,7 +6444,7 @@
    "family": "fam_wisplet",
    "stage": 1,
    "name": {
-    "vi": "Wisplet",
+    "vi": "Đốm Sáng Nhỏ",
     "en": "Wisplet"
    },
    "element": "quang",
@@ -4725,7 +6458,17 @@
     "critBp": 500
    },
    "active": "wisplet_skill@light",
-   "passive": "p_wisplet",
+   "passive": {
+    "id": "aura_t1",
+    "kind": "aura",
+    "value": 4,
+    "name": {
+     "vi": "Hào Quang Đồng Tộc"
+    },
+    "desc": {
+     "vi": "Đồng đội cùng nguyên tố tăng 4% Tấn Công."
+    }
+   },
    "evolvesTo": "pet_lanternwisp",
    "divine": false,
    "lore": {
@@ -4739,7 +6482,7 @@
    "family": "fam_wisplet",
    "stage": 2,
    "name": {
-    "vi": "Lanternwisp",
+    "vi": "Ma Trơi Đèn Lồng",
     "en": "Lanternwisp"
    },
    "element": "quang",
@@ -4753,7 +6496,17 @@
     "critBp": 500
    },
    "active": "lanternwisp_ultimate@light",
-   "passive": "p_lanternwisp",
+   "passive": {
+    "id": "aura_t2",
+    "kind": "aura",
+    "value": 6,
+    "name": {
+     "vi": "Hào Quang Đồng Tộc II"
+    },
+    "desc": {
+     "vi": "Đồng đội cùng nguyên tố tăng 6% Tấn Công."
+    }
+   },
    "evolvesTo": "pet_sanctorch",
    "divine": false,
    "lore": {
@@ -4767,7 +6520,7 @@
    "family": "fam_wisplet",
    "stage": 3,
    "name": {
-    "vi": "Sanctorch",
+    "vi": "Đuốc Thánh Đường",
     "en": "Sanctorch"
    },
    "element": "quang",
@@ -4781,7 +6534,17 @@
     "critBp": 600
    },
    "active": "sanctorch_ultimate@light",
-   "passive": null,
+   "passive": {
+    "id": "aura_t3",
+    "kind": "aura",
+    "value": 9,
+    "name": {
+     "vi": "Hào Quang Đồng Tộc III"
+    },
+    "desc": {
+     "vi": "Đồng đội cùng nguyên tố tăng 9% Tấn Công."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -4795,7 +6558,7 @@
    "family": "fam_glowala",
    "stage": 1,
    "name": {
-    "vi": "Glowala",
+    "vi": "Gấu Túi Ánh Trăng",
     "en": "Glowala"
    },
    "element": "quang",
@@ -4809,7 +6572,17 @@
     "critBp": 600
    },
    "active": "glowala_skill@light",
-   "passive": "p_glowala",
+   "passive": {
+    "id": "regen_t1",
+    "kind": "regen",
+    "value": 3,
+    "name": {
+     "vi": "Hồi Phục"
+    },
+    "desc": {
+     "vi": "Cuối mỗi hiệp hồi 3% Sinh Lực tối đa."
+    }
+   },
    "evolvesTo": "pet_lunarkoala",
    "divine": false,
    "lore": {
@@ -4823,7 +6596,7 @@
    "family": "fam_glowala",
    "stage": 2,
    "name": {
-    "vi": "Lunarkoala",
+    "vi": "Gấu Túi Nguyệt Quang",
     "en": "Lunarkoala"
    },
    "element": "quang",
@@ -4837,7 +6610,17 @@
     "critBp": 600
    },
    "active": "lunarkoala_ultimate@light",
-   "passive": null,
+   "passive": {
+    "id": "regen_t2",
+    "kind": "regen",
+    "value": 4,
+    "name": {
+     "vi": "Hồi Phục II"
+    },
+    "desc": {
+     "vi": "Cuối mỗi hiệp hồi 4% Sinh Lực tối đa."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -4851,7 +6634,7 @@
    "family": "fam_mirrorshell",
    "stage": 1,
    "name": {
-    "vi": "Mirrorshell",
+    "vi": "Rùa Vỏ Gương",
     "en": "Mirrorshell"
    },
    "element": "quang",
@@ -4865,7 +6648,17 @@
     "critBp": 400
    },
    "active": "mirrorshell_skill@light",
-   "passive": "p_mirrorshell",
+   "passive": {
+    "id": "shield_t1",
+    "kind": "shield",
+    "value": 10,
+    "name": {
+     "vi": "Lá Chắn Khởi Đầu"
+    },
+    "desc": {
+     "vi": "Bắt đầu trận với lá chắn bằng 10% Sinh Lực tối đa."
+    }
+   },
    "evolvesTo": "pet_reflectortoise",
    "divine": false,
    "lore": {
@@ -4879,7 +6672,7 @@
    "family": "fam_mirrorshell",
    "stage": 2,
    "name": {
-    "vi": "Reflectortoise",
+    "vi": "Rùa Phản Quang",
     "en": "Reflectortoise"
    },
    "element": "quang",
@@ -4893,7 +6686,17 @@
     "critBp": 400
    },
    "active": "reflectortoise_ultimate@light",
-   "passive": null,
+   "passive": {
+    "id": "shield_t2",
+    "kind": "shield",
+    "value": 15,
+    "name": {
+     "vi": "Lá Chắn Khởi Đầu II"
+    },
+    "desc": {
+     "vi": "Bắt đầu trận với lá chắn bằng 15% Sinh Lực tối đa."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -4907,7 +6710,7 @@
    "family": "fam_sunbee",
    "stage": 1,
    "name": {
-    "vi": "Sunbee",
+    "vi": "Ong Mặt Trời",
     "en": "Sunbee"
    },
    "element": "quang",
@@ -4921,7 +6724,17 @@
     "critBp": 1000
    },
    "active": "sunbee_skill@light",
-   "passive": null,
+   "passive": {
+    "id": "execute_t1",
+    "kind": "execute",
+    "value": 15,
+    "name": {
+     "vi": "Kết Liễu"
+    },
+    "desc": {
+     "vi": "Gây thêm 15% sát thương lên mục tiêu dưới 30% Sinh Lực."
+    }
+   },
    "evolvesTo": "pet_radiantqueen",
    "divine": false,
    "lore": {
@@ -4935,7 +6748,7 @@
    "family": "fam_sunbee",
    "stage": 2,
    "name": {
-    "vi": "Radiantqueen",
+    "vi": "Ong Chúa Rạng Ngời",
     "en": "Radiantqueen"
    },
    "element": "quang",
@@ -4949,7 +6762,17 @@
     "critBp": 1000
    },
    "active": "radiantqueen_ultimate@light",
-   "passive": "p_radiantqueen",
+   "passive": {
+    "id": "execute_t2",
+    "kind": "execute",
+    "value": 25,
+    "name": {
+     "vi": "Kết Liễu II"
+    },
+    "desc": {
+     "vi": "Gây thêm 25% sát thương lên mục tiêu dưới 30% Sinh Lực."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -4963,7 +6786,7 @@
    "family": "fam_lumidrake",
    "stage": 1,
    "name": {
-    "vi": "Lumidrake",
+    "vi": "Rồng Ánh Sáng",
     "en": "Lumidrake"
    },
    "element": "quang",
@@ -4977,7 +6800,17 @@
     "critBp": 600
    },
    "active": "lumidrake_ultimate@light",
-   "passive": "p_lumidrake",
+   "passive": {
+    "id": "lifesteal_t3",
+    "kind": "lifesteal",
+    "value": 18,
+    "name": {
+     "vi": "Hút Sinh Lực III"
+    },
+    "desc": {
+     "vi": "Hồi lại 18% sát thương gây ra."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -4991,7 +6824,7 @@
    "family": "fam_duskit",
    "stage": 1,
    "name": {
-    "vi": "Duskit",
+    "vi": "Mèo Hoàng Hôn",
     "en": "Duskit"
    },
    "element": "am",
@@ -5005,7 +6838,17 @@
     "critBp": 900
    },
    "active": "duskit_skill@dark",
-   "passive": "p_duskit",
+   "passive": {
+    "id": "execute_t1",
+    "kind": "execute",
+    "value": 15,
+    "name": {
+     "vi": "Kết Liễu"
+    },
+    "desc": {
+     "vi": "Gây thêm 15% sát thương lên mục tiêu dưới 30% Sinh Lực."
+    }
+   },
    "evolvesTo": "pet_umbracat",
    "divine": false,
    "lore": {
@@ -5019,7 +6862,7 @@
    "family": "fam_duskit",
    "stage": 2,
    "name": {
-    "vi": "Umbracat",
+    "vi": "Mèo Bóng Tối",
     "en": "Umbracat"
    },
    "element": "am",
@@ -5033,7 +6876,17 @@
     "critBp": 900
    },
    "active": "umbracat_ultimate@dark",
-   "passive": "p_umbracat",
+   "passive": {
+    "id": "execute_t2",
+    "kind": "execute",
+    "value": 25,
+    "name": {
+     "vi": "Kết Liễu II"
+    },
+    "desc": {
+     "vi": "Gây thêm 25% sát thương lên mục tiêu dưới 30% Sinh Lực."
+    }
+   },
    "evolvesTo": "pet_noctyrant",
    "divine": false,
    "lore": {
@@ -5047,7 +6900,7 @@
    "family": "fam_duskit",
    "stage": 3,
    "name": {
-    "vi": "Noctyrant",
+    "vi": "Bạo Chúa Màn Đêm",
     "en": "Noctyrant"
    },
    "element": "am",
@@ -5061,7 +6914,17 @@
     "critBp": 1000
    },
    "active": "noctyrant_ultimate@dark",
-   "passive": null,
+   "passive": {
+    "id": "execute_t3",
+    "kind": "execute",
+    "value": 35,
+    "name": {
+     "vi": "Kết Liễu III"
+    },
+    "desc": {
+     "vi": "Gây thêm 35% sát thương lên mục tiêu dưới 30% Sinh Lực."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -5075,7 +6938,7 @@
    "family": "fam_flitbat",
    "stage": 1,
    "name": {
-    "vi": "Flitbat",
+    "vi": "Dơi Chập Chờn",
     "en": "Flitbat"
    },
    "element": "am",
@@ -5089,7 +6952,17 @@
     "critBp": 600
    },
    "active": "flitbat_skill@dark",
-   "passive": null,
+   "passive": {
+    "id": "crit_t1",
+    "kind": "crit",
+    "value": 400,
+    "name": {
+     "vi": "Mắt Tinh"
+    },
+    "desc": {
+     "vi": "Tăng 4% tỷ lệ bạo kích."
+    }
+   },
    "evolvesTo": "pet_echowing",
    "divine": false,
    "lore": {
@@ -5103,7 +6976,7 @@
    "family": "fam_flitbat",
    "stage": 2,
    "name": {
-    "vi": "Echowing",
+    "vi": "Dơi Vọng Âm",
     "en": "Echowing"
    },
    "element": "am",
@@ -5117,7 +6990,17 @@
     "critBp": 600
    },
    "active": "echowing_ultimate@dark",
-   "passive": "p_echowing",
+   "passive": {
+    "id": "crit_t2",
+    "kind": "crit",
+    "value": 700,
+    "name": {
+     "vi": "Mắt Tinh II"
+    },
+    "desc": {
+     "vi": "Tăng 7% tỷ lệ bạo kích."
+    }
+   },
    "evolvesTo": "pet_vespergrave",
    "divine": false,
    "lore": {
@@ -5131,7 +7014,7 @@
    "family": "fam_flitbat",
    "stage": 3,
    "name": {
-    "vi": "Vespergrave",
+    "vi": "Dơi Mộ Chiều",
     "en": "Vespergrave"
    },
    "element": "am",
@@ -5145,7 +7028,17 @@
     "critBp": 700
    },
    "active": "vespergrave_ultimate@dark",
-   "passive": null,
+   "passive": {
+    "id": "crit_t3",
+    "kind": "crit",
+    "value": 1000,
+    "name": {
+     "vi": "Mắt Tinh III"
+    },
+    "desc": {
+     "vi": "Tăng 10% tỷ lệ bạo kích."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -5159,7 +7052,7 @@
    "family": "fam_corvlet",
    "stage": 1,
    "name": {
-    "vi": "Corvlet",
+    "vi": "Quạ Con Sáng Mắt",
     "en": "Corvlet"
    },
    "element": "am",
@@ -5173,7 +7066,17 @@
     "critBp": 600
    },
    "active": "corvlet_skill@dark",
-   "passive": "p_corvlet",
+   "passive": {
+    "id": "aura_t1",
+    "kind": "aura",
+    "value": 4,
+    "name": {
+     "vi": "Hào Quang Đồng Tộc"
+    },
+    "desc": {
+     "vi": "Đồng đội cùng nguyên tố tăng 4% Tấn Công."
+    }
+   },
    "evolvesTo": "pet_ravenoir",
    "divine": false,
    "lore": {
@@ -5187,7 +7090,7 @@
    "family": "fam_corvlet",
    "stage": 2,
    "name": {
-    "vi": "Ravenoir",
+    "vi": "Quạ Đen Huyền",
     "en": "Ravenoir"
    },
    "element": "am",
@@ -5201,7 +7104,17 @@
     "critBp": 600
    },
    "active": "ravenoir_ultimate@dark",
-   "passive": null,
+   "passive": {
+    "id": "aura_t2",
+    "kind": "aura",
+    "value": 6,
+    "name": {
+     "vi": "Hào Quang Đồng Tộc II"
+    },
+    "desc": {
+     "vi": "Đồng đội cùng nguyên tố tăng 6% Tấn Công."
+    }
+   },
    "evolvesTo": "pet_corvonarch",
    "divine": false,
    "lore": {
@@ -5215,7 +7128,7 @@
    "family": "fam_corvlet",
    "stage": 3,
    "name": {
-    "vi": "Corvonarch",
+    "vi": "Quạ Chúa Hắc Vũ",
     "en": "Corvonarch"
    },
    "element": "am",
@@ -5229,7 +7142,17 @@
     "critBp": 700
    },
    "active": "corvonarch_ultimate@dark",
-   "passive": "p_corvonarch",
+   "passive": {
+    "id": "aura_t3",
+    "kind": "aura",
+    "value": 9,
+    "name": {
+     "vi": "Hào Quang Đồng Tộc III"
+    },
+    "desc": {
+     "vi": "Đồng đội cùng nguyên tố tăng 9% Tấn Công."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -5243,7 +7166,7 @@
    "family": "fam_wispooky",
    "stage": 1,
    "name": {
-    "vi": "Wispooky",
+    "vi": "Ma Nhỏ Tinh Nghịch",
     "en": "Wispooky"
    },
    "element": "am",
@@ -5257,7 +7180,17 @@
     "critBp": 500
    },
    "active": "wispooky_skill@dark",
-   "passive": "p_wispooky",
+   "passive": {
+    "id": "execute_t1",
+    "kind": "execute",
+    "value": 15,
+    "name": {
+     "vi": "Kết Liễu"
+    },
+    "desc": {
+     "vi": "Gây thêm 15% sát thương lên mục tiêu dưới 30% Sinh Lực."
+    }
+   },
    "evolvesTo": "pet_phantomist",
    "divine": false,
    "lore": {
@@ -5271,7 +7204,7 @@
    "family": "fam_wispooky",
    "stage": 2,
    "name": {
-    "vi": "Phantomist",
+    "vi": "Ma Sương Mù",
     "en": "Phantomist"
    },
    "element": "am",
@@ -5285,7 +7218,17 @@
     "critBp": 500
    },
    "active": "phantomist_ultimate@dark",
-   "passive": null,
+   "passive": {
+    "id": "execute_t2",
+    "kind": "execute",
+    "value": 25,
+    "name": {
+     "vi": "Kết Liễu II"
+    },
+    "desc": {
+     "vi": "Gây thêm 25% sát thương lên mục tiêu dưới 30% Sinh Lực."
+    }
+   },
    "evolvesTo": "pet_spectreign",
    "divine": false,
    "lore": {
@@ -5299,7 +7242,7 @@
    "family": "fam_wispooky",
    "stage": 3,
    "name": {
-    "vi": "Spectreign",
+    "vi": "Chúa Tể U Linh",
     "en": "Spectreign"
    },
    "element": "am",
@@ -5313,7 +7256,17 @@
     "critBp": 600
    },
    "active": "spectreign_ultimate@dark",
-   "passive": null,
+   "passive": {
+    "id": "execute_t3",
+    "kind": "execute",
+    "value": 35,
+    "name": {
+     "vi": "Kết Liễu III"
+    },
+    "desc": {
+     "vi": "Gây thêm 35% sát thương lên mục tiêu dưới 30% Sinh Lực."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -5327,7 +7280,7 @@
    "family": "fam_dreamlop",
    "stage": 1,
    "name": {
-    "vi": "Dreamlop",
+    "vi": "Thỏ Cụp Tai Mộng",
     "en": "Dreamlop"
    },
    "element": "am",
@@ -5341,7 +7294,17 @@
     "critBp": 400
    },
    "active": "dreamlop_skill@dark",
-   "passive": null,
+   "passive": {
+    "id": "aura_t1",
+    "kind": "aura",
+    "value": 4,
+    "name": {
+     "vi": "Hào Quang Đồng Tộc"
+    },
+    "desc": {
+     "vi": "Đồng đội cùng nguyên tố tăng 4% Tấn Công."
+    }
+   },
    "evolvesTo": "pet_somnihare",
    "divine": false,
    "lore": {
@@ -5355,7 +7318,7 @@
    "family": "fam_dreamlop",
    "stage": 2,
    "name": {
-    "vi": "Somnihare",
+    "vi": "Thỏ Say Ngủ",
     "en": "Somnihare"
    },
    "element": "am",
@@ -5369,7 +7332,17 @@
     "critBp": 400
    },
    "active": "somnihare_ultimate@dark",
-   "passive": "p_somnihare",
+   "passive": {
+    "id": "aura_t2",
+    "kind": "aura",
+    "value": 6,
+    "name": {
+     "vi": "Hào Quang Đồng Tộc II"
+    },
+    "desc": {
+     "vi": "Đồng đội cùng nguyên tố tăng 6% Tấn Công."
+    }
+   },
    "evolvesTo": "pet_lunadream",
    "divine": false,
    "lore": {
@@ -5383,7 +7356,7 @@
    "family": "fam_dreamlop",
    "stage": 3,
    "name": {
-    "vi": "Lunadream",
+    "vi": "Thỏ Mộng Trăng",
     "en": "Lunadream"
    },
    "element": "am",
@@ -5397,7 +7370,17 @@
     "critBp": 500
    },
    "active": "lunadream_ultimate@dark",
-   "passive": "p_lunadream",
+   "passive": {
+    "id": "aura_t3",
+    "kind": "aura",
+    "value": 9,
+    "name": {
+     "vi": "Hào Quang Đồng Tộc III"
+    },
+    "desc": {
+     "vi": "Đồng đội cùng nguyên tố tăng 9% Tấn Công."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -5411,7 +7394,7 @@
    "family": "fam_shadeleon",
    "stage": 1,
    "name": {
-    "vi": "Shadeleon",
+    "vi": "Tắc Kè Bóng Râm",
     "en": "Shadeleon"
    },
    "element": "am",
@@ -5425,7 +7408,18 @@
     "critBp": 500
    },
    "active": "shadeleon_skill@dark",
-   "passive": null,
+   "passive": {
+    "id": "stat_spd_t1",
+    "kind": "stat",
+    "value": 6,
+    "name": {
+     "vi": "Tốc Độ Bẩm Sinh"
+    },
+    "desc": {
+     "vi": "Tăng 6% Tốc Độ."
+    },
+    "stat": "spd"
+   },
    "evolvesTo": "pet_voidchameleon",
    "divine": false,
    "lore": {
@@ -5439,7 +7433,7 @@
    "family": "fam_shadeleon",
    "stage": 2,
    "name": {
-    "vi": "Voidchameleon",
+    "vi": "Tắc Kè Hư Không",
     "en": "Voidchameleon"
    },
    "element": "am",
@@ -5453,7 +7447,18 @@
     "critBp": 500
    },
    "active": "voidchameleon_ultimate@dark",
-   "passive": "p_voidchameleon",
+   "passive": {
+    "id": "stat_spd_t2",
+    "kind": "stat",
+    "value": 10,
+    "name": {
+     "vi": "Tốc Độ Bẩm Sinh II"
+    },
+    "desc": {
+     "vi": "Tăng 10% Tốc Độ."
+    },
+    "stat": "spd"
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -5467,7 +7472,7 @@
    "family": "fam_snuffwick",
    "stage": 1,
    "name": {
-    "vi": "Snuffwick",
+    "vi": "Nến Tắt Lửa Xanh",
     "en": "Snuffwick"
    },
    "element": "am",
@@ -5481,7 +7486,17 @@
     "critBp": 700
    },
    "active": "snuffwick_skill@dark",
-   "passive": null,
+   "passive": {
+    "id": "lifesteal_t1",
+    "kind": "lifesteal",
+    "value": 8,
+    "name": {
+     "vi": "Hút Sinh Lực"
+    },
+    "desc": {
+     "vi": "Hồi lại 8% sát thương gây ra."
+    }
+   },
    "evolvesTo": "pet_gloomcandle",
    "divine": false,
    "lore": {
@@ -5495,7 +7510,7 @@
    "family": "fam_snuffwick",
    "stage": 2,
    "name": {
-    "vi": "Gloomcandle",
+    "vi": "Nến U Sầu",
     "en": "Gloomcandle"
    },
    "element": "am",
@@ -5509,7 +7524,17 @@
     "critBp": 700
    },
    "active": "gloomcandle_ultimate@dark",
-   "passive": "p_gloomcandle",
+   "passive": {
+    "id": "lifesteal_t2",
+    "kind": "lifesteal",
+    "value": 12,
+    "name": {
+     "vi": "Hút Sinh Lực II"
+    },
+    "desc": {
+     "vi": "Hồi lại 12% sát thương gây ra."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -5523,7 +7548,7 @@
    "family": "fam_webbit",
    "stage": 1,
    "name": {
-    "vi": "Webbit",
+    "vi": "Nhện Con Giăng Tơ",
     "en": "Webbit"
    },
    "element": "am",
@@ -5537,7 +7562,17 @@
     "critBp": 700
    },
    "active": "webbit_skill@dark",
-   "passive": null,
+   "passive": {
+    "id": "crit_t1",
+    "kind": "crit",
+    "value": 400,
+    "name": {
+     "vi": "Mắt Tinh"
+    },
+    "desc": {
+     "vi": "Tăng 4% tỷ lệ bạo kích."
+    }
+   },
    "evolvesTo": "pet_nightweaver",
    "divine": false,
    "lore": {
@@ -5551,7 +7586,7 @@
    "family": "fam_webbit",
    "stage": 2,
    "name": {
-    "vi": "Nightweaver",
+    "vi": "Nhện Dệt Đêm",
     "en": "Nightweaver"
    },
    "element": "am",
@@ -5565,7 +7600,17 @@
     "critBp": 700
    },
    "active": "nightweaver_ultimate@dark",
-   "passive": null,
+   "passive": {
+    "id": "crit_t2",
+    "kind": "crit",
+    "value": 700,
+    "name": {
+     "vi": "Mắt Tinh II"
+    },
+    "desc": {
+     "vi": "Tăng 7% tỷ lệ bạo kích."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -5579,7 +7624,7 @@
    "family": "fam_eclipsar",
    "stage": 1,
    "name": {
-    "vi": "Eclipsar",
+    "vi": "Sói Nhật Thực",
     "en": "Eclipsar"
    },
    "element": "am",
@@ -5593,7 +7638,17 @@
     "critBp": 800
    },
    "active": "eclipsar_ultimate@dark",
-   "passive": null,
+   "passive": {
+    "id": "execute_t3",
+    "kind": "execute",
+    "value": 35,
+    "name": {
+     "vi": "Kết Liễu III"
+    },
+    "desc": {
+     "vi": "Gây thêm 35% sát thương lên mục tiêu dưới 30% Sinh Lực."
+    }
+   },
    "evolvesTo": null,
    "divine": false,
    "lore": {
@@ -5621,7 +7676,18 @@
     "critBp": 600
    },
    "active": "dv_aurelion_u@light",
-   "passive": "p_dv_aurelion",
+   "passive": {
+    "id": "stat_hp_t4",
+    "kind": "stat",
+    "value": 20,
+    "name": {
+     "vi": "Sinh Lực Bẩm Sinh Thần"
+    },
+    "desc": {
+     "vi": "Tăng 20% Sinh Lực."
+    },
+    "stat": "hp"
+   },
    "evolvesTo": null,
    "divine": true,
    "lore": {
@@ -5649,7 +7715,17 @@
     "critBp": 800
    },
    "active": "dv_diamaris_u@water",
-   "passive": "p_dv_diamaris",
+   "passive": {
+    "id": "crit_t4",
+    "kind": "crit",
+    "value": 1300,
+    "name": {
+     "vi": "Mắt Tinh Thần"
+    },
+    "desc": {
+     "vi": "Tăng 13% tỷ lệ bạo kích."
+    }
+   },
    "evolvesTo": null,
    "divine": true,
    "lore": {
@@ -5677,7 +7753,17 @@
     "critBp": 1200
    },
    "active": "dv_regalwing_u@fire",
-   "passive": null,
+   "passive": {
+    "id": "execute_t4",
+    "kind": "execute",
+    "value": 45,
+    "name": {
+     "vi": "Kết Liễu Thần"
+    },
+    "desc": {
+     "vi": "Gây thêm 45% sát thương lên mục tiêu dưới 30% Sinh Lực."
+    }
+   },
    "evolvesTo": null,
    "divine": true,
    "lore": {
@@ -5705,7 +7791,18 @@
     "critBp": 900
    },
    "active": "dv_opulynx_u@lightning",
-   "passive": null,
+   "passive": {
+    "id": "stat_spd_t4",
+    "kind": "stat",
+    "value": 20,
+    "name": {
+     "vi": "Tốc Độ Bẩm Sinh Thần"
+    },
+    "desc": {
+     "vi": "Tăng 20% Tốc Độ."
+    },
+    "stat": "spd"
+   },
    "evolvesTo": null,
    "divine": true,
    "lore": {
@@ -5733,7 +7830,18 @@
     "critBp": 500
    },
    "active": "dv_jadeheart_u@nature",
-   "passive": "p_dv_jadeheart",
+   "passive": {
+    "id": "stat_hp_t4",
+    "kind": "stat",
+    "value": 20,
+    "name": {
+     "vi": "Sinh Lực Bẩm Sinh Thần"
+    },
+    "desc": {
+     "vi": "Tăng 20% Sinh Lực."
+    },
+    "stat": "hp"
+   },
    "evolvesTo": null,
    "divine": true,
    "lore": {
@@ -5761,7 +7869,18 @@
     "critBp": 600
    },
    "active": "dv_lanternix_u@fire",
-   "passive": "p_dv_lanternix",
+   "passive": {
+    "id": "stat_hp_t4",
+    "kind": "stat",
+    "value": 20,
+    "name": {
+     "vi": "Sinh Lực Bẩm Sinh Thần"
+    },
+    "desc": {
+     "vi": "Tăng 20% Sinh Lực."
+    },
+    "stat": "hp"
+   },
    "evolvesTo": null,
    "divine": true,
    "lore": {
@@ -5789,7 +7908,18 @@
     "critBp": 500
    },
    "active": "dv_frostbloom_u@water",
-   "passive": null,
+   "passive": {
+    "id": "stat_hp_t4",
+    "kind": "stat",
+    "value": 20,
+    "name": {
+     "vi": "Sinh Lực Bẩm Sinh Thần"
+    },
+    "desc": {
+     "vi": "Tăng 20% Sinh Lực."
+    },
+    "stat": "hp"
+   },
    "evolvesTo": null,
    "divine": true,
    "lore": {
@@ -5817,7 +7947,18 @@
     "critBp": 800
    },
    "active": "dv_sakuranne_u@nature",
-   "passive": "p_dv_sakuranne",
+   "passive": {
+    "id": "stat_atk_t4",
+    "kind": "stat",
+    "value": 20,
+    "name": {
+     "vi": "Tấn Công Bẩm Sinh Thần"
+    },
+    "desc": {
+     "vi": "Tăng 20% Tấn Công."
+    },
+    "stat": "atk"
+   },
    "evolvesTo": null,
    "divine": true,
    "lore": {
@@ -5845,7 +7986,18 @@
     "critBp": 1100
    },
    "active": "dv_galekite_u@wind",
-   "passive": null,
+   "passive": {
+    "id": "stat_spd_t4",
+    "kind": "stat",
+    "value": 20,
+    "name": {
+     "vi": "Tốc Độ Bẩm Sinh Thần"
+    },
+    "desc": {
+     "vi": "Tăng 20% Tốc Độ."
+    },
+    "stat": "spd"
+   },
    "evolvesTo": null,
    "divine": true,
    "lore": {
@@ -5873,7 +8025,18 @@
     "critBp": 800
    },
    "active": "dv_harvestmoon_u@dark",
-   "passive": null,
+   "passive": {
+    "id": "stat_spd_t4",
+    "kind": "stat",
+    "value": 20,
+    "name": {
+     "vi": "Tốc Độ Bẩm Sinh Thần"
+    },
+    "desc": {
+     "vi": "Tăng 20% Tốc Độ."
+    },
+    "stat": "spd"
+   },
    "evolvesTo": null,
    "divine": true,
    "lore": {
@@ -5901,7 +8064,17 @@
     "critBp": 1200
    },
    "active": "dv_nebulon_u@dark",
-   "passive": "p_dv_nebulon",
+   "passive": {
+    "id": "execute_t4",
+    "kind": "execute",
+    "value": 45,
+    "name": {
+     "vi": "Kết Liễu Thần"
+    },
+    "desc": {
+     "vi": "Gây thêm 45% sát thương lên mục tiêu dưới 30% Sinh Lực."
+    }
+   },
    "evolvesTo": null,
    "divine": true,
    "lore": {
@@ -5929,7 +8102,18 @@
     "critBp": 600
    },
    "active": "dv_astravel_u@light",
-   "passive": "p_dv_astravel",
+   "passive": {
+    "id": "stat_hp_t4",
+    "kind": "stat",
+    "value": 20,
+    "name": {
+     "vi": "Sinh Lực Bẩm Sinh Thần"
+    },
+    "desc": {
+     "vi": "Tăng 20% Sinh Lực."
+    },
+    "stat": "hp"
+   },
    "evolvesTo": null,
    "divine": true,
    "lore": {
@@ -5957,7 +8141,17 @@
     "critBp": 500
    },
    "active": "dv_quasark_u@water",
-   "passive": "p_dv_quasark",
+   "passive": {
+    "id": "shield_t4",
+    "kind": "shield",
+    "value": 30,
+    "name": {
+     "vi": "Lá Chắn Khởi Đầu Thần"
+    },
+    "desc": {
+     "vi": "Bắt đầu trận với lá chắn bằng 30% Sinh Lực tối đa."
+    }
+   },
    "evolvesTo": null,
    "divine": true,
    "lore": {
@@ -5985,7 +8179,17 @@
     "critBp": 900
    },
    "active": "dv_solflare_u@fire",
-   "passive": "p_dv_solflare",
+   "passive": {
+    "id": "crit_t4",
+    "kind": "crit",
+    "value": 1300,
+    "name": {
+     "vi": "Mắt Tinh Thần"
+    },
+    "desc": {
+     "vi": "Tăng 13% tỷ lệ bạo kích."
+    }
+   },
    "evolvesTo": null,
    "divine": true,
    "lore": {
@@ -6013,7 +8217,18 @@
     "critBp": 900
    },
    "active": "dv_orbiwisp_u@lightning",
-   "passive": null,
+   "passive": {
+    "id": "stat_spd_t4",
+    "kind": "stat",
+    "value": 20,
+    "name": {
+     "vi": "Tốc Độ Bẩm Sinh Thần"
+    },
+    "desc": {
+     "vi": "Tăng 20% Tốc Độ."
+    },
+    "stat": "spd"
+   },
    "evolvesTo": null,
    "divine": true,
    "lore": {

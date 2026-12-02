@@ -69,12 +69,14 @@ export function petStats(cat: Catalog, p: PetInstance): Stats {
   const core = (base: number, mod: number, talentPct: number) =>
     Math.floor(base * q.statPct / 100 * p.aptitude / 100 * mod / 100 * mul / 100_000_000 * (100 + talentPct) / 100);
   const eq = p.equipmentStats ?? {};
+  // innate passive: flat % stat bonus or crit (other passive kinds act inside the battle engine)
+  const ps = f.passive; const pv = (stat: string) => (ps && ps.kind === 'stat' && ps.stat === stat ? ps.value : 0);
   return {
-    hp: core(f.base.hp, m.hp, t('hp_pct')) + (eq.hp ?? 0),
-    atk: core(f.base.atk, m.atk, t('atk_pct')) + (eq.atk ?? 0),
-    def: core(f.base.def, m.def, t('def_pct')) + (eq.def ?? 0),
-    spd: Math.min(cat.balance.battle.speedCap, Math.floor(f.base.spd * m.spd / 100 * (100 + t('spd_pct')) / 100 * (100 + 2 * (p.stars - 1)) / 100) + (eq.spd ?? 0)),
-    critBp: f.base.critBp + t('crit_pct') * 100 + (eq.critBp ?? 0),
+    hp: core(f.base.hp, m.hp, t('hp_pct') + pv('hp')) + (eq.hp ?? 0),
+    atk: core(f.base.atk, m.atk, t('atk_pct') + pv('atk')) + (eq.atk ?? 0),
+    def: core(f.base.def, m.def, t('def_pct') + pv('def')) + (eq.def ?? 0),
+    spd: Math.min(cat.balance.battle.speedCap, Math.floor(f.base.spd * m.spd / 100 * (100 + t('spd_pct') + pv('spd')) / 100 * (100 + 2 * (p.stars - 1)) / 100) + (eq.spd ?? 0)),
+    critBp: f.base.critBp + t('crit_pct') * 100 + (eq.critBp ?? 0) + (ps && ps.kind === 'crit' ? ps.value : 0),
     critDmgPct: cat.balance.battle.critDmgBasePct + t('crit_dmg_pct') + (eq.critDmgPct ?? 0),
     acc: cat.balance.battle.accBase + m.acc + t('acc_pct') + (eq.acc ?? 0),
     eva: m.eva + t('eva_pct') + (eq.eva ?? 0),

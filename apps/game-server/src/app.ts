@@ -10,6 +10,7 @@ import { gameRoutes } from './routes/game.js';
 import { petRoutes } from './routes/pets.js';
 import { battleRoutes } from './routes/battle.js';
 import { socialRoutes } from './routes/social.js';
+import { equipmentRoutes } from './routes/equipment.js';
 
 export interface Limits { registerPerHour: number; loginPerIp10m: number; loginPerAccount10m: number; requestsPerMinute: number; battlesPerMinute: number; eggsPerMinute: number }
 export const DEFAULT_LIMITS: Limits = { registerPerHour: 10, loginPerIp10m: 30, loginPerAccount10m: 10, requestsPerMinute: 120, battlesPerMinute: 20, eggsPerMinute: 30 };
@@ -66,7 +67,7 @@ export async function buildApp(d: Deps) {
   });
 
   await app.register(async (r) => {
-    await authRoutes(r, d); await gameRoutes(r, d); await petRoutes(r, d); await battleRoutes(r, d); await socialRoutes(r, d);
+    await authRoutes(r, d); await gameRoutes(r, d); await petRoutes(r, d); await battleRoutes(r, d); await socialRoutes(r, d); await equipmentRoutes(r, d);
   }, { prefix: '/v1' });
   return app;
 }
@@ -79,12 +80,18 @@ declare module 'fastify' {
 export async function idempotent<T>(d: Deps, req: FastifyRequest, route: string, fn: () => Promise<T>): Promise<T> {
   const key = req.headers['idempotency-key'];
   if (typeof key !== 'string' || key.length < 8 || key.length > 80) throw new ApiError(400, 'idempotency_key_required');
-  const prior = await d.pool.query('SELECT route, response FROM idempotency WHERE account_id=$1 AND key=$2', [req.accountId, key]);
-  if (prior.rowCount) {
+  // claim the key first: a concurrent duplicate sees the claim and gets 409 request_in_progress (clients retry with backoff)
+  const claim = await d.pool.query('INSERT INTO idempotency (account_id, key, route, response) VALUES ($1,$2,$3,NULL) ON CONFLICT DO NOTHING RETURNING key', [req.accountId, key, route]);
+  if (!claim.rowCount) {
+    const prior = await d.pool.query('SELECT route, response FROM idempotency WHERE account_id=$1 AND key=$2', [req.accountId, key]);
+    if (!prior.rowCount) throw new ApiError(409, 'request_in_progress');
     if (prior.rows[0].route !== route) throw new ApiError(409, 'idempotency_key_reused');
+    if (prior.rows[0].response == null) throw new ApiError(409, 'request_in_progress');
     return { ...prior.rows[0].response, replay: true } as T;
   }
-  const res = await fn();
-  await d.pool.query('INSERT INTO idempotency (account_id, key, route, response) VALUES ($1,$2,$3,$4) ON CONFLICT DO NOTHING', [req.accountId, key, route, JSON.stringify(res)]);
+  let res: T;
+  try { res = await fn(); }
+  catch (e) { await d.pool.query('DELETE FROM idempotency WHERE account_id=$1 AND key=$2 AND response IS NULL', [req.accountId, key]); throw e; }   // failed work can be retried with the same key
+  await d.pool.query('UPDATE idempotency SET response=$3 WHERE account_id=$1 AND key=$2', [req.accountId, key, JSON.stringify(res)]);
   return res;
 }

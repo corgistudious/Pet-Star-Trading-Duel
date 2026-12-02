@@ -1,3 +1,4 @@
+export interface PassiveDef { id: string; kind: 'stat' | 'crit' | 'berserk' | 'regen' | 'lifesteal' | 'thorns' | 'shield' | 'aura' | 'execute'; value: number; stat?: 'atk' | 'def' | 'hp' | 'spd'; name: { vi: string }; desc: { vi: string } }
 export interface QualityDef { id: string; name: string; order: number; maxStars: number; maxEnhance: number; maxTalents: number; statPct: number; charm: number; color: string }
 export interface AptitudeDef { id: string; min: number; max: number }
 export interface EggDef { id: string; name: string; currency: 'BEAN' | 'STAR'; price: number; maxPerOpen: number; quality: Record<string, number> }
@@ -13,7 +14,9 @@ export interface Balance {
   resonance: { sameElement: { count: number; atkPct?: number; hpPct?: number }[]; mixedSpecialties: { distinct: number; allPct: number }[] };
   growth: { levelCapBase: number; levelCapPerStar: number; levelPct: number; starPct: number; enhancePct: number; evolvePct: number; awakenPct: number };
   battle: { maxRounds: number; energyStart: number; energyPerAction: number; energyPerHit: number; energyMax: number; critDmgBasePct: number; accBase: number; maxActionsPerBattle: number; speedCap: number };
-  equipment: { slots: string[]; qualities: string[]; refine: Record<string, { basePpm: number; luckPpmPerFail: number; pityFails: number }>; notSoldDirectly: string[] };
+  equipment: { slots: string[]; qualities: string[]; refine: Record<string, { basePpm: number; luckPpmPerFail: number; pityFails: number }>; notSoldDirectly: string[];
+    mainStat: Record<string, { stat: string; base: number }>; qualityPct: Record<string, number>; subCount: Record<string, number>; subStats: { stat: string; min: number; max: number }[];
+    refineCost: Record<string, Record<string, number>>; craft: Record<string, { need: number; quality: string }>; doChancePpm: number; decompose: Record<string, number>; decomposeTo: Record<string, string>; maxPerAccount: number };
   adventure: { eliteEvery: number; bossEvery: number; powerGrowthPct: number; powerBase: number; levelPerStage: number };
   tower: { powerBase: number; powerGrowthPct: number; bossEvery: number; rewardBands: { from: number; to: number | null; reward: string }[]; chestEvery: number };
   idle: { maxHours: number; beansPerMinuteBase: number; beansPerMinutePerStage: number; expPerMinuteBase: number };
@@ -22,7 +25,7 @@ export interface Balance {
 }
 export interface SpeciesForm {
   id: string; family: string; stage: number; name: { vi: string; en: string }; element: string; specialty: string;
-  base: { hp: number; atk: number; def: number; spd: number; critBp: number }; active: string | null; passive: string | null;
+  base: { hp: number; atk: number; def: number; spd: number; critBp: number }; active: string | null; passive: PassiveDef | null; lore?: { vi: string; en?: string };
   evolvesTo: string | null; divine: boolean; sprite: string;
 }
 export interface SkillEffect { op: string; power?: number; status?: string | null; chance?: number; turns?: number; on?: string | null; amount?: number }

@@ -1,0 +1,81 @@
+# family: tên từng hình thái theo thứ tự tiến hóa (phân cách bằng |). Nguyên bản, không dùng tên của trò chơi khác.
+emberkit: Mèo Than Hồng|Linh Miêu Tro Lửa|Linh Miêu Hỏa Ngục
+puddlotl: Kỳ Giông Vũng Nước|Kỳ Giông Gợn Sóng|Vương Miện Thủy Triều
+zipmunk: Sóc Chớp Nhoáng|Sóc Lôi Điện
+halowl: Cú Hào Quang
+gloomoth: Bướm Đêm U Mộng
+teapip: Ấm Trà Tí Hon|Rồng Ấm Sắc|Long Vương Ấm Đồng
+wickling: Bấc Nến Nhỏ|Kỳ Nhông Sáp Thơm|Chúa Tể Đèn Chùm
+chilipop: Ớt Nổ Lách Tách|Nhím Ớt Cay|Hổ Ớt Hiểm
+magmite: Rùa Dung Nham Nhỏ|Rùa Miệng Núi|Đại Rùa Hỏa Sơn
+flickfinch: Sẻ Tia Lửa|Cánh Lửa Rực|Phượng Lông Mặt Trời
+coalcub: Gấu Con Than Đá|Gấu Bếp Lửa|Gấu Lò Nung
+blazelamb: Cừu Non Lửa Rực|Cừu Đực Lò Rèn
+toastbun: Thỏ Bánh Mì Nướng|Thỏ Lò Bánh
+furnacrab: Cua Lò Than
+jellume: Sứa Đèn Nhỏ|Sứa Đèn Lồng|Sứa Ánh Vực Thẳm
+pupsplash: Hải Cẩu Té Nước|Hải Cẩu Băng Trôi|Hải Cẩu Vòm Băng
+seacolt: Ngựa Biển Non|Tuấn Mã Sóng Bạc|Thần Mã Sóng Thần
+shellotter: Rái Cá Vỏ Sò|Rái Cá Dòng Sông|Rái Cá Thác Lũ
+puddleap: Ếch Nhảy Vũng|Ếch Gọi Mưa|Cóc Bão Tố
+inklet: Mực Con Tinh Nghịch|Bạch Tuộc Thư Sinh|Bạch Tuộc Thư Pháp
+raylet: Đuối Con Lấp Lánh|Đuối Hoàng Gia
+clamby: Sò Nhút Nhát|Chúa Ngọc Trai
+moonwhale: Cá Voi Trăng
+sporelet: Nấm Bào Tử|Hươu Rêu Xanh|Chúa Tể Sợi Nấm
+budbun: Thỏ Chồi Non|Thỏ Nở Hoa|Thỏ Rừng Xanh Biếc
+pricklet: Mèo Gai Nhỏ|Mèo Xương Rồng|Sư Tử Sa Mạc Gai
+ladyling: Bọ Rùa Con|Bọ Cánh Ngọc|Nữ Hoàng Bọ Hung
+matchub: Gấu Trúc Trà Xanh|Gấu Trúc Pha Trà|Gấu Trúc Hương Trà
+snailbloom: Ốc Sên Nở Hoa|Ốc Sên Vườn Treo|Ốc Thần Vườn Cảnh
+pollibee: Ong Phấn Hoa|Ong Lông Mật|Ong Chúa Tổ Vàng
+lotusling: Sen Con Bay Lượn|Cá Chép Hoa Súng
+tendrilly: Dây Leo Tí Hon|Mãng Xà Thường Xuân
+elderbark: Cổ Thụ Hiền Giả
+gemhog: Nhím Đá Quý|Nhím Thạch Anh|Nhím Mắt Mèo
+molepip: Chuột Chũi Nhỏ|Chuột Chũi Đèn Lồng|Thiếu Tá Mũi Khoan
+pebblet: Cún Sỏi Tròn|Chó Săn Đá Núi|Ngao Đá Vách
+rollpip: Tê Tê Lăn Tròn|Tê Tê Đồi Cát|Pháo Đài Tê Tê
+sandmeer: Cầy Cát Canh Gác|Lính Canh Đồi Cát|Hộ Vệ Ảo Ảnh
+pebblehorn: Tê Giác Sừng Sỏi|Tê Giác Đá Tảng|Tê Giác Ngà Bazan
+orelet: Lợn Con Quặng Sắt|Lợn Rừng Thép|Lợn Thần Bí Ngân
+fossilet: Hóa Thạch Tí Hon|Long Hổ Phách
+terrapot: Bình Gốm Tinh Nghịch|Đại Bình Cổ
+peakwarden: Thần Canh Đỉnh Núi
+plugsnap: Thằn Lằn Phích Cắm|Thằn Lằn Đuôi Ổ Điện|Điện Long Lưới Lửa
+staticlamb: Cừu Tĩnh Điện|Cừu Cái Điện Năng|Cừu Đực Giông Tố
+coilbug: Bọ Cuộn Dây|Rệp Tesla|Bọ Cánh Hồ Quang
+kitezap: Diều Chớp Nhỏ|Diều Giật Điện|Cắt Bão Giông
+boltcub: Hổ Con Tia Sét|Mèo Mướp Điện|Mãnh Hổ Sấm Rền
+glowgecko: Tắc Kè Phát Sáng|Kỳ Đà Neon|Rồng Plasma
+zeelet: Lươn Điện Con|Cá Mút Đá Đèn
+antennut: Cua Ăng-ten Nhỏ|Cua Tín Hiệu
+stormherald: Sứ Giả Bão Lôi
+puffwool: Cừu Bông Gòn|Cừu Mây Tích|Cừu Đực Mây Mưa
+foldlet: Giấy Gấp Tí Hon|Hạc Giấy|Hoàng Bướm Xếp Giấy
+dandefluff: Bồ Công Anh Bông|Hạt Giống Bay|Thần Gió Nhẹ
+hummbit: Chim Ruồi Vù Vù|Chim Xoáy Gió|Lốc Xoáy Mật Hoa
+glidelet: Sóc Bay Nhỏ|Sóc Lượn Trời|Phong Lượn Vạn Dặm
+swiftlet: Chim Yến Nhanh Nhẹn|Én Gió Lớn|Cánh Cuồng Phong
+tumblepuff: Bóng Gió Lăn Lóc|Lốc Bụi Xoay
+chimelet: Chuông Gió Nhỏ|Kỳ Lân Chuông Gió
+floatlet: Bong Bóng Mây|Sứa Trời
+aeolion: Sư Tử Thần Gió
+twinkbun: Thỏ Lấp Lánh|Thỏ Ngôi Sao|Thỏ Chòm Sao
+glintpupa: Nhộng Lấp Lánh|Bướm Lăng Kính|Bướm Cực Quang
+dawnpup: Cún Bình Minh|Chó Mặt Trời|Thần Khuyển Thái Dương
+gleamfoal: Ngựa Con Ánh Sáng|Kỳ Lân Quang Minh|Thiên Mã Tinh Tú
+wisplet: Đốm Sáng Nhỏ|Ma Trơi Đèn Lồng|Đuốc Thánh Đường
+glowala: Gấu Túi Ánh Trăng|Gấu Túi Nguyệt Quang
+mirrorshell: Rùa Vỏ Gương|Rùa Phản Quang
+sunbee: Ong Mặt Trời|Ong Chúa Rạng Ngời
+lumidrake: Rồng Ánh Sáng
+duskit: Mèo Hoàng Hôn|Mèo Bóng Tối|Bạo Chúa Màn Đêm
+flitbat: Dơi Chập Chờn|Dơi Vọng Âm|Dơi Mộ Chiều
+corvlet: Quạ Con Sáng Mắt|Quạ Đen Huyền|Quạ Chúa Hắc Vũ
+wispooky: Ma Nhỏ Tinh Nghịch|Ma Sương Mù|Chúa Tể U Linh
+dreamlop: Thỏ Cụp Tai Mộng|Thỏ Say Ngủ|Thỏ Mộng Trăng
+shadeleon: Tắc Kè Bóng Râm|Tắc Kè Hư Không
+snuffwick: Nến Tắt Lửa Xanh|Nến U Sầu
+webbit: Nhện Con Giăng Tơ|Nhện Dệt Đêm
+eclipsar: Sói Nhật Thực

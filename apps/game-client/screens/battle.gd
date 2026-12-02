@@ -58,7 +58,7 @@ func _play(log: Array) -> void:
 					tw.tween_property(sp, "position:y", dir, 0.08 / speed); tw.tween_property(sp, "position:y", 0.0, 0.1 / speed)
 					if kind_e == "skill": _float(a, Game.display.skills.get(units[a].get("skill", ""), "Kỹ năng"), Color("#ffe27a"))
 				await _wait(0.18 if kind_e == "basic" else 0.35)
-			"dmg", "counter", "burn", "poison":
+			"dmg", "counter", "burn", "poison", "thorns":
 				_hit(b, v, flag)
 				await _wait(0.12)
 			"heal", "regen":

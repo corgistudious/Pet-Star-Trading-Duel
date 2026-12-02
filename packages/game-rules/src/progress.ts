@@ -72,16 +72,21 @@ export function towerReward(cat: Catalog, floor: number) {
     default: out.equip_do_chance = 1; out.equip_shard_do = 3; break;
   }
   if (floor % cat.balance.tower.chestEvery === 0) out.chest_tower = 1;
-  if (floor % 10 === 0) out.STAR = 10;
+  if (floor % 10 === 0) { out.STAR = 10; out.refine_stone = 1 + Math.floor(floor / 50); }
   return { band: band.reward, items: out };
 }
 
 export function adventureReward(cat: Catalog, stage: number, firstClear: boolean) {
   const items: Record<string, number> = { BEAN: 300 + stage * 40, exp: 50 + stage * 6 };
   if (firstClear) {
-    if (stage % 10 === 0) { items.STAR = 20; items.enhance_stone = 5; }
+    if (stage % 10 === 0) { items.STAR = 20; items.enhance_stone = 5; items.equip_box_adv = 1; }
     if (stage % cat.balance.adventure.eliteEvery === 0) items.pet_shard = 20;
-    if (stage % cat.balance.adventure.bossEvery === 0) { items.STAR = (items.STAR ?? 0) + 100; items.egg_cao_cap = 1; }
+    if (stage % cat.balance.adventure.bossEvery === 0) { items.STAR = (items.STAR ?? 0) + 100; items.ticket_trung_cao_cap = 1; items.refine_stone = 3; }
   }
   return items;
+}
+
+/** Quality of the gear box given every 10 adventure stages (first clear). */
+export function adventureGearQuality(stage: number): string {
+  return stage < 50 ? 'luc' : stage < 150 ? 'lam' : stage < 400 ? 'tim' : 'cam';
 }

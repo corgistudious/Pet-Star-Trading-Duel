@@ -1,78 +1,748 @@
 {
-  "version": "balance-1",
-  "effectiveFrom": "2026-12-02T00:00:00Z",
-  "notes": "Initial balance from the master design document. Every probability table must sum to 1 000 000 ppm (1 ppm = 0.0001%). Changes require a new version (audit-logged by the admin API).",
+ "version": "balance-2",
+ "effectiveFrom": "2026-12-02T00:00:00Z",
+ "notes": "Initial balance from the master design document. Every probability table must sum to 1 000 000 ppm (1 ppm = 0.0001%). Changes require a new version (audit-logged by the admin API).",
+ "qualities": [
+  {
+   "id": "trang",
+   "name": "Trắng",
+   "order": 0,
+   "maxStars": 3,
+   "maxEnhance": 10,
+   "maxTalents": 0,
+   "statPct": 100,
+   "charm": 10,
+   "color": "#E8EDF5"
+  },
+  {
+   "id": "luc",
+   "name": "Lục",
+   "order": 1,
+   "maxStars": 4,
+   "maxEnhance": 15,
+   "maxTalents": 0,
+   "statPct": 112,
+   "charm": 25,
+   "color": "#5FCF6E"
+  },
+  {
+   "id": "lam",
+   "name": "Lam",
+   "order": 2,
+   "maxStars": 5,
+   "maxEnhance": 20,
+   "maxTalents": 1,
+   "statPct": 126,
+   "charm": 60,
+   "color": "#4A9CF2"
+  },
+  {
+   "id": "tim",
+   "name": "Tím",
+   "order": 3,
+   "maxStars": 6,
+   "maxEnhance": 25,
+   "maxTalents": 1,
+   "statPct": 142,
+   "charm": 140,
+   "color": "#A260F0"
+  },
+  {
+   "id": "cam",
+   "name": "Cam",
+   "order": 4,
+   "maxStars": 8,
+   "maxEnhance": 30,
+   "maxTalents": 2,
+   "statPct": 160,
+   "charm": 320,
+   "color": "#FF9A3C"
+  },
+  {
+   "id": "do",
+   "name": "Đỏ",
+   "order": 5,
+   "maxStars": 10,
+   "maxEnhance": 40,
+   "maxTalents": 2,
+   "statPct": 182,
+   "charm": 700,
+   "color": "#F04A55"
+  },
+  {
+   "id": "ngu_sac",
+   "name": "Ngũ Sắc",
+   "order": 6,
+   "maxStars": 12,
+   "maxEnhance": 50,
+   "maxTalents": 3,
+   "statPct": 208,
+   "charm": 1600,
+   "color": "#FFD95C"
+  }
+ ],
+ "aptitudes": [
+  {
+   "id": "E",
+   "min": 50,
+   "max": 59
+  },
+  {
+   "id": "D",
+   "min": 60,
+   "max": 69
+  },
+  {
+   "id": "C",
+   "min": 70,
+   "max": 79
+  },
+  {
+   "id": "B",
+   "min": 80,
+   "max": 89
+  },
+  {
+   "id": "A",
+   "min": 90,
+   "max": 99
+  },
+  {
+   "id": "S",
+   "min": 100,
+   "max": 109
+  },
+  {
+   "id": "SS",
+   "min": 110,
+   "max": 119
+  },
+  {
+   "id": "SSS",
+   "min": 120,
+   "max": 130
+  }
+ ],
+ "aptitudeOdds": {
+  "trang": {
+   "E": 300000,
+   "D": 300000,
+   "C": 250000,
+   "B": 120000,
+   "A": 29000,
+   "S": 1000,
+   "SS": 0,
+   "SSS": 0
+  },
+  "luc": {
+   "E": 200000,
+   "D": 280000,
+   "C": 270000,
+   "B": 180000,
+   "A": 60000,
+   "S": 9500,
+   "SS": 500,
+   "SSS": 0
+  },
+  "lam": {
+   "E": 100000,
+   "D": 220000,
+   "C": 300000,
+   "B": 240000,
+   "A": 110000,
+   "S": 27000,
+   "SS": 2900,
+   "SSS": 100
+  },
+  "tim": {
+   "E": 50000,
+   "D": 150000,
+   "C": 280000,
+   "B": 290000,
+   "A": 160000,
+   "S": 60000,
+   "SS": 9500,
+   "SSS": 500
+  },
+  "cam": {
+   "E": 0,
+   "D": 100000,
+   "C": 240000,
+   "B": 310000,
+   "A": 220000,
+   "S": 105000,
+   "SS": 23000,
+   "SSS": 2000
+  },
+  "do": {
+   "E": 0,
+   "D": 50000,
+   "C": 180000,
+   "B": 300000,
+   "A": 270000,
+   "S": 150000,
+   "SS": 45000,
+   "SSS": 5000
+  },
+  "ngu_sac": {
+   "E": 0,
+   "D": 0,
+   "C": 120000,
+   "B": 280000,
+   "A": 300000,
+   "S": 210000,
+   "SS": 75000,
+   "SSS": 15000
+  }
+ },
+ "talents": {
+  "stats": [
+   "atk_pct",
+   "def_pct",
+   "hp_pct",
+   "spd_pct",
+   "crit_pct",
+   "crit_dmg_pct",
+   "acc_pct",
+   "eva_pct",
+   "res_pct",
+   "dmg_red_pct",
+   "skill_dmg_pct",
+   "heal_pct"
+  ],
+  "valueRange": {
+   "atk_pct": [
+    3,
+    12
+   ],
+   "def_pct": [
+    3,
+    12
+   ],
+   "hp_pct": [
+    3,
+    12
+   ],
+   "spd_pct": [
+    2,
+    8
+   ],
+   "crit_pct": [
+    2,
+    8
+   ],
+   "crit_dmg_pct": [
+    4,
+    16
+   ],
+   "acc_pct": [
+    2,
+    8
+   ],
+   "eva_pct": [
+    2,
+    6
+   ],
+   "res_pct": [
+    3,
+    10
+   ],
+   "dmg_red_pct": [
+    2,
+    6
+   ],
+   "skill_dmg_pct": [
+    3,
+    12
+   ],
+   "heal_pct": [
+    3,
+    12
+   ]
+  },
+  "countOdds": {
+   "0": {
+    "0": 1000000
+   },
+   "1": {
+    "0": 800000,
+    "1": 200000
+   },
+   "2": {
+    "0": 720000,
+    "1": 240000,
+    "2": 40000
+   },
+   "3": {
+    "0": 700000,
+    "1": 250000,
+    "2": 49000,
+    "3": 1000
+   }
+  }
+ },
+ "eggs": [
+  {
+   "id": "trung_thuong",
+   "name": "Trứng Thường",
+   "currency": "BEAN",
+   "price": 10000,
+   "maxPerOpen": 10,
+   "quality": {
+    "trang": 450000,
+    "luc": 300000,
+    "lam": 180000,
+    "tim": 60000,
+    "cam": 9000,
+    "do": 900,
+    "ngu_sac": 100
+   }
+  },
+  {
+   "id": "trung_cao_cap",
+   "name": "Trứng Cao Cấp",
+   "currency": "STAR",
+   "price": 300,
+   "maxPerOpen": 10,
+   "quality": {
+    "trang": 0,
+    "luc": 200000,
+    "lam": 400000,
+    "tim": 270000,
+    "cam": 110000,
+    "do": 19000,
+    "ngu_sac": 1000
+   }
+  },
+  {
+   "id": "trung_than_bi",
+   "name": "Trứng Thần Bí",
+   "currency": "STAR",
+   "price": 1000,
+   "maxPerOpen": 10,
+   "quality": {
+    "trang": 0,
+    "luc": 0,
+    "lam": 200000,
+    "tim": 400000,
+    "cam": 300000,
+    "do": 95000,
+    "ngu_sac": 5000
+   }
+  }
+ ],
+ "eggSpeciesRule": "Each egg picks the quality first, then a species uniformly from the stage-1 forms allowed at that quality. Divine Pets (pet_dv_*) only appear at Đỏ and Ngũ Sắc.",
+ "eggPity": {
+  "trung_than_bi": {
+   "every": 50,
+   "minQuality": "do"
+  }
+ },
+ "teamSlots": [
+  {
+   "slot": 1,
+   "level": 1
+  },
+  {
+   "slot": 2,
+   "level": 1
+  },
+  {
+   "slot": 3,
+   "level": 1
+  },
+  {
+   "slot": 4,
+   "level": 15
+  },
+  {
+   "slot": 5,
+   "level": 30
+  },
+  {
+   "slot": 6,
+   "level": 50
+  }
+ ],
+ "elements": [
+  "hoa",
+  "thuy",
+  "moc",
+  "tho",
+  "loi",
+  "quang",
+  "am"
+ ],
+ "elementNames": {
+  "hoa": "Hỏa",
+  "thuy": "Thủy",
+  "moc": "Mộc",
+  "tho": "Thổ",
+  "loi": "Lôi",
+  "quang": "Quang",
+  "am": "Ám"
+ },
+ "strongAgainst": {
+  "hoa": [
+   "moc"
+  ],
+  "moc": [
+   "tho"
+  ],
+  "tho": [
+   "loi"
+  ],
+  "loi": [
+   "thuy"
+  ],
+  "thuy": [
+   "hoa"
+  ],
+  "quang": [
+   "am"
+  ],
+  "am": [
+   "quang"
+  ]
+ },
+ "strongPct": 125,
+ "weakPct": 85,
+ "specialties": {
+  "tan_cong": "Tấn công",
+  "phong_thu": "Phòng thủ",
+  "ho_tro": "Hỗ trợ",
+  "khong_che": "Khống chế",
+  "toc_do": "Tốc độ",
+  "toan_nang": "Toàn năng"
+ },
+ "specialtyMods": {
+  "tan_cong": {
+   "atk": 115,
+   "def": 95,
+   "hp": 95,
+   "spd": 100,
+   "acc": 0,
+   "eva": 0,
+   "res": 0
+  },
+  "phong_thu": {
+   "atk": 90,
+   "def": 125,
+   "hp": 115,
+   "spd": 92,
+   "acc": 0,
+   "eva": 0,
+   "res": 5
+  },
+  "ho_tro": {
+   "atk": 95,
+   "def": 105,
+   "hp": 105,
+   "spd": 100,
+   "acc": 0,
+   "eva": 0,
+   "res": 10
+  },
+  "khong_che": {
+   "atk": 100,
+   "def": 100,
+   "hp": 100,
+   "spd": 102,
+   "acc": 10,
+   "eva": 0,
+   "res": 5
+  },
+  "toc_do": {
+   "atk": 105,
+   "def": 92,
+   "hp": 92,
+   "spd": 125,
+   "acc": 5,
+   "eva": 6,
+   "res": 0
+  },
+  "toan_nang": {
+   "atk": 104,
+   "def": 104,
+   "hp": 104,
+   "spd": 104,
+   "acc": 3,
+   "eva": 2,
+   "res": 3
+  }
+ },
+ "resonance": {
+  "sameElement": [
+   {
+    "count": 3,
+    "atkPct": 8
+   },
+   {
+    "count": 4,
+    "atkPct": 12,
+    "hpPct": 6
+   },
+   {
+    "count": 6,
+    "atkPct": 18,
+    "hpPct": 12
+   }
+  ],
+  "mixedSpecialties": [
+   {
+    "distinct": 4,
+    "allPct": 5
+   },
+   {
+    "distinct": 6,
+    "allPct": 10
+   }
+  ]
+ },
+ "growth": {
+  "levelCapBase": 60,
+  "levelCapPerStar": 10,
+  "levelPct": 6,
+  "starPct": 8,
+  "enhancePct": 2,
+  "evolvePct": 30,
+  "awakenPct": 15
+ },
+ "battle": {
+  "maxRounds": 30,
+  "energyStart": 0,
+  "energyPerAction": 25,
+  "energyPerHit": 10,
+  "energyMax": 100,
+  "critDmgBasePct": 150,
+  "accBase": 95,
+  "maxActionsPerBattle": 400,
+  "speedCap": 9999
+ },
+ "equipment": {
+  "slots": [
+   "vu_khi",
+   "mu",
+   "giap",
+   "giay",
+   "day_chuyen",
+   "nhan"
+  ],
   "qualities": [
-    { "id": "trang",    "name": "Trắng",    "order": 0, "maxStars": 3,  "maxEnhance": 10, "maxTalents": 0, "statPct": 100, "charm": 10,   "color": "#E8EDF5" },
-    { "id": "luc",      "name": "Lục",      "order": 1, "maxStars": 4,  "maxEnhance": 15, "maxTalents": 0, "statPct": 112, "charm": 25,   "color": "#5FCF6E" },
-    { "id": "lam",      "name": "Lam",      "order": 2, "maxStars": 5,  "maxEnhance": 20, "maxTalents": 1, "statPct": 126, "charm": 60,   "color": "#4A9CF2" },
-    { "id": "tim",      "name": "Tím",      "order": 3, "maxStars": 6,  "maxEnhance": 25, "maxTalents": 1, "statPct": 142, "charm": 140,  "color": "#A260F0" },
-    { "id": "cam",      "name": "Cam",      "order": 4, "maxStars": 8,  "maxEnhance": 30, "maxTalents": 2, "statPct": 160, "charm": 320,  "color": "#FF9A3C" },
-    { "id": "do",       "name": "Đỏ",       "order": 5, "maxStars": 10, "maxEnhance": 40, "maxTalents": 2, "statPct": 182, "charm": 700,  "color": "#F04A55" },
-    { "id": "ngu_sac",  "name": "Ngũ Sắc",  "order": 6, "maxStars": 12, "maxEnhance": 50, "maxTalents": 3, "statPct": 208, "charm": 1600, "color": "#FFD95C" }
+   "trang",
+   "luc",
+   "lam",
+   "tim",
+   "cam",
+   "do",
+   "vang",
+   "ngu_sac"
   ],
-  "aptitudes": [
-    { "id": "E", "min": 50, "max": 59 }, { "id": "D", "min": 60, "max": 69 }, { "id": "C", "min": 70, "max": 79 }, { "id": "B", "min": 80, "max": 89 },
-    { "id": "A", "min": 90, "max": 99 }, { "id": "S", "min": 100, "max": 109 }, { "id": "SS", "min": 110, "max": 119 }, { "id": "SSS", "min": 120, "max": 130 }
+  "refine": {
+   "do_to_vang": {
+    "basePpm": 150000,
+    "luckPpmPerFail": 30000,
+    "pityFails": 12
+   },
+   "vang_to_ngu_sac": {
+    "basePpm": 30000,
+    "luckPpmPerFail": 10000,
+    "pityFails": 40
+   }
+  },
+  "notSoldDirectly": [
+   "vang",
+   "ngu_sac"
   ],
-  "aptitudeOdds": {
-    "trang":   { "E": 300000, "D": 300000, "C": 250000, "B": 120000, "A": 29000, "S": 1000, "SS": 0, "SSS": 0 },
-    "luc":     { "E": 200000, "D": 280000, "C": 270000, "B": 180000, "A": 60000, "S": 9500, "SS": 500, "SSS": 0 },
-    "lam":     { "E": 100000, "D": 220000, "C": 300000, "B": 240000, "A": 110000, "S": 27000, "SS": 2900, "SSS": 100 },
-    "tim":     { "E": 50000, "D": 150000, "C": 280000, "B": 290000, "A": 160000, "S": 60000, "SS": 9500, "SSS": 500 },
-    "cam":     { "E": 0, "D": 100000, "C": 240000, "B": 310000, "A": 220000, "S": 105000, "SS": 23000, "SSS": 2000 },
-    "do":      { "E": 0, "D": 50000, "C": 180000, "B": 300000, "A": 270000, "S": 150000, "SS": 45000, "SSS": 5000 },
-    "ngu_sac": { "E": 0, "D": 0, "C": 120000, "B": 280000, "A": 300000, "S": 210000, "SS": 75000, "SSS": 15000 }
+  "mainStat": {
+   "vu_khi": {
+    "stat": "atk",
+    "base": 40
+   },
+   "mu": {
+    "stat": "hp",
+    "base": 260
+   },
+   "giap": {
+    "stat": "def",
+    "base": 26
+   },
+   "giay": {
+    "stat": "spd",
+    "base": 6
+   },
+   "day_chuyen": {
+    "stat": "critBp",
+    "base": 150
+   },
+   "nhan": {
+    "stat": "skillDmgPct",
+    "base": 3
+   }
   },
-  "talents": {
-    "stats": ["atk_pct", "def_pct", "hp_pct", "spd_pct", "crit_pct", "crit_dmg_pct", "acc_pct", "eva_pct", "res_pct", "dmg_red_pct", "skill_dmg_pct", "heal_pct"],
-    "valueRange": { "atk_pct": [3, 12], "def_pct": [3, 12], "hp_pct": [3, 12], "spd_pct": [2, 8], "crit_pct": [2, 8], "crit_dmg_pct": [4, 16], "acc_pct": [2, 8], "eva_pct": [2, 6], "res_pct": [3, 10], "dmg_red_pct": [2, 6], "skill_dmg_pct": [3, 12], "heal_pct": [3, 12] },
-    "countOdds": {
-      "0": { "0": 1000000 },
-      "1": { "0": 800000, "1": 200000 },
-      "2": { "0": 720000, "1": 240000, "2": 40000 },
-      "3": { "0": 700000, "1": 250000, "2": 49000, "3": 1000 }
-    }
+  "qualityPct": {
+   "trang": 100,
+   "luc": 150,
+   "lam": 220,
+   "tim": 320,
+   "cam": 450,
+   "do": 640,
+   "vang": 900,
+   "ngu_sac": 1250
   },
-  "eggs": [
-    { "id": "trung_thuong", "name": "Trứng Thường", "currency": "BEAN", "price": 10000, "maxPerOpen": 10,
-      "quality": { "trang": 450000, "luc": 300000, "lam": 180000, "tim": 60000, "cam": 9000, "do": 900, "ngu_sac": 100 } },
-    { "id": "trung_cao_cap", "name": "Trứng Cao Cấp", "currency": "STAR", "price": 300, "maxPerOpen": 10,
-      "quality": { "trang": 0, "luc": 200000, "lam": 400000, "tim": 270000, "cam": 110000, "do": 19000, "ngu_sac": 1000 } },
-    { "id": "trung_than_bi", "name": "Trứng Thần Bí", "currency": "STAR", "price": 1000, "maxPerOpen": 10,
-      "quality": { "trang": 0, "luc": 0, "lam": 200000, "tim": 400000, "cam": 300000, "do": 95000, "ngu_sac": 5000 } }
+  "subCount": {
+   "trang": 0,
+   "luc": 0,
+   "lam": 1,
+   "tim": 1,
+   "cam": 2,
+   "do": 2,
+   "vang": 3,
+   "ngu_sac": 4
+  },
+  "subStats": [
+   {
+    "stat": "atk",
+    "min": 8,
+    "max": 20
+   },
+   {
+    "stat": "hp",
+    "min": 60,
+    "max": 140
+   },
+   {
+    "stat": "def",
+    "min": 5,
+    "max": 14
+   },
+   {
+    "stat": "spd",
+    "min": 1,
+    "max": 4
+   },
+   {
+    "stat": "critBp",
+    "min": 40,
+    "max": 120
+   },
+   {
+    "stat": "res",
+    "min": 1,
+    "max": 4
+   },
+   {
+    "stat": "acc",
+    "min": 1,
+    "max": 4
+   },
+   {
+    "stat": "eva",
+    "min": 1,
+    "max": 3
+   }
   ],
-  "eggSpeciesRule": "Each egg picks the quality first, then a species uniformly from the stage-1 forms allowed at that quality. Divine Pets (pet_dv_*) only appear at Đỏ and Ngũ Sắc.",
-  "eggPity": { "trung_than_bi": { "every": 50, "minQuality": "do" } },
-  "teamSlots": [ { "slot": 1, "level": 1 }, { "slot": 2, "level": 1 }, { "slot": 3, "level": 1 }, { "slot": 4, "level": 15 }, { "slot": 5, "level": 30 }, { "slot": 6, "level": 50 } ],
-  "elements": ["hoa", "thuy", "moc", "tho", "loi", "quang", "am"],
-  "elementNames": { "hoa": "Hỏa", "thuy": "Thủy", "moc": "Mộc", "tho": "Thổ", "loi": "Lôi", "quang": "Quang", "am": "Ám" },
-  "strongAgainst": { "hoa": ["moc"], "moc": ["tho"], "tho": ["loi"], "loi": ["thuy"], "thuy": ["hoa"], "quang": ["am"], "am": ["quang"] },
-  "strongPct": 125, "weakPct": 85,
-  "specialties": { "tan_cong": "Tấn công", "phong_thu": "Phòng thủ", "ho_tro": "Hỗ trợ", "khong_che": "Khống chế", "toc_do": "Tốc độ", "toan_nang": "Toàn năng" },
-  "specialtyMods": {
-    "tan_cong":  { "atk": 115, "def": 95,  "hp": 95,  "spd": 100, "acc": 0, "eva": 0, "res": 0 },
-    "phong_thu": { "atk": 90,  "def": 125, "hp": 115, "spd": 92,  "acc": 0, "eva": 0, "res": 5 },
-    "ho_tro":    { "atk": 95,  "def": 105, "hp": 105, "spd": 100, "acc": 0, "eva": 0, "res": 10 },
-    "khong_che": { "atk": 100, "def": 100, "hp": 100, "spd": 102, "acc": 10, "eva": 0, "res": 5 },
-    "toc_do":    { "atk": 105, "def": 92,  "hp": 92,  "spd": 125, "acc": 5, "eva": 6, "res": 0 },
-    "toan_nang": { "atk": 104, "def": 104, "hp": 104, "spd": 104, "acc": 3, "eva": 2, "res": 3 }
+  "refineCost": {
+   "do_to_vang": {
+    "refine_stone": 5,
+    "BEAN": 50000
+   },
+   "vang_to_ngu_sac": {
+    "refine_stone": 12,
+    "BEAN": 200000
+   }
   },
-  "resonance": { "sameElement": [ { "count": 3, "atkPct": 8 }, { "count": 4, "atkPct": 12, "hpPct": 6 }, { "count": 6, "atkPct": 18, "hpPct": 12 } ],
-                 "mixedSpecialties": [ { "distinct": 4, "allPct": 5 }, { "distinct": 6, "allPct": 10 } ] },
-  "growth": { "levelCapBase": 60, "levelCapPerStar": 10, "levelPct": 6, "starPct": 8, "enhancePct": 2, "evolvePct": 30, "awakenPct": 15 },
-  "battle": { "maxRounds": 30, "energyStart": 0, "energyPerAction": 25, "energyPerHit": 10, "energyMax": 100, "critDmgBasePct": 150, "accBase": 95, "maxActionsPerBattle": 400, "speedCap": 9999 },
-  "equipment": {
-    "slots": ["vu_khi", "mu", "giap", "giay", "day_chuyen", "nhan"],
-    "qualities": ["trang", "luc", "lam", "tim", "cam", "do", "vang", "ngu_sac"],
-    "refine": { "do_to_vang": { "basePpm": 150000, "luckPpmPerFail": 30000, "pityFails": 12 }, "vang_to_ngu_sac": { "basePpm": 30000, "luckPpmPerFail": 10000, "pityFails": 40 } },
-    "notSoldDirectly": ["vang", "ngu_sac"]
+  "craft": {
+   "equip_shard_cam": {
+    "need": 30,
+    "quality": "cam"
+   },
+   "equip_shard_do": {
+    "need": 30,
+    "quality": "do"
+   }
   },
-  "adventure": { "firstClearReward10": "milestone", "eliteEvery": 50, "bossEvery": 100, "powerGrowthPct": 4, "powerBase": 900, "levelPerStage": 0.6 },
-  "tower": { "powerBase": 1400, "powerGrowthPct": 5, "bossEvery": 10, "rewardBands": [
-    { "from": 1, "to": 49, "reward": "materials" }, { "from": 50, "to": 99, "reward": "shard_cam" }, { "from": 100, "to": 199, "reward": "equip_cam" },
-    { "from": 200, "to": 299, "reward": "shard_do" }, { "from": 300, "to": null, "reward": "equip_do_chance" } ], "chestEvery": 100 },
-  "idle": { "maxHours": 12, "beansPerMinuteBase": 20, "beansPerMinutePerStage": 1, "expPerMinuteBase": 5 },
-  "expedition": { "durations": [1, 4, 8, 12] },
-  "follow": { "likesPerTargetPerDay": 1, "likesPerDay": 50, "followsPerDay": 100 }
+  "doChancePpm": 200000,
+  "decompose": {
+   "trang": 1,
+   "luc": 2,
+   "lam": 4,
+   "tim": 8,
+   "cam": 3,
+   "do": 8,
+   "vang": 20,
+   "ngu_sac": 40
+  },
+  "decomposeTo": {
+   "trang": "enhance_stone",
+   "luc": "enhance_stone",
+   "lam": "enhance_stone",
+   "tim": "enhance_stone",
+   "cam": "equip_shard_cam",
+   "do": "equip_shard_do",
+   "vang": "refine_stone",
+   "ngu_sac": "refine_stone"
+  },
+  "maxPerAccount": 600
+ },
+ "adventure": {
+  "firstClearReward10": "milestone",
+  "eliteEvery": 50,
+  "bossEvery": 100,
+  "powerGrowthPct": 4,
+  "powerBase": 900,
+  "levelPerStage": 0.6
+ },
+ "tower": {
+  "powerBase": 1400,
+  "powerGrowthPct": 5,
+  "bossEvery": 10,
+  "rewardBands": [
+   {
+    "from": 1,
+    "to": 49,
+    "reward": "materials"
+   },
+   {
+    "from": 50,
+    "to": 99,
+    "reward": "shard_cam"
+   },
+   {
+    "from": 100,
+    "to": 199,
+    "reward": "equip_cam"
+   },
+   {
+    "from": 200,
+    "to": 299,
+    "reward": "shard_do"
+   },
+   {
+    "from": 300,
+    "to": null,
+    "reward": "equip_do_chance"
+   }
+  ],
+  "chestEvery": 100
+ },
+ "idle": {
+  "maxHours": 12,
+  "beansPerMinuteBase": 20,
+  "beansPerMinutePerStage": 1,
+  "expPerMinuteBase": 5
+ },
+ "expedition": {
+  "durations": [
+   1,
+   4,
+   8,
+   12
+  ]
+ },
+ "follow": {
+  "likesPerTargetPerDay": 1,
+  "likesPerDay": 50,
+  "followsPerDay": 100
+ }
 }

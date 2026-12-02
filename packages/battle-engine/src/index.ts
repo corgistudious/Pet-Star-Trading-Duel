@@ -2,12 +2,12 @@
 // stores seed + inputs, and the client only plays back the returned log. No frames, no timers, bounded work.
 import { Rng, elementMultiplier, petStats, type Catalog, type PetInstance, type SkillDef, type Stats } from '@dctc/game-rules';
 
-export const ENGINE_VERSION = 'battle-1';
+export const ENGINE_VERSION = 'battle-2';   // battle-2: passive skills act in battle
 export interface TeamMember { slot: number; pet: PetInstance; id?: string }          // slot 1-3 front row, 4-6 back row
 export interface Unit {
   uid: number; side: 0 | 1; slot: number; formId: string; element: string; specialty: string; quality: string; level: number; stars: number;
   maxHp: number; hp: number; atk: number; def: number; spd: number; critBp: number; critDmgPct: number; acc: number; eva: number; res: number;
-  dmgRedPct: number; skillDmgPct: number; healPct: number; energy: number; shield: number; statuses: { type: string; turns: number }[]; skill: string | null; petId?: string;
+  dmgRedPct: number; skillDmgPct: number; healPct: number; energy: number; shield: number; statuses: { type: string; turns: number }[]; skill: string | null; petId?: string; pk: string | null; pv: number;
 }
 /** Compact event: [round, type, actor, target, value, flag]. flag: 1 crit, 2 miss, 4 strong, 8 weak */
 export type Ev = [number, string, number, number, number, number];
@@ -33,13 +33,17 @@ export function buildUnits(cat: Catalog, team: TeamMember[], side: 0 | 1, uidSta
   const slots = new Set(team.map((m) => m.slot));
   if (slots.size !== team.length || [...slots].some((s) => s < 1 || s > 6)) throw new Error('bad_slots');
   const r = resonance(cat, team);
+  // element aura passives: strongest aura per element applies to every ally of that element
+  const aura = new Map<string, number>();
+  for (const m of team) { const f = cat.forms.get(m.pet.formId)!; if (f.passive?.kind === 'aura') aura.set(f.element, Math.max(aura.get(f.element) ?? 0, f.passive.value)); }
   return team.map((m, i) => {
     const f = cat.forms.get(m.pet.formId)!; const s: Stats = petStats(cat, m.pet);
     const pct = (v: number, p: number) => Math.floor(v * (100 + p) / 100);
     const hp = pct(pct(s.hp, r.hpPct), r.allPct);
+    const pk = f.passive?.kind ?? null, pv = f.passive?.value ?? 0;
     return { uid: uidStart + i, side, slot: m.slot, formId: f.id, element: f.element, specialty: f.specialty, quality: m.pet.quality, level: m.pet.level, stars: m.pet.stars,
-      maxHp: hp, hp, atk: pct(pct(s.atk, r.atkPct), r.allPct), def: pct(s.def, r.allPct), spd: pct(s.spd, r.allPct), critBp: s.critBp, critDmgPct: s.critDmgPct, acc: s.acc,
-      eva: s.eva, res: s.res, dmgRedPct: s.dmgRedPct, skillDmgPct: s.skillDmgPct, healPct: s.healPct, energy: cat.balance.battle.energyStart, shield: 0, statuses: [], skill: f.active, petId: m.id };
+      maxHp: hp, hp, atk: pct(pct(pct(s.atk, r.atkPct), r.allPct), aura.get(f.element) ?? 0), def: pct(s.def, r.allPct), spd: pct(s.spd, r.allPct), critBp: s.critBp, critDmgPct: s.critDmgPct, acc: s.acc,
+      eva: s.eva, res: s.res, dmgRedPct: s.dmgRedPct, skillDmgPct: s.skillDmgPct, healPct: s.healPct, energy: cat.balance.battle.energyStart, shield: pk === 'shield' ? Math.floor(hp * pv / 100) : 0, statuses: [], skill: f.active, petId: m.id, pk, pv };
   });
 }
 
@@ -85,11 +89,15 @@ export function simulate(cat: Catalog, a: TeamMember[], b: TeamMember[], seed: n
     if (rng.int(10000) < u.critBp) { dmg = Math.floor(dmg * u.critDmgPct / 100); flag |= 1; }
     if (isSkill) dmg = Math.floor(dmg * (100 + u.skillDmgPct) / 100);
     if (has(u, 'weaken')) dmg = Math.floor(dmg * (100 - WEAKEN) / 100);
+    if (u.pk === 'berserk' && u.hp * 2 < u.maxHp) dmg = Math.floor(dmg * (100 + u.pv) / 100);
+    if (u.pk === 'execute' && t.hp * 10 < t.maxHp * 3) dmg = Math.floor(dmg * (100 + u.pv) / 100);
     dmg = Math.max(1, Math.floor(dmg * (100 - t.dmgRedPct) / 100));
     const absorbed = Math.min(t.shield, dmg); t.shield -= absorbed;
     const real = Math.min(t.hp, dmg - absorbed); t.hp -= real; dealt[u.side] += real;
     log.push([round, 'dmg', u.uid, t.uid, dmg, flag]);
     t.energy = Math.min(B.energyMax, t.energy + B.energyPerHit);
+    if (u.pk === 'lifesteal' && real > 0 && alive(u)) { const h = Math.min(u.maxHp - u.hp, Math.floor(real * u.pv / 100)); if (h > 0) { u.hp += h; log.push([round, 'heal', u.uid, u.uid, h, 0]); } }
+    if (t.pk === 'thorns' && real > 0 && alive(u)) { const back = Math.max(1, Math.floor(real * t.pv / 100)); const r3 = Math.min(u.hp, back); u.hp -= r3; dealt[t.side] += r3; log.push([round, 'thorns', t.uid, u.uid, back, 0]); if (u.hp <= 0) log.push([round, 'down', u.uid, u.uid, 0, 0]); }
     if (t.hp <= 0) { log.push([round, 'down', t.uid, t.uid, 0, 0]); return; }
     if (has(t, 'freeze') && u.element === 'hoa') { t.statuses = t.statuses.filter((s) => s.type !== 'freeze'); log.push([round, 'thaw', u.uid, t.uid, 0, 0]); }
     if (has(t, 'counter') && alive(u)) { const back = Math.max(1, Math.floor(dmg * COUNTER / 100)); const r2 = Math.min(u.hp, back); u.hp -= r2; dealt[t.side] += r2; log.push([round, 'counter', t.uid, u.uid, back, 0]); if (u.hp <= 0) log.push([round, 'down', u.uid, u.uid, 0, 0]); }
@@ -148,6 +156,7 @@ export function simulate(cat: Catalog, a: TeamMember[], b: TeamMember[], seed: n
         if (s.type === 'burn' || s.type === 'poison') { const v = Math.max(1, Math.floor(u.maxHp * DOT_PCT / 100)); const real = Math.min(u.hp, v); u.hp -= real; dealt[u.side === 0 ? 1 : 0] += real; log.push([round, s.type, u.uid, u.uid, real, 0]); if (u.hp <= 0) { log.push([round, 'down', u.uid, u.uid, 0, 0]); break; } }
         if (s.type === 'regen') { const v = Math.floor(u.maxHp * REGEN_PCT / 100); const real = Math.min(u.maxHp - u.hp, v); u.hp += real; log.push([round, 'regen', u.uid, u.uid, real, 0]); }
       }
+      if (u.pk === 'regen' && alive(u) && u.hp < u.maxHp) { const real = Math.min(u.maxHp - u.hp, Math.floor(u.maxHp * u.pv / 100)); u.hp += real; log.push([round, 'regen', u.uid, u.uid, real, 0]); }
       for (const s of u.statuses) s.turns--;
       u.statuses = u.statuses.filter((s) => s.turns > 0);
     }

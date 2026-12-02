@@ -6,15 +6,17 @@ import { bad, conflict, notFound } from '../errors.js';
 import { randomSeed } from '../security.js';
 import { character, refreshCharm, toInstance, type PetRow } from './common.js';
 import { randomUUID } from 'node:crypto';
+import { gearStats, type EquipRow } from '../gear.js';
+import type { Stats } from '@dctc/game-rules';
 
 export async function petRoutes(app: FastifyInstance, d: Deps) {
   const cat = d.cat;
-  const view = (p: PetRow) => {
-    const inst = toInstance(p); const s = petStats(cat, inst); const f = cat.forms.get(p.form_id)!;
+  const view = (p: PetRow, gear?: Partial<Stats>) => {
+    const inst = { ...toInstance(p), equipmentStats: gear }; const s = petStats(cat, inst); const f = cat.forms.get(p.form_id)!;
     return { id: Number(p.id), formId: p.form_id, name: f.name, element: f.element, specialty: f.specialty, stage: f.stage, quality: p.quality, aptitude: p.aptitude,
       grade: cat.balance.aptitudes.find((a) => p.aptitude >= a.min && p.aptitude <= a.max)!.id, talents: p.talents, level: p.level, exp: Number(p.exp), stars: p.stars,
       enhance: p.enhance, awakened: p.awakened, skillLevel: p.skill_level, intimacy: p.intimacy, locked: p.locked, stats: s, power: power(s),
-      limits: { maxStars: maxStars(cat, p.quality), maxEnhance: maxEnhance(cat, p.quality), levelCap: levelCap(cat, p.stars) }, evolvesTo: f.evolvesTo, skill: f.active, createdAt: p.created_at };
+      limits: { maxStars: maxStars(cat, p.quality), maxEnhance: maxEnhance(cat, p.quality), levelCap: levelCap(cat, p.stars) }, evolvesTo: f.evolvesTo, skill: f.active, passive: f.passive, lore: f.lore, createdAt: p.created_at };
   };
   const owned = async (c: Tx, accountId: number, petId: number, lock = true) => {
     const r = await c.query(`SELECT * FROM pets WHERE id=$1 AND account_id=$2 AND deleted_at IS NULL ${lock ? 'FOR UPDATE' : ''}`, [petId, accountId]);
@@ -57,7 +59,8 @@ export async function petRoutes(app: FastifyInstance, d: Deps) {
   // ---------------- Pets
   app.get<{ Querystring: { sort?: string; element?: string; quality?: string; specialty?: string } }>('/pets', { preHandler: app.auth }, async (req) => {
     const r = await d.pool.query('SELECT * FROM pets WHERE account_id=$1 AND deleted_at IS NULL', [req.accountId]);
-    let list = (r.rows as PetRow[]).map(view);
+    const gear = await gearStats(d.pool, req.accountId, (r.rows as PetRow[]).map((p) => Number(p.id)));
+    let list = (r.rows as PetRow[]).map((p) => view(p, gear.get(Number(p.id))));
     const q = req.query;
     if (q.element) list = list.filter((p) => p.element === q.element);
     if (q.quality) list = list.filter((p) => p.quality === q.quality);
@@ -73,7 +76,9 @@ export async function petRoutes(app: FastifyInstance, d: Deps) {
   app.get<{ Params: { id: string } }>('/pets/:id', { preHandler: app.auth }, async (req) => {
     const r = await d.pool.query('SELECT * FROM pets WHERE id=$1 AND account_id=$2 AND deleted_at IS NULL', [Number(req.params.id), req.accountId]);
     if (!r.rowCount) throw notFound('pet_not_found');
-    return view(r.rows[0]);
+    const id = Number(req.params.id);
+    const eq = (await d.pool.query('SELECT * FROM equipment WHERE pet_id=$1 AND account_id=$2 AND deleted_at IS NULL', [id, req.accountId])).rows as EquipRow[];
+    return { ...view(r.rows[0], (await gearStats(d.pool, req.accountId, [id])).get(id)), equipment: eq.map((e) => ({ id: Number(e.id), slot: e.slot, quality: e.quality, main: e.main, subs: e.subs })) };
   });
   app.post<{ Params: { id: string }; Body: { locked: boolean } }>('/pets/:id/lock', { preHandler: app.auth, schema: { body: { type: 'object', required: ['locked'], properties: { locked: { type: 'boolean' } } } } }, async (req) => {
     const r = await d.pool.query('UPDATE pets SET locked=$3 WHERE id=$1 AND account_id=$2 AND deleted_at IS NULL RETURNING id', [Number(req.params.id), req.accountId, req.body.locked]);
@@ -136,6 +141,7 @@ export async function petRoutes(app: FastifyInstance, d: Deps) {
       if (!req.body.confirmRare && rows.some((p) => cat.quality.get(p.quality)!.order >= 4)) throw conflict('confirm_rare_required');
       const shards = rows.reduce((s, p) => s + 5 * (cat.quality.get(p.quality)!.order + 1) + 2 * (p.stars - 1), 0);
       await c.query('UPDATE pets SET deleted_at=now() WHERE id = ANY($1)', [ids]);
+      await c.query('UPDATE equipment SET pet_id=NULL WHERE pet_id = ANY($1)', [ids]);   // gear returns to the bag
       await change(c, req.accountId, 'pet_shard', shards, 'pet_decompose', `decompose:${randomUUID()}`);
       await refreshCharm(c, cat, d.redis, req.accountId);
       return { shards, wallet: await balances(c, req.accountId) };

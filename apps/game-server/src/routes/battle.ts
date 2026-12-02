@@ -3,7 +3,8 @@ import type { FastifyInstance } from 'fastify';
 import { adventureReward, generateEnemies, towerReward } from '@dctc/game-rules';
 import { ENGINE_VERSION, teamPower, type TeamMember } from '@dctc/battle-engine';
 import { idempotent, type Deps } from '../app.js';
-import { balances, grant, tx } from '../db.js';
+import { balances, tx } from '../db.js';
+import { gearStats, grantRewards } from '../gear.js';
 import { bad, conflict, notFound } from '../errors.js';
 import { randomSeed } from '../security.js';
 import { character, levelFromExp, toInstance, type PetRow } from './common.js';
@@ -19,9 +20,10 @@ export async function battleRoutes(app: FastifyInstance, d: Deps) {
     if (!ids.length) throw conflict('team_empty');
     const pets = (await d.pool.query('SELECT * FROM pets WHERE id = ANY($1) AND account_id=$2 AND deleted_at IS NULL', [ids, accountId])).rows as PetRow[];
     if (pets.length !== ids.length) throw conflict('team_invalid');   // a Pet was decomposed: the player must fix the team
+    const gear = await gearStats(d.pool, accountId, ids);
     const members = slots.map((id, i) => ({ id, slot: i + 1 })).filter((x) => x.id).map((x) => {
       const p = pets.find((y) => Number(y.id) === x.id)!;
-      return { slot: x.slot, id: String(x.id), pet: toInstance(p) };
+      return { slot: x.slot, id: String(x.id), pet: { ...toInstance(p), equipmentStats: gear.get(x.id) } };
     });
     return { members, petIds: ids };
   };
@@ -63,6 +65,7 @@ export async function battleRoutes(app: FastifyInstance, d: Deps) {
       const won = result.winner === 0;
       const battleId = randomUUID();
       const firstClear = won && n === highest + 1;
+      const gearOut: { id: number; slot: string; quality: string }[] = [];
       const rewards: Record<string, number> = !won ? {} : kind === 'adventure' ? adventureReward(cat, n, firstClear) : towerReward(cat, n).items;
       await tx(d.pool, async (c) => {
         // the progress update is conditional, so two concurrent wins of the same stage can only grant first-clear once
@@ -74,7 +77,8 @@ export async function battleRoutes(app: FastifyInstance, d: Deps) {
         }
         const pay = first || kind === 'adventure' ? (first || !firstClear ? rewards : adventureReward(cat, n, false)) : {};
         if (won) {
-          await grant(c, req.accountId, pay, `${kind}_win`, `battle:${battleId}`);
+          const made = await grantRewards(c, cat, req.accountId, pay, `${kind}_win`, `battle:${battleId}`, { stage: n });
+          gearOut.push(...made.map((m) => ({ id: Number(m.id), slot: m.slot, quality: m.quality })));
           if (pay.exp) {
             const exp = Number((await c.query('UPDATE characters SET exp=exp+$2 WHERE account_id=$1 RETURNING exp', [req.accountId, pay.exp])).rows[0].exp);
             await c.query('UPDATE characters SET level=GREATEST(level,$2) WHERE account_id=$1', [req.accountId, levelFromExp(exp)]);
@@ -92,7 +96,7 @@ export async function battleRoutes(app: FastifyInstance, d: Deps) {
       const after = await character(d.pool, req.accountId);
       if (first) await d.redis.zadd(kind === 'adventure' ? 'lb:stage' : 'lb:tower', n, String(after.uid));
       await d.redis.zadd('lb:power', Number(after.best_team_power), String(after.uid));
-      return { battleId, won, winner: result.winner, rounds: result.rounds, reason: result.reason, firstClear: first, rewards: won ? rewards : {}, units: result.units, log: result.log,
+      return { battleId, won, winner: result.winner, rounds: result.rounds, reason: result.reason, firstClear: first, rewards: won ? rewards : {}, equipment: gearOut, units: result.units, log: result.log,
         hpShare: result.hpShare, wallet: await balances(d.pool, req.accountId), highest: kind === 'adventure' ? after.highest_stage : after.highest_floor, level: after.level };
     }));
   fight('adventure'); fight('tower');
