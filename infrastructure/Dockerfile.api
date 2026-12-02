@@ -1,0 +1,13 @@
+FROM node:22.12-alpine AS build
+WORKDIR /src
+COPY package.json package-lock.json tsconfig.base.json ./
+COPY packages ./packages
+COPY apps/game-server ./apps/game-server
+RUN npm ci && npx tsc -b packages/game-rules packages/battle-engine apps/game-server && npm prune --omit=dev
+FROM node:22.12-alpine
+WORKDIR /app
+ENV NODE_ENV=production
+COPY --from=build /src /app
+COPY database/migrations ./database/migrations
+USER node
+CMD ["sh", "-c", "MIGRATIONS_DIR=/app/database/migrations node apps/game-server/dist/migrate.js && node --max-old-space-size=2048 apps/game-server/dist/server.js"]

@@ -1,0 +1,4 @@
+{ "name": "@dctc/game-server", "version": "0.1.0", "private": true, "type": "module", "main": "dist/server.js",
+  "scripts": { "build": "tsc -b", "start": "node dist/server.js", "migrate": "node dist/migrate.js" },
+  "dependencies": { "@dctc/battle-engine": "0.1.0", "@dctc/game-rules": "0.1.0", "fastify": "5.1.0", "ioredis": "5.4.1", "pg": "8.13.1" },
+  "devDependencies": { "@types/pg": "8.11.10" } }
