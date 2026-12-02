@@ -1,3 +1,4 @@
+import { readFile } from 'node:fs/promises';
 import Fastify, { type FastifyReply, type FastifyRequest } from 'fastify';
 import type { Redis } from 'ioredis';
 import type pg from 'pg';
@@ -85,6 +86,11 @@ export async function buildApp(d: Deps) {
     await authRoutes(r, d); await gameRoutes(r, d); await petRoutes(r, d); await battleRoutes(r, d); await socialRoutes(r, d); await equipmentRoutes(r, d); await asyncRoutes(r, d); await opsRoutes(r, d); await homeRoutes(r, d);
   }, { prefix: '/v1' });
   await app.register(async (r) => { await adminRoutes(r, d); }, { prefix: '/admin/v1' });
+  // admin portal page (in production Nginx serves it on a separate host name; served here for local use)
+  const portal = new URL('../../admin-portal/index.html', import.meta.url);
+  app.get('/admin', async (_req, reply) => reply.type('text/html; charset=utf-8').header('cache-control', 'no-store')
+    .header('content-security-policy', "default-src 'self'; script-src 'unsafe-inline' 'self'; style-src 'unsafe-inline' 'self'; frame-ancestors 'none'")
+    .send(await readFile(portal, 'utf8').catch(() => 'admin portal not built')));
   return app;
 }
 

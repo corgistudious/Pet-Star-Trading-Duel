@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quản trị · Đại Chiến Thú Cưng</title>
+<style>
+:root{--bg:#f6f4fb;--card:#fff;--ink:#2b2350;--muted:#6a6290;--pri:#6c4fd6;--ok:#2f9e44;--bad:#d6334f;--line:#e4def5}
+*{box-sizing:border-box}body{margin:0;font:15px/1.45 system-ui,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header{display:flex;gap:8px;align-items:center;justify-content:space-between;padding:10px 16px;background:var(--pri);color:#fff;position:sticky;top:0;z-index:2}
+header b{font-size:16px}nav{display:flex;gap:6px;overflow-x:auto;padding:8px 16px;background:#fff;border-bottom:1px solid var(--line)}
+nav button{white-space:nowrap}main{padding:16px;max-width:1100px;margin:auto}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}.kpi{background:#faf8ff;border-radius:12px;padding:10px}.kpi b{display:block;font-size:20px}
+button{border:0;border-radius:10px;padding:8px 12px;background:#ece8f6;color:var(--ink);font-weight:600;cursor:pointer}button.pri{background:var(--pri);color:#fff}button.bad{background:var(--bad);color:#fff}button.on{background:var(--pri);color:#fff}
+input,textarea,select{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:10px;font:inherit;margin:4px 0 8px}textarea{min-height:70px}
+table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{color:var(--muted)}
+.row{display:flex;gap:8px;flex-wrap:wrap}.row>*{flex:1;min-width:140px}.muted{color:var(--muted)}.err{color:var(--bad)}.okc{color:var(--ok)}
+.scroll{overflow-x:auto}#toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:#2b2350;color:#fff;padding:10px 16px;border-radius:12px;display:none;max-width:90vw}
+</style></head><body>
+<header><b>Đại Chiến Thú Cưng · Quản trị</b><span id="who" class="muted" style="color:#e9e3ff"></span></header>
+<nav id="nav" hidden></nav>
+<main id="app"></main><div id="toast"></div>
+<script>
+// Admin portal: every view calls the Admin API (/admin/v1). Token kept in sessionStorage only (cleared when the tab closes).
+const API = location.origin + '/admin/v1';
+let token = sessionStorage.getItem('adm') || '', me = null;
+const $ = (s) => document.querySelector(s), app = $('#app');
+const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const toast = (m, bad) => { const t = $('#toast'); t.textContent = m; t.style.background = bad ? '#d6334f' : '#2b2350'; t.style.display = 'block'; clearTimeout(t._h); t._h = setTimeout(() => t.style.display = 'none', 3500); };
+async function api(method, path, body) {
+  const r = await fetch(API + path, { method, headers: { ...(body ? { 'content-type': 'application/json' } : {}), ...(token ? { authorization: 'Bearer ' + token } : {}) }, body: body ? JSON.stringify(body) : undefined });
+  const j = await r.json().catch(() => ({}));
+  if (r.status === 401 && path !== '/login') { token = ''; sessionStorage.removeItem('adm'); login(); throw new Error('Phiên đăng nhập hết hạn'); }
+  if (!r.ok) throw new Error(ERR[j.error] || j.error || ('HTTP ' + r.status));
+  return j;
+}
+const ERR = { mfa_required: 'Cần bật MFA trước khi thực hiện thao tác nhạy cảm', insufficient_role: 'Không đủ quyền', bad_credentials: 'Sai email hoặc mật khẩu', mfa_code_required: 'Cần mã MFA 6 số', mfa_code_invalid: 'Mã MFA không đúng', player_not_found: 'Không tìm thấy người chơi', cannot_manage_equal_or_higher_role: 'Không thể quản lý quyền ngang hoặc cao hơn', cannot_grant_equal_or_higher_role: 'Không thể cấp quyền ngang hoặc cao hơn', giftcode_exists: 'Giftcode đã tồn tại' };
+const run = (fn) => async (...a) => { try { await fn(...a); } catch (e) { toast(e.message, true); } };
+const fmt = (n) => Number(n || 0).toLocaleString('vi-VN');
+const items = (s) => { if (!s.trim()) return {}; const o = {}; for (const p of s.split(',')) { const [k, v] = p.split('=').map((x) => x.trim()); if (!k || !Number.isInteger(+v)) throw new Error('Định dạng vật phẩm: BEAN=1000, STAR=50'); o[k] = +v; } return o; };
+
+function login() {
+  $('#nav').hidden = true; $('#who').textContent = '';
+  app.innerHTML = `<div class="card" style="max-width:420px;margin:40px auto"><h3>Đăng nhập quản trị</h3>
+  <label>Email<input id="em" autocomplete="username"></label><label>Mật khẩu<input id="pw" type="password" autocomplete="current-password"></label>
+  <label>Mã MFA (nếu đã bật)<input id="cd" inputmode="numeric" maxlength="6"></label><button class="pri" id="go">Đăng nhập</button><p class="muted">Tài khoản quản trị tách biệt tài khoản game.</p></div>`;
+  $('#go').onclick = run(async () => { const r = await api('POST', '/login', { email: $('#em').value, password: $('#pw').value, code: $('#cd').value || undefined, device: navigator.userAgent.slice(0, 70) }); token = r.token; sessionStorage.setItem('adm', token); start(); });
+}
+const VIEWS = { dashboard: 'Tổng quan', players: 'Người chơi', mail: 'Hộp thư', giftcodes: 'Giftcode', notices: 'Thông báo', liveops: 'Vận hành', anomalies: 'Gian lận', audit: 'Nhật ký', admins: 'Quản trị viên', account: 'Tài khoản & MFA' };
+async function start() {
+  me = await api('GET', '/me'); $('#who').textContent = `${me.email} · ${me.role}${me.mfaEnabled ? '' : ' · CHƯA BẬT MFA'}`;
+  $('#nav').hidden = false; $('#nav').innerHTML = Object.entries(VIEWS).map(([k, v]) => `<button data-v="${k}">${v}</button>`).join('') + '<button class="bad" data-v="logout">Thoát</button>';
+  $('#nav').onclick = (e) => { const v = e.target.dataset.v; if (!v) return; if (v === 'logout') { token = ''; sessionStorage.removeItem('adm'); return login(); } show(v); };
+  show(me.mfaEnabled ? 'dashboard' : 'account');
+}
+let timer = null;
+function show(v) { clearInterval(timer); document.querySelectorAll('#nav button').forEach((b) => b.classList.toggle('on', b.dataset.v === v)); run(views[v])(); }
+const views = {
+  async dashboard() {
+    const draw = async () => { const d = await api('GET', '/dashboard'); const k = (l, v) => `<div class="kpi"><span class="muted">${l}</span><b>${v}</b></div>`;
+      app.innerHTML = `<div class="card"><h3>Tổng quan ${d.maintenance ? '<span class="err">· ĐANG BẢO TRÌ</span>' : ''}</h3><div class="grid">
+      ${k('CCU (5 phút)', fmt(d.ccu))}${k('CCU cao nhất', fmt(d.ccuPeak))}${k('DAU', fmt(d.dau))}${k('MAU', fmt(d.mau))}${k('Tài khoản', fmt(d.accounts))}${k('Pet', fmt(d.pets))}${k('Trận/giờ', fmt(d.battles_1h))}</div></div>
+      <div class="card"><h3>API</h3><div class="grid">${k('Instance', d.api.instances)}${k('Request/giây', d.api.rps)}${k('p95 (ms)', d.api.p95ms.toFixed?.(1) ?? d.api.p95ms)}${k('p99 (ms)', d.api.p99ms.toFixed?.(1) ?? d.api.p99ms)}${k('Tỷ lệ lỗi', (d.api.errorRate * 100).toFixed(2) + '%')}</div></div>
+      <div class="card"><h3>Chiến đấu · Database · Redis</h3><div class="grid">${k('Hàng chờ trận', d.battle.queued)}${k('CPU/trận TB (ms)', d.battle.avgCpuMs)}${k('Từ chối (quá tải)', d.battle.rejected)}${k('Kết nối DB', d.db.connections)}${k('Pool chờ', d.db.poolWaiting)}${k('Truy vấn chậm', d.db.slowQueries)}${k('Redis (MB)', d.redis.usedMemoryMb)}${k('Cache hit', d.redis.hitRate ?? '—')}</div></div>
+      <div class="card"><h3>Máy chủ</h3><div class="grid">${k('vCPU', d.host.cpus)}${k('Load 1/5/15', d.host.load.map((x) => x.toFixed(2)).join(' / '))}${k('RAM trống', d.host.memFreeGb + ' / ' + d.host.memTotalGb + ' GB')}${k('Đĩa trống', d.host.disk ? d.host.disk.freeGb + ' / ' + d.host.disk.totalGb + ' GB' : '—')}${k('Uptime (giờ)', d.host.uptimeH)}</div>
+      <p class="muted">Tự cập nhật mỗi 15 giây. CCU ước tính từ hoạt động gameplay gần đây (không heartbeat riêng).</p></div>`; };
+    await draw(); timer = setInterval(run(draw), 15000);
+  },
+  async players() {
+    app.innerHTML = `<div class="card"><div class="row"><input id="q" placeholder="UID, tên hoặc email"><button class="pri" id="s" style="flex:0">Tìm</button></div><div id="res"></div></div><div id="pv"></div>`;
+    $('#s').onclick = run(async () => { const r = await api('GET', '/players?q=' + encodeURIComponent($('#q').value)); $('#res').innerHTML = `<table><tr><th>UID</th><th>Tên</th><th>Cấp</th><th>Trạng thái</th><th></th></tr>${r.players.map((p) => `<tr><td>${p.uid}</td><td>${esc(p.name)}</td><td>${p.level}</td><td>${p.status}</td><td><button data-u="${p.uid}">Xem</button></td></tr>`).join('')}</table>`; });
+    $('#res').onclick = run(async (e) => { const u = e.target.dataset.u; if (!u) return; const p = await api('GET', '/players/' + u);
+      $('#pv').innerHTML = `<div class="card"><h3>${esc(p.name)} · UID ${p.uid}</h3><p>${esc(p.email)} · ${p.status}${p.banReason ? ' · ' + esc(p.banReason) : ''} · Lv ${p.level} · Mạo hiểm ${p.highestStage} · Tháp ${p.highestFloor} · Pet ${p.pets} · Trang bị ${p.equipment}</p>
+      <p><b>Ví:</b> ${Object.entries(p.wallet).map(([k, v]) => esc(k) + ' ' + fmt(v)).join(' · ')}</p>
+      <div class="row"><input id="br" placeholder="Lý do khóa"><input id="bh" placeholder="Số giờ (trống = vĩnh viễn)" inputmode="numeric"><button class="bad" id="ban">Khóa</button><button id="unban">Mở khóa</button></div>
+      <div class="row"><input id="gi" placeholder="Vật phẩm: BEAN=1000, STAR=50 (âm = điều chỉnh)"><input id="gr" placeholder="Lý do (bắt buộc)"><button class="pri" id="grant">Cộng/trừ</button></div>
+      <h4>Sổ cái gần nhất</h4><div class="scroll"><table><tr><th>Lúc</th><th>Tài sản</th><th>Thay đổi</th><th>Số dư</th><th>Lý do</th></tr>${p.ledger.map((l) => `<tr><td>${new Date(l.created_at).toLocaleString('vi-VN')}</td><td>${esc(l.asset)}</td><td>${fmt(l.delta)}</td><td>${fmt(l.balance_after)}</td><td>${esc(l.reason)}</td></tr>`).join('')}</table></div></div>`;
+      $('#ban').onclick = run(async () => { await api('POST', `/players/${u}/ban`, { reason: $('#br').value, hours: $('#bh').value ? +$('#bh').value : null }); toast('Đã khóa'); });
+      $('#unban').onclick = run(async () => { await api('POST', `/players/${u}/unban`); toast('Đã mở khóa'); });
+      $('#grant').onclick = run(async () => { if (!confirm('Xác nhận thay đổi tài nguyên? Thao tác được ghi nhật ký.')) return; await api('POST', `/players/${u}/grant`, { items: items($('#gi').value), reason: $('#gr').value }); toast('Đã cập nhật'); });
+    });
+  },
+  async mail() {
+    app.innerHTML = `<div class="card"><h3>Gửi thư hệ thống</h3><label>UID (trống = toàn máy chủ)<input id="mu" inputmode="numeric"></label><label>Tiêu đề<input id="mt"></label><label>Nội dung<textarea id="mb"></textarea></label>
+    <label>Quà (tùy chọn)<input id="mi" placeholder="BEAN=1000, STAR=50"></label><label>Hiệu lực (ngày)<input id="md" value="14"></label><button class="pri" id="send">Gửi</button>
+    <p class="muted">Hộp thư chỉ dùng cho hệ thống/quản trị, không có tin nhắn giữa người chơi. Quà toàn máy chủ cần Super Admin.</p></div>`;
+    $('#send').onclick = run(async () => { if (!confirm('Gửi thư?')) return; await api('POST', '/mail', { uid: $('#mu').value ? +$('#mu').value : null, title: $('#mt').value, body: $('#mb').value, items: items($('#mi').value), days: +$('#md').value }); toast('Đã gửi'); });
+  },
+  async giftcodes() {
+    const r = await api('GET', '/giftcodes');
+    app.innerHTML = `<div class="card"><h3>Tạo giftcode</h3><div class="row"><input id="gc" placeholder="MA_CODE (A-Z, 0-9)"><input id="gi" placeholder="BEAN=5000, STAR=20"><input id="gm" placeholder="Số lượt" value="1000"><input id="gd" placeholder="Ngày" value="30"></div><button class="pri" id="mk">Tạo</button></div>
+    <div class="card scroll"><table><tr><th>Mã</th><th>Quà</th><th>Đã dùng</th><th>Hết hạn</th><th></th></tr>${r.giftcodes.map((g) => `<tr><td>${esc(g.code)}</td><td>${esc(JSON.stringify(g.items))}</td><td>${g.used}/${g.max_uses}</td><td>${new Date(g.expires_at).toLocaleDateString('vi-VN')}</td><td>${g.disabled ? 'Đã tắt' : `<button data-c="${esc(g.code)}">Tắt</button>`}</td></tr>`).join('')}</table></div>`;
+    $('#mk').onclick = run(async () => { await api('POST', '/giftcodes', { code: $('#gc').value.toUpperCase(), items: items($('#gi').value), maxUses: +$('#gm').value, days: +$('#gd').value }); toast('Đã tạo'); show('giftcodes'); });
+    app.onclick = run(async (e) => { const c = e.target.dataset.c; if (c) { await api('POST', `/giftcodes/${c}/disable`); show('giftcodes'); } });
+  },
+  async notices() {
+    app.innerHTML = `<div class="card"><h3>Thông báo trong game</h3><label>Tiêu đề<input id="nt"></label><label>Nội dung<textarea id="nb"></textarea></label><label>Hiển thị (giờ)<input id="nh" value="48"></label><button class="pri" id="np">Đăng</button></div>`;
+    $('#np').onclick = run(async () => { await api('POST', '/notices', { title: $('#nt').value, body: $('#nb').value, hours: +$('#nh').value }); toast('Đã đăng'); });
+  },
+  async liveops() {
+    const c = await api('GET', '/config');
+    app.innerHTML = `<div class="card"><h3>Bảo trì</h3><input id="mm" placeholder="Thông báo bảo trì"><div class="row"><button class="bad" id="mon">Bật bảo trì</button><button id="moff">Tắt bảo trì</button></div></div>
+    <div class="card"><h3>Phiên bản client tối thiểu</h3><div class="row"><input id="vv" placeholder="1.0.0"><button class="pri" id="vs">Lưu</button></div></div>
+    <div class="card"><h3>HP Boss hôm nay</h3><div class="row"><input id="bh" placeholder="2000000000"><button class="pri" id="bs">Đặt HP</button></div></div>
+    <div class="card"><h3>Cấu hình hiện hành (${esc(c.version)})</h3><p class="muted">Tỷ lệ trứng và tinh luyện được quản lý bằng file cấu hình có phiên bản; thay đổi cần phát hành phiên bản cấu hình mới.</p><pre style="white-space:pre-wrap;font-size:12px">${esc(JSON.stringify({ eggs: c.eggs, refine: c.refine }, null, 1))}</pre></div>`;
+    $('#mon').onclick = run(async () => { if (!confirm('Bật bảo trì? Người chơi sẽ không vào được.')) return; await api('POST', '/maintenance', { message: $('#mm').value || 'Máy chủ đang bảo trì' }); toast('Đã bật'); });
+    $('#moff').onclick = run(async () => { await api('POST', '/maintenance', { message: null }); toast('Đã tắt'); });
+    $('#vs').onclick = run(async () => { await api('POST', '/version', { minClientVersion: $('#vv').value }); toast('Đã lưu'); });
+    $('#bs').onclick = run(async () => { await api('POST', '/boss/hp', { hp: +$('#bh').value }); toast('Đã đặt'); });
+  },
+  async anomalies() {
+    const a = await api('GET', '/anomalies');
+    app.innerHTML = `<div class="card scroll"><h3>Nhận nhiều tài nguyên nhất 24 giờ</h3><table><tr><th>UID</th><th>Tên</th><th>Tài sản</th><th>Đã nhận</th></tr>${a.topGainers24h.map((g) => `<tr><td>${g.uid}</td><td>${esc(g.name)}</td><td>${g.asset}</td><td>${fmt(g.gained)}</td></tr>`).join('')}</table></div>
+    <div class="card scroll"><h3>Vượt giới hạn tần suất</h3><table><tr><th>Khóa</th><th>Lần</th></tr>${a.rateLimitOffenders.map((o) => `<tr><td>${esc(o.key)}</td><td>${o.hits}</td></tr>`).join('')}</table></div>`;
+  },
+  async audit() {
+    const a = await api('GET', '/audit?limit=200');
+    app.innerHTML = `<div class="card scroll"><h3>Nhật ký thao tác</h3><table><tr><th>Lúc</th><th>Người thực hiện</th><th>Hành động</th><th>Đối tượng</th><th>Dữ liệu</th></tr>${a.entries.map((x) => `<tr><td>${new Date(x.created_at).toLocaleString('vi-VN')}</td><td>${esc(x.actor)}</td><td>${esc(x.action)}</td><td>${esc(x.target)}</td><td class="muted">${esc(JSON.stringify(x.data))}</td></tr>`).join('')}</table></div>`;
+  },
+  async admins() {
+    const a = await api('GET', '/admins');
+    app.innerHTML = `<div class="card"><h3>Thêm quản trị viên</h3><div class="row"><input id="ae" placeholder="Email"><select id="ar"><option value="support">Support</option><option value="moderator">Moderator</option><option value="admin">Admin</option><option value="super_admin">Super Admin</option></select><input id="ap" type="password" placeholder="Mật khẩu ≥ 12 ký tự"></div><button class="pri" id="aa">Thêm</button></div>
+    <div class="card scroll"><table><tr><th>Email</th><th>Quyền</th><th>MFA</th><th>Trạng thái</th><th></th></tr>${a.admins.map((x) => `<tr><td>${esc(x.email)}</td><td>${x.role}</td><td>${x.mfa_enabled ? 'Bật' : 'Tắt'}</td><td>${x.disabled ? 'Vô hiệu' : 'Hoạt động'}</td><td>${x.role === 'owner' ? '' : `<button data-a="${x.id}" data-d="${!x.disabled}">${x.disabled ? 'Kích hoạt' : 'Vô hiệu hóa'}</button>`}</td></tr>`).join('')}</table></div>`;
+    $('#aa').onclick = run(async () => { await api('POST', '/admins', { email: $('#ae').value, role: $('#ar').value, password: $('#ap').value }); toast('Đã thêm'); show('admins'); });
+    app.onclick = run(async (e) => { const id = e.target.dataset.a; if (id) { await api('POST', `/admins/${id}/disable`, { disabled: e.target.dataset.d === 'true' }); show('admins'); } });
+  },
+  async account() {
+    const s = await api('GET', '/sessions');
+    app.innerHTML = `<div class="card"><h3>Xác thực hai lớp (MFA)</h3>${me.mfaEnabled ? '<p class="okc">Đã bật.</p>' : `<p class="err">Chưa bật. Các thao tác nhạy cảm bị khóa cho đến khi bật MFA.</p><button class="pri" id="setup">Tạo mã bí mật</button><div id="mfa"></div>`}</div>
+    <div class="card scroll"><h3>Thiết bị đăng nhập</h3><table><tr><th>Thiết bị</th><th>IP</th><th>Lần cuối</th><th></th></tr>${s.sessions.map((x) => `<tr><td>${esc(x.device)}</td><td>${esc(x.ip)}</td><td>${new Date(x.last_seen).toLocaleString('vi-VN')}</td><td>${x.revoked_at ? 'Đã thu hồi' : `<button data-s="${x.id}">Thu hồi</button>`}</td></tr>`).join('')}</table></div>`;
+    const b = $('#setup'); if (b) b.onclick = run(async () => { const r = await api('POST', '/mfa/setup'); $('#mfa').innerHTML = `<p>Thêm vào ứng dụng xác thực (Google Authenticator, Aegis…):</p><code style="word-break:break-all">${esc(r.secret)}</code><p class="muted" style="word-break:break-all">${esc(r.otpauth)}</p><input id="code" placeholder="Mã 6 số"><button class="pri" id="en">Bật MFA</button>`;
+      $('#en').onclick = run(async () => { await api('POST', '/mfa/enable', { code: $('#code').value }); toast('Đã bật MFA'); me = await api('GET', '/me'); start(); }); });
+    app.onclick = run(async (e) => { const id = e.target.dataset.s; if (id) { await api('POST', `/sessions/${id}/revoke`); show('account'); } });
+  },
+};
+token ? run(start)() : login();
+</script></body></html>
