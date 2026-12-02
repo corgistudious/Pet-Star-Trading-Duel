@@ -5,7 +5,7 @@ const NAV := [["home", "Nhà", "nav_home"], ["pets", "Pet", "nav_pet"], ["shop",
 var args := {}
 var body: VBoxContainer
 
-const MUSIC := {"home": "home", "shop": "shop", "adventure": "adventure", "tower": "tower", "battle": "", "gear": "home", "pets": "home", "pet_detail": "home", "team": "home", "more": "home", "boss": "tower", "arena": "adventure", "expedition": "home", "garden": "home", "academy": "home", "codex": "home", "activities": "home"}
+const MUSIC := {"home": "home", "shop": "shop", "adventure": "adventure", "tower": "tower", "battle": "", "gear": "home", "pets": "home", "pet_detail": "home", "team": "home", "more": "home", "boss": "tower", "arena": "adventure", "expedition": "home", "garden": "home", "academy": "home", "codex": "home", "activities": "home", "missions": "home", "checkin": "home", "mail": "home", "inventory": "home", "decor": "home", "visit": "home"}
 
 func _ready() -> void:
 	args = get_meta("args", {})

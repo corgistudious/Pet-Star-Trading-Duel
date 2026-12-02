@@ -24,9 +24,12 @@ func _tab(t: String) -> void:
 
 func _board(b: String) -> void:
 	_clear()
-	var row := Ui.hbox(content, 6)
-	for x in [["stage", "Mạo Hiểm"], ["tower", "Tháp"], ["power", "Chiến lực"], ["charm", "Hấp dẫn"], ["collection", "Sưu tầm"]]:
-		Ui.button(row, x[1], func(): _board(x[0]), "purple" if b == x[0] else "gray", 18, 56).size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	var boards := [["stage", "Mạo Hiểm"], ["tower", "Tháp"], ["power", "Đội hình"], ["pet_power", "Pet"], ["charm", "Hấp dẫn"], ["collection", "Sưu tầm"], ["arena", "Đấu trường"], ["boss", "Boss"]]
+	var row_b := Ui.hbox(content, 6)
+	for i in boards.size():
+		var x: Array = boards[i]
+		if i == 4: row_b = Ui.hbox(content, 6)
+		Ui.button(row_b, x[1], func(): _board(x[0]), "purple" if b == x[0] else "gray", 17, 54).size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	var r := await Api.call_api("GET", "/v1/leaderboards/" + b)
 	if not r.ok:
 		show_err(r); return
@@ -39,6 +42,7 @@ func _board(b: String) -> void:
 		var nm := Ui.label(h, str(row2.name), 24, Ui.INK, true); nm.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		Ui.label(h, Game.fmt(row2.score), 24, Ui.PURPLE, true)
 		Ui.button(h, "Xem", func(): _profile(int(row2.uid)), "blue", 20, 56)
+		Ui.button(h, "Nhà", func(): Game.main.goto("visit", {"uid": int(row2.uid)}), "gold", 20, 56)
 	if r.data.me != null:
 		Ui.outlined(content, "Hạng của bạn: #%d (%s)" % [int(r.data.me.rank), Game.fmt(r.data.me.score)], 24)
 

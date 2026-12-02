@@ -90,6 +90,14 @@ func _autotest(dir: String) -> void:
 		goto(sc, {}); await _shot(dir, "4%d_%s" % [["activities", "boss", "arena", "expedition", "garden", "academy", "codex"].find(sc), sc])
 	goto("battle", {"kind": "boss", "endpoint": "/v1/boss/attack", "body": {}, "back": "boss"}); await _shot(dir, "50_boss_fight", 3.0)
 	current.set("skipping", true); await _shot(dir, "51_boss_result", 3.0)
+	await Api.call_api("POST", "/v1/home/buy", {"itemId": "sofa_may", "count": 1}, true)
+	await Api.call_api("POST", "/v1/home/buy", {"itemId": "cay_dao", "count": 1}, true)
+	await Api.call_api("POST", "/v1/home/buy", {"itemId": "tham_sao", "count": 1}, true)
+	await Api.call_api("PUT", "/v1/home", {"layout": [{"id": "sofa_may", "x": 1, "y": 0}, {"id": "cay_dao", "x": 0, "y": 0}, {"id": "tham_sao", "x": 3, "y": 3}], "showcase": [int(pets.data.pets[0].id)], "version": 0})
+	await Api.call_api("POST", "/v1/checkin")
+	for sc in ["missions", "checkin", "mail", "inventory", "decor"]:
+		goto(sc, {}); await _shot(dir, "6%d_%s" % [["missions", "checkin", "mail", "inventory", "decor"].find(sc), sc])
+	goto("visit", {"uid": int(Game.me.uid)}); await _shot(dir, "66_visit")
 	get_tree().quit(0)
 
 func _shot(dir: String, name: String, wait := 2.0) -> void:

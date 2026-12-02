@@ -25,7 +25,10 @@ const ERR_VI := {
 	"arena_no_attacks": "Đã hết lượt khiêu chiến hôm nay", "arena_opponent_not_offered": "Đối thủ đã thay đổi, hãy làm mới", "expedition_full": "Đã đủ đội thám hiểm",
 	"pet_on_expedition": "Pet đang đi thám hiểm", "expedition_not_ready": "Chưa đến lúc nhận", "plot_locked": "Ô đất chưa mở", "plot_busy": "Ô đất đang có cây",
 	"not_ready": "Cây chưa chín", "cannot_water": "Không thể tưới thêm", "intimacy_max": "Thân mật đã tối đa", "insufficient_pet_food": "Không đủ thức ăn Pet",
-	"insufficient_academy_book": "Không đủ Sách Học Viện", "academy_max": "Đã đạt cấp tối đa", "milestone_not_reached": "Chưa đạt mốc", "already_claimed": "Đã nhận rồi", "pet_not_found": "Không tìm thấy Pet",
+	"insufficient_academy_book": "Không đủ Sách Học Viện", "academy_max": "Đã đạt cấp tối đa", "milestone_not_reached": "Chưa đạt mốc", "already_claimed": "Đã nhận rồi", "mission_not_claimable": "Chưa thể nhận", "already_checked_in": "Hôm nay đã điểm danh", "mail_not_claimable": "Thư không còn quà",
+	"giftcode_invalid": "Giftcode không hợp lệ hoặc đã hết hạn", "giftcode_used": "Bạn đã dùng giftcode này", "furniture_not_owned": "Chưa sở hữu đủ nội thất", "furniture_overlap": "Nội thất bị chồng lên nhau",
+	"outside_home": "Vượt ra ngoài nhà", "home_version_conflict": "Bố trí đã thay đổi ở thiết bị khác, hãy tải lại", "home_max_level": "Nhà đã đạt cấp tối đa", "outfit_not_owned": "Chưa sở hữu trang phục", "outfit_owned": "Đã có trang phục này",
+	"blocked": "Không thể tương tác với người chơi này", "maintenance": "Máy chủ đang bảo trì", "account_banned": "Tài khoản đang bị khóa", "pet_not_found": "Không tìm thấy Pet",
 	"pet_locked": "Pet đang khóa", "pet_in_team": "Pet đang xuất chiến", "confirm_rare_required": "Cần xác nhận khi phân giải Pet quý hiếm",
 }
 
