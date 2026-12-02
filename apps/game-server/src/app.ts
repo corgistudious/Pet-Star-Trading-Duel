@@ -12,10 +12,14 @@ import { battleRoutes } from './routes/battle.js';
 import { socialRoutes } from './routes/social.js';
 import { equipmentRoutes } from './routes/equipment.js';
 import { asyncRoutes } from './routes/async.js';
+import { opsRoutes, missionHook } from './routes/ops.js';
+import { homeRoutes } from './routes/home.js';
+import { adminRoutes } from './routes/admin.js';
+import { Metrics } from './metrics.js';
 
 export interface Limits { registerPerHour: number; loginPerIp10m: number; loginPerAccount10m: number; requestsPerMinute: number; battlesPerMinute: number; eggsPerMinute: number }
 export const DEFAULT_LIMITS: Limits = { registerPerHour: 10, loginPerIp10m: 30, loginPerAccount10m: 10, requestsPerMinute: 120, battlesPerMinute: 20, eggsPerMinute: 30 };
-export interface Deps { pool: pg.Pool; redis: Redis; cat: Catalog; battles: BattlePool; jwtSecret: string; limits?: Partial<Limits> }
+export interface Deps { pool: pg.Pool; redis: Redis; cat: Catalog; battles: BattlePool; jwtSecret: string; limits?: Partial<Limits>; maintenanceCacheMs?: number }
 declare module 'fastify' { interface FastifyRequest { accountId: number; sessionId: string } }
 
 export async function buildApp(d: Deps) {
@@ -39,7 +43,7 @@ export async function buildApp(d: Deps) {
     const k = `rl:${key}:${Math.floor(Date.now() / 1000 / windowSec)}`;
     const n = await d.redis.incr(k);
     if (n === 1) await d.redis.expire(k, windowSec + 1);
-    if (n > max) throw tooMany('rate_limited', windowSec);
+    if (n > max) { void d.redis.zincrby('rl:offenders', 1, key.split(':').slice(0, 2).join(':')); throw tooMany('rate_limited', windowSec); }
   });
 
   app.decorate('auth', async (req: FastifyRequest) => {
@@ -58,6 +62,7 @@ export async function buildApp(d: Deps) {
     req.accountId = v.accountId; req.sessionId = v.sessionId;
     // light presence for the CCU estimate (bucketed, piggybacks on gameplay calls; no heartbeats)
     void d.redis.zadd('online', Date.now(), String(v.accountId));
+    void d.redis.pfadd(`dau:${new Date(Date.now() + 7 * 3600_000).toISOString().slice(0, 10)}`, String(v.accountId));
     await app.limit(`acc:${v.accountId}`, d.limits!.requestsPerMinute!, 60);
   });
 
@@ -67,9 +72,19 @@ export async function buildApp(d: Deps) {
     catch { return reply.status(503).send({ ok: false }); }
   });
 
+  missionHook(app, d);
+  new Metrics(d.redis).hook(app);
+  // maintenance switch (admin): player API answers 503 + message; checked from a 5 s in-process cache
+  let mCache = { at: 0, v: null as string | null };
+  app.addHook('onRequest', async (req, reply) => {
+    if (!req.url.startsWith('/v1/') || req.url.startsWith('/v1/config')) return;
+    if (Date.now() - mCache.at > (d.maintenanceCacheMs ?? 5000)) mCache = { at: Date.now(), v: await d.redis.get('maintenance') };
+    if (mCache.v) return reply.status(503).header('retry-after', '300').send({ error: 'maintenance', message: mCache.v });
+  });
   await app.register(async (r) => {
-    await authRoutes(r, d); await gameRoutes(r, d); await petRoutes(r, d); await battleRoutes(r, d); await socialRoutes(r, d); await equipmentRoutes(r, d); await asyncRoutes(r, d);
+    await authRoutes(r, d); await gameRoutes(r, d); await petRoutes(r, d); await battleRoutes(r, d); await socialRoutes(r, d); await equipmentRoutes(r, d); await asyncRoutes(r, d); await opsRoutes(r, d); await homeRoutes(r, d);
   }, { prefix: '/v1' });
+  await app.register(async (r) => { await adminRoutes(r, d); }, { prefix: '/admin/v1' });
   return app;
 }
 

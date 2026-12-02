@@ -50,3 +50,20 @@ export function checkName(name: string): string | null {
   return null;
 }
 export const nameKey = (name: string) => name.normalize('NFC').trim().replace(/\s+/g, ' ').toLowerCase();
+
+// ---------- TOTP (RFC 6238, SHA-1, 30 s, 6 digits) for admin MFA
+const B32 = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ234567';
+export function base32(buf: Buffer): string { let bits = 0, v = 0, out = ''; for (const b of buf) { v = (v << 8) | b; bits += 8; while (bits >= 5) { out += B32[(v >>> (bits - 5)) & 31]; bits -= 5; } } if (bits > 0) out += B32[(v << (5 - bits)) & 31]; return out; }
+export function unbase32(s: string): Buffer { let bits = 0, v = 0; const out: number[] = []; for (const ch of s.replace(/=+$/, '').toUpperCase()) { const i = B32.indexOf(ch); if (i < 0) continue; v = (v << 5) | i; bits += 5; if (bits >= 8) { out.push((v >>> (bits - 8)) & 255); bits -= 8; } } return Buffer.from(out); }
+export const newTotpSecret = () => base32(randomBytes(20));
+export function totp(secret: string, step = Math.floor(Date.now() / 30000)): string {
+  const msg = Buffer.alloc(8); msg.writeBigUInt64BE(BigInt(step));
+  const h = createHmac('sha1', unbase32(secret)).update(msg).digest();
+  const o = h[h.length - 1] & 15;
+  return String(((h.readUInt32BE(o) & 0x7fffffff) % 1_000_000)).padStart(6, '0');
+}
+export function verifyTotp(secret: string, code: string): boolean {
+  const now = Math.floor(Date.now() / 30000);
+  return [-1, 0, 1].some((w) => { const a = Buffer.from(totp(secret, now + w)); const b = Buffer.from(String(code).padStart(6, '0').slice(0, 6)); return a.length === b.length && timingSafeEqual(a, b); });
+}
+export const adminSecret = (jwtSecret: string) => createHmac('sha256', jwtSecret).update('dctc-admin-v1').digest('base64url');

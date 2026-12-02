@@ -1,5 +1,5 @@
 {
- "version": "balance-3",
+ "version": "balance-4",
  "effectiveFrom": "2026-12-02T00:00:00Z",
  "notes": "Initial balance from the master design document. Every probability table must sum to 1 000 000 ppm (1 ppm = 0.0001%). Changes require a new version (audit-logged by the admin API).",
  "qualities": [
@@ -1018,5 +1018,637 @@
     "title": "Huyền Thoại Bảo Điển"
    }
   ]
- }
+ },
+ "missions": [
+  {
+   "id": "d_login",
+   "type": "daily",
+   "event": "login",
+   "target": 1,
+   "items": {
+    "BEAN": 2000
+   },
+   "name": "Đăng nhập trò chơi"
+  },
+  {
+   "id": "d_battle",
+   "type": "daily",
+   "event": "battle_win",
+   "target": 3,
+   "items": {
+    "BEAN": 3000,
+    "enhance_stone": 2
+   },
+   "name": "Thắng 3 trận Mạo Hiểm hoặc Tháp"
+  },
+  {
+   "id": "d_egg",
+   "type": "daily",
+   "event": "egg_open",
+   "target": 1,
+   "items": {
+    "BEAN": 2000
+   },
+   "name": "Mở 1 quả trứng"
+  },
+  {
+   "id": "d_upgrade",
+   "type": "daily",
+   "event": "pet_upgrade",
+   "target": 3,
+   "items": {
+    "enhance_stone": 3
+   },
+   "name": "Nâng cấp Pet 3 lần"
+  },
+  {
+   "id": "d_boss",
+   "type": "daily",
+   "event": "boss_attack",
+   "target": 1,
+   "items": {
+    "refine_stone": 1
+   },
+   "name": "Khiêu chiến Boss Thế Giới"
+  },
+  {
+   "id": "d_arena",
+   "type": "daily",
+   "event": "arena_attack",
+   "target": 2,
+   "items": {
+    "arena_coin": 10
+   },
+   "name": "Khiêu chiến Đấu Trường 2 lần"
+  },
+  {
+   "id": "d_idle",
+   "type": "daily",
+   "event": "idle_claim",
+   "target": 1,
+   "items": {
+    "BEAN": 1500
+   },
+   "name": "Nhận thu nhập treo máy"
+  },
+  {
+   "id": "d_like",
+   "type": "daily",
+   "event": "like",
+   "target": 1,
+   "items": {
+    "BEAN": 1000
+   },
+   "name": "Thả tim một người chơi"
+  },
+  {
+   "id": "d_harvest",
+   "type": "daily",
+   "event": "harvest",
+   "target": 1,
+   "items": {
+    "pet_food": 5
+   },
+   "name": "Thu hoạch vườn"
+  },
+  {
+   "id": "w_battle",
+   "type": "weekly",
+   "event": "battle_win",
+   "target": 30,
+   "items": {
+    "STAR": 60,
+    "enhance_stone": 15
+   },
+   "name": "Thắng 30 trận trong tuần"
+  },
+  {
+   "id": "w_egg",
+   "type": "weekly",
+   "event": "egg_open",
+   "target": 10,
+   "items": {
+    "STAR": 40
+   },
+   "name": "Mở 10 quả trứng"
+  },
+  {
+   "id": "w_refine",
+   "type": "weekly",
+   "event": "refine",
+   "target": 3,
+   "items": {
+    "refine_stone": 5
+   },
+   "name": "Tinh luyện 3 lần"
+  },
+  {
+   "id": "w_expedition",
+   "type": "weekly",
+   "event": "expedition",
+   "target": 5,
+   "items": {
+    "academy_book": 3
+   },
+   "name": "Thám hiểm 5 lần"
+  },
+  {
+   "id": "w_boss",
+   "type": "weekly",
+   "event": "boss_attack",
+   "target": 5,
+   "items": {
+    "STAR": 50
+   },
+   "name": "Đánh Boss 5 lần"
+  },
+  {
+   "id": "m_stage_5",
+   "type": "main",
+   "event": "stage",
+   "target": 5,
+   "items": {
+    "BEAN": 5000
+   },
+   "name": "Vượt Mạo Hiểm màn 5"
+  },
+  {
+   "id": "m_stage_10",
+   "type": "main",
+   "event": "stage",
+   "target": 10,
+   "items": {
+    "STAR": 30
+   },
+   "name": "Vượt Mạo Hiểm màn 10"
+  },
+  {
+   "id": "m_stage_30",
+   "type": "main",
+   "event": "stage",
+   "target": 30,
+   "items": {
+    "STAR": 60,
+    "ticket_trung_cao_cap": 1
+   },
+   "name": "Vượt Mạo Hiểm màn 30"
+  },
+  {
+   "id": "m_stage_50",
+   "type": "main",
+   "event": "stage",
+   "target": 50,
+   "items": {
+    "STAR": 100
+   },
+   "name": "Vượt Mạo Hiểm màn 50"
+  },
+  {
+   "id": "m_stage_100",
+   "type": "main",
+   "event": "stage",
+   "target": 100,
+   "items": {
+    "STAR": 200,
+    "ticket_trung_than_bi": 1
+   },
+   "name": "Vượt Mạo Hiểm màn 100"
+  },
+  {
+   "id": "m_stage_200",
+   "type": "main",
+   "event": "stage",
+   "target": 200,
+   "items": {
+    "STAR": 300
+   },
+   "name": "Vượt Mạo Hiểm màn 200"
+  },
+  {
+   "id": "m_stage_300",
+   "type": "main",
+   "event": "stage",
+   "target": 300,
+   "items": {
+    "STAR": 400
+   },
+   "name": "Vượt Mạo Hiểm màn 300"
+  },
+  {
+   "id": "m_floor_10",
+   "type": "main",
+   "event": "floor",
+   "target": 10,
+   "items": {
+    "STAR": 40
+   },
+   "name": "Vượt Tháp Kì Ảo tầng 10"
+  },
+  {
+   "id": "m_floor_30",
+   "type": "main",
+   "event": "floor",
+   "target": 30,
+   "items": {
+    "STAR": 80
+   },
+   "name": "Vượt Tháp Kì Ảo tầng 30"
+  },
+  {
+   "id": "m_floor_50",
+   "type": "main",
+   "event": "floor",
+   "target": 50,
+   "items": {
+    "STAR": 120,
+    "equip_cam": 1
+   },
+   "name": "Vượt Tháp Kì Ảo tầng 50"
+  },
+  {
+   "id": "m_floor_100",
+   "type": "main",
+   "event": "floor",
+   "target": 100,
+   "items": {
+    "STAR": 250
+   },
+   "name": "Vượt Tháp Kì Ảo tầng 100"
+  },
+  {
+   "id": "a_battle_win_100",
+   "type": "achievement",
+   "event": "battle_win",
+   "target": 100,
+   "items": {
+    "STAR": 100
+   },
+   "name": "Thắng tổng 100 trận"
+  },
+  {
+   "id": "a_battle_win_1000",
+   "type": "achievement",
+   "event": "battle_win",
+   "target": 1000,
+   "items": {
+    "STAR": 300
+   },
+   "name": "Thắng tổng 1000 trận"
+  },
+  {
+   "id": "a_egg_open_50",
+   "type": "achievement",
+   "event": "egg_open",
+   "target": 50,
+   "items": {
+    "STAR": 100
+   },
+   "name": "Mở tổng 50 trứng"
+  },
+  {
+   "id": "a_egg_open_500",
+   "type": "achievement",
+   "event": "egg_open",
+   "target": 500,
+   "items": {
+    "STAR": 300
+   },
+   "name": "Mở tổng 500 trứng"
+  },
+  {
+   "id": "a_like_50",
+   "type": "achievement",
+   "event": "like",
+   "target": 50,
+   "items": {
+    "STAR": 80
+   },
+   "name": "Thả tim 50 lần"
+  },
+  {
+   "id": "a_refine_20",
+   "type": "achievement",
+   "event": "refine",
+   "target": 20,
+   "items": {
+    "STAR": 150
+   },
+   "name": "Tinh luyện 20 lần"
+  }
+ ],
+ "checkin": {
+  "rewards": [
+   {
+    "BEAN": 3000
+   },
+   {
+    "BEAN": 3000
+   },
+   {
+    "BEAN": 3000
+   },
+   {
+    "BEAN": 3000
+   },
+   {
+    "BEAN": 3000,
+    "enhance_stone": 2
+   },
+   {
+    "BEAN": 3000
+   },
+   {
+    "STAR": 30
+   },
+   {
+    "BEAN": 3000
+   },
+   {
+    "BEAN": 3000
+   },
+   {
+    "BEAN": 3000,
+    "enhance_stone": 2
+   },
+   {
+    "BEAN": 3000
+   },
+   {
+    "BEAN": 3000
+   },
+   {
+    "BEAN": 3000
+   },
+   {
+    "STAR": 100,
+    "ticket_trung_cao_cap": 1
+   },
+   {
+    "BEAN": 3000,
+    "enhance_stone": 2
+   },
+   {
+    "BEAN": 3000
+   },
+   {
+    "BEAN": 3000
+   },
+   {
+    "BEAN": 3000
+   },
+   {
+    "BEAN": 3000
+   },
+   {
+    "BEAN": 3000,
+    "enhance_stone": 2
+   },
+   {
+    "STAR": 30
+   },
+   {
+    "BEAN": 3000
+   },
+   {
+    "BEAN": 3000
+   },
+   {
+    "BEAN": 3000
+   },
+   {
+    "BEAN": 3000,
+    "enhance_stone": 2
+   },
+   {
+    "BEAN": 3000
+   },
+   {
+    "BEAN": 3000
+   },
+   {
+    "STAR": 100,
+    "ticket_trung_cao_cap": 1
+   }
+  ]
+ },
+ "furniture": [
+  {
+   "id": "sofa_may",
+   "name": "Sofa Mây Hồng",
+   "category": "phong_khach",
+   "w": 2,
+   "h": 1,
+   "cost": {
+    "BEAN": 12000
+   },
+   "charm": 6
+  },
+  {
+   "id": "ban_tra",
+   "name": "Bàn Trà Gỗ Sồi",
+   "category": "phong_khach",
+   "w": 1,
+   "h": 1,
+   "cost": {
+    "BEAN": 6000
+   },
+   "charm": 3
+  },
+  {
+   "id": "tham_sao",
+   "name": "Thảm Ngôi Sao",
+   "category": "phong_khach",
+   "w": 2,
+   "h": 2,
+   "cost": {
+    "BEAN": 9000
+   },
+   "charm": 4
+  },
+  {
+   "id": "den_cay",
+   "name": "Đèn Cây Ánh Trăng",
+   "category": "phong_khach",
+   "w": 1,
+   "h": 1,
+   "cost": {
+    "BEAN": 5000
+   },
+   "charm": 3
+  },
+  {
+   "id": "giuong_meo",
+   "name": "Giường Mèo Bông",
+   "category": "phong_nghi",
+   "w": 1,
+   "h": 1,
+   "cost": {
+    "BEAN": 8000
+   },
+   "charm": 4
+  },
+  {
+   "id": "giuong_doi",
+   "name": "Giường Đôi Mây Trắng",
+   "category": "phong_nghi",
+   "w": 2,
+   "h": 2,
+   "cost": {
+    "BEAN": 20000
+   },
+   "charm": 8
+  },
+  {
+   "id": "cau_truot",
+   "name": "Cầu Trượt Pet",
+   "category": "khu_vui_choi",
+   "w": 2,
+   "h": 1,
+   "cost": {
+    "BEAN": 15000
+   },
+   "charm": 7
+  },
+  {
+   "id": "bong_nhun",
+   "name": "Bóng Nhún Cầu Vồng",
+   "category": "khu_vui_choi",
+   "w": 1,
+   "h": 1,
+   "cost": {
+    "BEAN": 7000
+   },
+   "charm": 3
+  },
+  {
+   "id": "tu_trung_bay",
+   "name": "Tủ Trưng Bày Pha Lê",
+   "category": "trung_bay",
+   "w": 1,
+   "h": 1,
+   "cost": {
+    "STAR": 80
+   },
+   "charm": 12
+  },
+  {
+   "id": "be_vinh_danh",
+   "name": "Bệ Vinh Danh",
+   "category": "trung_bay",
+   "w": 1,
+   "h": 1,
+   "cost": {
+    "STAR": 150
+   },
+   "charm": 20
+  },
+  {
+   "id": "chau_cay",
+   "name": "Chậu Cây Lá Tim",
+   "category": "cay_canh",
+   "w": 1,
+   "h": 1,
+   "cost": {
+    "BEAN": 3000
+   },
+   "charm": 2
+  },
+  {
+   "id": "cay_dao",
+   "name": "Cây Đào Mini",
+   "category": "cay_canh",
+   "w": 1,
+   "h": 1,
+   "cost": {
+    "BEAN": 10000
+   },
+   "charm": 5
+  },
+  {
+   "id": "dong_ho",
+   "name": "Đồng Hồ Quả Lắc",
+   "category": "trang_tri",
+   "w": 1,
+   "h": 1,
+   "cost": {
+    "BEAN": 8000
+   },
+   "charm": 4
+  },
+  {
+   "id": "tranh_pet",
+   "name": "Tranh Pet Sơn Dầu",
+   "category": "trang_tri",
+   "w": 1,
+   "h": 1,
+   "cost": {
+    "STAR": 40
+   },
+   "charm": 6
+  }
+ ],
+ "home": {
+  "gridBase": 8,
+  "gridPerLevel": 2,
+  "maxLevel": 5,
+  "upgradeCost": [
+   {
+    "BEAN": 50000
+   },
+   {
+    "BEAN": 150000,
+    "STAR": 100
+   },
+   {
+    "BEAN": 400000,
+    "STAR": 200
+   },
+   {
+    "BEAN": 1000000,
+    "STAR": 400
+   }
+  ],
+  "maxItems": 120,
+  "showcaseMax": 6
+ },
+ "outfits": [
+  {
+   "id": "thuong_ngay",
+   "name": "Thường Ngày",
+   "cost": {},
+   "charm": 0
+  },
+  {
+   "id": "thuy_thu",
+   "name": "Thủy Thủ Nhí",
+   "cost": {
+    "BEAN": 30000
+   },
+   "charm": 5
+  },
+  {
+   "id": "phu_thuy",
+   "name": "Phù Thủy Sao",
+   "cost": {
+    "STAR": 120
+   },
+   "charm": 12
+  },
+  {
+   "id": "hiep_si",
+   "name": "Hiệp Sĩ Ánh Sáng",
+   "cost": {
+    "STAR": 200
+   },
+   "charm": 18
+  },
+  {
+   "id": "ao_dai",
+   "name": "Áo Dài Xuân",
+   "cost": {
+    "STAR": 160
+   },
+   "charm": 15
+  }
+ ]
 }

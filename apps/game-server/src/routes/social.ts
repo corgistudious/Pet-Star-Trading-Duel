@@ -1,19 +1,22 @@
 import type { FastifyInstance } from 'fastify';
 import type { Deps } from '../app.js';
 import { tx } from '../db.js';
-import { bad, conflict, notFound } from '../errors.js';
+import { bad, conflict, forbidden, notFound } from '../errors.js';
 import { character, toInstance, type PetRow } from './common.js';
 import { petStats, power } from '@dctc/game-rules';
 
-const BOARDS: Record<string, { key: string; column: string }> = {
+const BOARDS: Record<string, { key: string; column: string; sql?: string }> = {
+  pet_power: { key: 'lb:pet_power', column: 'best_pet_power' },
+  boss: { key: 'lb:boss_total', column: '', sql: 'SELECT c.uid, sum(b.damage) AS score FROM boss_damage b JOIN characters c USING (account_id) GROUP BY c.uid HAVING sum(b.damage) > 0' },
+  arena: { key: 'lb:arena', column: '', sql: 'SELECT c.uid, a.rating AS score FROM arena_profiles a JOIN characters c USING (account_id) WHERE a.season = (SELECT max(season) FROM arena_profiles) AND a.wins + a.losses > 0' },
   stage: { key: 'lb:stage', column: 'highest_stage' }, tower: { key: 'lb:tower', column: 'highest_floor' }, power: { key: 'lb:power', column: 'best_team_power' },
-  charm: { key: 'lb:charm', column: 'charm_owned + charm_social' }, collection: { key: 'lb:collection', column: '(SELECT count(*) FROM codex x WHERE x.account_id = characters.account_id)' },
+  charm: { key: 'lb:charm', column: 'charm_owned + charm_social + charm_home' }, collection: { key: 'lb:collection', column: '(SELECT count(*) FROM codex x WHERE x.account_id = characters.account_id)' },
 };
 
 /** Asynchronous community: follow, profile, house visit (saved snapshot), likes, leaderboards. No chat, no realtime. */
 export async function socialRoutes(app: FastifyInstance, d: Deps) {
   const byUid = async (uid: number) => {
-    const r = await d.pool.query('SELECT account_id, uid, name, gender, level, highest_stage, highest_floor, charm_owned, charm_social, best_team_power, followers, following FROM characters WHERE uid=$1', [uid]);
+    const r = await d.pool.query('SELECT account_id, uid, name, gender, level, highest_stage, highest_floor, charm_owned, charm_social, charm_home, outfit, title, titles, best_team_power, followers, following FROM characters WHERE uid=$1', [uid]);
     if (!r.rowCount) throw notFound('player_not_found');
     return r.rows[0];
   };
@@ -26,7 +29,7 @@ export async function socialRoutes(app: FastifyInstance, d: Deps) {
       .map(({ x, pw }) => ({ formId: x.form_id, quality: x.quality, stars: x.stars, level: x.level, power: pw }));
     // no email or login data is ever part of a public profile
     const out = { uid: Number(p.uid), name: p.name, gender: p.gender, level: p.level, highestStage: p.highest_stage, highestFloor: p.highest_floor,
-      charm: Number(p.charm_owned) + Number(p.charm_social), teamPower: Number(p.best_team_power), followers: p.followers, following: p.following, showcase };
+      charm: Number(p.charm_owned) + Number(p.charm_social) + Number(p.charm_home), outfit: p.outfit, title: p.title, teamPower: Number(p.best_team_power), followers: p.followers, following: p.following, showcase };
     await d.redis.set(`profile:${uid}`, JSON.stringify(out), 'EX', 120);
     return out;
   };
@@ -53,8 +56,9 @@ export async function socialRoutes(app: FastifyInstance, d: Deps) {
     await app.limit(`follow:${req.accountId}`, d.cat.balance.follow.followsPerDay, 86400);
     const t = await byUid(Number(req.params.uid));
     if (Number(t.account_id) === req.accountId) throw bad('cannot_follow_self');
+    if ((await c.query('SELECT 1 FROM blocks WHERE account_id=$1 AND blocked_id=$2', [t.account_id, req.accountId])).rowCount) throw forbidden('blocked');
     const r = await c.query('INSERT INTO follows (follower, followee) VALUES ($1,$2) ON CONFLICT DO NOTHING', [req.accountId, t.account_id]);
-    if (r.rowCount) { await c.query('UPDATE characters SET followers=followers+1 WHERE account_id=$1', [t.account_id]); await c.query('UPDATE characters SET following=following+1 WHERE account_id=$1', [req.accountId]); }
+    if (r.rowCount) { await c.query("INSERT INTO interactions (account_id, actor_id, kind) VALUES ($1,$2,'follow')", [t.account_id, req.accountId]); await c.query('UPDATE characters SET followers=followers+1 WHERE account_id=$1', [t.account_id]); await c.query('UPDATE characters SET following=following+1 WHERE account_id=$1', [req.accountId]); }
     await d.redis.del(`profile:${t.uid}`);
     return { following: true };
   }));
@@ -77,11 +81,14 @@ export async function socialRoutes(app: FastifyInstance, d: Deps) {
   app.post<{ Params: { uid: string } }>('/likes/:uid', { preHandler: app.auth }, async (req) => tx(d.pool, async (c) => {
     const t = await byUid(Number(req.params.uid));
     if (Number(t.account_id) === req.accountId) throw bad('cannot_like_self');
+    if ((await c.query('SELECT 1 FROM blocks WHERE account_id=$1 AND blocked_id=$2', [t.account_id, req.accountId])).rowCount) throw forbidden('blocked');
+    await c.query('SELECT id FROM accounts WHERE id=$1 FOR UPDATE', [req.accountId]);   // serialise this player's likes: the daily cap holds under parallel requests
     const today = await c.query('SELECT count(*)::int AS n FROM likes WHERE liker=$1 AND day=current_date', [req.accountId]);
     if (today.rows[0].n >= d.cat.balance.follow.likesPerDay) throw conflict('daily_like_limit');
     const r = await c.query('INSERT INTO likes (liker, target, day) VALUES ($1,$2,current_date) ON CONFLICT DO NOTHING', [req.accountId, t.account_id]);
     if (!r.rowCount) throw conflict('already_liked_today');
-    const ch = await c.query('UPDATE characters SET charm_social=charm_social+5 WHERE account_id=$1 RETURNING uid, charm_owned + charm_social AS total', [t.account_id]);
+    await c.query("INSERT INTO interactions (account_id, actor_id, kind) VALUES ($1,$2,'like')", [t.account_id, req.accountId]);
+    const ch = await c.query('UPDATE characters SET charm_social=charm_social+5 WHERE account_id=$1 RETURNING uid, charm_owned + charm_social + charm_home AS total', [t.account_id]);
     await d.redis.zadd('lb:charm', Number(ch.rows[0].total), String(ch.rows[0].uid));
     await d.redis.del(`profile:${t.uid}`);
     return { liked: true };
@@ -93,7 +100,7 @@ export async function socialRoutes(app: FastifyInstance, d: Deps) {
     if (!(await d.redis.exists(b.key))) {
       const lock = await d.redis.set(`${b.key}:rebuild`, '1', 'EX', 30, 'NX');   // one rebuild at a time (no stampede)
       if (lock) {
-        const rows = (await d.pool.query(`SELECT uid, ${b.column} AS score FROM characters WHERE ${b.column} > 0`)).rows;
+        const rows = (await d.pool.query(b.sql ?? `SELECT uid, ${b.column} AS score FROM characters WHERE ${b.column} > 0`)).rows;
         if (rows.length) await d.redis.zadd(b.key, ...rows.flatMap((r) => [Number(r.score), String(r.uid)]));
       }
     }

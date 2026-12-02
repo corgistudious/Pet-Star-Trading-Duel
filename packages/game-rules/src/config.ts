@@ -19,6 +19,11 @@ export interface Balance {
   garden: { plots: number; plotsUnlockLevel: number[]; waterCutPct: number; crops: { id: string; name: string; minutes: number; cost: Record<string, number>; yield: Record<string, number>; charm: number }[]; feed: { intimacyPerFood: number; maxIntimacy: number } };
   academy: { branches: string[]; maxLevel: number; pctPerLevel: number; cost: { base: Record<string, number>; growthPct: number } };
   codex: { milestones: { count: number; items: Record<string, number>; title: string }[] };
+  missions: { id: string; type: 'daily' | 'weekly' | 'main' | 'achievement'; event: string; target: number; items: Record<string, number>; name: string }[];
+  checkin: { rewards: Record<string, number>[] };
+  furniture: { id: string; name: string; category: string; w: number; h: number; cost: Record<string, number>; charm: number }[];
+  home: { gridBase: number; gridPerLevel: number; maxLevel: number; upgradeCost: Record<string, number>[]; maxItems: number; showcaseMax: number };
+  outfits: { id: string; name: string; cost: Record<string, number>; charm: number }[];
   equipment: { slots: string[]; qualities: string[]; refine: Record<string, { basePpm: number; luckPpmPerFail: number; pityFails: number }>; notSoldDirectly: string[];
     mainStat: Record<string, { stat: string; base: number }>; qualityPct: Record<string, number>; subCount: Record<string, number>; subStats: { stat: string; min: number; max: number }[];
     refineCost: Record<string, Record<string, number>>; craft: Record<string, { need: number; quality: string }>; doChancePpm: number; decompose: Record<string, number>; decomposeTo: Record<string, string>; maxPerAccount: number };

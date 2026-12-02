@@ -32,7 +32,10 @@ export async function authRoutes(app: FastifyInstance, d: Deps) {
     const r = await d.pool.query('SELECT id, password_hash, status FROM accounts WHERE email=$1', [req.body.email.trim().toLowerCase()]);
     const ok = r.rowCount ? await verifyPassword(req.body.password, r.rows[0].password_hash) : await verifyPassword(req.body.password, 'scrypt$16384$AAAAAAAAAAAAAAAAAAAAAA==$AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=');
     if (!r.rowCount || !ok) throw unauthorized('bad_credentials');
-    if (r.rows[0].status === 'banned') throw unauthorized('account_banned');
+    if (r.rows[0].status === 'banned') {
+      const lifted = await d.pool.query("UPDATE accounts SET status='active', ban_reason=NULL, banned_until=NULL WHERE id=$1 AND status='banned' AND banned_until IS NOT NULL AND banned_until < now()", [r.rows[0].id]);
+      if (!lifted.rowCount) throw unauthorized('account_banned');   // temporary bans lift by themselves at the next login
+    }
     return issue(Number(r.rows[0].id), req.body.device ?? '');
   });
 

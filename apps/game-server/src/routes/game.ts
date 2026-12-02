@@ -33,7 +33,7 @@ export async function gameRoutes(app: FastifyInstance, d: Deps) {
   app.get('/me', { preHandler: app.auth }, async (req) => {
     const ch = await character(d.pool, req.accountId);
     const idle = idleReward(d.cat, new Date(ch.idle_claimed_at).getTime(), Date.now(), ch.highest_stage);
-    return { character: { ...ch, uid: Number(ch.uid), exp: Number(ch.exp), charm: Number(ch.charm_owned) + Number(ch.charm_social), charm_owned: Number(ch.charm_owned), charm_social: Number(ch.charm_social), best_team_power: Number(ch.best_team_power) },
+    return { character: { ...ch, uid: Number(ch.uid), exp: Number(ch.exp), charm: Number(ch.charm_owned) + Number(ch.charm_social) + Number(ch.charm_home ?? 0), charm_owned: Number(ch.charm_owned), charm_social: Number(ch.charm_social), best_team_power: Number(ch.best_team_power) },
       wallet: await balances(d.pool, req.accountId), teamSlots: unlockedSlots(d.cat, ch.level), idlePending: idle, serverTime: Date.now(), configVersion: B.version };
   });
 

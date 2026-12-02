@@ -21,7 +21,7 @@ beforeAll(async () => {
   pool = createPool(URL_, 10);
   redis = new Redis(process.env.REDIS_URL ?? 'redis://127.0.0.1:6379', { db: 9 }); await redis.flushdb();
   battles = new BattlePool(2, 50, new URL('../dist/battleWorker.js', import.meta.url), new URL('../../../packages/game-config/data', import.meta.url).pathname);
-  app = await buildApp({ pool, redis, cat, battles, jwtSecret: 'test-secret-test-secret-test-secret-123', limits: { registerPerHour: 10_000, loginPerIp10m: 10_000 } });
+  app = await buildApp({ pool, redis, cat, battles, jwtSecret: 'test-secret-test-secret-test-secret-123', limits: { registerPerHour: 10_000, loginPerIp10m: 10_000 }, maintenanceCacheMs: 0 });
 });
 afterAll(async () => { await app.close(); await battles.close(); await pool.end(); await redis.flushdb(); redis.disconnect(); const a = new pg.Client({ connectionString: ADMIN }); await a.connect(); await a.query(`DROP DATABASE IF EXISTS ${DB}`); await a.end(); });
 
@@ -428,5 +428,118 @@ describe('async systems', () => {
     expect(cl.title).toBe('Nhà Sưu Tầm Tập Sự');
     expect((await call('POST', '/v1/codex/claim', p.t, { count: 10 })).json().error).toBe('already_claimed');
     expect(await ledgerConsistent()).toBe(0);
+  });
+});
+
+describe('operations, home and admin', () => {
+  const acct = async (email: string) => Number((await pool.query('SELECT id FROM accounts WHERE email=$1', [email])).rows[0].id);
+  const uidOf = async (id: number) => Number((await pool.query('SELECT uid FROM characters WHERE account_id=$1', [id])).rows[0].uid);
+  const giveA = async (accountId: number, items: Record<string, number>) => { const { grant, tx } = await import('../src/db.js'); await tx(pool, (c) => grant(c, accountId, items, 'test_grant', 'test:' + randomUUID())); };
+
+  it('missions track real actions, claim once; check-in once per day; mail and giftcodes pay once', async () => {
+    const p = await player(); const id = await acct(p.email);
+    await call('GET', '/v1/me', p.t);
+    await call('POST', '/v1/eggs/open', p.t, { eggId: 'trung_thuong', count: 1 }, key());
+    const m = (await call('GET', '/v1/missions', p.t)).json().missions;
+    expect(m.find((x: { id: string }) => x.id === 'd_egg').claimable).toBe(true);
+    expect(m.find((x: { id: string }) => x.id === 'd_login').progress).toBe(1);
+    expect(m.find((x: { id: string }) => x.id === 'd_battle').claimable).toBe(false);
+    const [a, b] = await Promise.all([call('POST', '/v1/missions/claim', p.t, { id: 'd_egg' }), call('POST', '/v1/missions/claim', p.t, { id: 'd_egg' })]);
+    expect([a.statusCode, b.statusCode].sort()).toEqual([200, 409]);
+    expect((await call('POST', '/v1/missions/claim', p.t, { id: 'm_stage_5' })).json().error).toBe('mission_not_complete');
+    await pool.query('UPDATE characters SET highest_stage=5 WHERE account_id=$1', [id]);
+    expect((await call('POST', '/v1/missions/claim', p.t, { id: 'm_stage_5' })).statusCode).toBe(200);
+    expect((await call('POST', '/v1/missions/claim', p.t, { id: 'm_stage_5' })).json().error).toBe('mission_not_claimable');
+
+    expect((await call('POST', '/v1/checkin', p.t)).json().count).toBe(1);
+    expect((await call('POST', '/v1/checkin', p.t)).json().error).toBe('already_checked_in');
+
+    await pool.query("INSERT INTO mail_broadcasts (title, body, items, expires_at, created_by) VALUES ('Quà ra mắt','Chào mừng!','{\"STAR\":50}', now() + interval '7 days', 'test')");
+    const mail = (await call('GET', '/v1/mail', p.t)).json().mail;
+    const gift = mail.find((x: { title: string }) => x.title === 'Quà ra mắt');
+    expect(gift.hasItems).toBe(true);
+    expect((await call('GET', '/v1/mail', p.t)).json().mail.filter((x: { title: string }) => x.title === 'Quà ra mắt')).toHaveLength(1);   // materialised once
+    const before = (await call('GET', '/v1/inventory', p.t)).json().items.find((x: { id: string }) => x.id === 'STAR').count;
+    const [c1, c2] = await Promise.all([call('POST', `/v1/mail/${gift.id}/claim`, p.t), call('POST', `/v1/mail/${gift.id}/claim`, p.t)]);
+    expect([c1.statusCode, c2.statusCode].sort()).toEqual([200, 409]);
+    expect((await call('GET', '/v1/inventory', p.t)).json().items.find((x: { id: string }) => x.id === 'STAR').count).toBe(before + 50);
+
+    await pool.query("INSERT INTO giftcodes (code, items, max_uses, expires_at, created_by) VALUES ('RAMAT2026','{\"BEAN\":7777}', 2, now() + interval '1 day', 'test')");
+    expect((await call('POST', '/v1/giftcode', p.t, { code: 'ramat2026' })).json().rewards.BEAN).toBe(7777);
+    expect((await call('POST', '/v1/giftcode', p.t, { code: 'RAMAT2026' })).json().error).toBe('giftcode_used');
+    const q2 = await player(); const q3 = await player();
+    const r = await Promise.all([call('POST', '/v1/giftcode', q2.t, { code: 'RAMAT2026' }), call('POST', '/v1/giftcode', q3.t, { code: 'RAMAT2026' })]);
+    expect(r.filter((x) => x.statusCode === 200)).toHaveLength(1);   // max_uses = 2 holds under concurrency
+    expect(Number((await pool.query("SELECT used FROM giftcodes WHERE code='RAMAT2026'")).rows[0].used)).toBe(2);
+    expect(await ledgerConsistent()).toBe(0);
+  });
+
+  it('home: buy, validated layout (ownership, bounds, overlap, version), charm, visit snapshot, interactions, block', async () => {
+    const p = await player(); const id = await acct(p.email);
+    await giveA(id, { BEAN: 200000 });
+    await call('POST', '/v1/home/buy', p.t, { itemId: 'sofa_may', count: 1 }, key());
+    const h = (await call('GET', '/v1/home', p.t)).json();
+    expect(h.owned.sofa_may).toBe(1); expect(h.grid).toBe(8);
+    expect((await call('PUT', '/v1/home', p.t, { layout: [{ id: 'sofa_may', x: 0, y: 0 }, { id: 'sofa_may', x: 3, y: 3 }], showcase: [], version: 0 })).json().error).toBe('furniture_not_owned');
+    expect((await call('PUT', '/v1/home', p.t, { layout: [{ id: 'sofa_may', x: 7, y: 0 }], showcase: [], version: 0 })).json().error).toBe('outside_home');
+    await call('POST', '/v1/home/buy', p.t, { itemId: 'ban_tra', count: 1 }, key());
+    expect((await call('PUT', '/v1/home', p.t, { layout: [{ id: 'sofa_may', x: 0, y: 0 }, { id: 'ban_tra', x: 1, y: 0 }], showcase: [], version: 0 })).json().error).toBe('furniture_overlap');
+    const ok = (await call('PUT', '/v1/home', p.t, { layout: [{ id: 'sofa_may', x: 0, y: 0 }, { id: 'ban_tra', x: 2, y: 0 }], showcase: [], version: 0 })).json();
+    expect(ok.version).toBe(1); expect(ok.charmHome).toBe(9);
+    expect((await call('PUT', '/v1/home', p.t, { layout: [], showcase: [], version: 0 })).json().error).toBe('home_version_conflict');
+    const v = await player(); const uid = await uidOf(id);
+    const snap = (await call('GET', `/v1/players/${uid}/home`, v.t)).json();
+    expect(snap.layout).toHaveLength(2); expect(snap.charm).toBeGreaterThanOrEqual(9);
+    await call('GET', `/v1/players/${uid}/home`, v.t);
+    await call('POST', `/v1/likes/${uid}`, v.t);
+    const log = (await call('GET', '/v1/interactions', p.t)).json().items;
+    expect(log.filter((x: { kind: string }) => x.kind === 'visit')).toHaveLength(1);   // once per visitor per day
+    expect(log.some((x: { kind: string }) => x.kind === 'like')).toBe(true);
+    const vuid = await uidOf(await acct(v.email));
+    await call('POST', `/v1/blocks/${vuid}`, p.t);
+    expect((await call('GET', `/v1/players/${uid}/home`, v.t)).json().error).toBe('blocked');
+    expect((await call('POST', `/v1/follows/${uid}`, v.t)).json().error).toBe('blocked');
+    await call('POST', '/v1/fashion/buy', p.t, { outfit: 'thuy_thu' });
+    expect((await call('POST', '/v1/fashion/wear', p.t, { outfit: 'thuy_thu' })).json().outfit).toBe('thuy_thu');
+    expect((await call('POST', '/v1/fashion/wear', p.t, { outfit: 'hiep_si' })).json().error).toBe('outfit_not_owned');
+    expect(await ledgerConsistent()).toBe(0);
+  });
+
+  it('admin: separate accounts, MFA required for sensitive actions, RBAC, audit log, ban, maintenance', async () => {
+    const { hashPassword, totp } = await import('../src/security.js');
+    await pool.query("INSERT INTO admin_users (email, password_hash, role) VALUES ('owner@dctc.test',$1,'owner'), ('mod@dctc.test',$1,'moderator') ON CONFLICT DO NOTHING", [await hashPassword('owner-pass-123456')]);
+    const login = async (email: string, code?: string) => call('POST', '/admin/v1/login', undefined, { email, password: 'owner-pass-123456', code });
+    const p = await player(); const uid = await uidOf(await acct(p.email));
+    expect((await call('GET', '/admin/v1/dashboard', p.t)).statusCode).toBe(401);            // a player token is not an admin token
+    let t = (await login('owner@dctc.test')).json().token;
+    expect((await call('POST', `/admin/v1/players/${uid}/grant`, t, { items: { STAR: 100 }, reason: 'test grant' })).json().error).toBe('mfa_required');
+    const s = (await call('POST', '/admin/v1/mfa/setup', t)).json().secret;
+    expect((await call('POST', '/admin/v1/mfa/enable', t, { code: '000000' })).json().error).toBe('mfa_code_invalid');
+    expect((await call('POST', '/admin/v1/mfa/enable', t, { code: totp(s) })).json().mfaEnabled).toBe(true);
+    expect((await login('owner@dctc.test')).json().error).toBe('mfa_code_required');
+    t = (await login('owner@dctc.test', totp(s))).json().token;
+    const g = (await call('POST', `/admin/v1/players/${uid}/grant`, t, { items: { STAR: 100 }, reason: 'compensation' })).json();
+    expect(g.wallet.STAR).toBe(400);
+    expect((await pool.query("SELECT count(*)::int AS n FROM audit_log WHERE action='admin.grant'")).rows[0].n).toBeGreaterThanOrEqual(1);
+    const dash = (await call('GET', '/admin/v1/dashboard', t)).json();
+    expect(dash.accounts).toBeGreaterThan(0); expect(dash.db.poolTotal).toBeGreaterThanOrEqual(0); expect(typeof dash.redis.usedMemoryMb).toBe('number');
+    const mt = (await login('mod@dctc.test')).json().token;
+    expect((await call('POST', `/admin/v1/players/${uid}/grant`, mt, { items: { STAR: 1 }, reason: 'x x x' })).json().error).toBe('insufficient_role');
+    expect((await call('POST', '/admin/v1/admins', t, { email: 'x@dctc.test', role: 'owner', password: 'aaaaaaaaaaaaaaa' })).statusCode).toBe(400);   // owner cannot be created via API
+    const ownerId = (await pool.query("SELECT id FROM admin_users WHERE role='owner'")).rows[0].id;
+    expect((await call('POST', `/admin/v1/admins/${ownerId}/disable`, t, { disabled: true })).json().error).toBe('cannot_manage_equal_or_higher_role');
+    // ban revokes the player's sessions immediately
+    expect((await call('POST', `/admin/v1/players/${uid}/ban`, t, { reason: 'gian lận', hours: 1 })).json().banned).toBe(true);
+    expect((await call('GET', '/v1/me', p.t)).statusCode).toBe(401);
+    expect((await call('POST', '/v1/auth/login', undefined, { email: p.email, password: 'matkhau123' })).json().error).toBe('account_banned');
+    await pool.query("UPDATE accounts SET banned_until = now() - interval '1 minute' WHERE email=$1", [p.email]);
+    expect((await call('POST', '/v1/auth/login', undefined, { email: p.email, password: 'matkhau123' })).statusCode).toBe(200);   // temporary ban lifted
+    // maintenance
+    await call('POST', '/admin/v1/maintenance', t, { message: 'Bảo trì 10 phút' });
+    const q = await call('GET', '/v1/config');
+    expect(q.statusCode).toBe(200);
+    expect((await call('POST', '/v1/auth/login', undefined, { email: p.email, password: 'matkhau123' })).json().error).toBe('maintenance');
+    await call('POST', '/admin/v1/maintenance', t, { message: null });
+    expect((await call('POST', '/v1/auth/login', undefined, { email: p.email, password: 'matkhau123' })).statusCode).toBe(200);
   });
 });

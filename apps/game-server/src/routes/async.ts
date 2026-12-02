@@ -155,7 +155,7 @@ export async function asyncRoutes(app: FastifyInstance, d: Deps) {
       });
       const after = (await d.pool.query('SELECT rating FROM arena_profiles WHERE account_id=$1', [req.accountId])).rows[0];
       const ch = await character(d.pool, req.accountId);
-      await d.redis.zadd(`lb:arena:${me.season}`, after.rating, String(ch.uid));
+      await d.redis.zadd('lb:arena', after.rating, String(ch.uid));
       await d.redis.del(`arena:offer:${req.accountId}`);
       return { battleId: id, won, delta, rating: after.rating, rewards: won ? B.arena.win : B.arena.loss, units: res.units, log: res.log, wallet: await balances(d.pool, req.accountId) };
     }));
