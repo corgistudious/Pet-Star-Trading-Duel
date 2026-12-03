@@ -11,3 +11,19 @@ Môi trường: container 4 vCPU / 15 GB, k6 0.54 chạy **cùng máy** với AP
 Mỗi mức: tăng 2 phút + giữ 5 phút. p95 giao dịch chủ yếu do đăng ký (scrypt). Ngoại suy tuyến tính 10.000 CCU ≈ 920 req/s → **chưa kiểm chứng**: cần chạy trên VPS thật (6 vCPU, k6 ở máy khác), 60 phút mỗi mức và soak 24 giờ. Không tuyên bố đạt 10.000 CCU.
 Lỗi phát hiện nhờ load test và đã sửa: body JSON rỗng trả 500 → nay 400.
 Bài stress giảm think time bị gián đoạn do container khởi động lại (dịch vụ dừng) — cần chạy lại.
+
+## Client Godot — màn Nhà sau đợt "Premium UI & Animation" (đo thật, 03/12/2026)
+Môi trường: container không có GPU, Godot 4.4.1 chạy qua Xvfb + OpenGL **dựng hình phần mềm (llvmpipe)**, 720×1280. Số FPS ở đây là giới hạn của CPU dựng hình, không đại diện cho điện thoại có GPU.
+
+| Chỉ số | Giá trị |
+|---|---|
+| FPS (llvmpipe, nhân vật + 3 Pet đi lại + nội thất) | 25–64, trung bình ~45 |
+| Draw call / khung | 82 |
+| VRAM texture | 51 MB (trang phục gốc) → 74 MB sau khi đổi trang phục (bộ khung mới được nạp lười) |
+| RAM tĩnh Godot | 30 MB |
+| RSS tiến trình (gồm llvmpipe) | 280–300 MB |
+| Object | ~1.700 |
+
+- Khung hình được nạp lười theo trang phục và theo Pet trong đội (chỉ 8+8+4+4 khung của trang phục đang mặc, 6+4 khung cho mỗi Pet có sprite sheet).
+- Tìm đường A* chỉ tính khi bắt đầu một quãng đi (lưới 22 px), không tính mỗi khung.
+- Chưa đo trên thiết bị Android/iOS thật — cần đo lại bằng Godot profiler trên máy thật (mục tiêu 60 FPS máy khá, 30 FPS máy yếu).

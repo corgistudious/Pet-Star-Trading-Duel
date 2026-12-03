@@ -145,5 +145,6 @@ func _reveal(e: Dictionary, results: Array) -> void:
 		var t2 := card.create_tween(); t2.tween_interval(0.08 * i); t2.tween_property(card, "modulate:a", 1.0, 0.15); t2.parallel().tween_property(card, "scale", Vector2.ONE, 0.2).set_trans(Tween.TRANS_BACK)
 		if Game.quality(p.quality).order >= 4:
 			var fx := Ui.outlined(dim, "%s %s!" % ["MỚI" if p.get("isNew", false) else "", Game.quality(p.quality).name.to_upper()], 40, Game.quality_color(p.quality)); fx.position = Vector2(200, 220)
+	sk.visible = false   # animation finished: only "Nhận" remains
 	var close := Ui.button(dim, "Nhận", func(): dim.queue_free(); Game.main.goto("shop"), "gold", 30, 90)
 	close.position = Vector2(210, 1040); close.size = Vector2(300, 90)

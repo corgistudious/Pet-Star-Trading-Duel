@@ -8055,6 +8055,206 @@
       },
       "reference": "ref_pet_blazelamb",
       "history": []
+    },
+    "anim_pet_toastbun_move": {
+      "assetId": "anim_pet_toastbun_move",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors, markings and art style): a smooth 6-frame cycle in ONE row of it walking on two legs with alternating steps and arm swing, side 3/4 view facing right, same size in every frame, evenly spaced with clear gaps, on the same baseline. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "691ce16c7f24a6bda2380bc4d6c42a61b8589a150147f642a331eb927af1c1f9",
+      "bytes": 1709705,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "5bf60551e9b0c260",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "691ce16c7f24a6bda2380bc4d6c42a61b8589a150147f642a331eb927af1c1f9",
+        "bytes": 1709705,
+        "alphaCoverage": 0.197,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_toastbun_move_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T03:12:11Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_toastbun",
+      "history": []
+    },
+    "anim_pet_toastbun_attack": {
+      "assetId": "anim_pet_toastbun_attack",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors and art style): a 4-frame attack in ONE row facing right — (1) wind-up crouch, (2) lunge forward, (3) strike with its signature element energy, (4) recover — same scale, evenly spaced with clear gaps. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "619eab708c4aba2d7608bab4c3f0479298837d17257cf049f885b9f5026cacb9",
+      "bytes": 1507494,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "ee367e30cc2eddfc",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "619eab708c4aba2d7608bab4c3f0479298837d17257cf049f885b9f5026cacb9",
+        "bytes": 1507494,
+        "alphaCoverage": 0.1883,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_toastbun_attack_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T03:12:31Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_toastbun",
+      "history": []
+    },
+    "anim_pet_furnacrab_move": {
+      "assetId": "anim_pet_furnacrab_move",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors, markings and art style): a smooth 6-frame cycle in ONE row of it trotting on four legs with natural diagonal leg pairs, side 3/4 view facing right, same size in every frame, evenly spaced with clear gaps, on the same baseline. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "f57a05cca5b25e3b26fd37962966093d5b5fe273070a8a5af1bc21073886e006",
+      "bytes": 1330004,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "bf51d29db3394ba7",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "f57a05cca5b25e3b26fd37962966093d5b5fe273070a8a5af1bc21073886e006",
+        "bytes": 1330004,
+        "alphaCoverage": 0.1273,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_furnacrab_move_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T03:12:48Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_furnacrab",
+      "history": []
+    },
+    "anim_pet_furnacrab_attack": {
+      "assetId": "anim_pet_furnacrab_attack",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors and art style): a 4-frame attack in ONE row facing right — (1) wind-up crouch, (2) lunge forward, (3) strike with its signature element energy, (4) recover — same scale, evenly spaced with clear gaps. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "ac0375f85df9567435e1edcf0045054968708b699c0d3b71ec8909f59c878108",
+      "bytes": 1508906,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "4976abc8d53186a8",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "ac0375f85df9567435e1edcf0045054968708b699c0d3b71ec8909f59c878108",
+        "bytes": 1508906,
+        "alphaCoverage": 0.1734,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_furnacrab_attack_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T03:13:07Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_furnacrab",
+      "history": []
     }
   }
 }
