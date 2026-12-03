@@ -6,12 +6,34 @@ const EGG_ART := {"trung_thuong": "egg_c_thuong", "trung_cao_cap": "egg_c_cao_ca
 const PEDESTAL_X := [206.0, 514.0, 820.0]   # pedestal centres in the painted 1024×1536 shop background
 const PEDESTAL_TOP := 772.0
 
+var shopkeeper: TextureRect
+var npc_faces: Array[Texture2D] = []
+
+## Idle life for the shopkeeper: smile, blink every few seconds, wave now and then; cheer() after a purchase.
+func _npc_loop() -> void:
+	await get_tree().create_timer(1.6).timeout
+	while is_instance_valid(shopkeeper) and is_inside_tree():
+		shopkeeper.texture = npc_faces[0]
+		await get_tree().create_timer(2.2 + randf() * 2.0).timeout
+		if not is_instance_valid(shopkeeper): return
+		shopkeeper.texture = npc_faces[1 if randf() < 0.8 else 2]
+		await get_tree().create_timer(0.16 if shopkeeper.texture == npc_faces[1] else 1.4).timeout
+
+func npc_cheer() -> void:
+	if npc_faces.size() == 4 and is_instance_valid(shopkeeper): shopkeeper.texture = npc_faces[3]
+
 func build() -> void:
 	var root := fixed_page("Tiệm Kì Thú", "bg_egg_shop", "res://assets/ui/bg_pack_opening.webp")
 	# shopkeeper + speech bubble
 	var npc := TextureRect.new(); npc.texture = Game.art("npc_shopkeeper", "res://assets/ui/trainer_girl.webp"); npc.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	npc.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED; npc.position = Vector2(0, 96); npc.size = Vector2(250, 340); npc.mouse_filter = Control.MOUSE_FILTER_IGNORE; root.add_child(npc)
 	var bob := npc.create_tween().set_loops(); bob.tween_property(npc, "position:y", 92.0, 1.4).set_trans(Tween.TRANS_SINE); bob.tween_property(npc, "position:y", 96.0, 1.4).set_trans(Tween.TRANS_SINE)
+	shopkeeper = npc
+	for i in 4:   # expressions: 0 smile, 1 blink, 2 wave, 3 cheer
+		var t := Game.tex("res://assets/ui/gen/npc_shop_%d.webp" % i)
+		if t: npc_faces.append(t)
+	if npc_faces.size() == 4:
+		npc.texture = npc_faces[2]; _npc_loop()
 	var bubble := PanelContainer.new(); bubble.position = Vector2(236, 108); bubble.custom_minimum_size = Vector2(340, 0)
 	bubble.add_theme_stylebox_override("panel", Ui.box(Color("#fffdf7"), 26, Color("#e6d9ff"), 3, 6)); root.add_child(bubble)
 	Ui.label(bubble, "Chào mừng đến với Tiệm Kì Thú! Chọn loại trứng bạn muốn khám phá nhé!", 21, Ui.INK, true)
@@ -81,6 +103,7 @@ func _open(e: Dictionary, n: int) -> void:
 	if not r.ok:
 		show_err(r); return
 	Game.wallet = r.data.wallet
+	npc_cheer()
 	_reveal(e, r.data.results)
 
 func _reveal(e: Dictionary, results: Array) -> void:

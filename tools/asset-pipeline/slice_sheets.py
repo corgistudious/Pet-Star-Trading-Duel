@@ -160,6 +160,8 @@ def slice_motion_sheets():
                 name[left[0]['i']] = 'sit'
                 for i, nm in name.items():
                     (out / f'pose_{g}_{look}_{i}.webp').replace(out / f'pose_{g}_{look}_{nm}.webp')
+        elif sid == 'anim_npc_shop':
+            print(slice_frames(f, 'npc_shop', 4, out, height=480))
         elif sid.endswith('_move'):
             print(slice_frames(f, f'petmove_{sid[5:-5]}', 6, out, height=320))
         elif sid.endswith('_attack'):

@@ -180,16 +180,24 @@ func _movie() -> void:
 	Api.save_tokens(r.data.accessToken, r.data.refreshToken)
 	await Api.call_api("POST", "/v1/character", {"name": "Huấn Luyện %d" % (randi() % 900 + 100), "gender": "nam"})
 	await Api.call_api("POST", "/v1/eggs/open", {"eggId": "trung_thuong", "count": 3}, true)
-	var pets := await Api.call_api("GET", "/v1/pets")
-	var ids := []
-	for p in pets.data.pets: ids.append(int(p.id))
-	ids.resize(6)
-	for i in 6:
-		if ids[i] == null: ids[i] = 0
-	await Api.call_api("PUT", "/v1/teams/adventure", {"slots": ids})
+	await _team_all()
+	await Api.call_api("POST", "/v1/home/buy", {"itemId": "sofa_may", "count": 1}, true)
+	await Api.call_api("POST", "/v1/home/buy", {"itemId": "cay_dao", "count": 1}, true)
+	await Api.call_api("PUT", "/v1/home", {"layout": [{"id": "sofa_may", "x": 1, "y": 0}, {"id": "cay_dao", "x": 5, "y": 1}], "showcase": [], "version": 0})
 	await Game.refresh_me()
-	goto("home", {}); await get_tree().create_timer(12.0).timeout
-	goto("shop", {}); await get_tree().create_timer(2.0).timeout
-	current.call("_open", Game.config.eggs[1], 1); await get_tree().create_timer(5.0).timeout
-	goto("battle", {"kind": "adventure", "n": 1}); await get_tree().create_timer(14.0).timeout
+	var w := func(t: float): await get_tree().create_timer(t).timeout
+	goto("home", {}); await w.call(14.0)                       # walking, Pets following, turning and stopping, poses
+	await Api.call_api("POST", "/v1/fashion/buy", {"outfit": "phu_thuy"})
+	await Api.call_api("POST", "/v1/fashion/wear", {"outfit": "phu_thuy"})
+	await Game.refresh_me(); current.call("refresh_look"); await w.call(8.0)   # outfit swapped while moving
+	goto("pets", {}); await w.call(3.0)
+	goto("team", {"mode": "adventure"}); await w.call(3.0)
+	await Api.call_api("POST", "/v1/checkin")   # real day-1 reward (+3.000 Đậu) pays for one Trứng Thường
+	await Game.refresh_me()
+	goto("shop", {}); await w.call(3.0)
+	current.call("_open", Game.config.eggs[0], 1); await w.call(7.0)
+	goto("adventure", {}); await w.call(3.0)
+	goto("tower", {}); await w.call(3.0)
+	goto("tower_prep", {}); await w.call(2.5)
+	goto("battle", {"kind": "adventure", "n": 1}); await w.call(16.0)
 	get_tree().quit(0)

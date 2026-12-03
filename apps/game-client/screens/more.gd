@@ -6,7 +6,12 @@ func build() -> void:
 	page("Khác")
 	var tabs := Ui.hbox(body, 8)
 	for t in [["board", "Xếp hạng"], ["social", "Theo dõi"], ["gear", "Trang bị"], ["act", "Hoạt động"], ["account", "Tài khoản"]]:
-		Ui.button(tabs, t[1], func(): _tab(t[0]), "gold" if str(args.get("tab", "board")) == t[0] else "gray", 22, 66).size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		var tb := Ui.button(tabs, t[1], func(): _tab(t[0]), "gold" if str(args.get("tab", "board")) == t[0] else "gray", 20, 66)
+		tb.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		tb.clip_text = true; tb.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS   # five equal tabs always fit the width
+		for side in ["left", "right"]:
+			for st in ["normal", "hover", "pressed", "disabled"]:
+				var sb := tb.get_theme_stylebox(st).duplicate(); sb.set("content_margin_" + side, 6.0); tb.add_theme_stylebox_override(st, sb)
 	content = Ui.vbox(body, 10)
 	_tab(str(args.get("tab", "board")))
 

@@ -5406,6 +5406,2655 @@
       },
       "reference": "ref_pet_dv_sakuranne",
       "history": []
+    },
+    "anim_pet_dv_galekite_move": {
+      "assetId": "anim_pet_dv_galekite_move",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors, markings and art style): a smooth 6-frame cycle in ONE row of it flying with full wing flaps (up, mid, down strokes), side 3/4 view facing right, same size in every frame, evenly spaced with clear gaps, on the same baseline. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "fcdd247f1115bf5ce846719279e1e4c06a1c8316909bdc2d42815a071d60d734",
+      "bytes": 1554855,
+      "version": 1,
+      "generationCost": 0.049832,
+      "usage": {
+        "input_tokens": 1120,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 96
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2492
+      },
+      "jobKey": "11f33e3486ad0224",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "fcdd247f1115bf5ce846719279e1e4c06a1c8316909bdc2d42815a071d60d734",
+        "bytes": 1554855,
+        "alphaCoverage": 0.1286,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_dv_galekite_move_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T03:00:00Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_dv_galekite",
+      "history": []
+    },
+    "anim_pet_dv_galekite_attack": {
+      "assetId": "anim_pet_dv_galekite_attack",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors and art style): a 4-frame attack in ONE row facing right — (1) wind-up crouch, (2) lunge forward, (3) strike with its signature element energy, (4) recover — same scale, evenly spaced with clear gaps. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "1573a92d27a92fdc6fd6ea74759a9cf1a7bb41a7df77da39e2d068b17125a215",
+      "bytes": 1669611,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "68720ac90c9d59e9",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "1573a92d27a92fdc6fd6ea74759a9cf1a7bb41a7df77da39e2d068b17125a215",
+        "bytes": 1669611,
+        "alphaCoverage": 0.1813,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_dv_galekite_attack_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T03:00:18Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_dv_galekite",
+      "history": []
+    },
+    "anim_pet_dv_harvestmoon_move": {
+      "assetId": "anim_pet_dv_harvestmoon_move",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors, markings and art style): a smooth 6-frame cycle in ONE row of it trotting on four legs with natural diagonal leg pairs, side 3/4 view facing right, same size in every frame, evenly spaced with clear gaps, on the same baseline. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "38249933a37ce0d4157d1e820db0f452cbcc16b9d169188c36c2ab1d8c3cd931",
+      "bytes": 1493378,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "b23d197633e3bd21",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "38249933a37ce0d4157d1e820db0f452cbcc16b9d169188c36c2ab1d8c3cd931",
+        "bytes": 1493378,
+        "alphaCoverage": 0.1604,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_dv_harvestmoon_move_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T03:00:37Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_dv_harvestmoon",
+      "history": []
+    },
+    "anim_pet_dv_harvestmoon_attack": {
+      "assetId": "anim_pet_dv_harvestmoon_attack",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors and art style): a 4-frame attack in ONE row facing right — (1) wind-up crouch, (2) lunge forward, (3) strike with its signature element energy, (4) recover — same scale, evenly spaced with clear gaps. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "1c491cdfff2f1bdc9af0f8f2b637a76f25c6389620adafe0ff80c4e8b13679bc",
+      "bytes": 1553543,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "b5c629eac038ae06",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "1c491cdfff2f1bdc9af0f8f2b637a76f25c6389620adafe0ff80c4e8b13679bc",
+        "bytes": 1553543,
+        "alphaCoverage": 0.1893,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_dv_harvestmoon_attack_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T03:00:55Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_dv_harvestmoon",
+      "history": []
+    },
+    "anim_pet_dv_nebulon_move": {
+      "assetId": "anim_pet_dv_nebulon_move",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors, markings and art style): a smooth 6-frame cycle in ONE row of it floating and bobbing with soft squash and stretch, side 3/4 view facing right, same size in every frame, evenly spaced with clear gaps, on the same baseline. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "6a0442a3a7b24395694d34fcca21733685ce70aaaace07d5a189d0031eb8cf05",
+      "bytes": 1512698,
+      "version": 1,
+      "generationCost": 0.049812,
+      "usage": {
+        "input_tokens": 1116,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 92
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2488
+      },
+      "jobKey": "bf760322e9f58f20",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "6a0442a3a7b24395694d34fcca21733685ce70aaaace07d5a189d0031eb8cf05",
+        "bytes": 1512698,
+        "alphaCoverage": 0.1493,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_dv_nebulon_move_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T03:01:15Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_dv_nebulon",
+      "history": []
+    },
+    "anim_pet_dv_nebulon_attack": {
+      "assetId": "anim_pet_dv_nebulon_attack",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors and art style): a 4-frame attack in ONE row facing right — (1) wind-up crouch, (2) lunge forward, (3) strike with its signature element energy, (4) recover — same scale, evenly spaced with clear gaps. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "d659e692be6e101cfa65fe665ad9c64489ad98d730be4319f8eab623b1f65186",
+      "bytes": 1495412,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "c594cab60ec89561",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "d659e692be6e101cfa65fe665ad9c64489ad98d730be4319f8eab623b1f65186",
+        "bytes": 1495412,
+        "alphaCoverage": 0.1586,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_dv_nebulon_attack_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T03:01:32Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_dv_nebulon",
+      "history": []
+    },
+    "anim_pet_dv_astravel_move": {
+      "assetId": "anim_pet_dv_astravel_move",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors, markings and art style): a smooth 6-frame cycle in ONE row of it walking on two legs with alternating steps and arm swing, side 3/4 view facing right, same size in every frame, evenly spaced with clear gaps, on the same baseline. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "4f4dff00a19374b7a6a2fa092271f091f7ab188601b7b44355818fddbdf4801f",
+      "bytes": 1659953,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "27473c6a4de32dd1",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "4f4dff00a19374b7a6a2fa092271f091f7ab188601b7b44355818fddbdf4801f",
+        "bytes": 1659953,
+        "alphaCoverage": 0.2059,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_dv_astravel_move_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T03:01:49Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_dv_astravel",
+      "history": []
+    },
+    "anim_pet_dv_astravel_attack": {
+      "assetId": "anim_pet_dv_astravel_attack",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors and art style): a 4-frame attack in ONE row facing right — (1) wind-up crouch, (2) lunge forward, (3) strike with its signature element energy, (4) recover — same scale, evenly spaced with clear gaps. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "d513502e6f5b6d9e91bf166df2b26c45ba296dff30d0f7fc426ce0aced98bb9a",
+      "bytes": 1622110,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "15512dec428a3bdf",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "d513502e6f5b6d9e91bf166df2b26c45ba296dff30d0f7fc426ce0aced98bb9a",
+        "bytes": 1622110,
+        "alphaCoverage": 0.1694,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_dv_astravel_attack_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T03:02:08Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_dv_astravel",
+      "history": []
+    },
+    "anim_pet_dv_quasark_move": {
+      "assetId": "anim_pet_dv_quasark_move",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors, markings and art style): a smooth 6-frame cycle in ONE row of it floating and bobbing with soft squash and stretch, side 3/4 view facing right, same size in every frame, evenly spaced with clear gaps, on the same baseline. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "048bbe2b358acc1ce1885bc235cbb90c48a921d5cb4bad1d9f44ed7c13732408",
+      "bytes": 1510906,
+      "version": 1,
+      "generationCost": 0.049812,
+      "usage": {
+        "input_tokens": 1116,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 92
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2488
+      },
+      "jobKey": "4706651204baddc1",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "048bbe2b358acc1ce1885bc235cbb90c48a921d5cb4bad1d9f44ed7c13732408",
+        "bytes": 1510906,
+        "alphaCoverage": 0.1589,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_dv_quasark_move_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T03:02:26Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_dv_quasark",
+      "history": []
+    },
+    "anim_pet_dv_quasark_attack": {
+      "assetId": "anim_pet_dv_quasark_attack",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors and art style): a 4-frame attack in ONE row facing right — (1) wind-up crouch, (2) lunge forward, (3) strike with its signature element energy, (4) recover — same scale, evenly spaced with clear gaps. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "a9849cfd1d54af6a1e35b6b643a430f38c5318260949cb0d4a1fb5f6f11dffd0",
+      "bytes": 1547699,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "e8db68ddbf9424ca",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "a9849cfd1d54af6a1e35b6b643a430f38c5318260949cb0d4a1fb5f6f11dffd0",
+        "bytes": 1547699,
+        "alphaCoverage": 0.1619,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_dv_quasark_attack_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T03:02:46Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_dv_quasark",
+      "history": []
+    },
+    "anim_pet_dv_solflare_move": {
+      "assetId": "anim_pet_dv_solflare_move",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors, markings and art style): a smooth 6-frame cycle in ONE row of it trotting on four legs with natural diagonal leg pairs, side 3/4 view facing right, same size in every frame, evenly spaced with clear gaps, on the same baseline. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "dc72f79343685884ecbf6e2845a396e6e3cdb6a5cf6a585a5722b98e485d02c9",
+      "bytes": 1477045,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "8ae307bdc969ef87",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "dc72f79343685884ecbf6e2845a396e6e3cdb6a5cf6a585a5722b98e485d02c9",
+        "bytes": 1477045,
+        "alphaCoverage": 0.1742,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_dv_solflare_move_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T03:03:05Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_dv_solflare",
+      "history": []
+    },
+    "anim_pet_dv_solflare_attack": {
+      "assetId": "anim_pet_dv_solflare_attack",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors and art style): a 4-frame attack in ONE row facing right — (1) wind-up crouch, (2) lunge forward, (3) strike with its signature element energy, (4) recover — same scale, evenly spaced with clear gaps. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "300a74042c2abbd49bf375b290b062551b5fc11eb932e2102e823778abe22ce2",
+      "bytes": 1772618,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "e389a57be9041e2b",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "300a74042c2abbd49bf375b290b062551b5fc11eb932e2102e823778abe22ce2",
+        "bytes": 1772618,
+        "alphaCoverage": 0.2423,
+        "issues": [
+          "subject touches canvas edge (bbox (0, 334, 1536, 718)) - possible crop"
+        ],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_dv_solflare_attack_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T03:03:25Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_dv_solflare",
+      "history": []
+    },
+    "anim_pet_dv_orbiwisp_move": {
+      "assetId": "anim_pet_dv_orbiwisp_move",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors, markings and art style): a smooth 6-frame cycle in ONE row of it floating and bobbing with soft squash and stretch, side 3/4 view facing right, same size in every frame, evenly spaced with clear gaps, on the same baseline. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "221f1ef79d28ea9fab36fd871a889b93702bbf11d016c4547f268ac337e2f8e7",
+      "bytes": 1528583,
+      "version": 1,
+      "generationCost": 0.049812,
+      "usage": {
+        "input_tokens": 1116,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 92
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2488
+      },
+      "jobKey": "b0c15c79738668a3",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "221f1ef79d28ea9fab36fd871a889b93702bbf11d016c4547f268ac337e2f8e7",
+        "bytes": 1528583,
+        "alphaCoverage": 0.1539,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_dv_orbiwisp_move_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T03:03:44Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_dv_orbiwisp",
+      "history": []
+    },
+    "anim_pet_dv_orbiwisp_attack": {
+      "assetId": "anim_pet_dv_orbiwisp_attack",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors and art style): a 4-frame attack in ONE row facing right — (1) wind-up crouch, (2) lunge forward, (3) strike with its signature element energy, (4) recover — same scale, evenly spaced with clear gaps. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "27526e82f6d488ed7946fd50c825ce43d2cd40a00523ee27a5c6a64f11350d7e",
+      "bytes": 1586567,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "32042ac52425ceb2",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "27526e82f6d488ed7946fd50c825ce43d2cd40a00523ee27a5c6a64f11350d7e",
+        "bytes": 1586567,
+        "alphaCoverage": 0.181,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_dv_orbiwisp_attack_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T03:04:04Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_dv_orbiwisp",
+      "history": []
+    },
+    "anim_pet_emberkit_move": {
+      "assetId": "anim_pet_emberkit_move",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors, markings and art style): a smooth 6-frame cycle in ONE row of it trotting on four legs with natural diagonal leg pairs, side 3/4 view facing right, same size in every frame, evenly spaced with clear gaps, on the same baseline. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "d9d66236305f27e54152bd2958e510296d8c48e80840b5f9978a9c5ecb9bcaf7",
+      "bytes": 1329964,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "865a27358708abfa",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "d9d66236305f27e54152bd2958e510296d8c48e80840b5f9978a9c5ecb9bcaf7",
+        "bytes": 1329964,
+        "alphaCoverage": 0.1378,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_emberkit_move_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T03:04:23Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_emberkit",
+      "history": []
+    },
+    "anim_pet_emberkit_attack": {
+      "assetId": "anim_pet_emberkit_attack",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors and art style): a 4-frame attack in ONE row facing right — (1) wind-up crouch, (2) lunge forward, (3) strike with its signature element energy, (4) recover — same scale, evenly spaced with clear gaps. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "631d47d605f9d031323aea992f80edf95720ef4d3f3c28195ac2dab2e315047a",
+      "bytes": 1623833,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "2f4098d763f4bca1",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "631d47d605f9d031323aea992f80edf95720ef4d3f3c28195ac2dab2e315047a",
+        "bytes": 1623833,
+        "alphaCoverage": 0.2104,
+        "issues": [
+          "subject touches canvas edge (bbox (0, 299, 1536, 744)) - possible crop"
+        ],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_emberkit_attack_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T03:04:41Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_emberkit",
+      "history": []
+    },
+    "anim_pet_puddlotl_move": {
+      "assetId": "anim_pet_puddlotl_move",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors, markings and art style): a smooth 6-frame cycle in ONE row of it floating and bobbing with soft squash and stretch, side 3/4 view facing right, same size in every frame, evenly spaced with clear gaps, on the same baseline. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "048131f718237bb53ba22094b40885f5b5e9bf1ede56b7c19ee81148b2df5117",
+      "bytes": 1454539,
+      "version": 1,
+      "generationCost": 0.049812,
+      "usage": {
+        "input_tokens": 1116,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 92
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2488
+      },
+      "jobKey": "703e21f01ce8bfe1",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "048131f718237bb53ba22094b40885f5b5e9bf1ede56b7c19ee81148b2df5117",
+        "bytes": 1454539,
+        "alphaCoverage": 0.1655,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_puddlotl_move_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T03:04:58Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_puddlotl",
+      "history": []
+    },
+    "anim_pet_puddlotl_attack": {
+      "assetId": "anim_pet_puddlotl_attack",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors and art style): a 4-frame attack in ONE row facing right — (1) wind-up crouch, (2) lunge forward, (3) strike with its signature element energy, (4) recover — same scale, evenly spaced with clear gaps. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "b585df7c8ee619a1d58fda3119c4d581f8e840f6e1d635de0a6c6f51bdb405b1",
+      "bytes": 1581776,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "c4fb3fdf0bd303ba",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "b585df7c8ee619a1d58fda3119c4d581f8e840f6e1d635de0a6c6f51bdb405b1",
+        "bytes": 1581776,
+        "alphaCoverage": 0.1846,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_puddlotl_attack_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T03:05:17Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_puddlotl",
+      "history": []
+    },
+    "anim_pet_zipmunk_move": {
+      "assetId": "anim_pet_zipmunk_move",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors, markings and art style): a smooth 6-frame cycle in ONE row of it trotting on four legs with natural diagonal leg pairs, side 3/4 view facing right, same size in every frame, evenly spaced with clear gaps, on the same baseline. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "e24732774340d1578b73a788e0b4ae856b2c68356b80fb276ce2e06c529b8208",
+      "bytes": 1391249,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "3e97648baa71e46d",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "e24732774340d1578b73a788e0b4ae856b2c68356b80fb276ce2e06c529b8208",
+        "bytes": 1391249,
+        "alphaCoverage": 0.1504,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_zipmunk_move_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T03:05:34Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_zipmunk",
+      "history": []
+    },
+    "anim_pet_zipmunk_attack": {
+      "assetId": "anim_pet_zipmunk_attack",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors and art style): a 4-frame attack in ONE row facing right — (1) wind-up crouch, (2) lunge forward, (3) strike with its signature element energy, (4) recover — same scale, evenly spaced with clear gaps. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "27c632d44abbb71c72dec3a6909f90087155f04554682a30b79c3963dfea9ab8",
+      "bytes": 1499049,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "30040d1ca603c2ae",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "27c632d44abbb71c72dec3a6909f90087155f04554682a30b79c3963dfea9ab8",
+        "bytes": 1499049,
+        "alphaCoverage": 0.2091,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_zipmunk_attack_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T03:05:54Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_zipmunk",
+      "history": []
+    },
+    "anim_npc_shop": {
+      "assetId": "anim_npc_shop",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this shopkeeper character (identical face, hair, outfit, colors, proportions and art style), upper body to knees, 4 separate poses in ONE row with wide gaps, same scale and baseline: (1) calm friendly smile, (2) eyes closed blinking smile, (3) waving hello with one hand raised, (4) excited surprised cheer with both hands clasped and sparkling eyes. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "122059fb340b0b54af42a2bbd790ed5e365360dcec4be9fe40f8bcaa4d011b91",
+      "bytes": 2108105,
+      "version": 1,
+      "generationCost": 0.054008,
+      "usage": {
+        "input_tokens": 1648,
+        "input_tokens_details": {
+          "image_tokens": 1536,
+          "text_tokens": 112
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 3020
+      },
+      "jobKey": "2c33370e2cfc9e9b",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "122059fb340b0b54af42a2bbd790ed5e365360dcec4be9fe40f8bcaa4d011b91",
+        "bytes": 2108105,
+        "alphaCoverage": 0.4356,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_npc_shop_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T03:06:19Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "npc_shopkeeper",
+      "history": []
+    },
+    "ref_pet_halowl": {
+      "assetId": "ref_pet_halowl",
+      "status": "approved",
+      "filePath": "assets/pets/pet_halowl.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_gloomoth": {
+      "assetId": "ref_pet_gloomoth",
+      "status": "approved",
+      "filePath": "assets/pets/pet_gloomoth.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_teapip": {
+      "assetId": "ref_pet_teapip",
+      "status": "approved",
+      "filePath": "assets/pets/pet_teapip.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_wickling": {
+      "assetId": "ref_pet_wickling",
+      "status": "approved",
+      "filePath": "assets/pets/pet_wickling.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_chilipop": {
+      "assetId": "ref_pet_chilipop",
+      "status": "approved",
+      "filePath": "assets/pets/pet_chilipop.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_magmite": {
+      "assetId": "ref_pet_magmite",
+      "status": "approved",
+      "filePath": "assets/pets/pet_magmite.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_flickfinch": {
+      "assetId": "ref_pet_flickfinch",
+      "status": "approved",
+      "filePath": "assets/pets/pet_flickfinch.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_coalcub": {
+      "assetId": "ref_pet_coalcub",
+      "status": "approved",
+      "filePath": "assets/pets/pet_coalcub.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_blazelamb": {
+      "assetId": "ref_pet_blazelamb",
+      "status": "approved",
+      "filePath": "assets/pets/pet_blazelamb.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_toastbun": {
+      "assetId": "ref_pet_toastbun",
+      "status": "approved",
+      "filePath": "assets/pets/pet_toastbun.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_furnacrab": {
+      "assetId": "ref_pet_furnacrab",
+      "status": "approved",
+      "filePath": "assets/pets/pet_furnacrab.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_jellume": {
+      "assetId": "ref_pet_jellume",
+      "status": "approved",
+      "filePath": "assets/pets/pet_jellume.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_pupsplash": {
+      "assetId": "ref_pet_pupsplash",
+      "status": "approved",
+      "filePath": "assets/pets/pet_pupsplash.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_seacolt": {
+      "assetId": "ref_pet_seacolt",
+      "status": "approved",
+      "filePath": "assets/pets/pet_seacolt.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_shellotter": {
+      "assetId": "ref_pet_shellotter",
+      "status": "approved",
+      "filePath": "assets/pets/pet_shellotter.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_puddleap": {
+      "assetId": "ref_pet_puddleap",
+      "status": "approved",
+      "filePath": "assets/pets/pet_puddleap.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_inklet": {
+      "assetId": "ref_pet_inklet",
+      "status": "approved",
+      "filePath": "assets/pets/pet_inklet.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_raylet": {
+      "assetId": "ref_pet_raylet",
+      "status": "approved",
+      "filePath": "assets/pets/pet_raylet.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_clamby": {
+      "assetId": "ref_pet_clamby",
+      "status": "approved",
+      "filePath": "assets/pets/pet_clamby.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_moonwhale": {
+      "assetId": "ref_pet_moonwhale",
+      "status": "approved",
+      "filePath": "assets/pets/pet_moonwhale.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_sporelet": {
+      "assetId": "ref_pet_sporelet",
+      "status": "approved",
+      "filePath": "assets/pets/pet_sporelet.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_budbun": {
+      "assetId": "ref_pet_budbun",
+      "status": "approved",
+      "filePath": "assets/pets/pet_budbun.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_pricklet": {
+      "assetId": "ref_pet_pricklet",
+      "status": "approved",
+      "filePath": "assets/pets/pet_pricklet.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_ladyling": {
+      "assetId": "ref_pet_ladyling",
+      "status": "approved",
+      "filePath": "assets/pets/pet_ladyling.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_matchub": {
+      "assetId": "ref_pet_matchub",
+      "status": "approved",
+      "filePath": "assets/pets/pet_matchub.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_snailbloom": {
+      "assetId": "ref_pet_snailbloom",
+      "status": "approved",
+      "filePath": "assets/pets/pet_snailbloom.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_pollibee": {
+      "assetId": "ref_pet_pollibee",
+      "status": "approved",
+      "filePath": "assets/pets/pet_pollibee.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_lotusling": {
+      "assetId": "ref_pet_lotusling",
+      "status": "approved",
+      "filePath": "assets/pets/pet_lotusling.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_tendrilly": {
+      "assetId": "ref_pet_tendrilly",
+      "status": "approved",
+      "filePath": "assets/pets/pet_tendrilly.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_elderbark": {
+      "assetId": "ref_pet_elderbark",
+      "status": "approved",
+      "filePath": "assets/pets/pet_elderbark.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_gemhog": {
+      "assetId": "ref_pet_gemhog",
+      "status": "approved",
+      "filePath": "assets/pets/pet_gemhog.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_molepip": {
+      "assetId": "ref_pet_molepip",
+      "status": "approved",
+      "filePath": "assets/pets/pet_molepip.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_pebblet": {
+      "assetId": "ref_pet_pebblet",
+      "status": "approved",
+      "filePath": "assets/pets/pet_pebblet.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_rollpip": {
+      "assetId": "ref_pet_rollpip",
+      "status": "approved",
+      "filePath": "assets/pets/pet_rollpip.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_sandmeer": {
+      "assetId": "ref_pet_sandmeer",
+      "status": "approved",
+      "filePath": "assets/pets/pet_sandmeer.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_pebblehorn": {
+      "assetId": "ref_pet_pebblehorn",
+      "status": "approved",
+      "filePath": "assets/pets/pet_pebblehorn.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_orelet": {
+      "assetId": "ref_pet_orelet",
+      "status": "approved",
+      "filePath": "assets/pets/pet_orelet.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_fossilet": {
+      "assetId": "ref_pet_fossilet",
+      "status": "approved",
+      "filePath": "assets/pets/pet_fossilet.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_terrapot": {
+      "assetId": "ref_pet_terrapot",
+      "status": "approved",
+      "filePath": "assets/pets/pet_terrapot.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_peakwarden": {
+      "assetId": "ref_pet_peakwarden",
+      "status": "approved",
+      "filePath": "assets/pets/pet_peakwarden.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_plugsnap": {
+      "assetId": "ref_pet_plugsnap",
+      "status": "approved",
+      "filePath": "assets/pets/pet_plugsnap.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_staticlamb": {
+      "assetId": "ref_pet_staticlamb",
+      "status": "approved",
+      "filePath": "assets/pets/pet_staticlamb.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_coilbug": {
+      "assetId": "ref_pet_coilbug",
+      "status": "approved",
+      "filePath": "assets/pets/pet_coilbug.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_kitezap": {
+      "assetId": "ref_pet_kitezap",
+      "status": "approved",
+      "filePath": "assets/pets/pet_kitezap.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_boltcub": {
+      "assetId": "ref_pet_boltcub",
+      "status": "approved",
+      "filePath": "assets/pets/pet_boltcub.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_glowgecko": {
+      "assetId": "ref_pet_glowgecko",
+      "status": "approved",
+      "filePath": "assets/pets/pet_glowgecko.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_zeelet": {
+      "assetId": "ref_pet_zeelet",
+      "status": "approved",
+      "filePath": "assets/pets/pet_zeelet.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_antennut": {
+      "assetId": "ref_pet_antennut",
+      "status": "approved",
+      "filePath": "assets/pets/pet_antennut.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_stormherald": {
+      "assetId": "ref_pet_stormherald",
+      "status": "approved",
+      "filePath": "assets/pets/pet_stormherald.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_puffwool": {
+      "assetId": "ref_pet_puffwool",
+      "status": "approved",
+      "filePath": "assets/pets/pet_puffwool.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_foldlet": {
+      "assetId": "ref_pet_foldlet",
+      "status": "approved",
+      "filePath": "assets/pets/pet_foldlet.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_dandefluff": {
+      "assetId": "ref_pet_dandefluff",
+      "status": "approved",
+      "filePath": "assets/pets/pet_dandefluff.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_hummbit": {
+      "assetId": "ref_pet_hummbit",
+      "status": "approved",
+      "filePath": "assets/pets/pet_hummbit.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_glidelet": {
+      "assetId": "ref_pet_glidelet",
+      "status": "approved",
+      "filePath": "assets/pets/pet_glidelet.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_swiftlet": {
+      "assetId": "ref_pet_swiftlet",
+      "status": "approved",
+      "filePath": "assets/pets/pet_swiftlet.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_tumblepuff": {
+      "assetId": "ref_pet_tumblepuff",
+      "status": "approved",
+      "filePath": "assets/pets/pet_tumblepuff.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_chimelet": {
+      "assetId": "ref_pet_chimelet",
+      "status": "approved",
+      "filePath": "assets/pets/pet_chimelet.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_floatlet": {
+      "assetId": "ref_pet_floatlet",
+      "status": "approved",
+      "filePath": "assets/pets/pet_floatlet.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_aeolion": {
+      "assetId": "ref_pet_aeolion",
+      "status": "approved",
+      "filePath": "assets/pets/pet_aeolion.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_twinkbun": {
+      "assetId": "ref_pet_twinkbun",
+      "status": "approved",
+      "filePath": "assets/pets/pet_twinkbun.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_glintpupa": {
+      "assetId": "ref_pet_glintpupa",
+      "status": "approved",
+      "filePath": "assets/pets/pet_glintpupa.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_dawnpup": {
+      "assetId": "ref_pet_dawnpup",
+      "status": "approved",
+      "filePath": "assets/pets/pet_dawnpup.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_gleamfoal": {
+      "assetId": "ref_pet_gleamfoal",
+      "status": "approved",
+      "filePath": "assets/pets/pet_gleamfoal.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_wisplet": {
+      "assetId": "ref_pet_wisplet",
+      "status": "approved",
+      "filePath": "assets/pets/pet_wisplet.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_glowala": {
+      "assetId": "ref_pet_glowala",
+      "status": "approved",
+      "filePath": "assets/pets/pet_glowala.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_mirrorshell": {
+      "assetId": "ref_pet_mirrorshell",
+      "status": "approved",
+      "filePath": "assets/pets/pet_mirrorshell.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_sunbee": {
+      "assetId": "ref_pet_sunbee",
+      "status": "approved",
+      "filePath": "assets/pets/pet_sunbee.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_lumidrake": {
+      "assetId": "ref_pet_lumidrake",
+      "status": "approved",
+      "filePath": "assets/pets/pet_lumidrake.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_duskit": {
+      "assetId": "ref_pet_duskit",
+      "status": "approved",
+      "filePath": "assets/pets/pet_duskit.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_flitbat": {
+      "assetId": "ref_pet_flitbat",
+      "status": "approved",
+      "filePath": "assets/pets/pet_flitbat.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_corvlet": {
+      "assetId": "ref_pet_corvlet",
+      "status": "approved",
+      "filePath": "assets/pets/pet_corvlet.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_wispooky": {
+      "assetId": "ref_pet_wispooky",
+      "status": "approved",
+      "filePath": "assets/pets/pet_wispooky.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_dreamlop": {
+      "assetId": "ref_pet_dreamlop",
+      "status": "approved",
+      "filePath": "assets/pets/pet_dreamlop.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_shadeleon": {
+      "assetId": "ref_pet_shadeleon",
+      "status": "approved",
+      "filePath": "assets/pets/pet_shadeleon.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_snuffwick": {
+      "assetId": "ref_pet_snuffwick",
+      "status": "approved",
+      "filePath": "assets/pets/pet_snuffwick.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_webbit": {
+      "assetId": "ref_pet_webbit",
+      "status": "approved",
+      "filePath": "assets/pets/pet_webbit.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_eclipsar": {
+      "assetId": "ref_pet_eclipsar",
+      "status": "approved",
+      "filePath": "assets/pets/pet_eclipsar.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "anim_pet_halowl_move": {
+      "assetId": "anim_pet_halowl_move",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors, markings and art style): a smooth 6-frame cycle in ONE row of it flying with full wing flaps (up, mid, down strokes), side 3/4 view facing right, same size in every frame, evenly spaced with clear gaps, on the same baseline. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "9726a06c135b53b6b638db02c0de98a5c28810bb350bcf5dd8dc4e32df3c99e3",
+      "bytes": 1565856,
+      "version": 1,
+      "generationCost": 0.049832,
+      "usage": {
+        "input_tokens": 1120,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 96
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2492
+      },
+      "jobKey": "bbdeedea69a2394e",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "9726a06c135b53b6b638db02c0de98a5c28810bb350bcf5dd8dc4e32df3c99e3",
+        "bytes": 1565856,
+        "alphaCoverage": 0.1984,
+        "issues": [
+          "subject touches canvas edge (bbox (0, 335, 1536, 661)) - possible crop"
+        ],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_halowl_move_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T03:06:40Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_halowl",
+      "history": []
+    },
+    "anim_pet_halowl_attack": {
+      "assetId": "anim_pet_halowl_attack",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors and art style): a 4-frame attack in ONE row facing right — (1) wind-up crouch, (2) lunge forward, (3) strike with its signature element energy, (4) recover — same scale, evenly spaced with clear gaps. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "f53405bb3ebc2724f598b211e9553c5ca575a257c8790cee05a0f566b6b816e6",
+      "bytes": 1554136,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "9d620e97e03da50c",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "f53405bb3ebc2724f598b211e9553c5ca575a257c8790cee05a0f566b6b816e6",
+        "bytes": 1554136,
+        "alphaCoverage": 0.1836,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_halowl_attack_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T03:06:59Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_halowl",
+      "history": []
+    },
+    "anim_pet_gloomoth_move": {
+      "assetId": "anim_pet_gloomoth_move",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors, markings and art style): a smooth 6-frame cycle in ONE row of it flying with full wing flaps (up, mid, down strokes), side 3/4 view facing right, same size in every frame, evenly spaced with clear gaps, on the same baseline. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "ad5d7a182f01d51ca08fa1eef5616bd2c87ec5c2a33babd40fdbad476b333b61",
+      "bytes": 1596979,
+      "version": 1,
+      "generationCost": 0.049832,
+      "usage": {
+        "input_tokens": 1120,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 96
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2492
+      },
+      "jobKey": "a532c3f67d6688d1",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "ad5d7a182f01d51ca08fa1eef5616bd2c87ec5c2a33babd40fdbad476b333b61",
+        "bytes": 1596979,
+        "alphaCoverage": 0.1668,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_gloomoth_move_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T03:07:17Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_gloomoth",
+      "history": []
+    },
+    "anim_pet_gloomoth_attack": {
+      "assetId": "anim_pet_gloomoth_attack",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors and art style): a 4-frame attack in ONE row facing right — (1) wind-up crouch, (2) lunge forward, (3) strike with its signature element energy, (4) recover — same scale, evenly spaced with clear gaps. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "83571d6822e39f9f729f0407e4c47b7b2942355c60041f2cbd0095d5ae077bf8",
+      "bytes": 1658947,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "a5cbeeba0bd4c96e",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "83571d6822e39f9f729f0407e4c47b7b2942355c60041f2cbd0095d5ae077bf8",
+        "bytes": 1658947,
+        "alphaCoverage": 0.1807,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_gloomoth_attack_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T03:07:37Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_gloomoth",
+      "history": []
+    },
+    "anim_pet_teapip_move": {
+      "assetId": "anim_pet_teapip_move",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors, markings and art style): a smooth 6-frame cycle in ONE row of it slithering with an S-shaped body wave, side 3/4 view facing right, same size in every frame, evenly spaced with clear gaps, on the same baseline. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "77f47c8d4ca13ad2007150db7998f9b4afee9efecc3a5c11a4a1d08692017083",
+      "bytes": 1399212,
+      "version": 1,
+      "generationCost": 0.049812,
+      "usage": {
+        "input_tokens": 1116,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 92
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2488
+      },
+      "jobKey": "d9c297b798cbc2d3",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "77f47c8d4ca13ad2007150db7998f9b4afee9efecc3a5c11a4a1d08692017083",
+        "bytes": 1399212,
+        "alphaCoverage": 0.1209,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_teapip_move_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T03:07:54Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_teapip",
+      "history": []
+    },
+    "anim_pet_teapip_attack": {
+      "assetId": "anim_pet_teapip_attack",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors and art style): a 4-frame attack in ONE row facing right — (1) wind-up crouch, (2) lunge forward, (3) strike with its signature element energy, (4) recover — same scale, evenly spaced with clear gaps. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "4fda41b0aa83793a807faea60ed9e5ecdaa5599a63303fa11ab55288d04f0ef5",
+      "bytes": 1356620,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "6f1196af5cef0ba4",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "4fda41b0aa83793a807faea60ed9e5ecdaa5599a63303fa11ab55288d04f0ef5",
+        "bytes": 1356620,
+        "alphaCoverage": 0.1488,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_teapip_attack_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T03:08:12Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_teapip",
+      "history": []
+    },
+    "anim_pet_wickling_move": {
+      "assetId": "anim_pet_wickling_move",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors, markings and art style): a smooth 6-frame cycle in ONE row of it floating and bobbing with soft squash and stretch, side 3/4 view facing right, same size in every frame, evenly spaced with clear gaps, on the same baseline. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "0c0f8398cf34349874ae31d904c3b95125d0d83c288d7c40752643a4a84ce8db",
+      "bytes": 1475267,
+      "version": 1,
+      "generationCost": 0.049812,
+      "usage": {
+        "input_tokens": 1116,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 92
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2488
+      },
+      "jobKey": "bd2a009336d67d3b",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "0c0f8398cf34349874ae31d904c3b95125d0d83c288d7c40752643a4a84ce8db",
+        "bytes": 1475267,
+        "alphaCoverage": 0.1776,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_wickling_move_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T03:08:31Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_wickling",
+      "history": []
+    },
+    "anim_pet_wickling_attack": {
+      "assetId": "anim_pet_wickling_attack",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors and art style): a 4-frame attack in ONE row facing right — (1) wind-up crouch, (2) lunge forward, (3) strike with its signature element energy, (4) recover — same scale, evenly spaced with clear gaps. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "9eb41830b2ed4e3e943a835713d383988bf44958765f40c2ae9c4b4d51d3acc6",
+      "bytes": 1526161,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "571c94c2fe251958",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "9eb41830b2ed4e3e943a835713d383988bf44958765f40c2ae9c4b4d51d3acc6",
+        "bytes": 1526161,
+        "alphaCoverage": 0.1822,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_wickling_attack_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T03:08:49Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_wickling",
+      "history": []
+    },
+    "anim_pet_chilipop_move": {
+      "assetId": "anim_pet_chilipop_move",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors, markings and art style): a smooth 6-frame cycle in ONE row of it trotting on four legs with natural diagonal leg pairs, side 3/4 view facing right, same size in every frame, evenly spaced with clear gaps, on the same baseline. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "1a99b4bd97f2afa8d0f119df2ab97210e80571a309833f8eafacf3faa5e182b2",
+      "bytes": 1414369,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "72c009f836eb47b9",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "1a99b4bd97f2afa8d0f119df2ab97210e80571a309833f8eafacf3faa5e182b2",
+        "bytes": 1414369,
+        "alphaCoverage": 0.1645,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_chilipop_move_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T03:09:08Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_chilipop",
+      "history": []
+    },
+    "anim_pet_chilipop_attack": {
+      "assetId": "anim_pet_chilipop_attack",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors and art style): a 4-frame attack in ONE row facing right — (1) wind-up crouch, (2) lunge forward, (3) strike with its signature element energy, (4) recover — same scale, evenly spaced with clear gaps. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "e35b102c58fda7984ddf3a17f281b6e7f4a5dcf6044f8ac6b41f5d41d75b00ed",
+      "bytes": 1456715,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "3f202b71b996c76a",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "e35b102c58fda7984ddf3a17f281b6e7f4a5dcf6044f8ac6b41f5d41d75b00ed",
+        "bytes": 1456715,
+        "alphaCoverage": 0.178,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_chilipop_attack_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T03:09:26Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_chilipop",
+      "history": []
+    },
+    "anim_pet_magmite_move": {
+      "assetId": "anim_pet_magmite_move",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors, markings and art style): a smooth 6-frame cycle in ONE row of it trotting on four legs with natural diagonal leg pairs, side 3/4 view facing right, same size in every frame, evenly spaced with clear gaps, on the same baseline. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "a727ba7564e7bae616b47fa2e55be6bc161c6f868e3feacf2d6223ae23856302",
+      "bytes": 1372906,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "a36a83c83db19f3a",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "a727ba7564e7bae616b47fa2e55be6bc161c6f868e3feacf2d6223ae23856302",
+        "bytes": 1372906,
+        "alphaCoverage": 0.1604,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_magmite_move_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T03:09:44Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_magmite",
+      "history": []
+    },
+    "anim_pet_magmite_attack": {
+      "assetId": "anim_pet_magmite_attack",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors and art style): a 4-frame attack in ONE row facing right — (1) wind-up crouch, (2) lunge forward, (3) strike with its signature element energy, (4) recover — same scale, evenly spaced with clear gaps. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "0c21be9a9c47f33f1b6bef0c8df13478635e13c0716bb5793c2344f8c5cbcea4",
+      "bytes": 1673408,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "749b2e4396905df0",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "0c21be9a9c47f33f1b6bef0c8df13478635e13c0716bb5793c2344f8c5cbcea4",
+        "bytes": 1673408,
+        "alphaCoverage": 0.2079,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_magmite_attack_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T03:10:02Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_magmite",
+      "history": []
+    },
+    "anim_pet_flickfinch_move": {
+      "assetId": "anim_pet_flickfinch_move",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors, markings and art style): a smooth 6-frame cycle in ONE row of it flying with full wing flaps (up, mid, down strokes), side 3/4 view facing right, same size in every frame, evenly spaced with clear gaps, on the same baseline. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "0ac50f6ae4aba3151690147e5dc297c72427c2fd1fb36b6a3430f7de094e6054",
+      "bytes": 1290825,
+      "version": 1,
+      "generationCost": 0.049832,
+      "usage": {
+        "input_tokens": 1120,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 96
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2492
+      },
+      "jobKey": "329b27a8cd9ab2cd",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "0ac50f6ae4aba3151690147e5dc297c72427c2fd1fb36b6a3430f7de094e6054",
+        "bytes": 1290825,
+        "alphaCoverage": 0.1408,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_flickfinch_move_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T03:10:20Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_flickfinch",
+      "history": []
+    },
+    "anim_pet_flickfinch_attack": {
+      "assetId": "anim_pet_flickfinch_attack",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors and art style): a 4-frame attack in ONE row facing right — (1) wind-up crouch, (2) lunge forward, (3) strike with its signature element energy, (4) recover — same scale, evenly spaced with clear gaps. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "9589407ccc9d4e7de23cde42a9c1dba42c66f8dd1aa16e1107025d697c322489",
+      "bytes": 1460215,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "d6f1ddaff3e9b443",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "9589407ccc9d4e7de23cde42a9c1dba42c66f8dd1aa16e1107025d697c322489",
+        "bytes": 1460215,
+        "alphaCoverage": 0.1768,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_flickfinch_attack_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T03:10:38Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_flickfinch",
+      "history": []
+    },
+    "anim_pet_coalcub_move": {
+      "assetId": "anim_pet_coalcub_move",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors, markings and art style): a smooth 6-frame cycle in ONE row of it trotting on four legs with natural diagonal leg pairs, side 3/4 view facing right, same size in every frame, evenly spaced with clear gaps, on the same baseline. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "3f608a6575c97107b78812b39ad6b468bc01f4668ec39cd58ba3938344f40691",
+      "bytes": 1306037,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "4156e680a3f367d6",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "3f608a6575c97107b78812b39ad6b468bc01f4668ec39cd58ba3938344f40691",
+        "bytes": 1306037,
+        "alphaCoverage": 0.1713,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_coalcub_move_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T03:10:55Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_coalcub",
+      "history": []
+    },
+    "anim_pet_coalcub_attack": {
+      "assetId": "anim_pet_coalcub_attack",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors and art style): a 4-frame attack in ONE row facing right — (1) wind-up crouch, (2) lunge forward, (3) strike with its signature element energy, (4) recover — same scale, evenly spaced with clear gaps. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "4e396667453c314849932837b5c4448259ac77b08cd9c57af71fe119e2928af8",
+      "bytes": 1523636,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "da8df65cab6ed579",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "4e396667453c314849932837b5c4448259ac77b08cd9c57af71fe119e2928af8",
+        "bytes": 1523636,
+        "alphaCoverage": 0.1981,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_coalcub_attack_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T03:11:15Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_coalcub",
+      "history": []
+    },
+    "anim_pet_blazelamb_move": {
+      "assetId": "anim_pet_blazelamb_move",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors, markings and art style): a smooth 6-frame cycle in ONE row of it trotting on four legs with natural diagonal leg pairs, side 3/4 view facing right, same size in every frame, evenly spaced with clear gaps, on the same baseline. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "1e7c9f1eaca0ff315cfb3acf832885da648742adc2177c53f68f4d8d67932eaa",
+      "bytes": 1717895,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "81054f24dcd48777",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "1e7c9f1eaca0ff315cfb3acf832885da648742adc2177c53f68f4d8d67932eaa",
+        "bytes": 1717895,
+        "alphaCoverage": 0.1711,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_blazelamb_move_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T03:11:35Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_blazelamb",
+      "history": []
+    },
+    "anim_pet_blazelamb_attack": {
+      "assetId": "anim_pet_blazelamb_attack",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors and art style): a 4-frame attack in ONE row facing right — (1) wind-up crouch, (2) lunge forward, (3) strike with its signature element energy, (4) recover — same scale, evenly spaced with clear gaps. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "76449afb5207c03d68920ceb48d08d0fccd3754a5c72510381b4a63cd91dbe4d",
+      "bytes": 1495140,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "9025fd2c6da0c70b",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "76449afb5207c03d68920ceb48d08d0fccd3754a5c72510381b4a63cd91dbe4d",
+        "bytes": 1495140,
+        "alphaCoverage": 0.1891,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_blazelamb_attack_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T03:11:53Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_blazelamb",
+      "history": []
     }
   }
 }

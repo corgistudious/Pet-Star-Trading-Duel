@@ -202,7 +202,8 @@ func pet_card(parent: Node, p: Dictionary, cb: Callable, w := 200) -> Control:
 		ts.content_margin_left = 8; ts.content_margin_right = 8; ts.content_margin_top = 1; ts.content_margin_bottom = 2
 		tag.add_theme_stylebox_override("panel", ts); tag.mouse_filter = Control.MOUSE_FILTER_IGNORE; stack.add_child(tag)
 		var tl := label(tag, "Xuất Chiến", maxi(12, int(w * 0.07)), Color.WHITE, true); tl.add_theme_color_override("font_outline_color", Color("#14603a")); tl.add_theme_constant_override("outline_size", 4)
-		tag.position = Vector2(w * 0.42, w * 0.66)
+		tl.autowrap_mode = TextServer.AUTOWRAP_OFF
+		tag.position = Vector2(w * 0.36, 8)
 	if p.get("locked", false):
 		var lk := icon(stack, "res://assets/ui/icons/ic_lock.png", 30); lk.position = Vector2(w - 38, 8)
 	var btn := Button.new(); btn.flat = true; fill(btn); btn.focus_mode = Control.FOCUS_NONE; stack.add_child(btn)

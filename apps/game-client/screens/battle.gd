@@ -163,7 +163,7 @@ func _end() -> void:
 		var row := Ui.hbox(pv, 10); row.alignment = BoxContainer.ALIGNMENT_CENTER
 		for k in rewards:
 			if row.get_child_count() < 5: Ui.reward_tile(row, k, rewards[k], 110)
-	var btns := Ui.hbox(screen, 16); btns.position = Vector2(40, 960); btns.size = Vector2(640, 100)
+	var btns := Ui.hbox(screen, 16); btns.position = Vector2(40, 960); btns.size = Vector2(640, 100); btns.alignment = BoxContainer.ALIGNMENT_CENTER
 	var back: String = "tower" if kind == "tower" else kind
 	var leave := Ui.button(btns, "Rời", func(): Game.main.goto(back), "gray", 28, 92)
 	leave.custom_minimum_size.x = 200   # fixed width so the long "Khiêu Chiến …" label can never squeeze it
