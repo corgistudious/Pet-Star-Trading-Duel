@@ -32,6 +32,8 @@ func _ready() -> void:
 		if a.begins_with("--autotest="): shot_dir = a.substr(11)
 	if shot_dir != "":
 		await _autotest(shot_dir); return
+	for a in OS.get_cmdline_user_args():
+		if a.begins_with("--autotest-home="): await _home_check(a.substr(16)); return
 	if "--autotest-movie" in OS.get_cmdline_user_args():
 		await _movie(); return
 	if Api.has_session() and await Game.refresh_me():
@@ -136,6 +138,40 @@ static func _older(a: String, b: String) -> bool:
 		var p := int(x[i]) if i < x.size() else 0; var q := int(y[i]) if i < y.size() else 0
 		if p != q: return p < q
 	return false
+
+## Dev-only: home walk check — screenshots while the trainer walks, outfit change mid-walk, FPS / memory samples.
+func _home_check(dir: String) -> void:
+	var user := "hm%d" % (Time.get_unix_time_from_system() as int)
+	var r := await Api.call_api("POST", "/v1/auth/register", {"email": user + "@qa.local", "password": "QaPass!2345"})
+	Api.save_tokens(r.data.accessToken, r.data.refreshToken)
+	await Api.call_api("POST", "/v1/character", {"name": "Huấn Luyện %d" % (randi() % 900 + 100), "gender": "nam"})
+	await Api.call_api("POST", "/v1/eggs/open", {"eggId": "trung_thuong", "count": 3}, true)
+	await _team_all()
+	await Api.call_api("POST", "/v1/home/buy", {"itemId": "sofa_may", "count": 1}, true)
+	await Api.call_api("POST", "/v1/home/buy", {"itemId": "cay_dao", "count": 1}, true)
+	await Api.call_api("PUT", "/v1/home", {"layout": [{"id": "sofa_may", "x": 1, "y": 0}, {"id": "cay_dao", "x": 5, "y": 1}], "showcase": [], "version": 0})
+	await Game.refresh_me()
+	goto("home", {})
+	for i in 8:
+		await _shot(dir, "home_walk_%d" % i, 1.2); _perf("home")
+	r = await Api.call_api("POST", "/v1/fashion/buy", {"outfit": "phu_thuy"})
+	r = await Api.call_api("POST", "/v1/fashion/wear", {"outfit": "phu_thuy"})
+	print("outfit wear ", r.ok)
+	await Game.refresh_me(); current.call("refresh_look")
+	for i in 4:
+		await _shot(dir, "home_outfit_%d" % i, 1.2); _perf("home")
+	get_tree().quit(0)
+
+func _team_all() -> void:
+	var pets := await Api.call_api("GET", "/v1/pets")
+	var ids := []
+	for p in pets.data.pets: ids.append(int(p.id))
+	ids.resize(mini(ids.size(), 3))
+	while ids.size() < 6: ids.append(0)
+	await Api.call_api("PUT", "/v1/teams/adventure", {"slots": ids})
+
+func _perf(tag: String) -> void:
+	print("PERF %s fps=%d mem_static_mb=%.1f vram_mb=%.1f objects=%d draw_calls=%d" % [tag, Engine.get_frames_per_second(), Performance.get_monitor(Performance.MEMORY_STATIC) / 1048576.0, Performance.get_monitor(Performance.RENDER_VIDEO_MEM_USED) / 1048576.0, Performance.get_monitor(Performance.OBJECT_COUNT), Performance.get_monitor(Performance.RENDER_TOTAL_DRAW_CALLS_IN_FRAME)])
 
 ## Dev-only: a short scripted session for Movie Maker (`--write-movie x.avi --fixed-fps 30 -- --autotest-movie`).
 func _movie() -> void:

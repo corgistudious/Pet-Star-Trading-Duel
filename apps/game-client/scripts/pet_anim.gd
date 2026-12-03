@@ -6,6 +6,12 @@ const BODY := {"quadruped": 0, "biped": 1, "winged": 2, "serpent": 3, "floating"
 var body_type := "quadruped"
 var mat: ShaderMaterial
 var base_pos := Vector2.ZERO
+var still: Texture2D
+var move_frames: Array[Texture2D] = []    # hand-drawn cycles for key Pets (petmove_<form>_0..5), facing right
+var atk_frames: Array[Texture2D] = []     # petatk_<form>_0..3
+var moving := 0.0
+var cycle := 0.0
+var acting := false
 
 static func make(form_id: String, size: Vector2) -> PetAnim:
 	var p := PetAnim.new()
@@ -14,13 +20,38 @@ static func make(form_id: String, size: Vector2) -> PetAnim:
 	p.body_type = str(Game.display.get("forms", {}).get(form_id, {}).get("bodyType", "quadruped"))
 	p.mat = ShaderMaterial.new(); p.mat.shader = SHADER; p.material = p.mat
 	p.mat.set_shader_parameter("body", BODY.get(p.body_type, 0)); p.mat.set_shader_parameter("phase", randf() * 6.28)
+	p.still = p.texture
+	for i in 6:
+		var t := Game.tex("res://assets/ui/gen/petmove_%s_%d.webp" % [form_id, i])
+		if t: p.move_frames.append(t)
+	for i in 4:
+		var t := Game.tex("res://assets/ui/gen/petatk_%s_%d.webp" % [form_id, i])
+		if t: p.atk_frames.append(t)
 	return p
+
+func _process(delta: float) -> void:
+	if move_frames.is_empty() or acting: return
+	if moving > 0.0:
+		cycle += delta * 10.0 * moving
+		texture = move_frames[int(cycle) % move_frames.size()]
+	elif texture != still:
+		texture = still
 
 func _ready() -> void:
 	base_pos = position
 
 func set_move(m: float) -> void:   # 0 idle, 1 walk, 2 run
-	mat.set_shader_parameter("move", m)
+	moving = m
+	# Pets with a drawn cycle animate their own legs/wings; the shader then only adds a light idle breath
+	mat.set_shader_parameter("move", 0.0 if not move_frames.is_empty() else m)
+
+func _play_frames(frames: Array[Texture2D], dur: float) -> void:
+	if frames.is_empty(): return
+	acting = true
+	for f in frames:
+		texture = f
+		await get_tree().create_timer(dur / frames.size()).timeout
+	texture = still; acting = false
 
 func set_sleep(on: bool) -> void:
 	mat.set_shader_parameter("sleep", 1.0 if on else 0.0)
@@ -35,6 +66,9 @@ func attack(dir: Vector2, speed := 1.0) -> void:
 	base_pos = position
 	var tw := create_tween()
 	var lunge := 70.0 if body_type != "winged" else 90.0
+	if not atk_frames.is_empty():
+		flip_h = dir.x < 0
+		_play_frames(atk_frames, 0.36 / speed)
 	tw.tween_property(self, "scale", Vector2(1.08, 0.9), 0.08 / speed)
 	if body_type == "winged": tw.parallel().tween_property(self, "position", base_pos + Vector2(0, -24), 0.08 / speed)
 	tw.tween_property(self, "position", base_pos + dir.normalized() * lunge, 0.09 / speed).set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_OUT)

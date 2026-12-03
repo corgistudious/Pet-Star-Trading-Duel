@@ -71,8 +71,7 @@ def slice_grid(src: pathlib.Path, names, cols: int, rows: int, out_dir: pathlib.
         sq.resize((size, size), Image.LANCZOS).save(out_dir / f'{name}.webp', 'WEBP', quality=90)
     return f'{src.name}: {len(names)} icons (grid)'
 
-if __name__ == '__main__':
-    _main()
+
 
 def slice_anim(src: pathlib.Path, prefix: str, names, out_dir: pathlib.Path, haze=70, height=512):
     """Animation frames: equal-width cells, one common vertical bounding box for all frames (stable baseline, no jitter)."""
@@ -92,3 +91,80 @@ def slice_all_anims():
         for kind, names in (('walk', ['0', '1', '2', '3', '4', '5']), ('poses', ['sit', 'sleep', 'happy', 'pet'])):
             files = sorted((ROOT / 'assets/ui/sheets').glob(f'anim_{g}_{kind}_v*.png'))
             if files: print(slice_anim(files[-1], f'{"walk" if kind == "walk" else "pose"}_{g}', names, out))
+
+def _col_groups(alpha, n):
+    """x-ranges of the n figures in a single-row sheet: split on empty columns, merge the closest pieces until n remain."""
+    c = alpha.any(0); segs = []; s = None
+    for x, v in enumerate(c):
+        if v and s is None: s = x
+        if not v and s is not None: segs.append([s, x]); s = None
+    if s is not None: segs.append([s, len(c)])
+    segs = [g for g in segs if g[1] - g[0] > 6]
+    while len(segs) > n:
+        gaps = [segs[i + 1][0] - segs[i][1] for i in range(len(segs) - 1)]
+        i = gaps.index(min(gaps)); segs[i][1] = segs[i + 1][1]; del segs[i + 1]
+    if len(segs) < n:
+        w = alpha.shape[1] // n; segs = [[i * w, (i + 1) * w] for i in range(n)]
+    return segs
+
+def slice_frames(src: pathlib.Path, prefix: str, n: int, out_dir: pathlib.Path, haze=70, height=512, order_out=None):
+    """Animation frames cut between figures, every frame the same canvas size, feet on one shared baseline and each
+    figure centred on its own column, so playback has no jitter or drift."""
+    im = Image.open(src).convert('RGBA'); a = np.array(im)
+    a[:, :, 3] = np.where(a[:, :, 3] < haze, 0, a[:, :, 3])
+    rgb = a[:, :, :3].astype(int); light = (rgb.min(2) > 185) & (rgb.max(2) - rgb.min(2) < 40)
+    a[:, :, 3] = np.where(light & (a[:, :, 3] < 235), 0, a[:, :, 3])      # pale grey glow some sheets carry behind the figure
+    alpha = a[:, :, 3] > 0
+    alpha = ndimage.binary_opening(alpha, iterations=2)
+    lab, nl = ndimage.label(alpha)
+    if nl:
+        sizes = ndimage.sum(alpha, lab, range(1, nl + 1)); keep = np.isin(lab, 1 + np.where(sizes > 1500)[0])
+        a[:, :, 3] = np.where(keep | (ndimage.binary_dilation(keep, iterations=2) & (a[:, :, 3] > 0)), a[:, :, 3], 0); alpha = keep
+    segs = _col_groups(alpha, n)
+    rows = alpha.any(1); top = int(np.argmax(rows)); bottom = len(rows) - int(np.argmax(rows[::-1]))
+    w = max(g[1] - g[0] for g in segs) + 8
+    im = Image.fromarray(a)
+    for i, (x0, x1) in enumerate(segs):
+        cx = (x0 + x1) // 2
+        if order_out is not None:
+            col = alpha[:, x0:x1]; ys, xs = np.nonzero(col)
+            bh = ys.max() - ys.min(); bw = xs.max() - xs.min()
+            order_out.append({'i': i, 'ratio': bw / max(1, bh), 'h': bh, 'asym': abs(xs[ys > ys.min() + 0.7 * bh].mean() - (xs.min() + xs.max()) / 2) / max(1, bw)})   # kneeling+reaching is lopsided at the bottom; cross-legged sitting is symmetric
+        canvas = Image.new('RGBA', (w, bottom - top), (0, 0, 0, 0))
+        piece = im.crop((x0, top, x1, bottom))
+        canvas.paste(piece, (w // 2 - (cx - x0), 0))
+        k = height / canvas.height
+        canvas.resize((max(1, int(canvas.width * k)), height), Image.LANCZOS).save(out_dir / f'{prefix}_{i}.webp', 'WEBP', quality=90)
+    return f'{src.name}: {len(segs)} frames'
+
+def slice_motion_sheets():
+    """anim_{g}_{look}_walkf/walkb (8), anim_{g}_hd_idle (4), anim_{g}_{look}_poses (4), anim_{pet}_move (6) / _attack (4)."""
+    sheets = ROOT / 'assets/ui/sheets'; out = ROOT / 'assets/ui/gen'
+    latest = {}
+    for f in sorted(list(sheets.glob('anim_*_v*.webp')) + list(sheets.glob('anim_*_v*.png')), key=lambda p: (int(p.stem.rsplit('_v', 1)[1]), p.suffix == '.png')):
+        latest[f.stem.rsplit('_v', 1)[0]] = f
+    for sid, f in sorted(latest.items()):
+        parts = sid.split('_')
+        if parts[1] in ('boy', 'girl') and len(parts) >= 4:
+            g = parts[1]; look = '_'.join(parts[2:-1]); kind = parts[-1]
+            if kind in ('walkf', 'walkb'): print(slice_frames(f, f'walk{kind[-1]}_{g}_{look}', 8, out, height=440))
+            elif kind == 'idle': print(slice_frames(f, f'idle_{g}', 4, out, height=440))
+            elif kind == 'poses':
+                info = []
+                print(slice_frames(f, f'pose_{g}_{look}', 4, out, height=440, order_out=info))
+                # the model does not keep the requested order, so identify poses by silhouette
+                left = list(info); name = {}
+                sl = max(left, key=lambda d: d['ratio']); name[sl['i']] = 'sleep'; left.remove(sl)
+                hp = max(left, key=lambda d: d['h']); name[hp['i']] = 'happy'; left.remove(hp)
+                pt = max(left, key=lambda d: d['asym']); name[pt['i']] = 'pet'; left.remove(pt)
+                name[left[0]['i']] = 'sit'
+                for i, nm in name.items():
+                    (out / f'pose_{g}_{look}_{i}.webp').replace(out / f'pose_{g}_{look}_{nm}.webp')
+        elif sid.endswith('_move'):
+            print(slice_frames(f, f'petmove_{sid[5:-5]}', 6, out, height=320))
+        elif sid.endswith('_attack'):
+            print(slice_frames(f, f'petatk_{sid[5:-7]}', 4, out, height=320))
+
+if __name__ == '__main__':
+    if len(sys.argv) > 1 and sys.argv[1] == 'motion': slice_motion_sheets()
+    else: _main()

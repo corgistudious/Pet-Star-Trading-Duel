@@ -2912,6 +2912,2500 @@
       },
       "reference": "trainer_girl_hd",
       "history": []
+    },
+    "anim_boy_hd_walkb": {
+      "assetId": "anim_boy_hd_walkb",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this character (identical face, hair, outfit, accessories, colors, proportions and art style) seen from BEHIND: a smooth natural 8-frame walking cycle in ONE horizontal row, 3/4 back view walking away toward the top-left, back of the head and outfit visible, legs alternating, arms swinging gently, all frames the same size, feet on the same baseline, evenly spaced with clear gaps. Full body. Fully transparent background. No text, no grid.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "6f60a8deea8f9c37b62f2049c30c05558ab9e86681675edde0bc85442dc7458c",
+      "bytes": 1945787,
+      "version": 1,
+      "generationCost": 0.054058,
+      "usage": {
+        "input_tokens": 1658,
+        "input_tokens_details": {
+          "image_tokens": 1536,
+          "text_tokens": 122
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 3030
+      },
+      "jobKey": "aaf63db226e23ff6",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "6f60a8deea8f9c37b62f2049c30c05558ab9e86681675edde0bc85442dc7458c",
+        "bytes": 1945787,
+        "alphaCoverage": 0.295,
+        "issues": [
+          "subject touches canvas edge (bbox (0, 231, 1536, 752)) - possible crop"
+        ],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_boy_hd_walkb_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:44:53Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "trainer_boy_hd",
+      "history": []
+    },
+    "anim_boy_hd_walkf": {
+      "assetId": "anim_boy_hd_walkf",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this character (identical face, hair, outfit, accessories, colors, proportions and art style): a smooth natural 8-frame walking cycle in ONE horizontal row, 3/4 front view walking toward the bottom-left, legs alternating (contact, down, passing, up for each leg), arms swinging gently opposite to the legs, slight natural torso motion only, all frames the same size with feet on the same baseline and evenly spaced with clear empty gaps. Full body in every frame. Fully transparent background. No text, no grid.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "2986662e47bde6aaf1b5fb4e80814d1a237b3b5589602f0f1a4b2d22241ca8e2",
+      "bytes": 1874289,
+      "version": 1,
+      "generationCost": 0.054108,
+      "usage": {
+        "input_tokens": 1668,
+        "input_tokens_details": {
+          "image_tokens": 1536,
+          "text_tokens": 132
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 3040
+      },
+      "jobKey": "27fb0842c7ee3a1e",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "2986662e47bde6aaf1b5fb4e80814d1a237b3b5589602f0f1a4b2d22241ca8e2",
+        "bytes": 1874289,
+        "alphaCoverage": 0.2553,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_boy_hd_walkf_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:45:28Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "trainer_boy_hd",
+      "history": []
+    },
+    "anim_boy_hd_idle": {
+      "assetId": "anim_boy_hd_idle",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this character (identical face, hair, outfit, accessories, colors, proportions and art style): a subtle 4-frame idle loop in ONE row (standing relaxed, gentle breathing, one frame blinking, slight hand movement), same pose and size in every frame, feet on the same baseline, evenly spaced with clear gaps. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "5c97a639ccf9c320211fa97aefc445b2dd0111c06249cce425591a378b1bbaa7",
+      "bytes": 2340852,
+      "version": 1,
+      "generationCost": 0.053928,
+      "usage": {
+        "input_tokens": 1632,
+        "input_tokens_details": {
+          "image_tokens": 1536,
+          "text_tokens": 96
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 3004
+      },
+      "jobKey": "9190dae7dc851210",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "5c97a639ccf9c320211fa97aefc445b2dd0111c06249cce425591a378b1bbaa7",
+        "bytes": 2340852,
+        "alphaCoverage": 0.3956,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_boy_hd_idle_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:45:50Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "trainer_boy_hd",
+      "history": []
+    },
+    "anim_boy_thuy_thu_walkf": {
+      "assetId": "anim_boy_thuy_thu_walkf",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this character (identical face, hair, outfit, accessories, colors, proportions and art style): a smooth natural 8-frame walking cycle in ONE horizontal row, 3/4 front view walking toward the bottom-left, legs alternating (contact, down, passing, up for each leg), arms swinging gently opposite to the legs, slight natural torso motion only, all frames the same size with feet on the same baseline and evenly spaced with clear empty gaps. Full body in every frame. Fully transparent background. No text, no grid.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "a91361d0d9cff4c8c2bed1d4ace0048c78763f4ccd82dc3ee42915d41c19e816",
+      "bytes": 1873660,
+      "version": 1,
+      "generationCost": 0.054108,
+      "usage": {
+        "input_tokens": 1668,
+        "input_tokens_details": {
+          "image_tokens": 1536,
+          "text_tokens": 132
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 3040
+      },
+      "jobKey": "026fe9227483f21f",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "a91361d0d9cff4c8c2bed1d4ace0048c78763f4ccd82dc3ee42915d41c19e816",
+        "bytes": 1873660,
+        "alphaCoverage": 0.2479,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_boy_thuy_thu_walkf_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:46:15Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "trainer_boy_thuy_thu",
+      "history": []
+    },
+    "anim_boy_thuy_thu_walkb": {
+      "assetId": "anim_boy_thuy_thu_walkb",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this character (identical face, hair, outfit, accessories, colors, proportions and art style) seen from BEHIND: a smooth natural 8-frame walking cycle in ONE horizontal row, 3/4 back view walking away toward the top-left, back of the head and outfit visible, legs alternating, arms swinging gently, all frames the same size, feet on the same baseline, evenly spaced with clear gaps. Full body. Fully transparent background. No text, no grid.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "45cb1874fee0dde67792677e3db8db3159f6f57c5c7f3e3d6bdf26a33275e5fe",
+      "bytes": 1863662,
+      "version": 1,
+      "generationCost": 0.054058,
+      "usage": {
+        "input_tokens": 1658,
+        "input_tokens_details": {
+          "image_tokens": 1536,
+          "text_tokens": 122
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 3030
+      },
+      "jobKey": "ae3d0fea67d8a0f0",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "45cb1874fee0dde67792677e3db8db3159f6f57c5c7f3e3d6bdf26a33275e5fe",
+        "bytes": 1863662,
+        "alphaCoverage": 0.2379,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_boy_thuy_thu_walkb_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:46:33Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "trainer_boy_thuy_thu",
+      "history": []
+    },
+    "anim_boy_thuy_thu_poses": {
+      "assetId": "anim_boy_thuy_thu_poses",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this character (identical face, hair, outfit, accessories, colors, proportions and art style) showing 4 separate poses in ONE row with wide empty space, same scale, full body: (1) sitting cross-legged on the floor smiling, (2) lying down asleep curled up with closed eyes, (3) jumping happily with both arms raised, (4) kneeling and gently petting a small invisible pet. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "bc6a6c4017113d840c3d15371efc676896fd3f836dac4cfefc5ec3ce74fd7702",
+      "bytes": 1780140,
+      "version": 1,
+      "generationCost": 0.054033,
+      "usage": {
+        "input_tokens": 1653,
+        "input_tokens_details": {
+          "image_tokens": 1536,
+          "text_tokens": 117
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 3025
+      },
+      "jobKey": "22fe9e31d0864b3c",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "bc6a6c4017113d840c3d15371efc676896fd3f836dac4cfefc5ec3ce74fd7702",
+        "bytes": 1780140,
+        "alphaCoverage": 0.2423,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_boy_thuy_thu_poses_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:46:54Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "trainer_boy_thuy_thu",
+      "history": []
+    },
+    "anim_boy_phu_thuy_walkf": {
+      "assetId": "anim_boy_phu_thuy_walkf",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this character (identical face, hair, outfit, accessories, colors, proportions and art style): a smooth natural 8-frame walking cycle in ONE horizontal row, 3/4 front view walking toward the bottom-left, legs alternating (contact, down, passing, up for each leg), arms swinging gently opposite to the legs, slight natural torso motion only, all frames the same size with feet on the same baseline and evenly spaced with clear empty gaps. Full body in every frame. Fully transparent background. No text, no grid.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "f0a452e7d61ca8f20e851c7ccc442dbd88756cbeccf1cf4d0f2d9399f1f2942d",
+      "bytes": 1904537,
+      "version": 1,
+      "generationCost": 0.054108,
+      "usage": {
+        "input_tokens": 1668,
+        "input_tokens_details": {
+          "image_tokens": 1536,
+          "text_tokens": 132
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 3040
+      },
+      "jobKey": "0893826217f97b4c",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "f0a452e7d61ca8f20e851c7ccc442dbd88756cbeccf1cf4d0f2d9399f1f2942d",
+        "bytes": 1904537,
+        "alphaCoverage": 0.2572,
+        "issues": [
+          "subject touches canvas edge (bbox (3, 312, 1536, 729)) - possible crop"
+        ],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_boy_phu_thuy_walkf_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:47:12Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "trainer_boy_phu_thuy",
+      "history": []
+    },
+    "anim_boy_phu_thuy_walkb": {
+      "assetId": "anim_boy_phu_thuy_walkb",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this character (identical face, hair, outfit, accessories, colors, proportions and art style) seen from BEHIND: a smooth natural 8-frame walking cycle in ONE horizontal row, 3/4 back view walking away toward the top-left, back of the head and outfit visible, legs alternating, arms swinging gently, all frames the same size, feet on the same baseline, evenly spaced with clear gaps. Full body. Fully transparent background. No text, no grid.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "47da7a45f07fb2567e4fe95a5513381fea608fd84b424d61d630e9df1da6f652",
+      "bytes": 1651141,
+      "version": 1,
+      "generationCost": 0.054058,
+      "usage": {
+        "input_tokens": 1658,
+        "input_tokens_details": {
+          "image_tokens": 1536,
+          "text_tokens": 122
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 3030
+      },
+      "jobKey": "2205bdd739c4a4d9",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "47da7a45f07fb2567e4fe95a5513381fea608fd84b424d61d630e9df1da6f652",
+        "bytes": 1651141,
+        "alphaCoverage": 0.2027,
+        "issues": [
+          "subject touches canvas edge (bbox (12, 314, 1536, 704)) - possible crop"
+        ],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_boy_phu_thuy_walkb_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:47:33Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "trainer_boy_phu_thuy",
+      "history": []
+    },
+    "anim_boy_phu_thuy_poses": {
+      "assetId": "anim_boy_phu_thuy_poses",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this character (identical face, hair, outfit, accessories, colors, proportions and art style) showing 4 separate poses in ONE row with wide empty space, same scale, full body: (1) sitting cross-legged on the floor smiling, (2) lying down asleep curled up with closed eyes, (3) jumping happily with both arms raised, (4) kneeling and gently petting a small invisible pet. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "89c9b18ddcb70940f286fdea978161bd44d88befb420c8c899491bc012c5dba6",
+      "bytes": 1955107,
+      "version": 1,
+      "generationCost": 0.054033,
+      "usage": {
+        "input_tokens": 1653,
+        "input_tokens_details": {
+          "image_tokens": 1536,
+          "text_tokens": 117
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 3025
+      },
+      "jobKey": "6bb1a59ab12ed1e6",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "89c9b18ddcb70940f286fdea978161bd44d88befb420c8c899491bc012c5dba6",
+        "bytes": 1955107,
+        "alphaCoverage": 0.2707,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_boy_phu_thuy_poses_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:47:53Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "trainer_boy_phu_thuy",
+      "history": []
+    },
+    "anim_boy_hiep_si_walkf": {
+      "assetId": "anim_boy_hiep_si_walkf",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this character (identical face, hair, outfit, accessories, colors, proportions and art style): a smooth natural 8-frame walking cycle in ONE horizontal row, 3/4 front view walking toward the bottom-left, legs alternating (contact, down, passing, up for each leg), arms swinging gently opposite to the legs, slight natural torso motion only, all frames the same size with feet on the same baseline and evenly spaced with clear empty gaps. Full body in every frame. Fully transparent background. No text, no grid.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "cd6c0646ad187b21180612b0dab5187801d1a40952f5c3f297fbca1c1c0a0847",
+      "bytes": 1947451,
+      "version": 1,
+      "generationCost": 0.054108,
+      "usage": {
+        "input_tokens": 1668,
+        "input_tokens_details": {
+          "image_tokens": 1536,
+          "text_tokens": 132
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 3040
+      },
+      "jobKey": "f2f063d6a39bd42a",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "cd6c0646ad187b21180612b0dab5187801d1a40952f5c3f297fbca1c1c0a0847",
+        "bytes": 1947451,
+        "alphaCoverage": 0.2535,
+        "issues": [
+          "subject touches canvas edge (bbox (13, 311, 1536, 734)) - possible crop"
+        ],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_boy_hiep_si_walkf_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:48:16Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "trainer_boy_hiep_si",
+      "history": []
+    },
+    "anim_boy_hiep_si_walkb": {
+      "assetId": "anim_boy_hiep_si_walkb",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this character (identical face, hair, outfit, accessories, colors, proportions and art style) seen from BEHIND: a smooth natural 8-frame walking cycle in ONE horizontal row, 3/4 back view walking away toward the top-left, back of the head and outfit visible, legs alternating, arms swinging gently, all frames the same size, feet on the same baseline, evenly spaced with clear gaps. Full body. Fully transparent background. No text, no grid.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "1fc7dfdae488fede5c6728ed2a24b6136f6e88232fea8d4abf05a586ecf917e1",
+      "bytes": 1838820,
+      "version": 1,
+      "generationCost": 0.054058,
+      "usage": {
+        "input_tokens": 1658,
+        "input_tokens_details": {
+          "image_tokens": 1536,
+          "text_tokens": 122
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 3030
+      },
+      "jobKey": "b3780a411821acb9",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "1fc7dfdae488fede5c6728ed2a24b6136f6e88232fea8d4abf05a586ecf917e1",
+        "bytes": 1838820,
+        "alphaCoverage": 0.2179,
+        "issues": [
+          "subject touches canvas edge (bbox (17, 307, 1536, 710)) - possible crop"
+        ],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_boy_hiep_si_walkb_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:48:36Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "trainer_boy_hiep_si",
+      "history": []
+    },
+    "anim_boy_hiep_si_poses": {
+      "assetId": "anim_boy_hiep_si_poses",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this character (identical face, hair, outfit, accessories, colors, proportions and art style) showing 4 separate poses in ONE row with wide empty space, same scale, full body: (1) sitting cross-legged on the floor smiling, (2) lying down asleep curled up with closed eyes, (3) jumping happily with both arms raised, (4) kneeling and gently petting a small invisible pet. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "13a21e7d38bcc91f4bbe1d50c83479cf8adf2391890f33d696b6e9a82ca193fe",
+      "bytes": 1754860,
+      "version": 1,
+      "generationCost": 0.054033,
+      "usage": {
+        "input_tokens": 1653,
+        "input_tokens_details": {
+          "image_tokens": 1536,
+          "text_tokens": 117
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 3025
+      },
+      "jobKey": "eb3fb242e8207d1c",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "13a21e7d38bcc91f4bbe1d50c83479cf8adf2391890f33d696b6e9a82ca193fe",
+        "bytes": 1754860,
+        "alphaCoverage": 0.2122,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_boy_hiep_si_poses_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:48:54Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "trainer_boy_hiep_si",
+      "history": []
+    },
+    "anim_boy_ao_dai_walkf": {
+      "assetId": "anim_boy_ao_dai_walkf",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this character (identical face, hair, outfit, accessories, colors, proportions and art style): a smooth natural 8-frame walking cycle in ONE horizontal row, 3/4 front view walking toward the bottom-left, legs alternating (contact, down, passing, up for each leg), arms swinging gently opposite to the legs, slight natural torso motion only, all frames the same size with feet on the same baseline and evenly spaced with clear empty gaps. Full body in every frame. Fully transparent background. No text, no grid.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "921d857f63a74e6b382c81dbbff361881cedca3b2851142d14e148f73ec3a56c",
+      "bytes": 1966588,
+      "version": 1,
+      "generationCost": 0.054108,
+      "usage": {
+        "input_tokens": 1668,
+        "input_tokens_details": {
+          "image_tokens": 1536,
+          "text_tokens": 132
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 3040
+      },
+      "jobKey": "9726697c4fce847e",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "921d857f63a74e6b382c81dbbff361881cedca3b2851142d14e148f73ec3a56c",
+        "bytes": 1966588,
+        "alphaCoverage": 0.2629,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_boy_ao_dai_walkf_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:49:14Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "trainer_boy_ao_dai",
+      "history": []
+    },
+    "anim_boy_ao_dai_walkb": {
+      "assetId": "anim_boy_ao_dai_walkb",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this character (identical face, hair, outfit, accessories, colors, proportions and art style) seen from BEHIND: a smooth natural 8-frame walking cycle in ONE horizontal row, 3/4 back view walking away toward the top-left, back of the head and outfit visible, legs alternating, arms swinging gently, all frames the same size, feet on the same baseline, evenly spaced with clear gaps. Full body. Fully transparent background. No text, no grid.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "e2399577d8b4b75293cfa850a04d01f106f2b90bc255c9703c8978a526608dbb",
+      "bytes": 1775087,
+      "version": 1,
+      "generationCost": 0.054058,
+      "usage": {
+        "input_tokens": 1658,
+        "input_tokens_details": {
+          "image_tokens": 1536,
+          "text_tokens": 122
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 3030
+      },
+      "jobKey": "4cbd125f49fbaa40",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "e2399577d8b4b75293cfa850a04d01f106f2b90bc255c9703c8978a526608dbb",
+        "bytes": 1775087,
+        "alphaCoverage": 0.2317,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_boy_ao_dai_walkb_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:49:32Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "trainer_boy_ao_dai",
+      "history": []
+    },
+    "anim_boy_ao_dai_poses": {
+      "assetId": "anim_boy_ao_dai_poses",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this character (identical face, hair, outfit, accessories, colors, proportions and art style) showing 4 separate poses in ONE row with wide empty space, same scale, full body: (1) sitting cross-legged on the floor smiling, (2) lying down asleep curled up with closed eyes, (3) jumping happily with both arms raised, (4) kneeling and gently petting a small invisible pet. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "9efde953c0c603de280860540e6b721ab714658118f05abfee915b99cef67704",
+      "bytes": 1902669,
+      "version": 1,
+      "generationCost": 0.054033,
+      "usage": {
+        "input_tokens": 1653,
+        "input_tokens_details": {
+          "image_tokens": 1536,
+          "text_tokens": 117
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 3025
+      },
+      "jobKey": "6dc7b1677d2bd0be",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "9efde953c0c603de280860540e6b721ab714658118f05abfee915b99cef67704",
+        "bytes": 1902669,
+        "alphaCoverage": 0.2416,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_boy_ao_dai_poses_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:49:51Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "trainer_boy_ao_dai",
+      "history": []
+    },
+    "anim_girl_hd_walkf": {
+      "assetId": "anim_girl_hd_walkf",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this character (identical face, hair, outfit, accessories, colors, proportions and art style): a smooth natural 8-frame walking cycle in ONE horizontal row, 3/4 front view walking toward the bottom-left, legs alternating (contact, down, passing, up for each leg), arms swinging gently opposite to the legs, slight natural torso motion only, all frames the same size with feet on the same baseline and evenly spaced with clear empty gaps. Full body in every frame. Fully transparent background. No text, no grid.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "d576f7605b88f14183e6166b89eb093e29dc2b611e86604ec58e877b21b2db0e",
+      "bytes": 1807511,
+      "version": 1,
+      "generationCost": 0.054108,
+      "usage": {
+        "input_tokens": 1668,
+        "input_tokens_details": {
+          "image_tokens": 1536,
+          "text_tokens": 132
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 3040
+      },
+      "jobKey": "7b42859f84af783a",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "d576f7605b88f14183e6166b89eb093e29dc2b611e86604ec58e877b21b2db0e",
+        "bytes": 1807511,
+        "alphaCoverage": 0.2583,
+        "issues": [
+          "subject touches canvas edge (bbox (0, 311, 1536, 739)) - possible crop"
+        ],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_girl_hd_walkf_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:50:10Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "trainer_girl_hd",
+      "history": []
+    },
+    "anim_girl_hd_walkb": {
+      "assetId": "anim_girl_hd_walkb",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this character (identical face, hair, outfit, accessories, colors, proportions and art style) seen from BEHIND: a smooth natural 8-frame walking cycle in ONE horizontal row, 3/4 back view walking away toward the top-left, back of the head and outfit visible, legs alternating, arms swinging gently, all frames the same size, feet on the same baseline, evenly spaced with clear gaps. Full body. Fully transparent background. No text, no grid.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "d17a3829ffa314b58f9f3d6a42ee78c6b170c558614bb04234da109f4bcdb6d9",
+      "bytes": 1692843,
+      "version": 1,
+      "generationCost": 0.054058,
+      "usage": {
+        "input_tokens": 1658,
+        "input_tokens_details": {
+          "image_tokens": 1536,
+          "text_tokens": 122
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 3030
+      },
+      "jobKey": "59052c640924aa27",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "d17a3829ffa314b58f9f3d6a42ee78c6b170c558614bb04234da109f4bcdb6d9",
+        "bytes": 1692843,
+        "alphaCoverage": 0.2331,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_girl_hd_walkb_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:50:28Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "trainer_girl_hd",
+      "history": []
+    },
+    "anim_girl_hd_idle": {
+      "assetId": "anim_girl_hd_idle",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this character (identical face, hair, outfit, accessories, colors, proportions and art style): a subtle 4-frame idle loop in ONE row (standing relaxed, gentle breathing, one frame blinking, slight hand movement), same pose and size in every frame, feet on the same baseline, evenly spaced with clear gaps. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "cbaf1888c1d8800526efc6b2f9e663cd263b2ff12fb6f928c7341ba1f757c630",
+      "bytes": 2191399,
+      "version": 1,
+      "generationCost": 0.053928,
+      "usage": {
+        "input_tokens": 1632,
+        "input_tokens_details": {
+          "image_tokens": 1536,
+          "text_tokens": 96
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 3004
+      },
+      "jobKey": "7e97485f0a693418",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "cbaf1888c1d8800526efc6b2f9e663cd263b2ff12fb6f928c7341ba1f757c630",
+        "bytes": 2191399,
+        "alphaCoverage": 0.3924,
+        "issues": [
+          "subject touches canvas edge (bbox (7, 195, 1536, 914)) - possible crop"
+        ],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_girl_hd_idle_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:50:47Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "trainer_girl_hd",
+      "history": []
+    },
+    "anim_girl_thuy_thu_walkf": {
+      "assetId": "anim_girl_thuy_thu_walkf",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this character (identical face, hair, outfit, accessories, colors, proportions and art style): a smooth natural 8-frame walking cycle in ONE horizontal row, 3/4 front view walking toward the bottom-left, legs alternating (contact, down, passing, up for each leg), arms swinging gently opposite to the legs, slight natural torso motion only, all frames the same size with feet on the same baseline and evenly spaced with clear empty gaps. Full body in every frame. Fully transparent background. No text, no grid.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "f7c3d517e1d74da0ce597a5a91708918aea54ce73b5bb4b9c6ed3841f42bb1af",
+      "bytes": 1869067,
+      "version": 1,
+      "generationCost": 0.054108,
+      "usage": {
+        "input_tokens": 1668,
+        "input_tokens_details": {
+          "image_tokens": 1536,
+          "text_tokens": 132
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 3040
+      },
+      "jobKey": "d6dac4051ff8726f",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "f7c3d517e1d74da0ce597a5a91708918aea54ce73b5bb4b9c6ed3841f42bb1af",
+        "bytes": 1869067,
+        "alphaCoverage": 0.2588,
+        "issues": [
+          "subject touches canvas edge (bbox (0, 307, 1536, 751)) - possible crop"
+        ],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_girl_thuy_thu_walkf_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:51:06Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "trainer_girl_thuy_thu",
+      "history": []
+    },
+    "anim_girl_thuy_thu_walkb": {
+      "assetId": "anim_girl_thuy_thu_walkb",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this character (identical face, hair, outfit, accessories, colors, proportions and art style) seen from BEHIND: a smooth natural 8-frame walking cycle in ONE horizontal row, 3/4 back view walking away toward the top-left, back of the head and outfit visible, legs alternating, arms swinging gently, all frames the same size, feet on the same baseline, evenly spaced with clear gaps. Full body. Fully transparent background. No text, no grid.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "d9d7c68590aaea71351616c0ff2fcb949ba359833cd2162187efcfa420270a4f",
+      "bytes": 1803974,
+      "version": 1,
+      "generationCost": 0.054058,
+      "usage": {
+        "input_tokens": 1658,
+        "input_tokens_details": {
+          "image_tokens": 1536,
+          "text_tokens": 122
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 3030
+      },
+      "jobKey": "c26d67185e36ffa4",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "d9d7c68590aaea71351616c0ff2fcb949ba359833cd2162187efcfa420270a4f",
+        "bytes": 1803974,
+        "alphaCoverage": 0.2406,
+        "issues": [
+          "subject touches canvas edge (bbox (0, 306, 1536, 750)) - possible crop"
+        ],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_girl_thuy_thu_walkb_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:51:24Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "trainer_girl_thuy_thu",
+      "history": []
+    },
+    "anim_girl_thuy_thu_poses": {
+      "assetId": "anim_girl_thuy_thu_poses",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this character (identical face, hair, outfit, accessories, colors, proportions and art style) showing 4 separate poses in ONE row with wide empty space, same scale, full body: (1) sitting cross-legged on the floor smiling, (2) lying down asleep curled up with closed eyes, (3) jumping happily with both arms raised, (4) kneeling and gently petting a small invisible pet. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "cd3a7128486d8c5415da588e8577fb8ce2ed268ea527acfdc17d22bfd7a99655",
+      "bytes": 1819118,
+      "version": 1,
+      "generationCost": 0.054033,
+      "usage": {
+        "input_tokens": 1653,
+        "input_tokens_details": {
+          "image_tokens": 1536,
+          "text_tokens": 117
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 3025
+      },
+      "jobKey": "c9c978ee5636fcd6",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "cd3a7128486d8c5415da588e8577fb8ce2ed268ea527acfdc17d22bfd7a99655",
+        "bytes": 1819118,
+        "alphaCoverage": 0.2598,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_girl_thuy_thu_poses_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:51:43Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "trainer_girl_thuy_thu",
+      "history": []
+    },
+    "anim_girl_phu_thuy_walkf": {
+      "assetId": "anim_girl_phu_thuy_walkf",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this character (identical face, hair, outfit, accessories, colors, proportions and art style): a smooth natural 8-frame walking cycle in ONE horizontal row, 3/4 front view walking toward the bottom-left, legs alternating (contact, down, passing, up for each leg), arms swinging gently opposite to the legs, slight natural torso motion only, all frames the same size with feet on the same baseline and evenly spaced with clear empty gaps. Full body in every frame. Fully transparent background. No text, no grid.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "9a4f843275474b7f88d039421b9b787408cb7dda8310b1ffa61fd74cb8cdc477",
+      "bytes": 1851798,
+      "version": 1,
+      "generationCost": 0.054108,
+      "usage": {
+        "input_tokens": 1668,
+        "input_tokens_details": {
+          "image_tokens": 1536,
+          "text_tokens": 132
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 3040
+      },
+      "jobKey": "4cd962f05789004b",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "9a4f843275474b7f88d039421b9b787408cb7dda8310b1ffa61fd74cb8cdc477",
+        "bytes": 1851798,
+        "alphaCoverage": 0.2509,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_girl_phu_thuy_walkf_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:52:03Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "trainer_girl_phu_thuy",
+      "history": []
+    },
+    "anim_girl_phu_thuy_walkb": {
+      "assetId": "anim_girl_phu_thuy_walkb",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this character (identical face, hair, outfit, accessories, colors, proportions and art style) seen from BEHIND: a smooth natural 8-frame walking cycle in ONE horizontal row, 3/4 back view walking away toward the top-left, back of the head and outfit visible, legs alternating, arms swinging gently, all frames the same size, feet on the same baseline, evenly spaced with clear gaps. Full body. Fully transparent background. No text, no grid.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "dfd93b34ff83d3490e58c0ad8581d36506fac9687c21fc96e6ed13def274379a",
+      "bytes": 1673048,
+      "version": 1,
+      "generationCost": 0.054058,
+      "usage": {
+        "input_tokens": 1658,
+        "input_tokens_details": {
+          "image_tokens": 1536,
+          "text_tokens": 122
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 3030
+      },
+      "jobKey": "9e1502d0c16040b4",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "dfd93b34ff83d3490e58c0ad8581d36506fac9687c21fc96e6ed13def274379a",
+        "bytes": 1673048,
+        "alphaCoverage": 0.2002,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_girl_phu_thuy_walkb_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:52:23Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "trainer_girl_phu_thuy",
+      "history": []
+    },
+    "anim_girl_phu_thuy_poses": {
+      "assetId": "anim_girl_phu_thuy_poses",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this character (identical face, hair, outfit, accessories, colors, proportions and art style) showing 4 separate poses in ONE row with wide empty space, same scale, full body: (1) sitting cross-legged on the floor smiling, (2) lying down asleep curled up with closed eyes, (3) jumping happily with both arms raised, (4) kneeling and gently petting a small invisible pet. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "028c504df86e62649799fbe1911f2c321e7fd05fb82d6aff600018ecae2e467f",
+      "bytes": 1998056,
+      "version": 1,
+      "generationCost": 0.054033,
+      "usage": {
+        "input_tokens": 1653,
+        "input_tokens_details": {
+          "image_tokens": 1536,
+          "text_tokens": 117
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 3025
+      },
+      "jobKey": "ef10cc1922389fcc",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "028c504df86e62649799fbe1911f2c321e7fd05fb82d6aff600018ecae2e467f",
+        "bytes": 1998056,
+        "alphaCoverage": 0.3045,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_girl_phu_thuy_poses_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:52:44Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "trainer_girl_phu_thuy",
+      "history": []
+    },
+    "anim_girl_hiep_si_walkf": {
+      "assetId": "anim_girl_hiep_si_walkf",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this character (identical face, hair, outfit, accessories, colors, proportions and art style): a smooth natural 8-frame walking cycle in ONE horizontal row, 3/4 front view walking toward the bottom-left, legs alternating (contact, down, passing, up for each leg), arms swinging gently opposite to the legs, slight natural torso motion only, all frames the same size with feet on the same baseline and evenly spaced with clear empty gaps. Full body in every frame. Fully transparent background. No text, no grid.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "2cf66ce60ce145f11a3524fc883b020adda512b0e2cc40278c0514ade5c3f115",
+      "bytes": 1877515,
+      "version": 1,
+      "generationCost": 0.054108,
+      "usage": {
+        "input_tokens": 1668,
+        "input_tokens_details": {
+          "image_tokens": 1536,
+          "text_tokens": 132
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 3040
+      },
+      "jobKey": "8576e090a0d82e24",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "2cf66ce60ce145f11a3524fc883b020adda512b0e2cc40278c0514ade5c3f115",
+        "bytes": 1877515,
+        "alphaCoverage": 0.2592,
+        "issues": [
+          "subject touches canvas edge (bbox (4, 322, 1536, 718)) - possible crop"
+        ],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_girl_hiep_si_walkf_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:53:04Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "trainer_girl_hiep_si",
+      "history": []
+    },
+    "anim_girl_hiep_si_walkb": {
+      "assetId": "anim_girl_hiep_si_walkb",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this character (identical face, hair, outfit, accessories, colors, proportions and art style) seen from BEHIND: a smooth natural 8-frame walking cycle in ONE horizontal row, 3/4 back view walking away toward the top-left, back of the head and outfit visible, legs alternating, arms swinging gently, all frames the same size, feet on the same baseline, evenly spaced with clear gaps. Full body. Fully transparent background. No text, no grid.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "686e8cf3fa50814439ad443d2817157812d9b8245c5d1ad4c6877a57ea311213",
+      "bytes": 1789711,
+      "version": 1,
+      "generationCost": 0.054058,
+      "usage": {
+        "input_tokens": 1658,
+        "input_tokens_details": {
+          "image_tokens": 1536,
+          "text_tokens": 122
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 3030
+      },
+      "jobKey": "7c81b5e655862f1c",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "686e8cf3fa50814439ad443d2817157812d9b8245c5d1ad4c6877a57ea311213",
+        "bytes": 1789711,
+        "alphaCoverage": 0.2515,
+        "issues": [
+          "subject touches canvas edge (bbox (10, 310, 1536, 722)) - possible crop"
+        ],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_girl_hiep_si_walkb_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:53:21Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "trainer_girl_hiep_si",
+      "history": []
+    },
+    "anim_girl_hiep_si_poses": {
+      "assetId": "anim_girl_hiep_si_poses",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this character (identical face, hair, outfit, accessories, colors, proportions and art style) showing 4 separate poses in ONE row with wide empty space, same scale, full body: (1) sitting cross-legged on the floor smiling, (2) lying down asleep curled up with closed eyes, (3) jumping happily with both arms raised, (4) kneeling and gently petting a small invisible pet. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "9b129f748f535ba52b820ed02e313cbac9b29906566c9ab0875440abaaf4f559",
+      "bytes": 2059510,
+      "version": 1,
+      "generationCost": 0.054033,
+      "usage": {
+        "input_tokens": 1653,
+        "input_tokens_details": {
+          "image_tokens": 1536,
+          "text_tokens": 117
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 3025
+      },
+      "jobKey": "db79bfcce732829e",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "9b129f748f535ba52b820ed02e313cbac9b29906566c9ab0875440abaaf4f559",
+        "bytes": 2059510,
+        "alphaCoverage": 0.2951,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_girl_hiep_si_poses_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:53:40Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "trainer_girl_hiep_si",
+      "history": []
+    },
+    "anim_girl_ao_dai_walkf": {
+      "assetId": "anim_girl_ao_dai_walkf",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this character (identical face, hair, outfit, accessories, colors, proportions and art style): a smooth natural 8-frame walking cycle in ONE horizontal row, 3/4 front view walking toward the bottom-left, legs alternating (contact, down, passing, up for each leg), arms swinging gently opposite to the legs, slight natural torso motion only, all frames the same size with feet on the same baseline and evenly spaced with clear empty gaps. Full body in every frame. Fully transparent background. No text, no grid.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "294466ec97f04eef6c3b73e184e942d8f514db23d420bd961aaad2366ca4f580",
+      "bytes": 1887863,
+      "version": 1,
+      "generationCost": 0.054108,
+      "usage": {
+        "input_tokens": 1668,
+        "input_tokens_details": {
+          "image_tokens": 1536,
+          "text_tokens": 132
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 3040
+      },
+      "jobKey": "558aa48d8317f8ea",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "294466ec97f04eef6c3b73e184e942d8f514db23d420bd961aaad2366ca4f580",
+        "bytes": 1887863,
+        "alphaCoverage": 0.2605,
+        "issues": [
+          "subject touches canvas edge (bbox (0, 313, 1536, 702)) - possible crop"
+        ],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_girl_ao_dai_walkf_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:54:00Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "trainer_girl_ao_dai",
+      "history": []
+    },
+    "anim_girl_ao_dai_walkb": {
+      "assetId": "anim_girl_ao_dai_walkb",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this character (identical face, hair, outfit, accessories, colors, proportions and art style) seen from BEHIND: a smooth natural 8-frame walking cycle in ONE horizontal row, 3/4 back view walking away toward the top-left, back of the head and outfit visible, legs alternating, arms swinging gently, all frames the same size, feet on the same baseline, evenly spaced with clear gaps. Full body. Fully transparent background. No text, no grid.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "ee9a77e41b7197f8ba6ecec1f33b9da68fc4785cfe99725a2ec0693f06f41655",
+      "bytes": 1954134,
+      "version": 1,
+      "generationCost": 0.054058,
+      "usage": {
+        "input_tokens": 1658,
+        "input_tokens_details": {
+          "image_tokens": 1536,
+          "text_tokens": 122
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 3030
+      },
+      "jobKey": "af06266d319d11e4",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "ee9a77e41b7197f8ba6ecec1f33b9da68fc4785cfe99725a2ec0693f06f41655",
+        "bytes": 1954134,
+        "alphaCoverage": 0.2659,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_girl_ao_dai_walkb_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:54:18Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "trainer_girl_ao_dai",
+      "history": []
+    },
+    "anim_girl_ao_dai_poses": {
+      "assetId": "anim_girl_ao_dai_poses",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this character (identical face, hair, outfit, accessories, colors, proportions and art style) showing 4 separate poses in ONE row with wide empty space, same scale, full body: (1) sitting cross-legged on the floor smiling, (2) lying down asleep curled up with closed eyes, (3) jumping happily with both arms raised, (4) kneeling and gently petting a small invisible pet. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "11f04c144a58aedceef532327418f46ee078bf37ce17508ea20ad69603c584ae",
+      "bytes": 2005862,
+      "version": 1,
+      "generationCost": 0.054033,
+      "usage": {
+        "input_tokens": 1653,
+        "input_tokens_details": {
+          "image_tokens": 1536,
+          "text_tokens": 117
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 3025
+      },
+      "jobKey": "fe2cb50f7c0c5612",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "11f04c144a58aedceef532327418f46ee078bf37ce17508ea20ad69603c584ae",
+        "bytes": 2005862,
+        "alphaCoverage": 0.2935,
+        "issues": [
+          "subject touches canvas edge (bbox (0, 226, 1536, 804)) - possible crop"
+        ],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_girl_ao_dai_poses_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:54:40Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "trainer_girl_ao_dai",
+      "history": []
+    },
+    "ref_pet_dv_aurelion": {
+      "assetId": "ref_pet_dv_aurelion",
+      "status": "approved",
+      "filePath": "assets/pets/pet_dv_aurelion.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_dv_diamaris": {
+      "assetId": "ref_pet_dv_diamaris",
+      "status": "approved",
+      "filePath": "assets/pets/pet_dv_diamaris.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_dv_regalwing": {
+      "assetId": "ref_pet_dv_regalwing",
+      "status": "approved",
+      "filePath": "assets/pets/pet_dv_regalwing.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_dv_opulynx": {
+      "assetId": "ref_pet_dv_opulynx",
+      "status": "approved",
+      "filePath": "assets/pets/pet_dv_opulynx.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_dv_jadeheart": {
+      "assetId": "ref_pet_dv_jadeheart",
+      "status": "approved",
+      "filePath": "assets/pets/pet_dv_jadeheart.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_dv_lanternix": {
+      "assetId": "ref_pet_dv_lanternix",
+      "status": "approved",
+      "filePath": "assets/pets/pet_dv_lanternix.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_dv_frostbloom": {
+      "assetId": "ref_pet_dv_frostbloom",
+      "status": "approved",
+      "filePath": "assets/pets/pet_dv_frostbloom.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_dv_sakuranne": {
+      "assetId": "ref_pet_dv_sakuranne",
+      "status": "approved",
+      "filePath": "assets/pets/pet_dv_sakuranne.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_dv_galekite": {
+      "assetId": "ref_pet_dv_galekite",
+      "status": "approved",
+      "filePath": "assets/pets/pet_dv_galekite.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_dv_harvestmoon": {
+      "assetId": "ref_pet_dv_harvestmoon",
+      "status": "approved",
+      "filePath": "assets/pets/pet_dv_harvestmoon.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_dv_nebulon": {
+      "assetId": "ref_pet_dv_nebulon",
+      "status": "approved",
+      "filePath": "assets/pets/pet_dv_nebulon.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_dv_astravel": {
+      "assetId": "ref_pet_dv_astravel",
+      "status": "approved",
+      "filePath": "assets/pets/pet_dv_astravel.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_dv_quasark": {
+      "assetId": "ref_pet_dv_quasark",
+      "status": "approved",
+      "filePath": "assets/pets/pet_dv_quasark.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_dv_solflare": {
+      "assetId": "ref_pet_dv_solflare",
+      "status": "approved",
+      "filePath": "assets/pets/pet_dv_solflare.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_dv_orbiwisp": {
+      "assetId": "ref_pet_dv_orbiwisp",
+      "status": "approved",
+      "filePath": "assets/pets/pet_dv_orbiwisp.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_emberkit": {
+      "assetId": "ref_pet_emberkit",
+      "status": "approved",
+      "filePath": "assets/pets/pet_emberkit.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_puddlotl": {
+      "assetId": "ref_pet_puddlotl",
+      "status": "approved",
+      "filePath": "assets/pets/pet_puddlotl.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "ref_pet_zipmunk": {
+      "assetId": "ref_pet_zipmunk",
+      "status": "approved",
+      "filePath": "assets/pets/pet_zipmunk.webp",
+      "category": "reference",
+      "provenance": {
+        "provider": "existing pet sprite"
+      }
+    },
+    "anim_pet_dv_aurelion_move": {
+      "assetId": "anim_pet_dv_aurelion_move",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors, markings and art style): a smooth 6-frame cycle in ONE row of it trotting on four legs with natural diagonal leg pairs, side 3/4 view facing right, same size in every frame, evenly spaced with clear gaps, on the same baseline. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "dae6a258bab201c6ac652296f1baac36bf9bb0a5afff1d6998dc3bd16155f51d",
+      "bytes": 1489286,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "76929a52b0dec848",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "dae6a258bab201c6ac652296f1baac36bf9bb0a5afff1d6998dc3bd16155f51d",
+        "bytes": 1489286,
+        "alphaCoverage": 0.1653,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_dv_aurelion_move_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:54:59Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_dv_aurelion",
+      "history": []
+    },
+    "anim_pet_dv_aurelion_attack": {
+      "assetId": "anim_pet_dv_aurelion_attack",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors and art style): a 4-frame attack in ONE row facing right — (1) wind-up crouch, (2) lunge forward, (3) strike with its signature element energy, (4) recover — same scale, evenly spaced with clear gaps. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "cfdaab98fbdf7ff29fcc40bcfda4dfefb1f4e2715b8aa29b7019a553fca1f23c",
+      "bytes": 1684099,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "729a99369d22c1dd",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "cfdaab98fbdf7ff29fcc40bcfda4dfefb1f4e2715b8aa29b7019a553fca1f23c",
+        "bytes": 1684099,
+        "alphaCoverage": 0.1975,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_dv_aurelion_attack_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:55:20Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_dv_aurelion",
+      "history": []
+    },
+    "anim_pet_dv_diamaris_move": {
+      "assetId": "anim_pet_dv_diamaris_move",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors, markings and art style): a smooth 6-frame cycle in ONE row of it trotting on four legs with natural diagonal leg pairs, side 3/4 view facing right, same size in every frame, evenly spaced with clear gaps, on the same baseline. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "11163b7901e49f42b171c6abce2ae577c8e92b726913187660a8ff8f9a0af6ec",
+      "bytes": 1455752,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "904fd8176107c942",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "11163b7901e49f42b171c6abce2ae577c8e92b726913187660a8ff8f9a0af6ec",
+        "bytes": 1455752,
+        "alphaCoverage": 0.1493,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_dv_diamaris_move_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:55:36Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_dv_diamaris",
+      "history": []
+    },
+    "anim_pet_dv_diamaris_attack": {
+      "assetId": "anim_pet_dv_diamaris_attack",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors and art style): a 4-frame attack in ONE row facing right — (1) wind-up crouch, (2) lunge forward, (3) strike with its signature element energy, (4) recover — same scale, evenly spaced with clear gaps. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "d7b27da37e704f0b9525f840b358bf8fd1b11c75aabc26921c97e42042612d0b",
+      "bytes": 1786946,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "f0d038ebb2727ddc",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "d7b27da37e704f0b9525f840b358bf8fd1b11c75aabc26921c97e42042612d0b",
+        "bytes": 1786946,
+        "alphaCoverage": 0.1965,
+        "issues": [
+          "subject touches canvas edge (bbox (0, 366, 1536, 734)) - possible crop"
+        ],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_dv_diamaris_attack_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:55:55Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_dv_diamaris",
+      "history": []
+    },
+    "anim_pet_dv_regalwing_move": {
+      "assetId": "anim_pet_dv_regalwing_move",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors, markings and art style): a smooth 6-frame cycle in ONE row of it flying with full wing flaps (up, mid, down strokes), side 3/4 view facing right, same size in every frame, evenly spaced with clear gaps, on the same baseline. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "21f0b7bba2d05d5404c49ec52c04348508899a359db450df9e24177805ea2caa",
+      "bytes": 1388446,
+      "version": 1,
+      "generationCost": 0.049832,
+      "usage": {
+        "input_tokens": 1120,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 96
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2492
+      },
+      "jobKey": "292363f74aa0bc22",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "21f0b7bba2d05d5404c49ec52c04348508899a359db450df9e24177805ea2caa",
+        "bytes": 1388446,
+        "alphaCoverage": 0.1239,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_dv_regalwing_move_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:56:13Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_dv_regalwing",
+      "history": []
+    },
+    "anim_pet_dv_regalwing_attack": {
+      "assetId": "anim_pet_dv_regalwing_attack",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors and art style): a 4-frame attack in ONE row facing right — (1) wind-up crouch, (2) lunge forward, (3) strike with its signature element energy, (4) recover — same scale, evenly spaced with clear gaps. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "86d715551f3213b5d175cc1e80e2a66aa28a7b444824bbd07cbe8607cfc36be6",
+      "bytes": 1654935,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "36620e6469e10a71",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "86d715551f3213b5d175cc1e80e2a66aa28a7b444824bbd07cbe8607cfc36be6",
+        "bytes": 1654935,
+        "alphaCoverage": 0.1799,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_dv_regalwing_attack_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:56:34Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_dv_regalwing",
+      "history": []
+    },
+    "anim_pet_dv_opulynx_move": {
+      "assetId": "anim_pet_dv_opulynx_move",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors, markings and art style): a smooth 6-frame cycle in ONE row of it trotting on four legs with natural diagonal leg pairs, side 3/4 view facing right, same size in every frame, evenly spaced with clear gaps, on the same baseline. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "bb4fdae93883b71123a4e196989d4f72cb135c49ab9f18758cf24d3d2627fedd",
+      "bytes": 1925291,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "087bf0e9adc12b4f",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "bb4fdae93883b71123a4e196989d4f72cb135c49ab9f18758cf24d3d2627fedd",
+        "bytes": 1925291,
+        "alphaCoverage": 0.2576,
+        "issues": [
+          "subject touches canvas edge (bbox (0, 223, 1536, 760)) - possible crop"
+        ],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_dv_opulynx_move_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:56:52Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_dv_opulynx",
+      "history": []
+    },
+    "anim_pet_dv_opulynx_attack": {
+      "assetId": "anim_pet_dv_opulynx_attack",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors and art style): a 4-frame attack in ONE row facing right — (1) wind-up crouch, (2) lunge forward, (3) strike with its signature element energy, (4) recover — same scale, evenly spaced with clear gaps. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "157c3ac12671c1f8b7aab88c75e0aad52acac121b6b6cd52f4f072d72d5d2941",
+      "bytes": 1759903,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "b77ca635de40cb43",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "157c3ac12671c1f8b7aab88c75e0aad52acac121b6b6cd52f4f072d72d5d2941",
+        "bytes": 1759903,
+        "alphaCoverage": 0.192,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_dv_opulynx_attack_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:57:10Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_dv_opulynx",
+      "history": []
+    },
+    "anim_pet_dv_jadeheart_move": {
+      "assetId": "anim_pet_dv_jadeheart_move",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors, markings and art style): a smooth 6-frame cycle in ONE row of it trotting on four legs with natural diagonal leg pairs, side 3/4 view facing right, same size in every frame, evenly spaced with clear gaps, on the same baseline. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "8d9979f3bdbdcc3ff8cf6f9a8e4bd8201a0e3dd52957d50d56ce74dbc881b970",
+      "bytes": 1338947,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "41877a02e50d0268",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "8d9979f3bdbdcc3ff8cf6f9a8e4bd8201a0e3dd52957d50d56ce74dbc881b970",
+        "bytes": 1338947,
+        "alphaCoverage": 0.1361,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_dv_jadeheart_move_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:57:29Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_dv_jadeheart",
+      "history": []
+    },
+    "anim_pet_dv_jadeheart_attack": {
+      "assetId": "anim_pet_dv_jadeheart_attack",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors and art style): a 4-frame attack in ONE row facing right — (1) wind-up crouch, (2) lunge forward, (3) strike with its signature element energy, (4) recover — same scale, evenly spaced with clear gaps. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "c10f3203c1f51205e4650eb7b0359439cd0a074fcdd6afd409d9fc6eddc66ed4",
+      "bytes": 1982677,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "1012da37b63fb5a1",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "c10f3203c1f51205e4650eb7b0359439cd0a074fcdd6afd409d9fc6eddc66ed4",
+        "bytes": 1982677,
+        "alphaCoverage": 0.1882,
+        "issues": [
+          "subject touches canvas edge (bbox (0, 0, 1536, 1024)) - possible crop"
+        ],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_dv_jadeheart_attack_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:57:48Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_dv_jadeheart",
+      "history": []
+    },
+    "anim_pet_dv_lanternix_move": {
+      "assetId": "anim_pet_dv_lanternix_move",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors, markings and art style): a smooth 6-frame cycle in ONE row of it floating and bobbing with soft squash and stretch, side 3/4 view facing right, same size in every frame, evenly spaced with clear gaps, on the same baseline. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "7426ffea55fe634ff094eb8b307e556f1f9d7c0b452b947d21cb9a4333928808",
+      "bytes": 1493739,
+      "version": 1,
+      "generationCost": 0.049812,
+      "usage": {
+        "input_tokens": 1116,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 92
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2488
+      },
+      "jobKey": "45d52a0a8f4d0b73",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "7426ffea55fe634ff094eb8b307e556f1f9d7c0b452b947d21cb9a4333928808",
+        "bytes": 1493739,
+        "alphaCoverage": 0.17,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_dv_lanternix_move_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:58:08Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_dv_lanternix",
+      "history": []
+    },
+    "anim_pet_dv_lanternix_attack": {
+      "assetId": "anim_pet_dv_lanternix_attack",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors and art style): a 4-frame attack in ONE row facing right — (1) wind-up crouch, (2) lunge forward, (3) strike with its signature element energy, (4) recover — same scale, evenly spaced with clear gaps. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "149260fba62e2ac578e2f9bc37b1ccbdb872b3d4948acae921d7465be8003f57",
+      "bytes": 1457850,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "e1e8c6890916c9ac",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "149260fba62e2ac578e2f9bc37b1ccbdb872b3d4948acae921d7465be8003f57",
+        "bytes": 1457850,
+        "alphaCoverage": 0.1874,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_dv_lanternix_attack_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:58:27Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_dv_lanternix",
+      "history": []
+    },
+    "anim_pet_dv_frostbloom_move": {
+      "assetId": "anim_pet_dv_frostbloom_move",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors, markings and art style): a smooth 6-frame cycle in ONE row of it trotting on four legs with natural diagonal leg pairs, side 3/4 view facing right, same size in every frame, evenly spaced with clear gaps, on the same baseline. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "8f432af76a82612c9c28165579d4613c47ddb35bcfa051e12fbc6761211e6399",
+      "bytes": 1536778,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "4100e4f6223bd9b6",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "8f432af76a82612c9c28165579d4613c47ddb35bcfa051e12fbc6761211e6399",
+        "bytes": 1536778,
+        "alphaCoverage": 0.1797,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_dv_frostbloom_move_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:58:44Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_dv_frostbloom",
+      "history": []
+    },
+    "anim_pet_dv_frostbloom_attack": {
+      "assetId": "anim_pet_dv_frostbloom_attack",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors and art style): a 4-frame attack in ONE row facing right — (1) wind-up crouch, (2) lunge forward, (3) strike with its signature element energy, (4) recover — same scale, evenly spaced with clear gaps. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "7df1d468123c829f931c0da61f189d6db4f62cd17edafa7eb9507b72c65ab3ce",
+      "bytes": 1708853,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "13f5358e7eb2f051",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "7df1d468123c829f931c0da61f189d6db4f62cd17edafa7eb9507b72c65ab3ce",
+        "bytes": 1708853,
+        "alphaCoverage": 0.1928,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_dv_frostbloom_attack_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:59:03Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_dv_frostbloom",
+      "history": []
+    },
+    "anim_pet_dv_sakuranne_move": {
+      "assetId": "anim_pet_dv_sakuranne_move",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors, markings and art style): a smooth 6-frame cycle in ONE row of it trotting on four legs with natural diagonal leg pairs, side 3/4 view facing right, same size in every frame, evenly spaced with clear gaps, on the same baseline. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "db18d5f7b8450aaecf265a7a02cc39c5999b61872557c81c52f3b842d4589a6a",
+      "bytes": 1501578,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "5c69ed5912edb020",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "db18d5f7b8450aaecf265a7a02cc39c5999b61872557c81c52f3b842d4589a6a",
+        "bytes": 1501578,
+        "alphaCoverage": 0.1797,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_dv_sakuranne_move_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:59:22Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_dv_sakuranne",
+      "history": []
+    },
+    "anim_pet_dv_sakuranne_attack": {
+      "assetId": "anim_pet_dv_sakuranne_attack",
+      "petId": null,
+      "category": "ui",
+      "prompt": "Create a game sprite sheet of EXACTLY this creature (identical design, colors and art style): a 4-frame attack in ONE row facing right — (1) wind-up crouch, (2) lunge forward, (3) strike with its signature element energy, (4) recover — same scale, evenly spaced with clear gaps. Fully transparent background. No text.",
+      "model": "gpt-image-2.5-flare",
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "transparent",
+      "dimensions": "1536x1024",
+      "sha256": "4c76eef6cddcccd0ba30076fa6404486db1d21820c0e61fba8a1c14dd0ce4cc3",
+      "bytes": 1605309,
+      "version": 1,
+      "generationCost": 0.049817,
+      "usage": {
+        "input_tokens": 1117,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 93
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "image_tokens": 1372,
+          "text_tokens": 0
+        },
+        "total_tokens": 2489
+      },
+      "jobKey": "ae72e9fd1d9451ac",
+      "status": "generated",
+      "validation": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "sha256": "4c76eef6cddcccd0ba30076fa6404486db1d21820c0e61fba8a1c14dd0ce4cc3",
+        "bytes": 1605309,
+        "alphaCoverage": 0.2029,
+        "issues": [],
+        "passed": true
+      },
+      "filePath": "assets/ui/sheets/anim_pet_dv_sakuranne_attack_v1.png",
+      "provenance": {
+        "provider": "OpenAI Images API",
+        "generatedAt": "2026-12-03T02:59:42Z",
+        "revisedPrompt": null,
+        "attempts": 1,
+        "pipeline": "tools/asset-pipeline/dctc_assets"
+      },
+      "reference": "ref_pet_dv_sakuranne",
+      "history": []
     }
   }
 }

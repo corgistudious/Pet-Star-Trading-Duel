@@ -17,3 +17,9 @@ tools/asset-pipeline/cache/
 assets/provenance/.pipeline.lock
 __pycache__/
 *.pyc
+# raw motion sheets are large; a WebP copy of each is versioned instead (assets/ui/sheets/anim_*.webp)
+assets/ui/sheets/anim_*.png
+!assets/ui/sheets/anim_boy_poses_v1.png
+!assets/ui/sheets/anim_boy_walk_v1.png
+!assets/ui/sheets/anim_girl_poses_v1.png
+!assets/ui/sheets/anim_girl_walk_v1.png

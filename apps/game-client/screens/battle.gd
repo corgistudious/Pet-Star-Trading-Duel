@@ -165,9 +165,10 @@ func _end() -> void:
 			if row.get_child_count() < 5: Ui.reward_tile(row, k, rewards[k], 110)
 	var btns := Ui.hbox(screen, 16); btns.position = Vector2(40, 960); btns.size = Vector2(640, 100)
 	var back: String = "tower" if kind == "tower" else kind
-	Ui.button(btns, "Rời", func(): Game.main.goto(back), "gray", 28, 92).size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	var leave := Ui.button(btns, "Rời", func(): Game.main.goto(back), "gray", 28, 92)
+	leave.custom_minimum_size.x = 200   # fixed width so the long "Khiêu Chiến …" label can never squeeze it
 	if (kind == "tower" or kind == "adventure") and won:
 		var go := Ui.button(btns, " Khiêu Chiến %s %d" % ["Tầng" if kind == "tower" else "Màn", n + 1], func(): Game.main.goto("tower_prep" if kind == "tower" else "battle", {} if kind == "tower" else {"kind": kind, "n": n + 1}), "gold", 24, 92)
-		go.size_flags_horizontal = Control.SIZE_EXPAND_FILL; go.size_flags_stretch_ratio = 1.8
+		go.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	elif (kind == "tower" or kind == "adventure"):
 		Ui.button(btns, "Đội Hình", func(): Game.main.goto("team", {"mode": kind, "back": kind}), "purple", 26, 92).size_flags_horizontal = Control.SIZE_EXPAND_FILL

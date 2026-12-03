@@ -40,6 +40,11 @@ func _load() -> void:
 		count_label.text = "Thức Tỉnh: chọn Pet đã đạt sao tối đa (+%d%% chỉ số)" % 15
 	if r.data.pets.is_empty():
 		Ui.label(grid, "Chưa có Pet. Hãy tới Tiệm Kì Thú mở trứng!", 24, Color.WHITE)
+	var team := await Api.call_api("GET", "/v1/teams/adventure")
+	var in_team := {}
+	if team.ok:
+		for id in team.data.slots: if int(id) != 0: in_team[int(id)] = true
 	for p in r.data.pets:
+		p["inTeam"] = in_team.has(int(p.id))
 		if args.get("awaken", false) and (p.awakened or int(p.stars) < int(p.limits.maxStars)): continue
 		Ui.pet_card(grid, p, func(): Game.main.goto("pet_detail", {"id": int(p.id)}), 214)

@@ -22,6 +22,9 @@ func _ready() -> void:
 	theme.set_color("font_color", "LineEdit", INK)
 	theme.set_color("font_placeholder_color", "LineEdit", Color("#a59fc2"))
 	theme.set_color("font_color", "Label", INK)
+	for st in ["normal", "hover", "pressed", "disabled"]: theme.set_stylebox(st, "Button", btn_style(Color("#ece6fb"), Color("#b4a9d8"), st))
+	theme.set_stylebox("focus", "Button", StyleBoxEmpty.new())
+	theme.set_font("font", "Button", font_bold); theme.set_color("font_color", "Button", Color("#4a3f7a"))
 
 ## 9-slice skin from the concept UI kit (assets/ui/gen/ui_*.webp); null when the texture is missing.
 func skin(name: String, margin_k := 0.42, pad := Vector4(18, 10, 18, 10)) -> StyleBox:
@@ -69,12 +72,30 @@ func outlined(parent: Node, text: String, size := 30, color := Color.WHITE) -> L
 	l.add_theme_constant_override("outline_size", 8)
 	return l
 
-## Raised button with a darker lip (3D depth) and a press squash animation.
+## Premium raised button (concept style): cream-white border, darker lower lip for depth, soft drop shadow, top highlight,
+## press = sinks 4 px and darkens, release = springs back. All variants share one recipe (global UI theme).
+const BTN_COLORS := {"gold": [Color("#ffd24d"), Color("#f2a51f"), Color("#6b3a00")], "purple": [Color("#9d82ff"), Color("#6a4fd6"), Color.WHITE],
+	"blue": [Color("#6ec8ff"), Color("#3a8ee0"), Color.WHITE], "green": [Color("#78dd76"), Color("#3aa94b"), Color.WHITE],
+	"gray": [Color("#ece6fb"), Color("#b4a9d8"), Color("#4a3f7a")], "red": [Color("#ff8b8b"), Color("#df4a5a"), Color.WHITE]}
+
+func btn_style(top: Color, lip: Color, state := "normal") -> StyleBoxFlat:
+	var s := StyleBoxFlat.new()
+	s.bg_color = top if state != "pressed" else top.darkened(0.08)
+	if state == "hover": s.bg_color = top.lightened(0.07)
+	if state == "disabled": s.bg_color = Color("#cfcadb")
+	s.set_corner_radius_all(22)
+	s.border_color = Color("#fff7e6") if state != "disabled" else Color("#eeeaf5")
+	s.set_border_width_all(3)
+	s.border_width_bottom = 3   # the lip is drawn by expand_margin + shadow below
+	s.shadow_color = Color(lip.darkened(0.25), 0.55) if state != "pressed" else Color(lip.darkened(0.25), 0.35)
+	s.shadow_size = 2; s.shadow_offset = Vector2(0, 6 if state != "pressed" else 2)
+	s.content_margin_left = 20; s.content_margin_right = 20
+	s.content_margin_top = 8 + (4 if state == "pressed" else 0); s.content_margin_bottom = 10 - (4 if state == "pressed" else 0)
+	s.anti_aliasing = true
+	return s
+
 func button(parent: Node, text: String, cb: Callable, variant := "gold", size := 28, min_h := 84) -> Button:
-	var colors := {"gold": [Color("#ffd75e"), Color("#f0a623"), Color("#7a3f00")], "purple": [Color("#9b7bff"), Color("#6c4fd6"), Color.WHITE],
-		"blue": [Color("#6fc3ff"), Color("#3b8de0"), Color.WHITE], "green": [Color("#7fe08a"), Color("#3fae55"), Color.WHITE], "gray": [Color("#ece8f6"), Color("#b9b1d6"), INK],
-		"red": [Color("#ff8a8a"), Color("#e04b5a"), Color.WHITE]}
-	var c: Array = colors.get(variant, colors.gold)
+	var c: Array = BTN_COLORS.get(variant, BTN_COLORS.gold)
 	var b := Button.new()
 	b.text = text
 	b.custom_minimum_size = Vector2(0, min_h)
@@ -83,30 +104,27 @@ func button(parent: Node, text: String, cb: Callable, variant := "gold", size :=
 	for st in ["font_color", "font_hover_color", "font_pressed_color", "font_focus_color"]:
 		b.add_theme_color_override(st, c[2])
 	b.add_theme_color_override("font_disabled_color", Color("#8a83a8"))
-	var n := box(c[0], 26, c[1], 0, 6)
-	n.border_width_bottom = 8
-	var h := n.duplicate(); h.bg_color = c[0].lightened(0.08)
-	var p := n.duplicate(); p.border_width_bottom = 2; p.content_margin_top = 20
-	var d := n.duplicate(); d.bg_color = Color("#d8d4e6"); d.border_color = Color("#aaa3c4")
-	b.add_theme_stylebox_override("normal", n); b.add_theme_stylebox_override("hover", h); b.add_theme_stylebox_override("pressed", p)
-	b.add_theme_stylebox_override("disabled", d); b.add_theme_stylebox_override("focus", StyleBoxEmpty.new())
-	var sk_name: String = {"gold": "ui_btn_gold", "gray": "ui_tab_off"}.get(variant, "")
-	var sk: StyleBox = skin(sk_name, 0.45, Vector4(22, 6, 22, 10)) if sk_name != "" else null
-	if sk:
-		var skp: StyleBox = sk.duplicate(); (skp as StyleBoxTexture).modulate_color = Color(0.9, 0.85, 0.8)
-		b.add_theme_stylebox_override("normal", sk); b.add_theme_stylebox_override("hover", sk); b.add_theme_stylebox_override("pressed", skp)
-		var skd: StyleBox = sk.duplicate(); (skd as StyleBoxTexture).modulate_color = Color(0.6, 0.6, 0.65, 0.9); b.add_theme_stylebox_override("disabled", skd)
-		var fc := Color("#6b3a00") if variant == "gold" else Color("#4a3f7a")
-		for st2 in ["font_color", "font_hover_color", "font_pressed_color", "font_focus_color"]: b.add_theme_color_override(st2, fc)
-	b.pressed.connect(func():
-		var tw := b.create_tween()
-		b.pivot_offset = b.size / 2
-		tw.tween_property(b, "scale", Vector2(0.95, 0.95), 0.06)
-		tw.tween_property(b, "scale", Vector2.ONE, 0.1)
-		Sound.play("click")
-		cb.call())
+	if c[2] == Color.WHITE:
+		b.add_theme_color_override("font_outline_color", c[1].darkened(0.35)); b.add_theme_constant_override("outline_size", 5)
+	for state in ["normal", "hover", "pressed", "disabled"]:
+		b.add_theme_stylebox_override(state, btn_style(c[0], c[1], state))
+	var f := btn_style(c[0], c[1], "hover"); f.border_color = Color("#ffffff"); f.set_border_width_all(4)
+	b.add_theme_stylebox_override("focus", StyleBoxEmpty.new())
+	b.set_meta("selected_style", f)
+	# top highlight (glossy band), clipped to the rounded top
+	var hl := Panel.new(); hl.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	var hs := StyleBoxFlat.new(); hs.bg_color = Color(1, 1, 1, 0.28); hs.corner_radius_top_left = 18; hs.corner_radius_top_right = 18; hs.corner_radius_bottom_left = 40; hs.corner_radius_bottom_right = 40
+	hl.add_theme_stylebox_override("panel", hs); b.add_child(hl)
+	b.resized.connect(func(): hl.position = Vector2(6, 5); hl.size = Vector2(maxf(0, b.size.x - 12), maxf(0, b.size.y * 0.38)))
+	b.button_down.connect(func(): var tw := b.create_tween(); b.pivot_offset = b.size / 2; tw.tween_property(b, "scale", Vector2(0.96, 0.96), 0.05))
+	b.button_up.connect(func(): var tw := b.create_tween(); tw.tween_property(b, "scale", Vector2(1.03, 1.03), 0.06); tw.tween_property(b, "scale", Vector2.ONE, 0.08))
+	b.pressed.connect(func(): Sound.play("click"); cb.call())
 	parent.add_child(b)
 	return b
+
+## Marks a tab-like button as selected (white outline) — used for active tabs/filters.
+func set_selected(b: Button, on: bool) -> void:
+	if on and b.has_meta("selected_style"): b.add_theme_stylebox_override("normal", b.get_meta("selected_style"))
 
 func icon(parent: Node, path: String, size := 64) -> TextureRect:
 	var t := TextureRect.new()
@@ -179,6 +197,12 @@ func pet_card(parent: Node, p: Dictionary, cb: Callable, w := 200) -> Control:
 	if int(p.get("level", 1)) < int(p.get("limits", {}).get("levelCap", 0)) and Game.wallet.get("BEAN", 0) > 50000:   # upgrade available
 		var dot := Panel.new(); var ds := StyleBoxFlat.new(); ds.bg_color = Color("#ff3b4f"); ds.set_corner_radius_all(11); ds.border_color = Color.WHITE; ds.set_border_width_all(2)
 		dot.add_theme_stylebox_override("panel", ds); dot.position = Vector2(w - 30, 6); dot.size = Vector2(22, 22); dot.mouse_filter = Control.MOUSE_FILTER_IGNORE; stack.add_child(dot)
+	if p.get("inTeam", false):   # in the battle team (follows the trainer at home)
+		var tag := PanelContainer.new(); var ts := StyleBoxFlat.new(); ts.bg_color = Color("#2fb36a"); ts.set_corner_radius_all(10); ts.border_color = Color.WHITE; ts.set_border_width_all(2)
+		ts.content_margin_left = 8; ts.content_margin_right = 8; ts.content_margin_top = 1; ts.content_margin_bottom = 2
+		tag.add_theme_stylebox_override("panel", ts); tag.mouse_filter = Control.MOUSE_FILTER_IGNORE; stack.add_child(tag)
+		var tl := label(tag, "Xuất Chiến", maxi(12, int(w * 0.07)), Color.WHITE, true); tl.add_theme_color_override("font_outline_color", Color("#14603a")); tl.add_theme_constant_override("outline_size", 4)
+		tag.position = Vector2(w * 0.42, w * 0.66)
 	if p.get("locked", false):
 		var lk := icon(stack, "res://assets/ui/icons/ic_lock.png", 30); lk.position = Vector2(w - 38, 8)
 	var btn := Button.new(); btn.flat = true; fill(btn); btn.focus_mode = Control.FOCUS_NONE; stack.add_child(btn)
