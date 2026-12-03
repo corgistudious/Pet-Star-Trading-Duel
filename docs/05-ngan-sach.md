@@ -23,3 +23,10 @@
 - Tạo lại nền Nhà, Tiệm, Mạo Hiểm, Tháp, Sảnh tầng, Chiến thắng, Pet bằng cách xóa UI khỏi ảnh concept (giữ nguyên bố cục, vật thể, màu); NPC, 3 trứng, bệ, băng-rôn, bộ UI (thanh tiêu đề, tab, nút vàng, pill, ô vật phẩm, panel, nút ?), nút màn/BOSS/sao/nút Chiến Đấu được tách từ concept.
 - Animation nhân vật: chu kỳ đi bộ 6 khung + 4 tư thế (ngồi, ngủ, vui, vuốt ve Pet) cho nam và nữ, tạo bằng chỉnh sửa ảnh gốc.
 - Tổng: 2.9536 USD / 60 USD.
+
+## Đợt 4 (Premium UI & Animation, 03/12/2026)
+- Nhân vật nam/nữ × 5 trang phục: đi bộ 8 khung hướng trước + 8 khung hướng sau, 4 khung đứng nghỉ (trang phục gốc), 4 tư thế (ngồi, ngủ, vui, vuốt ve Pet) cho từng trang phục mua thêm — 30 sheet, ~0,054 USD/sheet.
+- Pet: 6 khung di chuyển + 4 khung tấn công cho toàn bộ 95 Pet cấp 1 (gồm 15 Pet Thần, Boss Thế Giới và Pet khởi đầu) — 190 sheet, ~0,05 USD/sheet. Pet cấp 2–3 dùng chuyển động theo dáng cơ thể (shader).
+- NPC Tiệm Kì Thú: 4 biểu cảm (cười, chớp mắt, vẫy tay, reo vui).
+- Sheet gốc PNG không đưa lên Git (quá nặng); bản WebP của từng sheet được lưu ở `assets/ui/sheets/anim_*.webp`.
+- **Tổng đã chi: 14,0949 USD / 60 USD** (theo `usage` thật của API, `assets/provenance/cost-ledger.jsonl`). Còn lại ~45,9 USD.
